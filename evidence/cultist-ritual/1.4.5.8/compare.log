@@ -1,0 +1,5 @@
+1306/1306 native ritual comparisons matched
+Compact entrance { x := 98, y := 41 }, original floor rule says some #[{ x := 88, y := 33 }, { x := 92, y := 41 }, { x := 104, y := 36 }, { x := 108, y := 32 }].
+Compact ritual spawn some { tabletX := 1576,
+  tabletBottomY := 584,
+  followerFloors := #[{ x := 88, y := 33 }, { x := 92, y := 41 }, { x := 104, y := 36 }, { x := 108, y := 32 }] }.

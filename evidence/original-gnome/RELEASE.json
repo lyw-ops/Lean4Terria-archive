@@ -1,0 +1,234 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-gnome",
+ "module": "Lean4Terria.OriginalGnome",
+ "time": "2026-11-20T23:52:41",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.NPC+Spawner::SpawnAnNPC IL_74f1..IL_75e3",
+  "Terraria.NPC+Spawner::CheckToSpawnUndergroundGnomes",
+  "Terraria.NPC::SetDefaults(624)",
+  "Terraria.NPC::UpdateNPC (624)",
+  "Terraria.NPC::AI_003_Fighters (type 624 path)",
+  "Terraria.NPC::AI_003_Gnomes_ShouldTurnToStone",
+  "Terraria.WorldGen::InAPlaceWithWind",
+  "Terraria.NPC::FindFrame (624)"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalGnome",
+   "path": "Lean4Terria/OriginalGnome.lean",
+   "sha256": "3be8f4fb285cb389b91208b2da5c5b67f454686b4ef26ee9e1d34c8d2d083239",
+   "oleanSha256": "b76e24d4e601a38ae49fe4c651c2760df4080ee6fbd8173f181fcc657166c25d",
+   "cSha256": "445df032138baf8740a8a3fb77117703ab089dd6ccc79957663b8d19b6a161a8",
+   "objectSha256": "30a8be44843589b4b9ab4b0229575320136d2af7bb5a978b070445216445fa04"
+  },
+  {
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "path": "Lean4Terria/OriginalGnome/Ai.lean",
+   "sha256": "a5fb665f27e5a7492caf6a99dfb621de95dc91be158f2fb6ba50f7e1f6e0defe",
+   "oleanSha256": "079e90c363fa595eaac463c6a1d4ad57bbd2bf9bcc6aaecb3e6ecafd32fb0d34",
+   "cSha256": "843e98d84fc3afe64eaef4d6203723e4b865955b95a0c6f2259f516a1d921333",
+   "objectSha256": "60d89f1d19a69940966b64979c85858f88338d119a9505e4c7f1bb6750319ecc"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-gnome/builds/b3",
+  "receiptSha256": "9de105ee155ef9f16ab07525c76a4ac3d8f3891c5d1716a6d0d5ab987ceb7d75",
+  "executableSha256": "c060055bebe6f04b7754ce89a531be60e77fbf280d8c7d519b3872e162a99d60",
+  "linkRspSha256": "5e2f861c80cdcf4004d4c2341aa777fe55d3a0cb13a2e8727cfea26ad4ff0064",
+  "units": 47,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 2870048,
+  "linkcheck": {
+   "path": ".lake/original-gnome/builds/b3/linkcheck.json",
+   "sha256": "7fa783a0e412d20fa474feb2f7563fbcd394090fe2bcecf118aba445e42355dc"
+  }
+ },
+ "captures": {
+  ".lake/original-gnome/captures/spawn-arm64-20261120-221539": {
+   "capture": "spawn",
+   "arch": "arm64",
+   "corpusSha256": "ecf65103ca186d992d8c110e20d2e36813ab7ce116d0848bd29d87981fc66642",
+   "records": 5000,
+   "probeSourceSha256": "aea50a75693ecce46f2db3a407de2e9a4020437016af8cf940fe2464acd52625",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "b91906d961c16a448f880c0725b5f2222d8644f04e5f7346867bcc1dcfee29f8",
+   "integrityUnchanged": true
+  },
+  ".lake/original-gnome/captures/spawn-x86_64-20261120-221608": {
+   "capture": "spawn",
+   "arch": "x86_64",
+   "corpusSha256": "ecf65103ca186d992d8c110e20d2e36813ab7ce116d0848bd29d87981fc66642",
+   "records": 5000,
+   "probeSourceSha256": "aea50a75693ecce46f2db3a407de2e9a4020437016af8cf940fe2464acd52625",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "b91906d961c16a448f880c0725b5f2222d8644f04e5f7346867bcc1dcfee29f8",
+   "integrityUnchanged": true
+  },
+  ".lake/original-gnome/captures/ai-arm64-20261120-233615": {
+   "capture": "ai",
+   "arch": "arm64",
+   "corpusSha256": "2bf29ead1f735be060a05f23ea780d7ad68157a380d73918a3838cac38ac61cc",
+   "records": 45,
+   "probeSourceSha256": "d2bcfd7be1e2b2dfbda939a9052917dd9418253b14df3b2df7d0f93711cf9e9c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "b91906d961c16a448f880c0725b5f2222d8644f04e5f7346867bcc1dcfee29f8",
+   "integrityUnchanged": true
+  },
+  ".lake/original-gnome/captures/ai-x86_64-20261120-234144": {
+   "capture": "ai",
+   "arch": "x86_64",
+   "corpusSha256": "2bf29ead1f735be060a05f23ea780d7ad68157a380d73918a3838cac38ac61cc",
+   "records": 45,
+   "probeSourceSha256": "d2bcfd7be1e2b2dfbda939a9052917dd9418253b14df3b2df7d0f93711cf9e9c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "b91906d961c16a448f880c0725b5f2222d8644f04e5f7346867bcc1dcfee29f8",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "spawn": true,
+  "ai": true
+ },
+ "replay": [
+  {
+   "name": "spawn-arm64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "args": [
+    ".lake/original-gnome/captures/spawn-arm64-20261120-221539/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102",
+   "stdoutLines": [
+    "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102"
+   ]
+  },
+  {
+   "name": "spawn-x86_64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "args": [
+    ".lake/original-gnome/captures/spawn-x86_64-20261120-221608/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102",
+   "stdoutLines": [
+    "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102"
+   ]
+  },
+  {
+   "name": "ai-arm64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "args": [
+    ".lake/original-gnome/captures/ai-arm64-20261120-233615/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15",
+   "stdoutLines": [
+    "AI-COVERAGE stone:no 9791, stone:air 115, stone:noPlace 22, stone:placeFail 0, stone:placed 15, stone:remix 1, los:none 36, los:blocked 15, los:far 243, los:farZero 2466, los:near 1390, los:seenBelow 5060, los:seenAbove 718, seek:track 5598, seek:wander 1617, seek:flip 4, seek:dir0 0, accel:over 169, accel:right 2430, accel:left 1203, accel:none 3417, jump:notGround 1991, jump:wrongWay 755, jump:wall 16, jump:turn 1, jump:ledge 1, jump:gap 3, jump:none 4452, frame:idle 2479, frame:rise 488, frame:fall 751, frame:walk 4767, frame:advance 1290, frame:wrap 168",
+    "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15"
+   ]
+  },
+  {
+   "name": "ai-x86_64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "args": [
+    ".lake/original-gnome/captures/ai-x86_64-20261120-234144/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15",
+   "stdoutLines": [
+    "AI-COVERAGE stone:no 9791, stone:air 115, stone:noPlace 22, stone:placeFail 0, stone:placed 15, stone:remix 1, los:none 36, los:blocked 15, los:far 243, los:farZero 2466, los:near 1390, los:seenBelow 5060, los:seenAbove 718, seek:track 5598, seek:wander 1617, seek:flip 4, seek:dir0 0, accel:over 169, accel:right 2430, accel:left 1203, accel:none 3417, jump:notGround 1991, jump:wrongWay 755, jump:wall 16, jump:turn 1, jump:ledge 1, jump:gap 3, jump:none 4452, frame:idle 2479, frame:rise 488, frame:fall 751, frame:walk 4767, frame:advance 1290, frame:wrap 168",
+    "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-gnome/negatives/n3",
+  "resultsSha256": "18df9461ef2310f60763460e20f84e19f8179ffb4368218d66263e14108a91f1",
+  "total": 39,
+  "DETECTED": 39,
+  "SURVIVED": 0,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 0,
+  "equivalent": {},
+  "holes": {}
+ },
+ "scanNotes": {
+  "Float64": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalGnome.lean:65: if Float.ofInt c.y < low || Float.ofInt c.y > high then return false"
+   ]
+  },
+  "comment-marker": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalGnome/Ai.lean:11: of `OriginalZombieVariants` (armed zombies), whose private helpers are restated here unchanged."
+   ]
+  }
+ },
+ "scope": "stage 1: the two gnome decisions of SpawnAnNPC (living tree, underground) by day and night, birth Bottom and NewNPC(624) defaults Classic/Expert; stage 2: one NPC.UpdateNPC of an active gnome (AI_003 type-624 path incl. turning to stone, FindFrame), Classic single player, declared worlds",
+ "limits": [
+  "Patch.cs adds recording-only hooks at SpawnAnNPC IL_74f1 (tag 1) and IL_75e4 (tag 2, returns: the rest of SpawnAnNPC after a no-gnome outcome is outside this leaf)",
+  "stage 2: TileObject.CanPlace / WorldGen.PlaceTile of the 567 statue are Callees; the replay instantiates them with a 1x2 model of the declared world and checks the native statue tiles and kill credit",
+  "stage 2: Expert/Master blocks, contact damage, hits, death and loot are not part of this leaf",
+  "stage 2 coverage: OriginalGnome.Ai.uncoverable (stone:placeFail, seek:dir0) are unreachable in the declared worlds; reasons in Ai.lean"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "spawn-arm64",
+    "exe": ".lake/original-gnome/builds/b3/replay",
+    "args": [
+     ".lake/original-gnome/captures/spawn-arm64-20261120-221539/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102"
+   },
+   {
+    "name": "spawn-x86_64",
+    "exe": ".lake/original-gnome/builds/b3/replay",
+    "args": [
+     ".lake/original-gnome/captures/spawn-x86_64-20261120-221608/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102"
+   },
+   {
+    "name": "ai-arm64",
+    "exe": ".lake/original-gnome/builds/b3/replay",
+    "args": [
+     ".lake/original-gnome/captures/ai-arm64-20261120-233615/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15"
+   },
+   {
+    "name": "ai-x86_64",
+    "exe": ".lake/original-gnome/builds/b3/replay",
+    "args": [
+     ".lake/original-gnome/captures/ai-x86_64-20261120-234144/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-gnome/negatives/n3/results.json"
+  }
+ }
+}

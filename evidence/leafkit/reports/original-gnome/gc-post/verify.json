@@ -1,0 +1,473 @@
+{
+ "leaf": ".lake/original-gnome",
+ "time": "2026-11-20T23:54:03",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan Float64: 1 (e.g. Lean4Terria/OriginalGnome.lean:65: if Float.ofInt c.y < low || Float.ofInt c.y > high then return false)",
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalGnome/Ai.lean:11: of `OriginalZombieVariants` (armed zombies), whose private helpers are restated he)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 529,
+  "unbound": 73,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-gnome/builds/b3/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 44,
+   "evidence/archived": 188,
+   "evidence/ok": 290,
+   "formal/ok": 2,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "b76e24d4e601a38ae49fe4c651c2760df4080ee6fbd8173f181fcc657166c25d"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "445df032138baf8740a8a3fb77117703ab089dd6ccc79957663b8d19b6a161a8"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "30a8be44843589b4b9ab4b0229575320136d2af7bb5a978b070445216445fa04"
+   },
+   {
+    "json": "RELEASE.json.formalSources[1].oleanSha256",
+    "sha256": "079e90c363fa595eaac463c6a1d4ad57bbd2bf9bcc6aaecb3e6ecafd32fb0d34"
+   },
+   {
+    "json": "RELEASE.json.formalSources[1].cSha256",
+    "sha256": "843e98d84fc3afe64eaef4d6203723e4b865955b95a0c6f2259f516a1d921333"
+   },
+   {
+    "json": "RELEASE.json.formalSources[1].objectSha256",
+    "sha256": "60d89f1d19a69940966b64979c85858f88338d119a9505e4c7f1bb6750319ecc"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "9de105ee155ef9f16ab07525c76a4ac3d8f3891c5d1716a6d0d5ab987ceb7d75"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "c060055bebe6f04b7754ce89a531be60e77fbf280d8c7d519b3872e162a99d60"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "5e2f861c80cdcf4004d4c2341aa777fe55d3a0cb13a2e8727cfea26ad4ff0064"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-arm64-20261120-221539.corpusSha256",
+    "sha256": "ecf65103ca186d992d8c110e20d2e36813ab7ce116d0848bd29d87981fc66642"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-arm64-20261120-221539.probeSourceSha256",
+    "sha256": "aea50a75693ecce46f2db3a407de2e9a4020437016af8cf940fe2464acd52625"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-arm64-20261120-221539.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-arm64-20261120-221539.patchedTerrariaExeSha256",
+    "sha256": "b91906d961c16a448f880c0725b5f2222d8644f04e5f7346867bcc1dcfee29f8"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-x86_64-20261120-221608.corpusSha256",
+    "sha256": "ecf65103ca186d992d8c110e20d2e36813ab7ce116d0848bd29d87981fc66642"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-x86_64-20261120-221608.probeSourceSha256",
+    "sha256": "aea50a75693ecce46f2db3a407de2e9a4020437016af8cf940fe2464acd52625"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-x86_64-20261120-221608.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/spawn-x86_64-20261120-221608.patchedTerrariaExeSha256",
+    "sha256": "b91906d961c16a448f880c0725b5f2222d8644f04e5f7346867bcc1dcfee29f8"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/ai-arm64-20261120-233615.corpusSha256",
+    "sha256": "2bf29ead1f735be060a05f23ea780d7ad68157a380d73918a3838cac38ac61cc"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/ai-arm64-20261120-233615.probeSourceSha256",
+    "sha256": "d2bcfd7be1e2b2dfbda939a9052917dd9418253b14df3b2df7d0f93711cf9e9c"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-gnome/captures/ai-arm64-20261120-233615.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-gnome/gc/GC-20261120-222204.json",
+   "archive": "1 chunk(s)",
+   "members": 67,
+   "archived": 188
+  },
+  {
+   "manifest": ".lake/original-gnome/gc/GC-20261120-235352.json",
+   "archive": "1 chunk(s)",
+   "members": 314,
+   "archived": 188
+  }
+ ],
+ "replay": [
+  {
+   "name": "spawn-arm64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "spawn-x86_64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 5000, birth defaults compared 81, checks 18773, day 3842, entry IL_74f1 not reached (earlier branch) 436, expert 2357, gnome born 81, living tree 1475, living-tree Next(3) drawn 44, luck != 0 3473, night 722, no gnome 4483, underground Next(3) drawn 102",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "ai-arm64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "ai-x86_64",
+   "exe": ".lake/original-gnome/builds/b3/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 45, ai branches hit 32 of 32 coverable 1, ai frames 11070, ai scenarios 44, meta 1, statues 15",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-gnome/negatives/n3/results.json",
+  "total": 39,
+  "counts": {
+   "DETECTED": 39
+  },
+  "reruns": [
+   {
+    "name": "living-tree-day-wall-rule-dropped",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-gnome/gc-post/rebuild/gc-extract/negatives/n3/living-tree-day-wall-rule-dropped/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 2: random Lean (#[0, 970105914, 1169380410, 327292365, 182260045, 846723374, 215725656, 1025230997, 1388561109, 1565231372, 171702693,",
+    "status": "SAME"
+   },
+   {
+    "name": "ai-accel-step",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-gnome/gc-post/rebuild/gc-extract/negatives/n3/ai-accel-step/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 1: frame 0: position Lean (1165267272, 1158946816) native (1165267231, 1158946816); input {\"day\":false,\"floor\":150,\"kind\":\"ai\",\"npcX\":3920",
+    "status": "SAME"
+   },
+   {
+    "name": "ai-order-stuck-first",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-gnome/gc-post/rebuild/gc-extract/negatives/n3/ai-order-stuck-first/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 3: frame 381: ai Lean (0, 0, 0, 1073741824) native (0, 0, 0, 1065353216); input {\"day\":false,\"events\":{\"120\":\"playerAt:4400:2358\",\"260\":\"p",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "living-tree-day-wall-rule-dropped",
+    "branch guard missing",
+    "DETECTED"
+   ],
+   [
+    "living-tree-luck-range-x2",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "living-tree-count-compare-ge",
+    "compare boundary",
+    "DETECTED"
+   ],
+   [
+    "living-tree-needs-no-tree",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "check-upper-height-dropped",
+    "branch guard missing",
+    "DETECTED"
+   ],
+   [
+    "check-lower-height-factor",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "check-wall-196-199-short",
+    "boundary off by one",
+    "DETECTED"
+   ],
+   [
+    "check-count-compare-ge",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "check-luck-range-x3",
+    "callee rng",
+    "DETECTED"
+   ],
+   [
+    "check-allowed-ignores-zones",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "selection-order-swapped",
+    "order swap",
+    "DETECTED"
+   ],
+   [
+    "birth-x-offset-7",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "check-moon-gate-dropped",
+    "branch skip",
+    "DETECTED"
+   ],
+   [
+    "expert-damage-21",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "expert-knockback-single-ulp",
+    "float single precision rounding",
+    "DETECTED"
+   ],
+   [
+    "classic-life-26",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "time-left-936",
+    "constant timer",
+    "DETECTED"
+   ],
+   [
+    "sprite-direction-sign",
+    "constant sign",
+    "DETECTED"
+   ],
+   [
+    "ai-cap-2.4",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "ai-accel-step",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "ai-far-500",
+    "compare boundary",
+    "DETECTED"
+   ],
+   [
+    "ai-far-damping",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "ai-far-zero-band",
+    "float compare boundary",
+    "DETECTED"
+   ],
+   [
+    "ai-los-ai3",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ai-los-128",
+    "compare boundary",
+    "DETECTED"
+   ],
+   [
+    "ai-los-remix-flag",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "ai-jump-8",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ai-turn-row",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "ai-turn-sprite",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "ai-turn-speed",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ai-stone-dust-count",
+    "callee rng order",
+    "DETECTED"
+   ],
+   [
+    "ai-stone-style",
+    "callee rng",
+    "DETECTED"
+   ],
+   [
+    "ai-stone-anchor",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "ai-stone-dust-vel",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "ai-wind-wall",
+    "branch guard missing",
+    "DETECTED"
+   ],
+   [
+    "ai-remix-depth",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ai-frame-wrap",
+    "boundary off by one",
+    "DETECTED"
+   ],
+   [
+    "ai-frame-rise",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ai-order-stuck-first",
+    "order",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalGnome.lean",
+   "Lean4Terria/OriginalGnome/Ai.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalGnome.lean:65: if Float.ofInt c.y < low || Float.ofInt c.y > high then return false"
+    ]
+   },
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalGnome/Ai.lean:11: of `OriginalZombieVariants` (armed zombies), whose private helpers are restated here unchanged."
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 39,
+  "categories": {
+   "arith": 4,
+   "boundary": 6,
+   "branch": 4,
+   "callee": 3,
+   "compare": 6,
+   "constant": 14,
+   "flag": 3,
+   "float": 7,
+   "order": 3,
+   "state": 2
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 14
+}

@@ -1,0 +1,35 @@
+{
+ "before": {
+  "installed": {
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+  },
+  "saves": {
+   "~/Library/Application Support/Terraria": "65d9db16f917ad10603f7370aa52363f9cef262cfb1e6e1f88a103c0965423fa",
+   "~/Documents/My Games/Terraria": "absent"
+  }
+ },
+ "after": {
+  "installed": {
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+   "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+  },
+  "saves": {
+   "~/Library/Application Support/Terraria": "65d9db16f917ad10603f7370aa52363f9cef262cfb1e6e1f88a103c0965423fa",
+   "~/Documents/My Games/Terraria": "absent"
+  }
+ },
+ "unchanged": true
+}

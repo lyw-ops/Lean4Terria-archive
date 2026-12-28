@@ -1,0 +1,10 @@
+using System;using System.IO;using System.Linq;using Mono.Cecil;using Mono.Cecil.Cil;
+static class Observe {
+ static void Main(string[] a){using var m=ModuleDefinition.ReadModule(a[0]);using var h=ModuleDefinition.ReadModule(a[1]);var host=h.Types.Single(t=>t.Name=="HealthProbe");
+  Action<MethodDefinition,string,int> before=(method,name,count)=>{var il=method.Body.GetILProcessor();var first=method.Body.Instructions[0];for(int k=0;k<count;k++)il.InsertBefore(first,Instruction.Create(OpCodes.Ldarg,method.Parameters[k]));il.InsertBefore(first,Instruction.Create(OpCodes.Call,m.ImportReference(host.Methods.Single(x=>x.Name==name))));};
+  Action<MethodDefinition,string> after=(method,name)=>{var il=method.Body.GetILProcessor();foreach(var ret in method.Body.Instructions.Where(x=>x.OpCode==OpCodes.Ret).ToArray()){var dup=Instruction.Create(OpCodes.Dup);foreach(var ins in method.Body.Instructions){if(ins.Operand==ret)ins.Operand=dup;else if(ins.Operand is Instruction[] targets)for(int j=0;j<targets.Length;j++)if(targets[j]==ret)targets[j]=dup;}il.InsertBefore(ret,dup);il.InsertBefore(ret,Instruction.Create(OpCodes.Call,m.ImportReference(host.Methods.Single(x=>x.Name==name))));}};
+  var text=m.GetType("Terraria.CombatText").Methods.Single(x=>x.Name=="NewText"&&x.Parameters.Count==5&&x.Parameters[2].ParameterType.FullName=="System.Int32");before(text,"BeforeText",5);after(text,"AfterText");
+  var dust=m.GetType("Terraria.Dust").Methods.Single(x=>x.Name=="NewDust"&&x.Parameters.Count==9);before(dust,"BeforeDust",9);after(dust,"AfterDust");
+  foreach(var t in m.GetTypes())foreach(var x in t.Methods.Where(x=>x.HasBody))foreach(var ins in x.Body.Instructions)if(ins.OpCode.OperandType==OperandType.ShortInlineBrTarget)ins.OpCode=typeof(OpCodes).GetFields().Select(f=>f.GetValue(null)).OfType<OpCode>().Single(op=>op.Name==ins.OpCode.Name.Substring(0,ins.OpCode.Name.Length-2));m.Write(a[2]);Console.WriteLine("original NewText/NewDust bodies retained with entry/return observers");
+ }
+}

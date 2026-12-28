@@ -1,0 +1,34 @@
+{
+  "status": "RELEASED",
+  "date": "2026-11-19",
+  "owner": "/root/mana_heat",
+  "formalFiles": [
+    "Lean4Terria/OriginalPlayerHurtText.lean"
+  ],
+  "formalSourceSha256": "61958dc51a1eb1e241de6c60224c2a19df410a7a3135853ebe43a549aa1e793d",
+  "privateDirectory": ".lake/original-player-contact-text/",
+  "manifestSha256": "d8bfea58fdfa610eccf5df3ed965188dc265dd77ac6c7cc74b5e2dcc0c457806",
+  "manifestFiles": 950,
+  "results": {
+    "fixedHurtCalls": 496,
+    "expectedFontExceptions": 4,
+    "textBefore": 282,
+    "textAfter": 278,
+    "dustBefore": 728,
+    "dustAfter": 728,
+    "createdText": 103,
+    "createdDust": 377,
+    "textBeforeLifeChecks": 282,
+    "continuousTextUpdates": 990,
+    "continuousDirectHurtCalls": 270,
+    "continuousNpcCollisionCalls": 720
+  },
+  "compiledLinkedRuntimeRejectedMutants": 17,
+  "productionCallersModified": [],
+  "workingFilesReleased": true,
+  "remainingRootWork": [
+    "shared contact text/pool/boundary plumbing",
+    "joint Session/client replay",
+    "real audio and special/death continuation owners"
+  ]
+}

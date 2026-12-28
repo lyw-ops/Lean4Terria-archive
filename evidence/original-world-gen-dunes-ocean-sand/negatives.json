@@ -1,0 +1,152 @@
+{
+ "_plan": "tier float: >=15 controls over >=5 categories incl float>=2; arm64 + x86_64",
+ "mutants": [
+  {
+   "name": "dunes-height-bound",
+   "kind": "boundary",
+   "why": "Next(60,100) upper bound of the first dune height",
+   "old": "let (r1, s) \u2190 drawR s 60 100",
+   "new": "let (r1, s) \u2190 drawR s 60 101"
+  },
+  {
+   "name": "dunes-left-offset",
+   "kind": "constant",
+   "why": "second-from-origin overlap of 30 tiles",
+   "old": "(px - w1 / 2 + 30) py w1 h1",
+   "new": "(px - w1 / 2 + 31) py w1 h1"
+  },
+  {
+   "name": "surface-margin",
+   "kind": "constant",
+   "why": "SurfaceMap width margin 40",
+   "old": "(area.x - 20) (w + 40)",
+   "new": "(area.x - 20) (w + 41)"
+  },
+  {
+   "name": "desc-order",
+   "kind": "order",
+   "why": "description 1 must be created (and draw its wind) before description 2",
+   "old": "  let (d1, s) \u2190 createFromPlacement e clouds s (px - w1 / 2 + 30) py w1 h1\n  let (d2, s) \u2190 createFromPlacement e clouds s (px + w2 / 2 - 30) py w2 h2",
+   "new": "  let (d2, s) \u2190 createFromPlacement e clouds s (px + w2 / 2 - 30) py w2 h2\n  let (d1, s) \u2190 createFromPlacement e clouds s (px - w1 / 2 + 30) py w1 h1"
+  },
+  {
+   "name": "wind-branch",
+   "kind": "branch",
+   "why": "WindDirection from the Next(2) draw",
+   "old": "if b == 0 then 0 else 1",
+   "new": "if b == 0 then 1 else 0"
+  },
+  {
+   "name": "pyramid-compare",
+   "kind": "compare",
+   "why": "pyramid only when NextDouble() <= ChanceOfPyramid",
+   "old": "if dv \u2264 chance then",
+   "new": "if dv \u2265 chance then"
+  },
+  {
+   "name": "drunk-or-desert",
+   "kind": "flag",
+   "why": "surfaceIsDesert also forces ChanceOfPyramid = 1",
+   "old": "if e.drunk || e.surfaceIsDesert then 1",
+   "new": "if e.drunk then 1"
+  },
+  {
+   "name": "dunes-skyblock",
+   "kind": "flag",
+   "why": "Skyblock.denyAllGeneration stops pass 001 (after the dungeon setup draws)",
+   "old": "  if e.denyAll then return s\n  if e.noSurface then return s\n  let (n, s1) \u2190 getRandom e cfg.count s",
+   "new": "  if e.noSurface then return s\n  let (n, s1) \u2190 getRandom e cfg.count s"
+  },
+  {
+   "name": "dual-setup-callee",
+   "kind": "callee",
+   "why": "dual-dungeon seeds call SetupDungeonGenVarVariables a second time",
+   "old": "  if e.dualDungeons then s := { s with rng := \u2190 c.setupDungeonGenVarVariables 1 s.rng }",
+   "new": "  if e.dualDungeons then pure ()"
+  },
+  {
+   "name": "ocean-scale-const",
+   "kind": "float constant",
+   "why": "width scale of the Ocean Sand extension is maxTilesX / 4200",
+   "old": "(mxF / 4200)",
+   "new": "(mxF / 4201)"
+  },
+  {
+   "name": "curve-step",
+   "kind": "float constant",
+   "why": "PlaceCurvedLine step is 0.5 / dx",
+   "old": "let step : Float := 0.5 / (v2.1 - v1.1)",
+   "new": "let step : Float := 0.25 / (v2.1 - v1.1)"
+  },
+  {
+   "name": "lerp-form",
+   "kind": "float arith",
+   "why": "Vector2D.Lerp is a + (b - a) * t",
+   "old": "def lerpD (a b t : Float) : Float := a + (b - a) * t",
+   "new": "def lerpD (a b t : Float) : Float := a * (1 - t) + b * t"
+  },
+  {
+   "name": "hill-amplitude",
+   "kind": "float constant",
+   "why": "hill height factor 0.3 * ... + 0.2",
+   "old": "(f6 * 0.3 + 0.2)",
+   "new": "(f6 * 0.3 + 0.25)"
+  },
+  {
+   "name": "nan-conversion",
+   "kind": "float NaN",
+   "why": "conv.i4(NaN) is the measured CPU value (arm64 0, x86_64 int.MinValue)",
+   "old": "if v.isNaN then pure e.nanToInt else convI4 v",
+   "new": "if v.isNaN then pure 0 else convI4 v"
+  },
+  {
+   "name": "pyr-counter",
+   "kind": "state",
+   "why": "numPyr advances by one",
+   "old": "num := i + 1,",
+   "new": "num := i + 2,"
+  },
+  {
+   "name": "pyr-dunes-offset",
+   "kind": "constant",
+   "why": "Dunes records PyrY = first active y + 20",
+   "old": "(y + 20)",
+   "new": "(y + 21)"
+  },
+  {
+   "name": "ocean-width-bound",
+   "kind": "boundary",
+   "why": "second Next(35,90) of the first Ocean Sand pass",
+   "old": "let (a, s1) \u2190 drawR s 35 90",
+   "new": "let (a, s1) \u2190 drawR s 35 91"
+  },
+  {
+   "name": "ocean-sand-compare",
+   "kind": "compare",
+   "why": "sand only inside the jittered edges: x > left + Next(5)",
+   "old": "if x > v3 + ra then",
+   "new": "if x \u2265 v3 + ra then"
+  },
+  {
+   "name": "pyr-ocean-branch",
+   "kind": "branch",
+   "why": "Ocean Sand pyramid marker only when Next(6) == 0",
+   "old": "if r6 == 0 then s := { s with pyr := \u2190 setPyr s.pyr x y }",
+   "new": "if r6 != 0 then s := { s with pyr := \u2190 setPyr s.pyr x y }"
+  },
+  {
+   "name": "clear-keeps-sand",
+   "kind": "compare",
+   "why": "PlaceCurvedLine clears everything except sand (53)",
+   "old": "if tl.active && tl.type != 53 then",
+   "new": "if tl.active && tl.type == 53 then"
+  },
+  {
+   "name": "ocean-order-skip",
+   "kind": "branch",
+   "why": "i == 1 skips the rest of the loop body (middle ocean pass has no sand)",
+   "old": "    else if i == 1 then\n      continue",
+   "new": "    else if i == 1 then\n      pure ()"
+  }
+ ]
+}

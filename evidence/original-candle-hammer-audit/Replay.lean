@@ -1,0 +1,414 @@
+import Lean.Data.Json
+import Lean4Terria.OriginalSession
+
+/-! Candle placement replay through the session's client entry.
+
+Private copy of `.lake/client-caller-integration/Replay.lean` with three additions: the declared
+tile fixture is written into the decoded terrain before `startArchive`, the tiles of the declared
+region are compared after every update, and inventory slots are compared as raw (type, stack) pairs
+so the emptied stack that `ItemCheck` keeps during the last animation is visible.
+
+It is linked against a PRIVATE copy of `OriginalSession.lean` that carries the proposed candle branch
+(see `build.py`); the production session is not modified.
+
+Original description of the driver:
+
+`OriginalSession.startArchive` loads the private world file the original host loaded. The declared
+fixture of `capture.py` (player tile, immunity, inventory, one PerspectivePlayer-less scan) is
+applied, then `State.enterClient`. Every timeline entry runs `State.stepClient` from the declared
+inputs only, and every declared draw runs `State.drawLighting`. Nothing the original recorded per
+tick is written into the runtime: each tick and each draw only compares. -/
+
+open Lean Lean4Terria
+open OriginalCollision (Vector)
+
+private def arr (j : Json) : Array Json := j.getArr?.toOption.getD #[]
+private def int (j : Json) : Int := j.getInt?.toOption.getD 0
+private def nat (j : Json) : Nat := (int j).toNat
+private def flag (j : Json) : Bool := j.getBool?.toOption.getD (int j != 0)
+private def f32 (j : Json) : Float32 := Float32.ofBits (nat j).toUInt32
+private def field (j : Json) (name : String) : Json := j.getObjValD name
+private def str (j : Json) : String := j.getStr?.toOption.getD ""
+
+private def vec (j : Json) : Vector :=
+  let a := arr j
+  ⟨f32 a[0]!, f32 a[1]!⟩
+
+private def bits (v : Vector) : UInt32 × UInt32 := (v.x.toBits, v.y.toBits)
+
+private def check [BEq α] [Repr α] (label : String) (actual expected : α) : IO Unit := do
+  unless actual == expected do
+    throw (IO.userError s!"MISMATCH {label}: Lean {repr actual}, original {repr expected}")
+
+private def table (j : Json) : Array Int := (arr (field j "table")).map int
+
+/-- Known-difference classes that `--tolerate` lets the replay record and continue past.
+Each one is reported with its first tick and its count; nothing else is ever skipped. -/
+structure Tolerance where
+  classes : List String := []
+  seen : Array (String × String × Nat) := #[]
+
+private def soft [BEq α] [Repr α] (log : IO.Ref Tolerance) (kind label : String) (actual expected : α) : IO Unit := do
+  unless actual == expected do
+    let message := s!"MISMATCH {label}: Lean {repr actual}, original {repr expected}"
+    let state ← log.get
+    unless state.classes.contains kind do throw (IO.userError (message ++ s!" [class {kind}]"))
+    match state.seen.findIdx? (·.1 == kind) with
+    | some index => log.set { state with seen := state.seen.modify index fun (k, first, n) => (k, first, n + 1) }
+    | none => log.set { state with seen := state.seen.push (kind, message, 1) }
+
+private def netId : OriginalCombat.Actor → Int
+  | .angryBones enemy => enemy.netId
+  | actor => actor.typeId
+
+private def positionOf : OriginalCombat.Actor → Option Vector
+  | .angryBones e => some e.body.position
+  | .darkCaster e => some e.body.position
+  | .cursedSkull e => some e.body.position
+  | .dungeonSlime s => some s.position
+  | .greenSlime s => some s.position
+  | .boundMechanic m _ => some m.body.position
+  | .oldShakingChest m => some m.body.position
+  | .dungeonSpikeBall m => some m.body.position
+  | .townResident r _ => some r.position
+  | .skeletronPart p => some p.position
+  | _ => none
+
+private def stackOf (item count : Nat) : Option OriginalItems.Stack :=
+  if item == 0 || count == 0 then none else some (OriginalItems.Stack.ofItem item.toUInt16 count)
+
+private def setSlot (state : OriginalSession.State) (slot item count : Nat) : OriginalSession.State :=
+  { state with inventory := state.inventory.set! slot (stackOf item count) }
+
+private def slotPair (slot : Option OriginalItems.Stack) : Nat × Nat :=
+  match slot with
+  | some stack => (stack.item.toNat, stack.count)
+  | none => (0, 0)
+
+private def has (j : Json) (name : String) : Bool := field j name != Json.null
+
+/-- The declared fixture cell. A typed cell is a fresh tile (SETTILE); `type: null` only clears
+`active` on the tile the world holds there. -/
+private def tileOf (base : OriginalWorld.Tile) (j : Json) : OriginalWorld.Tile := Id.run do
+  let mut tile := base
+  if (j.getObjVal? "type").isOk then
+    let cleared := OriginalMining.clearGround base
+    -- SETTILE replaces the cell by a fresh Tile (no wall, liquid, wire or paint) before writing these fields.
+    tile := if field j "type" == Json.null then cleared else
+      { (default : OriginalWorld.Tile) with
+        id := some (nat (field j "type")).toUInt16
+        frame := if has j "frameX" then some (int (field j "frameX"), int (field j "frameY")) else none
+        shape := if flag (field j "half") then .halfBlock
+          else if nat (field j "slope") != 0 then .slope (nat (field j "slope")).toUInt8 else .full
+        actuated := flag (field j "inActive") }
+  if has j "wall" then tile := { tile with wall := (nat (field j "wall")).toUInt16 }
+  return tile
+
+private def applyFixture (terrain : OriginalWorld.Terrain) (edits : Array Json) : OriginalWorld.Terrain :=
+  edits.foldl (init := terrain) fun terrain j =>
+    let x := nat (field j "x")
+    let y := nat (field j "y")
+    match terrain.tile? x y with
+    | some base => (terrain.replaceTile x y (tileOf base j)).getD terrain
+    | none => terrain
+
+/-- One dumped cell `[x, y, type, active, half, slope, inActive, frameX, frameY, wall, liquid, liquidType]`
+against the session terrain. Frames are compared wherever the Lean tile carries one. -/
+private def compareCell (tag : String) (terrain : OriginalWorld.Terrain) (cell : Array Int) : IO Unit := do
+  let x := cell[0]!.toNat
+  let y := cell[1]!.toNat
+  let tile := (terrain.tile? x y).getD default
+  let label := tag ++ s!" tile ({x}, {y})"
+  check (label ++ " active") tile.id.isSome (cell[3]! != 0)
+  if let some id := tile.id then
+    check (label ++ " type") id.toNat cell[2]!.toNat
+    let shape : Nat × Nat := match tile.shape with
+      | .full => (0, 0) | .halfBlock => (1, 0) | .slope s => (0, s.toNat)
+    check (label ++ " half/slope/actuated") (shape.1, shape.2, tile.actuated) (cell[4]!.toNat, cell[5]!.toNat, cell[6]! != 0)
+    if let some frame := tile.frame then
+      check (label ++ " frame") frame (cell[7]!, cell[8]!)
+  check (label ++ " wall") tile.wall.toNat cell[9]!.toNat
+  check (label ++ " liquid") ((tile.liquid.map (·.amount.toNat)).getD 0) cell[10]!.toNat
+
+private def opt (value : Option Nat) : Int :=
+  match value with
+  | some slot => slot
+  | none => -1
+
+private def phaseName : OriginalSceneMetricsClock.Phase → String
+  | .minimap => "MinimapUpdate"
+  | .metrics => "ExportMetrics"
+  | .scan => "Scan"
+  | .blurPresent => "Blur"
+
+/-- `Scene.selectEvents` of the desktop caller: `changeItem`, the highest held number key, then a
+nonzero hotbar scroll from the remembered slot while the inventory is closed. -/
+private def selectEvents (state : OriginalSession.State) (changeItem : Option Nat) (keys : Array String)
+    (wheel : Int) (inventoryOpen : Bool) : Array Nat := Id.run do
+  let mut events : Array Nat := #[]
+  let mut hotbar := state.selection.hotbar
+  if let some slot := changeItem then
+    events := events.push slot
+    hotbar := slot
+  let key := (List.range 10).foldl (init := none) fun found index =>
+    if keys.contains s!"Hotbar{index + 1}" then some index else found
+  if let some slot := key then
+    events := events.push slot
+    hotbar := slot
+  if wheel != 0 && !inventoryOpen then
+    let offset := ((hotbar : Int) + wheel) % 10
+    events := events.push (if offset < 0 then offset + 10 else offset).toNat
+  return events
+
+private def compareLight (tag : String) (state : OriginalSession.State) (j : Json) : IO Unit := do
+  check (tag ++ " LightingEngine _state") (phaseName state.sceneClock.phase) (str (field j "engineState"))
+  check (tag ++ " Main.renderCount") state.sceneClock.renderCount (int (field j "renderCount"))
+  check (tag ++ " Main.mapDelay") state.sceneClock.mapDelay (int (field j "mapDelay"))
+  check (tag ++ " Main.renderNow") state.renderNow (flag (field j "renderNow"))
+  let some metrics := state.sceneMetrics | throw (IO.userError s!"{tag}: no scene metrics")
+  check (tag ++ " SceneMetrics.LastScanTime") metrics.lastScanTime (nat (field j "lastScanTime"))
+  let center := arr (field j "center")
+  check (tag ++ " SceneMetrics.Center") (metrics.center.1.toBits, metrics.center.2.toBits)
+    ((nat center[0]!).toUInt32, (nat center[1]!).toUInt32)
+  check (tag ++ " SceneMetrics candle zones (water, peace, shadow)")
+    (metrics.candleZones.water, metrics.candleZones.peace, metrics.candleZones.shadow)
+    (flag (field j "ZoneWaterCandle"), flag (field j "ZonePeaceCandle"), flag (field j "ZoneShadowCandle"))
+  check (tag ++ " SceneMetrics.DungeonTileCount") metrics.dungeonTileCount (int (field j "DungeonTileCount"))
+
+private def comparePlayer (log : IO.Ref Tolerance) (tag : String) (state : OriginalSession.State) (p : Json) (afterUpdate : Bool) : IO Unit := do
+  let sel := field p "selection"
+  check (tag ++ " SelectedItemState (selected, hotbar, buffered, overridden)")
+    ((state.selection.selected : Int), (state.selection.hotbar : Int), opt state.selection.buffered, opt state.selection.overridden)
+    (int (field sel "selected"), int (field sel "hotbar"), int (field sel "buffered"), int (field sel "overridden"))
+  check (tag ++ " itemAnimation/itemAnimationMax")
+    (state.itemUse.itemAnimation, state.itemUse.itemAnimationMax) (nat (field p "itemAnimation"), nat (field p "itemAnimationMax"))
+  check (tag ++ " itemTime/itemTimeMax")
+    (state.itemUse.itemTime, state.itemUse.itemTimeMax) (nat (field p "itemTime"), nat (field p "itemTimeMax"))
+  check (tag ++ " Main.blockMouse") state.blockMouse (flag (field p "blockMouse"))
+  check (tag ++ " delayUseItem") state.throwDelayUse (flag (field p "delayUseItem"))
+  if afterUpdate then
+    check (tag ++ " releaseUseItem") state.combat.use.releaseUseItem (flag (field p "releaseUseItem"))
+    soft log "last-use-attempt" (tag ++ " lastItemUseAttemptSuccess") state.lastItemUseAttemptSuccess (flag (field p "lastItemUseAttemptSuccess"))
+    check (tag ++ " releaseThrow/noThrow") (state.throwRelease, state.throwNoThrow) (flag (field p "releaseThrow"), nat (field p "noThrow"))
+  let mouse := arr (field p "mouseItem")
+  check (tag ++ " Main.mouseItem (type, stack)") (slotPair state.mouseItem) (nat mouse[0]!, nat mouse[1]!)
+  let inventory := arr (field p "inventory")
+  let carried := state.carriedItems
+  for slot in [:58] do
+    let cell := arr inventory[slot]!
+    check (tag ++ s!" inventory[{slot}] (type, stack)") (slotPair carried[slot]?.join) (nat cell[0]!, nat cell[1]!)
+  -- inventory[58] is the cursor mirror; its type is only compared while it is the effective selection.
+  check (tag ++ " HeldItem.type") (slotPair (state.equipped state.selection.selected)).1 (nat (field p "heldType"))
+  check (tag ++ " Buff types") state.health.buffType ((arr (field p "buffType")).map nat)
+  check (tag ++ " Buff times") state.health.buffTime ((arr (field p "buffTime")).map int)
+  let some forest := state.forest | throw (IO.userError s!"{tag}: forest absent")
+  check (tag ++ " Player candle zones after UpdateBiomes (water, peace, shadow)")
+    (forest.candleZones.water, forest.candleZones.peace, forest.candleZones.shadow)
+    (flag (field p "ZoneWaterCandle"), flag (field p "ZonePeaceCandle"), flag (field p "ZoneShadowCandle"))
+  check (tag ++ " ZoneDungeon") ((forest.playerFlags.lookup "ZoneDungeon").getD false) (flag (field p "ZoneDungeon"))
+  soft log "afk" (tag ++ " afkCounter") forest.afkCounter (nat (field p "afkCounter"))
+  check (tag ++ " player position") (bits state.player.body.position) (bits (vec (field p "position")))
+  check (tag ++ " player velocity") (bits state.player.body.velocity) (bits (vec (field p "velocity")))
+  check (tag ++ " player direction") state.player.direction (int (field p "direction"))
+  check (tag ++ " immunity and life") (state.health.immune, state.health.immuneTime, state.health.statLife)
+    (flag (field p "immune"), int (field p "immuneTime"), int (field p "statLife"))
+  check (tag ++ " mana") (state.health.statMana, state.health.manaRegenCount) (int (field p "statMana"), int (field p "manaRegenCount"))
+  check (tag ++ " dead") state.health.dead (flag (field p "dead"))
+  if field p "respawnTimer" != Json.null then
+    check (tag ++ " respawnTimer") state.health.respawnTimer (int (field p "respawnTimer"))
+
+def main (args : List String) : IO Unit := do
+  let (worldPath, tracePath, rest) ← match args with
+    | w :: t :: rest => pure (w, t, rest)
+    | _ => throw (IO.userError "expected: world file, native.json [--entry-map-delay N] [--tolerate class,class]")
+  let rec options : List String → Option Int → List String → Except String (Option Int × List String)
+    | [], delay, classes => .ok (delay, classes)
+    | "--entry-map-delay" :: n :: more, _, classes => options more (some n.toInt!) classes
+    | "--tolerate" :: list :: more, delay, _ => options more delay (list.splitOn ",")
+    | other :: _, _, _ => .error s!"unknown option {other}"
+  let (mapDelay, classes) ← IO.ofExcept ((options rest none []).mapError IO.userError)
+  let log ← IO.mkRef ({ classes } : Tolerance)
+  let archive ← IO.ofExcept ((OriginalWorld.decodeArchive (← IO.FS.readBinFile worldPath)).mapError IO.userError)
+  let trace ← IO.ofExcept (Json.parse (← IO.FS.readFile tracePath))
+  -- Declared tile fixture, written into the terrain the session starts from.
+  let archive := { archive with terrain := applyFixture archive.terrain (arr (field trace "tiles")) }
+  let mut state ← IO.ofExcept ((OriginalSession.startArchive archive (UnifiedRandom.seed (int (field trace "loadSeed")))).mapError IO.userError)
+  -- Declared fixture: tile, immunity, inventory, one PerspectivePlayer-less scan.
+  let tile := field trace "playerTile"
+  if tile != Json.null then
+    let t := arr tile
+    let position : Vector := ⟨OriginalCollision.single (int t[0]! * 16 - 2), OriginalCollision.single (int t[1]! * 16 - 42)⟩
+    let body := { state.player.body with position := position, velocity := ⟨0, 0⟩, fallStart := OriginalCollision.tileIndex position.y }
+    state := { state with player := { state.player with body := body } }
+  let health := { state.health with immune := true, immuneTime := int (field trace "immuneTime") }
+  -- Root addition: a declared dead local player (KillMe's lasting fields only).
+  let death := field trace "death"
+  let health := if death == Json.null then health else
+    { health with dead := true, statLife := 0, respawnTimer := int (field death "respawnTimer") }
+  state := { state with health := health, inventory := Array.replicate 50 none }
+  for entry in arr (field trace "inventory") do
+    let e := arr entry
+    state := setSlot state (nat e[0]!) (nat e[1]!) (nat e[2]!)
+  let scanned := state.forest.map (fun f => f.scanScene state.terrain state.player.body state.combat)
+  state := { state with forest := scanned }
+  -- Root edit after the sub-task: the entry probe runs the real BlackFadeCameraTeleport, so the
+  -- production entry is given the declared camera of the first update (`enterClient (some camera)`).
+  let entryCamera : Option OriginalSession.SceneCamera :=
+    if field trace "entry" == Json.str "blackFade" then
+      let screen := arr (field trace "screen")
+      let first := arr (field (field ((arr (field trace "rows"))[0]!) "input") "camera")
+      some { position := (OriginalCollision.single (int first[0]!), OriginalCollision.single (int first[1]!))
+             size := ((nat screen[0]!).toFloat32, (nat screen[1]!).toFloat32) }
+    else none
+  state := state.enterClient entryCamera
+  if let some delay := mapDelay then
+    state := { state with sceneClock := { state.sceneClock with mapDelay := delay } }
+  let start := field trace "start"
+  let streams := field start "streams"
+  let some forest := state.forest | throw (IO.userError "no forest phase")
+  check "start UpdatePlayers stream" (state.itemRandom.state.1.map Int32.toInt) (table (field streams "UpdatePlayers"))
+  check "start SpawnNPC stream" (forest.spawnRandom.table.map Int32.toInt) (table (field streams "SpawnNPC"))
+  check "start UpdateNPCs stream" (state.combat.npcRandom.table.map Int32.toInt) (table (field streams "UpdateNPCs"))
+  check "start UpdateTime stream" (forest.timeRandom.state.1.map Int32.toInt) (table (field streams "UpdateTime"))
+  comparePlayer log "start" state (field start "player") false
+  -- The dumped region as the original held it after the same fixture; `native` then follows the
+  -- per-update change lists and is only ever compared, never written into the session.
+  let mut native : Array (Array Int) := (arr (field start "tiles")).map fun c => (arr c).map int
+  for cell in native do compareCell "start" state.terrain cell
+  let mut tileChecks := native.size
+  let mut priorCount := field start "count"
+  let mut placedCells := 0
+  let startSlots := arr (field start "slots")
+  for i in [:startSlots.size] do
+    let actor := state.combat.actors[i]?.getD .empty
+    check s!"start slot {i} active" actor.active (flag (field startSlots[i]! "active"))
+  let screen := arr (field trace "screen")
+  let size : Float32 × Float32 := ((nat screen[0]!).toFloat32, (nat screen[1]!).toFloat32)
+  let guc0 := nat (field trace "gameUpdateCount0")
+  let rows := arr (field trace "rows")
+  let mut draws := 0
+  let mut lightTiles := 0
+  let mut scans := 0
+  let mut selectCalls := 0
+  let mut changes := 0
+  let mut sounds := 0
+  let mut priorSounds := 0
+  let mut slotChecks := 0
+  for row in rows do
+    let tick := nat (field row "tick")
+    let tag := s!"tick {tick}"
+    let input := field row "input"
+    let cameraJ := arr (field input "camera")
+    let cameraX := int cameraJ[0]!
+    let cameraY := int cameraJ[1]!
+    let camera : OriginalSession.SceneCamera := { position := (OriginalCollision.single cameraX, OriginalCollision.single cameraY), size := size }
+    let before := arr (field row "drawsBefore")
+    for d in [:before.size] do
+      let phase := state.sceneClock.phase
+      let forced := state.renderNow
+      let previous := (state.sceneMetrics.map (·.lastScanTime)).getD 0
+      state := state.drawLighting camera
+      draws := draws + 1
+      lightTiles := lightTiles + (if forced then 3 else 1)
+      if (state.sceneMetrics.map (·.lastScanTime)).getD 0 != previous then scans := scans + 1
+      let _ := phase
+      compareLight s!"{tag} draw-before {d}" state before[d]!
+    -- Declared leftovers of the preceding draw.
+    for edit in arr (field input "slots") do
+      let e := arr edit
+      state := setSlot state (nat e[0]!) (nat e[1]!) (nat e[2]!)
+    let cursor := field input "cursor"
+    if cursor != Json.null then
+      let c := arr cursor
+      state := { state with mouseItem := stackOf (nat c[0]!) (nat c[1]!) }
+    let keys := (arr (field input "keys")).map str
+    let held (name : String) : Bool := keys.contains name
+    let mouseInterface := flag (field input "mouseInterface")
+    let inventoryOpen := flag (field input "inventoryOpen")
+    let changeItem := if field input "changeItem" == Json.null then none else some (nat (field input "changeItem"))
+    let selects := selectEvents state changeItem keys (int (field input "wheel")) inventoryOpen
+    let mouseJ := arr (field input "mouse")
+    let worldX := cameraX + int mouseJ[0]!
+    let worldY := cameraY + int mouseJ[1]!
+    let target : Option OriginalMining.Cell := if mouseInterface then none else some ⟨worldX.toNat / 16, worldY.toNat / 16⟩
+    let mouse : Float32 × Float32 := (OriginalCollision.single worldX, OriginalCollision.single worldY)
+    let controls : OriginalPlayerMovement.Controls := { left := held "Left", right := held "Right", jump := held "Jump", down := held "Down" }
+    let client : OriginalSession.ClientInput := { selects := selects, mouseLeft := held "MouseLeft", mouseInterface := mouseInterface, camera := some camera }
+    let throwControls : OriginalItemThrow.Controls := { controlThrow := held "Throw", playerInventory := inventoryOpen, mouseRight := flag (field input "mouseRight"), mouseRightRelease := flag (field input "mouseRightRelease"), mouseInterface := mouseInterface }
+    -- Root edit: a dead local player returns before the control block, so no Select call is made.
+    let wasDead := state.health.dead
+    state := state.stepClient controls client target throwControls (mouse := some mouse)
+    selectCalls := selectCalls + (if wasDead then 0 else selects.size)
+    let some forest := state.forest | throw (IO.userError s!"{tag}: forest absent")
+    -- A candle boundary claims that the original placed the candle and killed a tile in this update.
+    let stopText := (forest.stopped.getD "") ++ ((state.combat.npcBoundary.map (·.2)).getD "")
+    if (stopText.splitOn "candle placement:").length > 1 then
+      let now := field row "count"
+      let delta (name : String) : Int := int (field now name) - int (field priorCount name)
+      check (tag ++ s!" boundary ({stopText}): PlaceThing_Tiles_PlaceIt and KillTile ran this update")
+        (decide (delta "PlaceIt" ≥ 1), decide (delta "KillTile" ≥ 1)) (true, true)
+    if let some why := forest.stopped then throw (IO.userError s!"{tag}: {why}")
+    if let some why := state.combat.npcBoundary then throw (IO.userError s!"{tag}: boundary {repr why}")
+    priorCount := field row "count"
+    check (tag ++ " GameUpdateCount") (guc0 + state.updateCount) (guc0 + tick)
+    let p := field row "player"
+    comparePlayer log tag state p true
+    for change in arr (field row "tilesChanged") do
+      let c := (arr change).map int
+      native := native.map fun old => if old[0]! == c[0]! && old[1]! == c[1]! then c else old
+      if c[3]! != 0 && (c[2]! == 49 || c[2]! == 372 || c[2]! == 646) then placedCells := placedCells + 1
+    for cell in native do compareCell tag state.terrain cell
+    tileChecks := tileChecks + native.size
+    let count := field row "count"
+    check (tag ++ " cumulative SelectedItemState.Select calls") selectCalls (nat (field count "Select"))
+    let soundNow := nat (field count "SelectSound")
+    check (tag ++ " Select PlaySound(12) this update") state.selectionMenuTick (soundNow > priorSounds)
+    if soundNow > priorSounds then sounds := sounds + 1
+    priorSounds := soundNow
+    changes := nat (field count "SelectionChanged")
+    let rng := field row "rng"
+    soft log "player-rng" (tag ++ " UpdatePlayers cursor and table")
+      (state.itemRandom.state.2, state.itemRandom.state.1.map Int32.toInt)
+      (nat (field (field rng "UpdatePlayers") "index"), table (field rng "UpdatePlayers"))
+    check (tag ++ " SpawnNPC cursor") forest.spawnRandom.inext (nat (field (field rng "SpawnNPC") "index"))
+    check (tag ++ " SpawnNPC stream") (forest.spawnRandom.table.map Int32.toInt) (table (field rng "SpawnNPC"))
+    check (tag ++ " UpdateNPCs cursor") state.combat.npcRandom.inext (nat (field (field rng "UpdateNPCs") "index"))
+    check (tag ++ " UpdateNPCs stream") (state.combat.npcRandom.table.map Int32.toInt) (table (field rng "UpdateNPCs"))
+    check (tag ++ " UpdateTime cursor") forest.timeRandom.state.2 (nat (field (field rng "UpdateTime") "index"))
+    check (tag ++ " UpdateTime stream") (forest.timeRandom.state.1.map Int32.toInt) (table (field rng "UpdateTime"))
+    let slots := arr (field row "slots")
+    for i in [:slots.size] do
+      let n := slots[i]!
+      let actor := state.combat.actors[i]?.getD .empty
+      check (tag ++ s!" NPC slot {i} active") actor.active (flag (field n "active"))
+      if actor.active then
+        check (tag ++ s!" NPC slot {i} netID") (netId actor) (int (field n "netID"))
+        if let some position := positionOf actor then
+          check (tag ++ s!" NPC slot {i} position") (bits position) (bits (vec (field n "position")))
+        slotChecks := slotChecks + 1
+    let expectedItems := (arr (field row "items")).map fun j => (nat (field j "slot"), nat (field j "type"), nat (field j "stack"))
+    let actualItems := state.worldItems.zipIdx.filterMap fun (item, slot) => item.map fun item => (slot, item.stack.item.toNat, item.stack.count)
+    check (tag ++ " world item slots/type/count") actualItems expectedItems
+    let after := arr (field row "draws")
+    for d in [:after.size] do
+      let forced := state.renderNow
+      let previous := (state.sceneMetrics.map (·.lastScanTime)).getD 0
+      state := state.drawLighting camera
+      draws := draws + 1
+      lightTiles := lightTiles + (if forced then 3 else 1)
+      if (state.sceneMetrics.map (·.lastScanTime)).getD 0 != previous then scans := scans + 1
+      compareLight s!"{tag} draw {d}" state after[d]!
+      let between := field input "between"
+      if between != Json.null && nat (field between "after") == d then
+        for edit in arr (field between "slots") do
+          let e := arr edit
+          state := setSlot state (nat e[0]!) (nat e[1]!) (nat e[2]!)
+        let c := arr (field between "cursor")
+        state := { state with mouseItem := stackOf (nat c[0]!) (nat c[1]!) }
+  let tolerated := (← log.get).seen
+  for (kind, first, count) in tolerated do
+    IO.println s!"TOLERATED [{kind}] {count} comparisons differ; first: {first}"
+  IO.println s!"{if tolerated.isEmpty then "PASS" else "PASS-EXCEPT-TOLERATED"} {str (field trace "scenario")}: {rows.size} production ticks (startArchive/enterClient/stepClient), \
+    {draws} draws = {lightTiles} LightTiles (drawLighting), {scans} draws that moved LastScanTime, \
+    {selectCalls} Select calls, {changes} native selection changes, {sounds} Select sounds, {slotChecks} occupied NPC slot checks, \
+    4 RNG streams (table + cursor) every tick, {tileChecks} region tile comparisons, {placedCells} candle tiles appeared in the original"

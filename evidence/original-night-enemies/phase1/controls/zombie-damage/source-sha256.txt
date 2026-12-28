@@ -1,0 +1,4 @@
+714cf5106606df2f4e7a3bde3b28ffb46b9b5a0730563423b9250559c8874caf  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/zombie-damage/OriginalNightEnemies.lean
+d3a1b65c0f50ec0189d9ac5f71c8c0837b67d00f9478853d0a796eeb690ad108  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/Replay.lean
+09f477176b8e383506800c0a2bf525695d44659c66667a1992056fc426fa3e5e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/zombie-damage/OriginalNightEnemies.olean
+a1eb1d91ddceb1de6082ad694009dc9d1326691b3ea4fabf96ec51de602fb291  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/zombie-damage/replay

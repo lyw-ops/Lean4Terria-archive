@@ -1,0 +1,4 @@
+52d1d9dd9c7d82df84578c679360e1deb2288042f9116eb88de117a7ce6a2fda  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/torch-bound-20/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+26c41963a196fe9ad1ac670887e737143ea35875a4a58a53b3dc15d09e79fe5a  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/torch-bound-20/OriginalHeldItemLight.olean
+0066ae5c7b8dcb116438d69934639138fc0270e25dba49ca5593975d4a8e137b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/torch-bound-20/replay

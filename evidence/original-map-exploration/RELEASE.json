@@ -1,0 +1,258 @@
+{
+  "module": "Lean4Terria.OriginalMapExploration",
+  "status": "RELEASED leaf (not integrated)",
+  "time": "2026-11-19T23:09:24",
+  "formalSource": {
+    "path": "Lean4Terria/OriginalMapExploration.lean",
+    "sourceSha256": "7652513446c2e258a87ea365513b89a239768a7dfd2111180b0bff59df092585",
+    "oleanSha256": "8cb2011a0a23dc31ea4db742c91e5429d4216a4a9235a01552d872f1e6527c7b",
+    "ileanSha256": "ef91ac6a83734126d46cab3eca38c1927d8e4fda0dfbca9f654686ec6385a2b0",
+    "cSha256": "034fdddf6c973e22953a01c59abfe970672825d8928916c1fd9d91cd8df11791",
+    "objectSha256": "c4010d46cee6b13d3f884391c9247046608fc5ef8afc59aeb6fc2ee431f3b4fa"
+  },
+  "imports": "Lean core only",
+  "driver": {
+    "module": "ReplayMap",
+    "sourceSha256": "4fe8be7f0a7a559fa75afd17b33d992bccf9961a5dddde7ef90d423597b38844",
+    "oleanSha256": "a1fb626134d8c37547b3cea9a0af94bc7fac4cb1ee03e69611d88c3141438beb",
+    "cSha256": "68ad5d2fbafff49ede423ed26ada5447ea56012fa509bf096320ad54038050cc",
+    "objectSha256": "a901771791e603d8f5e48ebe30ee7dfd19b40655f1ada78c99b446747bc891ae"
+  },
+  "build": {
+    "receipt": ".lake/original-map-exploration/build-r5/receipt.json",
+    "receiptSha256": "234e1395f428cd86eb87c651ca96015e753e37cdc1e775d8f3f261d2c228594a",
+    "responseFileText": "-o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-map-exploration/build-r5/replay\n~/Documents/ChatGPT/Lean4Terria/.lake/original-map-exploration/build-r5/ir/Lean4Terria/OriginalMapExploration.o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-map-exploration/build-r5/ir/ReplayMap.o\n-L\n~/.elan/toolchains/leanprover--lean4---v4.35.0/lib\n-mmacosx-version-min=15.0\n",
+    "executableSha256": "73ff215a1f53937433b00f6e50a31b9d8c2333440876bf09c9ed702b1d2cc096",
+    "toolchain": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  },
+  "native": {
+    "runtime": "shipped macOS Mono 6.13.0 (main/bac5187f), physical copy of Terraria.bin.osx",
+    "terrariaExe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+    "fna": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+    "launcher": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+    "captures": [
+      {
+        "arch": "arm64",
+        "dir": ".lake/original-map-exploration/harness/mono-arm64-b60skg2u",
+        "corpusSha256": "fbfc0d123f1323e374ac0de16b42fad63cfdb3849392954643770ab25840ec23",
+        "probeExeSha256": "77ec04bcc5966865decc6542d5fb39d738a1df9ef4b298af38f864d1310a19fd",
+        "integrityUnchanged": true
+      },
+      {
+        "arch": "x86_64",
+        "dir": ".lake/original-map-exploration/harness/mono-x86_64-1drrmi23",
+        "corpusSha256": "fbfc0d123f1323e374ac0de16b42fad63cfdb3849392954643770ab25840ec23",
+        "probeExeSha256": "2e507004c31c4b24db51dc2cbd15e820edf097956b19ae39850167a1d847bf59",
+        "integrityUnchanged": true
+      }
+    ],
+    "arm64EqualsX86_64Corpus": true
+  },
+  "replay": {
+    "summary": "ops=11520 mismatches=0 nativeFaultsMatched=2 digests=8 baseOptionDefaultSweep=2076 baseSamples=26 lookups(tile=754,wall=367,color=2195)",
+    "mismatches": 0
+  },
+  "negatives": {
+    "final": {
+      "run": ".lake/original-map-exploration/negatives-run4",
+      "byStatus": {
+        "SURVIVED": [
+          "color-light-255-shortcut-removed",
+          "tile-torch-default-option",
+          "wall-21-color-kept"
+        ],
+        "detected": [
+          "bg-generating-ignored",
+          "bg-remix-ignored",
+          "bg-rock-le",
+          "bg-sky-count-255",
+          "bg-snow-scan-inverted",
+          "bg-snow-step-9",
+          "bg-snowiness-unclamped",
+          "bg-underworld-199",
+          "color-light-over-256",
+          "consume-clears-queued",
+          "create-bg-light-not-reset",
+          "create-not-marked-changed",
+          "equals-compares-raw-extra",
+          "paint-29-factor",
+          "paint-30-wall-range-ignored",
+          "paint-no-max-swap",
+          "paintcolor-13-unmapped",
+          "queue-ignores-light",
+          "revealed-ge-zero",
+          "tile-160-color-kept",
+          "tile-184-no-627",
+          "tile-cobweb-parity-flipped",
+          "tile-fullbright-ignored",
+          "tile-invisible-kept",
+          "tile-platform-864-kept",
+          "tile-unbreakable-debug-ignored",
+          "update-conditional",
+          "updatelighting-no-max",
+          "updatelighting-stores-equal",
+          "updatelighting-zero-gate-new-only",
+          "updatetype-background-not-passed",
+          "updatetype-no-section-check",
+          "updatetype-queued-bit-kept-on-false",
+          "wall-27-option-0",
+          "wall-count-unchecked",
+          "wall-fullbright-ignored",
+          "wall-liquid-threshold-ge"
+        ]
+      },
+      "total": 40,
+      "note": "total corrected from 3 (release.py took len() of the results dict) to the actual mutant count"
+    },
+    "earlier": [
+      {
+        "run": ".lake/original-map-exploration/negatives-run1",
+        "byStatus": {
+          "SURVIVED": [
+            "color-light-255-shortcut-removed",
+            "create-bg-light-not-reset",
+            "equals-compares-raw-extra",
+            "paint-29-factor",
+            "paint-no-max-swap",
+            "tile-torch-default-option",
+            "update-conditional",
+            "updatelighting-zero-gate-new-only",
+            "updatetype-background-not-passed",
+            "updatetype-queued-bit-kept-on-false",
+            "wall-21-color-kept"
+          ],
+          "detected": [
+            "bg-generating-ignored",
+            "bg-remix-ignored",
+            "bg-rock-le",
+            "bg-sky-count-255",
+            "bg-snow-scan-inverted",
+            "bg-snow-step-9",
+            "bg-snowiness-unclamped",
+            "bg-underworld-199",
+            "color-light-over-256",
+            "consume-clears-queued",
+            "create-not-marked-changed",
+            "paint-30-wall-range-ignored",
+            "paintcolor-13-unmapped",
+            "queue-ignores-light",
+            "revealed-ge-zero",
+            "tile-160-color-kept",
+            "tile-184-no-627",
+            "tile-cobweb-parity-flipped",
+            "tile-fullbright-ignored",
+            "tile-invisible-kept",
+            "tile-platform-864-kept",
+            "tile-unbreakable-debug-ignored",
+            "updatelighting-no-max",
+            "updatelighting-stores-equal",
+            "updatetype-no-section-check",
+            "wall-27-option-0",
+            "wall-count-unchecked",
+            "wall-fullbright-ignored",
+            "wall-liquid-threshold-ge"
+          ]
+        }
+      },
+      {
+        "run": ".lake/original-map-exploration/negatives-run2",
+        "byStatus": {
+          "SURVIVED": [
+            "color-light-255-shortcut-removed",
+            "create-bg-light-not-reset",
+            "paint-29-factor",
+            "paint-no-max-swap",
+            "tile-torch-default-option",
+            "updatelighting-zero-gate-new-only",
+            "updatetype-background-not-passed",
+            "updatetype-queued-bit-kept-on-false",
+            "wall-21-color-kept"
+          ],
+          "detected": [
+            "bg-generating-ignored",
+            "bg-remix-ignored",
+            "bg-rock-le",
+            "bg-sky-count-255",
+            "bg-snow-scan-inverted",
+            "bg-snow-step-9",
+            "bg-snowiness-unclamped",
+            "bg-underworld-199",
+            "color-light-over-256",
+            "consume-clears-queued",
+            "create-not-marked-changed",
+            "equals-compares-raw-extra",
+            "paint-30-wall-range-ignored",
+            "paintcolor-13-unmapped",
+            "queue-ignores-light",
+            "revealed-ge-zero",
+            "tile-160-color-kept",
+            "tile-184-no-627",
+            "tile-cobweb-parity-flipped",
+            "tile-fullbright-ignored",
+            "tile-invisible-kept",
+            "tile-platform-864-kept",
+            "tile-unbreakable-debug-ignored",
+            "update-conditional",
+            "updatelighting-no-max",
+            "updatelighting-stores-equal",
+            "updatetype-no-section-check",
+            "wall-27-option-0",
+            "wall-count-unchecked",
+            "wall-fullbright-ignored",
+            "wall-liquid-threshold-ge"
+          ]
+        }
+      },
+      {
+        "run": ".lake/original-map-exploration/negatives-run3",
+        "byStatus": {
+          "SURVIVED": [
+            "color-light-255-shortcut-removed",
+            "create-bg-light-not-reset",
+            "tile-torch-default-option",
+            "wall-21-color-kept"
+          ],
+          "detected": [
+            "bg-generating-ignored",
+            "bg-remix-ignored",
+            "bg-rock-le",
+            "bg-sky-count-255",
+            "bg-snow-scan-inverted",
+            "bg-snow-step-9",
+            "bg-snowiness-unclamped",
+            "bg-underworld-199",
+            "color-light-over-256",
+            "consume-clears-queued",
+            "create-not-marked-changed",
+            "equals-compares-raw-extra",
+            "paint-29-factor",
+            "paint-30-wall-range-ignored",
+            "paint-no-max-swap",
+            "paintcolor-13-unmapped",
+            "queue-ignores-light",
+            "revealed-ge-zero",
+            "tile-160-color-kept",
+            "tile-184-no-627",
+            "tile-cobweb-parity-flipped",
+            "tile-fullbright-ignored",
+            "tile-invisible-kept",
+            "tile-platform-864-kept",
+            "tile-unbreakable-debug-ignored",
+            "update-conditional",
+            "updatelighting-no-max",
+            "updatelighting-stores-equal",
+            "updatelighting-zero-gate-new-only",
+            "updatetype-background-not-passed",
+            "updatetype-no-section-check",
+            "updatetype-queued-bit-kept-on-false",
+            "wall-27-option-0",
+            "wall-count-unchecked",
+            "wall-fullbright-ignored",
+            "wall-liquid-threshold-ge"
+          ]
+        }
+      }
+    ]
+  },
+  "sourceSha256Json": "498879aea00df625baa1fd7ae2d46035be5a529c9a17d4573a289cdb86580f59"
+}

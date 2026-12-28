@@ -1,0 +1,473 @@
+{
+ "leaf": ".lake/original-world-gen-terrain",
+ "time": "2026-11-21T00:36:06",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 3 (e.g. Lean4Terria/OriginalWorldGenTerrain.lean:9: ignoreTileType)` 100668338 — every branch: the drunk / remix / getGood stren)",
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalWorldGenTerrain.lean:652: | _, _ => none)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 261,
+  "unbound": 21,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-world-gen-terrain/builds/b1/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 1,
+   "evidence/archived": 12,
+   "evidence/ok": 242,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "8931789d6d21dc28216bcaea9b73aeaf6d4c316ef0ce914de97212cee5fe9515"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "b0c8493951d97d0e32f276d2a48832b85d897016cb1e5ed86a7d89c56b249fe5"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "a9d814a7411b007a812610db4b197db7f4ebeae99c5cdc08b67eb6dd77c3edac"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "aadc2987213312482ca8e24106624e6bca603507a559ca41a7c5fe755b104f75"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "3c92822d11b8a167466841a5444456f6cb1c6a689ea0ab635403ba1196874580"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "43fbc6c59bd2a95e387a9250c5f3f852f4b448a38f794bc51a220fbae9e5d1d1"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/main-arm64-20261120-230312.corpusSha256",
+    "sha256": "c516a4a6d9be9aaa74d960cf0cb5079ceea9c9d569b0747d991eb60b0b924271"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/main-arm64-20261120-230312.probeSourceSha256",
+    "sha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/main-arm64-20261120-230312.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/main-x86_64-20261120-230313.corpusSha256",
+    "sha256": "c516a4a6d9be9aaa74d960cf0cb5079ceea9c9d569b0747d991eb60b0b924271"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/main-x86_64-20261120-230313.probeSourceSha256",
+    "sha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/main-x86_64-20261120-230313.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/tenth-arm64-20261120-230313.corpusSha256",
+    "sha256": "2a8a56aab19ebec91ca98ca9a37fdd9046fdb0430713df9fc2bb0e71cb2ef54b"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/tenth-arm64-20261120-230313.probeSourceSha256",
+    "sha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/tenth-arm64-20261120-230313.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/tenth-x86_64-20261120-230809.corpusSha256",
+    "sha256": "2a8a56aab19ebec91ca98ca9a37fdd9046fdb0430713df9fc2bb0e71cb2ef54b"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/tenth-x86_64-20261120-230809.probeSourceSha256",
+    "sha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-terrain/captures/tenth-x86_64-20261120-230809.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.negatives.resultsSha256",
+    "sha256": "4c88b25138864f84134b88e7a21d651a5f64b0cd5a0507a4cc26c063730ca820"
+   },
+   {
+    "json": ".lake/original-world-gen-terrain/builds/b1/receipt.json.units[0].cache",
+    "sha256": "fd189a2a2797b6261dc7498d0482b806765cb0dec388897dea56dd9198bbb1da"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-world-gen-terrain/gc/GC-20261121-001425.json",
+   "archive": "1 chunk(s)",
+   "members": 469,
+   "archived": 12
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64-main",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 1, checks 58087",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64-main",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 1, checks 58087",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "arm64-tenth",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 1, checks 201",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64-tenth",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 1, checks 201",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-world-gen-terrain/negatives/n1/results.json",
+  "total": 40,
+  "counts": {
+   "DETECTED": 40
+  },
+  "reruns": [
+   {
+    "name": "tr-drunk-strength-scale",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-world-gen-terrain/rebuild/gc-extract/negatives/n1/tr-drunk-strength-scale/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "MISMATCH [drunk] call 2: C 236 136 4629137466983448576 63 23 0 0 0 0 0 -1",
+    "status": "SAME"
+   },
+   {
+    "name": "tr-addTile-keeps-liquid",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-world-gen-terrain/rebuild/gc-extract/negatives/n1/tr-addTile-keeps-liquid/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "MISMATCH [plain] call 1: C 35 81 4630685579355357184 92 147 1 0 0 0 1 0",
+    "status": "SAME"
+   },
+   {
+    "name": "te-gap-21",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-world-gen-terrain/rebuild/gc-extract/negatives/n1/te-gap-21/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "MISMATCH terrain gap-rule-1:",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "tr-drunk-strength-scale",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "tr-getgood-steps-not-added",
+    "state arith",
+    "DETECTED"
+   ],
+   [
+    "tr-speed-override-and",
+    "branch flag",
+    "DETECTED"
+   ],
+   [
+    "tr-num3-roll-5",
+    "constant rng",
+    "DETECTED"
+   ],
+   [
+    "tr-bees-num3-3",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "tr-tenth-reset-removed",
+    "state branch",
+    "DETECTED"
+   ],
+   [
+    "tr-bounds-x0-zero",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "tr-beach-reset-removed",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "tr-distance-factor",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "tr-frameimportant-ignores-cut",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "tr-ignore-type-removed",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "tr-negative-sand-cleared",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "tr-liquid-lava-ge",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "tr-ocean-depths-inverted",
+    "compare branch float",
+    "DETECTED"
+   ],
+   [
+    "tr-overRide-stone-ignored",
+    "branch flag",
+    "DETECTED"
+   ],
+   [
+    "tr-canBeCleared-ignored",
+    "branch callee",
+    "DETECTED"
+   ],
+   [
+    "tr-keep-147-dropped",
+    "constant table",
+    "DETECTED"
+   ],
+   [
+    "tr-sand-40-dropped",
+    "branch constant",
+    "DETECTED"
+   ],
+   [
+    "tr-ore-inverted",
+    "branch flag",
+    "DETECTED"
+   ],
+   [
+    "tr-clearSlope-never",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "tr-addTile-keeps-liquid",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "tr-noYChange-wall-removed",
+    "branch state",
+    "DETECTED"
+   ],
+   [
+    "tr-jungle-water-kept",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "tr-chain-threshold-350",
+    "constant boundary",
+    "DETECTED"
+   ],
+   [
+    "tr-vx-clamp-1_5",
+    "float boundary",
+    "DETECTED"
+   ],
+   [
+    "tr-jungle-vy-0_6",
+    "float boundary",
+    "DETECTED"
+   ],
+   [
+    "tr-mudwall-15-64-swapped",
+    "constant order",
+    "DETECTED"
+   ],
+   [
+    "tr-wall-368-as-178",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "pw-bounds-x0",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "wf-wall21-extra-roll-removed",
+    "branch rng",
+    "DETECTED"
+   ],
+   [
+    "wf-center-lookup-removed",
+    "branch arith",
+    "DETECTED"
+   ],
+   [
+    "te-ws-factor",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "te-feature-count-41",
+    "boundary rng",
+    "DETECTED"
+   ],
+   [
+    "te-center-band-047",
+    "float boundary",
+    "DETECTED"
+   ],
+   [
+    "te-offset-tables-swapped",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "te-small-world-bonus-removed",
+    "branch float",
+    "DETECTED"
+   ],
+   [
+    "te-fill-stone-le",
+    "compare float boundary",
+    "DETECTED"
+   ],
+   [
+    "te-retarget-skipped",
+    "state callee",
+    "DETECTED"
+   ],
+   [
+    "te-rock-step-5",
+    "arith constant",
+    "DETECTED"
+   ],
+   [
+    "te-gap-21",
+    "boundary constant",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalWorldGenTerrain.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 3,
+    "first": [
+     "Lean4Terria/OriginalWorldGenTerrain.lean:9: ignoreTileType)` 100668338 — every branch: the drunk / remix / getGood strength and step",
+     "Lean4Terria/OriginalWorldGenTerrain.lean:201: - `WorldGen.CanBeClearedDuringGeneration(type, x, y, ignoreDungeons)`.",
+     "Lean4Terria/OriginalWorldGenTerrain.lean:752: is applied to `progress`; the localized message is not modelled)."
+    ]
+   },
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalWorldGenTerrain.lean:652: | _, _ => none"
+    ]
+   }
+  },
+  "allowed": 88
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 40,
+  "categories": {
+   "arith": 3,
+   "boundary": 10,
+   "branch": 15,
+   "callee": 5,
+   "compare": 3,
+   "constant": 12,
+   "flag": 4,
+   "float": 9,
+   "order": 1,
+   "state": 7
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 146
+}

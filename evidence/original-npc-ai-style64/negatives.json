@@ -1,0 +1,467 @@
+{
+ "_plan": "tier float: >=15 controls over >=5 categories incl. float>=2",
+ "mutants": [
+  {
+   "name": "nan-gt-unordered",
+   "kind": "NaN compare float",
+   "why": "C# `a > b` is false on NaN; the IL .un skip sense taken as the body sense",
+   "old": "def gt (a b : Float32) : Bool := Float32.lt b a",
+   "new": "def gt (a b : Float32) : Bool := !(Float32.le a b)"
+  },
+  {
+   "name": "nan-lt-unordered",
+   "kind": "NaN compare float",
+   "why": "same for `a < b`",
+   "old": "def lt (a b : Float32) : Bool := Float32.lt a b",
+   "new": "def lt (a b : Float32) : Bool := !(Float32.le b a)"
+  },
+  {
+   "name": "nan-le-unordered",
+   "kind": "NaN compare float",
+   "why": "`a <= b` true on NaN (bgt.un skip read as the body sense)",
+   "old": "def le (a b : Float32) : Bool := Float32.le a b",
+   "new": "def le (a b : Float32) : Bool := !(Float32.lt b a)"
+  },
+  {
+   "name": "nan-eq-unordered",
+   "kind": "NaN compare float",
+   "why": "`a == b` true on NaN (bne.un skip read as the body sense): ai[3] = NaN must not re-roll the scale",
+   "old": "def eq (a b : Float32) : Bool := Float32.beq a b",
+   "new": "def eq (a b : Float32) : Bool := !(Float32.beq a b) || a.isNaN"
+  },
+  {
+   "name": "const-k001-ulp",
+   "kind": "float constant",
+   "why": "0.01f off by one ulp (every random scale / timer step)",
+   "old": "def k001 : Float32 := Float32.ofBits 0x3C23D70A",
+   "new": "def k001 : Float32 := Float32.ofBits 0x3C23D70B"
+  },
+  {
+   "name": "const-k09-ulp",
+   "kind": "float constant",
+   "why": "0.9f (bounce damping) off by one ulp",
+   "old": "def k09 : Float32 := Float32.ofBits 0x3F666666",
+   "new": "def k09 : Float32 := Float32.ofBits 0x3F666667"
+  },
+  {
+   "name": "const-k03-ulp",
+   "kind": "float constant",
+   "why": "0.3f (Faeling rotation factor) off by one ulp",
+   "old": "def k03 : Float32 := Float32.ofBits 0x3E99999A",
+   "new": "def k03 : Float32 := Float32.ofBits 0x3E999999"
+  },
+  {
+   "name": "const-kLb1-ulp",
+   "kind": "float constant",
+   "why": "Lightning Bug green glow 0.21374999f off by one ulp",
+   "old": "def kLb1 : Float32 := Float32.ofBits 0x3E5AE147",
+   "new": "def kLb1 : Float32 := Float32.ofBits 0x3E5AE148"
+  },
+  {
+   "name": "const-kLv1-ulp",
+   "kind": "float constant",
+   "why": "Lavafly green glow 0.105000004f off by one ulp",
+   "old": "def kLv1 : Float32 := Float32.ofBits 0x3DD70A3E",
+   "new": "def kLv1 : Float32 := Float32.ofBits 0x3DD70A3D"
+  },
+  {
+   "name": "const-kFf2-ulp",
+   "kind": "float constant",
+   "why": "Firefly blue glow 0.0615f off by one ulp",
+   "old": "def kFf2 : Float32 := Float32.ofBits 0x3D7BE76D",
+   "new": "def kFf2 : Float32 := Float32.ofBits 0x3D7BE76E"
+  },
+  {
+   "name": "const-k79-eighty",
+   "kind": "constant arith",
+   "why": "the velocity ease uses 79/80; 80/80 never eases",
+   "old": "def k79 : Float32 := Float32.ofBits 0x429E0000",
+   "new": "def k79 : Float32 := Float32.ofBits 0x42A00000"
+  },
+  {
+   "name": "const-kNeg02-ulp",
+   "kind": "float constant",
+   "why": "-0.2f (wall bounce) off by one ulp",
+   "old": "def kNeg02 : Float32 := Float32.ofBits 0xBE4CCCCD",
+   "new": "def kNeg02 : Float32 := Float32.ofBits 0xBE4CCCCE"
+  },
+  {
+   "name": "float-sqrt-single",
+   "kind": "float arith",
+   "why": "Math.Sqrt is the double square root rounded to float; a float-precision sqrt differs in rare ulps",
+   "old": "def sqrt32 (x : Float32) : Float32 := (Float.sqrt x.toFloat).toFloat32",
+   "new": "def sqrt32 (x : Float32) : Float32 := Float32.sqrt x"
+  },
+  {
+   "name": "float-normalize-axis",
+   "kind": "float arith",
+   "why": "Vector2.Normalize multiplies y by the reciprocal as well",
+   "old": "  (x * v, y * v)",
+   "new": "  (x * v, y / sqrt32 (x * x + y * y))"
+  },
+  {
+   "name": "float-recip-div",
+   "kind": "float arith",
+   "why": "vector / count is a true division; a reciprocal multiply differs in ulps",
+   "old": "        let dx := (vx / count) * kTwo\n        let dy := (vy / count) * kTwo",
+   "new": "        let dx := (vx * (kOne / count)) * kTwo\n        let dy := (vy * (kOne / count)) * kTwo"
+  },
+  {
+   "name": "float-ease-order",
+   "kind": "float arith order",
+   "why": "(v*79 + target)/80 evaluated as v*79 + target/80",
+   "old": "velX := (s.velX * k79 + num) / k80, velY := (s.velY * k79 + num2) / k80",
+   "new": "velX := s.velX * k79 + num / k80, velY := s.velY * k79 + num2 / k80"
+  },
+  {
+   "name": "boundary-le-timer",
+   "kind": "boundary compare",
+   "why": "wander timer test `localAI[0] <= 0` read as `< 0` (the timer reaches exactly 0)",
+   "old": "    if le s.localAI0 kZero then\n      s \u2190 c.targetClosest true s",
+   "new": "    if lt s.localAI0 kZero then\n      s \u2190 c.targetClosest true s"
+  },
+  {
+   "name": "boundary-far-700",
+   "kind": "boundary compare",
+   "why": "far-start test `> 700 px` read as `>= 700`",
+   "old": "if gt num3 k700 && eq s.localAI3 kZero then",
+   "new": "if ge num3 k700 && eq s.localAI3 kZero then"
+  },
+  {
+   "name": "boundary-far-1000",
+   "kind": "boundary compare",
+   "why": "`> 1000 px` read as `>= 1000`",
+   "old": "        if gt num3 k1000 then",
+   "new": "        if ge num3 k1000 then"
+  },
+  {
+   "name": "boundary-far-850",
+   "kind": "boundary compare",
+   "why": "`> 850 px` read as `>= 850`",
+   "old": "        else if gt num3 k850 then",
+   "new": "        else if ge num3 k850 then"
+  },
+  {
+   "name": "boundary-above-player",
+   "kind": "boundary compare",
+   "why": "`position.Y > player.Y - 100` read as `>=`",
+   "old": "        if gt s.posY (tgt.posY - k100) then",
+   "new": "        if ge s.posY (tgt.posY - k100) then"
+  },
+  {
+   "name": "boundary-glow-gt3",
+   "kind": "boundary compare",
+   "why": "glow starts while `localAI[2] > 3`; read as `>= 3`",
+   "old": "      if gt s.localAI2 kThree then\n        if s.type == 358",
+   "new": "      if ge s.localAI2 kThree then\n        if s.type == 358"
+  },
+  {
+   "name": "boundary-timer1",
+   "kind": "boundary compare",
+   "why": "`localAI[1] > 0` cooldown read as `>= 0` (Faeling)",
+   "old": "    if gt s.localAI1 kZero then\n      s := { s with localAI1 := s.localAI1 - kOne }\n    else if flag then",
+   "new": "    if ge s.localAI1 kZero then\n      s := { s with localAI1 := s.localAI1 - kOne }\n    else if flag then"
+  },
+  {
+   "name": "boundary-edge-left",
+   "kind": "boundary compare",
+   "why": "left map edge `tx < 40` read as `<= 40`",
+   "old": "    if tx < 40 then",
+   "new": "    if tx <= 40 then"
+  },
+  {
+   "name": "boundary-edge-right",
+   "kind": "boundary compare",
+   "why": "right map edge `tx > maxTilesX - 40` read as `>=`",
+   "old": "    else if tx > mtx - 40 then",
+   "new": "    else if tx >= mtx - 40 then"
+  },
+  {
+   "name": "boundary-edge-top",
+   "kind": "boundary compare",
+   "why": "top map edge `ty < 40` read as `<= 40`",
+   "old": "    if ty < 40 then",
+   "new": "    if ty <= 40 then"
+  },
+  {
+   "name": "boundary-edge-bottom",
+   "kind": "boundary compare",
+   "why": "bottom map edge `ty > maxTilesY - 40` read as `>=`",
+   "old": "    else if ty > mty - 40 then",
+   "new": "    else if ty >= mty - 40 then"
+  },
+  {
+   "name": "boundary-scan-100",
+   "kind": "boundary compare",
+   "why": "hostile NPC range `<= 100` read as `< 100`",
+   "old": "le (rectDistance o.body me.1 me.2) k100",
+   "new": "lt (rectDistance o.body me.1 me.2) k100"
+  },
+  {
+   "name": "boundary-scan-150",
+   "kind": "boundary compare",
+   "why": "player range `<= 150` read as `< 150`",
+   "old": "le (rectDistance p me.1 me.2) k150",
+   "new": "lt (rectDistance p me.1 me.2) k150"
+  },
+  {
+   "name": "state-speed-cap-x",
+   "kind": "state",
+   "why": "the speed limit rescales both components, not only x",
+   "old": "            s := { s with velX := nx * kEight, velY := ny * kEight }",
+   "new": "            s := { s with velX := nx * kEight }"
+  },
+  {
+   "name": "branch-flag2",
+   "kind": "branch",
+   "why": "no solid tile within 30 rows above: flip only when none was found",
+   "old": "    if !flag2 then",
+   "new": "    if flag2 then"
+  },
+  {
+   "name": "branch-liquid",
+   "kind": "branch",
+   "why": "liquid below counts as an obstacle",
+   "old": "if (t.nactive && solid) || t.liquid > 0 then",
+   "new": "if (t.nactive && solid) then"
+  },
+  {
+   "name": "branch-solid",
+   "kind": "branch",
+   "why": "a tile is solid only if tileSolid says so (a platform / torch is not)",
+   "old": "if (t.nactive && solid) || t.liquid > 0 then",
+   "new": "if t.nactive || t.liquid > 0 then"
+  },
+  {
+   "name": "branch-day-arm",
+   "kind": "branch",
+   "why": "the glow is armed at night or deep underground (`!day ||`), not by day",
+   "old": "      if !day || Float.lt (ws + 10.0) (s.posY / k16).toFloat then",
+   "new": "      if day || Float.lt (ws + 10.0) (s.posY / k16).toFloat then"
+  },
+  {
+   "name": "branch-netmode",
+   "kind": "branch",
+   "why": "a client (netMode 1) does not run the wander block",
+   "old": "  if (\u2190 c.netMode) != 1 then",
+   "new": "  if (\u2190 c.netMode) != 2 then"
+  },
+  {
+   "name": "branch-rotation-type",
+   "kind": "branch",
+   "why": "only the Faeling rotates with its velocity",
+   "old": "  if s.type == 677 then s := { s with rotation := s.velX * k03 }",
+   "new": "  if s.type == 654 then s := { s with rotation := s.velX * k03 }"
+  },
+  {
+   "name": "branch-faeling-type",
+   "kind": "branch",
+   "why": "map-edge push and scan belong to type 677",
+   "old": "  if s.type == 677 then\n    -- Faeling: stay inside",
+   "new": "  if s.type == 654 then\n    -- Faeling: stay inside"
+  },
+  {
+   "name": "branch-scan-damage",
+   "kind": "branch",
+   "why": "only NPCs with damage > 0 count (critters, including the Faeling itself, do not)",
+   "old": "o.damage > 0 &&",
+   "new": "o.damage > -1 &&"
+  },
+  {
+   "name": "branch-scan-friendly",
+   "kind": "branch",
+   "why": "friendly NPCs (town NPCs have damage) are ignored",
+   "old": " && !o.friendly &&",
+   "new": " &&"
+  },
+  {
+   "name": "branch-scan-active",
+   "kind": "branch",
+   "why": "inactive NPC slots are ignored",
+   "old": "if o.body.active && o.damage > 0",
+   "new": "if o.damage > 0"
+  },
+  {
+   "name": "branch-player-active",
+   "kind": "branch",
+   "why": "inactive players are ignored",
+   "old": "if p.active && le (rectDistance p me.1 me.2) k150 then",
+   "new": "if le (rectDistance p me.1 me.2) k150 then"
+  },
+  {
+   "name": "branch-collide-x",
+   "kind": "branch",
+   "why": "wall hit flips the drift away from the wall (sign by velocity.X)",
+   "old": "    if lt s.velX kZero then num := abs32 num\n    else num := -(abs32 num)",
+   "new": "    if lt s.velX kZero then num := -(abs32 num)\n    else num := abs32 num"
+  },
+  {
+   "name": "branch-glow-type",
+   "kind": "branch",
+   "why": "Lightning Bug and Lavafly have their own glow colours",
+   "old": "        if s.type == 358 then c.addLight",
+   "new": "        if s.type == 355 then c.addLight"
+  },
+  {
+   "name": "order-draw-swap",
+   "kind": "order",
+   "why": "the two near-drift draws taken in the other order (x and y components)",
+   "old": "        let (r2, r2') := rng.next (-100) 101\n        rng := r2'\n        let (r3, r3') := rng.next (-100) 101\n        rng := r3'\n        let num9 : Int32 := Int32.ofInt r2\n        let num10 : Int32 := Int32.ofInt r3",
+   "new": "        let (r2, r2') := rng.next (-100) 101\n        rng := r2'\n        let (r3, r3') := rng.next (-100) 101\n        rng := r3'\n        let num9 : Int32 := Int32.ofInt r3\n        let num10 : Int32 := Int32.ofInt r2"
+  },
+  {
+   "name": "order-target-after-draw",
+   "kind": "order",
+   "why": "TargetClosest runs before the timer draw (it draws nothing, but the target feeds the distance test)",
+   "old": "      s \u2190 c.targetClosest true s\n      let (r, r') := rng.next 60 180\n      rng := r'\n      s := { s with localAI0 := Float32.ofInt r }\n      let me",
+   "new": "      let (r, r') := rng.next 60 180\n      rng := r'\n      s := { s with localAI0 := Float32.ofInt r }\n      let me"
+  },
+  {
+   "name": "state-netupdate",
+   "kind": "state",
+   "why": "the drift change flags a network update",
+   "old": "      s := { s with netUpdate := true }\n  s := { s with scale := s.ai3 }",
+   "new": "      s := { s with netUpdate := false }\n  s := { s with scale := s.ai3 }"
+  },
+  {
+   "name": "state-scale",
+   "kind": "state",
+   "why": "scale mirrors ai[3] every call",
+   "old": "  s := { s with scale := s.ai3 }",
+   "new": "  s := { s with scale := kOne }"
+  },
+  {
+   "name": "state-scan-netupdate",
+   "kind": "state",
+   "why": "the Faeling's avoidance flags a network update",
+   "old": "        s := { s with localAI0 := kTen, netUpdate := true }",
+   "new": "        s := { s with localAI0 := kTen }"
+  },
+  {
+   "name": "state-scan-cooldown",
+   "kind": "state",
+   "why": "the avoidance scan re-arms with 15 frames",
+   "old": "      s := { s with localAI1 := kFifteen }",
+   "new": "      s := { s with localAI1 := kTen }"
+  },
+  {
+   "name": "flag-edge-clear",
+   "kind": "flag",
+   "why": "pushing back from the left edge cancels the scan",
+   "old": "      if gt num kThree then num := kThree\n      flag := false",
+   "new": "      if gt num kThree then num := kThree"
+  },
+  {
+   "name": "flag-top-clear",
+   "kind": "flag",
+   "why": "pushing down from the top edge cancels the scan",
+   "old": "      if gt num2 kThree then s := { s with velY := kThree }\n      flag := false",
+   "new": "      if gt num2 kThree then s := { s with velY := kThree }"
+  },
+  {
+   "name": "state-top-velocity",
+   "kind": "state",
+   "why": "the top-edge push caps velocity.Y (not the drift target) at 3 \u2014 an original quirk",
+   "old": "if gt num2 kThree then s := { s with velY := kThree }",
+   "new": "if gt num2 kThree then num2 := kThree"
+  },
+  {
+   "name": "callee-face",
+   "kind": "callee",
+   "why": "TargetClosest(true): the critter turns to face its target",
+   "old": "      s \u2190 c.targetClosest true s\n      let (r, r') := rng.next 60 180",
+   "new": "      s \u2190 c.targetClosest false s\n      let (r, r') := rng.next 60 180"
+  },
+  {
+   "name": "callee-light-args",
+   "kind": "callee",
+   "why": "AddLight(i, j, r, g, b): green and blue swapped for the Lightning Bug",
+   "old": "(kLb0 * s.scale) (kLb1 * s.scale) (kLb2 * s.scale)",
+   "new": "(kLb0 * s.scale) (kLb2 * s.scale) (kLb1 * s.scale)"
+  },
+  {
+   "name": "callee-light-tile",
+   "kind": "callee",
+   "why": "AddLight tile coordinates come from the centre (x / 16)",
+   "old": "      let tx : Int32 := me.1.toInt32 / 16\n      let ty : Int32 := me.2.toInt32 / 16\n      if gt s.localAI2 kThree then",
+   "new": "      let tx : Int32 := s.posX.toInt32 / 16\n      let ty : Int32 := me.2.toInt32 / 16\n      if gt s.localAI2 kThree then"
+  },
+  {
+   "name": "constant-draw-range",
+   "kind": "constant",
+   "why": "near drift draws Next(5, 151)",
+   "old": "rng.next 5 151",
+   "new": "rng.next 5 150"
+  },
+  {
+   "name": "constant-timer-range",
+   "kind": "constant",
+   "why": "glow timer draws Next(10, 30)",
+   "old": "rng.next 10 30",
+   "new": "rng.next 10 31"
+  },
+  {
+   "name": "constant-scale-range",
+   "kind": "constant",
+   "why": "scale is Next(75, 111) * 0.01",
+   "old": "rng.next 75 111",
+   "new": "rng.next 75 110"
+  },
+  {
+   "name": "constant-loop-up",
+   "kind": "constant",
+   "why": "open-space check looks 30 rows down",
+   "old": "    for k in [0:30] do",
+   "new": "    for k in [0:29] do"
+  },
+  {
+   "name": "constant-loop-down",
+   "kind": "constant",
+   "why": "obstacle check looks 4 rows down",
+   "old": "    for k in [0:4] do",
+   "new": "    for k in [0:3] do"
+  },
+  {
+   "name": "constant-npc-loop",
+   "kind": "constant",
+   "why": "player loop covers slots 0..254",
+   "old": "  for j in [0:255] do",
+   "new": "  for j in [0:254] do"
+  },
+  {
+   "name": "constant-inworld-fluff",
+   "kind": "constant",
+   "why": "InWorld(x, y, 2)",
+   "old": "inWorld mtx mty tx y 2 then\n        let t \u2190 c.tile tx y\n        let solid",
+   "new": "inWorld mtx mty tx y 1 then\n        let t \u2190 c.tile tx y\n        let solid"
+  },
+  {
+   "name": "arith-shr-vs-div",
+   "kind": "arith",
+   "why": "the Faeling uses ToTileCoordinates (>> 4); the glow code divides by 16 \u2014 differ for negative coordinates",
+   "old": "    let tx : Int32 := me.1.toInt32 >>> 4",
+   "new": "    let tx : Int32 := me.1.toInt32 / 16"
+  },
+  {
+   "name": "arith-int-mul",
+   "kind": "arith",
+   "why": "the far drift multiplies direction by the draw",
+   "old": "let num5 : Int32 := s.direction * Int32.ofInt r3",
+   "new": "let num5 : Int32 := Int32.ofInt r3"
+  },
+  {
+   "name": "arith-dirfrom",
+   "kind": "arith order",
+   "why": "DirectionFrom(other) points away from other: Normalize(self - other)",
+   "old": "  normalize (self.1 - other.1) (self.2 - other.2)",
+   "new": "  normalize (other.1 - self.1) (other.2 - self.2)"
+  },
+  {
+   "name": "arith-direction",
+   "kind": "arith",
+   "why": "direction follows the sign of velocity.X",
+   "old": "  if lt s.velX kZero then s := { s with direction := -1 }",
+   "new": "  if lt s.velX kZero then s := { s with direction := 1 }"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "leaf": ".lake/original-wiring-switches",
+ "time": "2026-11-20T15:45:23",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 2 (e.g. Lean4Terria/OriginalWiringSwitches.lean:31: `Outcome.unsupported` before any state change of that hit.)",
+  "scan default-value: 1 (e.g. Lean4Terria/OriginalWiringSwitches.lean:78: if x < 0 || y < 0 then default else (terrain.tile? x.toNat y.toNat).getD def)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [
+  "no-dedup-counts"
+ ],
+ "hashes": {
+  "checked": 56,
+  "unbound": 2,
+  "manifests": [
+   "RELEASE.json",
+   "evidence-sha256.json",
+   "source-sha256.json",
+   "SHA256SUMS-release-v2.txt",
+   ".lake/original-wiring-switches/build/build-receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 29,
+   "evidence/ok": 25,
+   "formal/ok": 2
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.replayBinarySha256",
+    "sha256": "c931f86c2424419cbbcc8a4ff00532b1cae4478108b95a8acb5be4336c785afe"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-wiring-switches/gc/GC-20261120-122337.json",
+   "archive": "GC-20261120-122337.tar.gz",
+   "members": 97,
+   "archived": 0
+  }
+ ],
+ "replay": [
+  {
+   "name": "main",
+   "exe": ".lake/original-wiring-switches/build/wiringreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "total 17/17 presses; 1965 native events compared",
+   "expected": 8,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-wiring-switches/controls-r4/results.json",
+  "total": 15,
+  "counts": {
+   "DETECTED": 15
+  },
+  "reruns": [
+   {
+    "name": "neighbour-order-up-first",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/neighbour-order-up-first/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL junctions_square 0/2 presses first press 1: [event 5: Lean (some (visit 100,99)) native (some (visit 100,101)) (Lean 109, native 109)]",
+    "status": "SAME"
+   },
+   {
+    "name": "no-dedup-counts",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/no-dedup-counts/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": true,
+    "now": "DETECTED",
+    "first": "timeout",
+    "status": "SAME"
+   },
+   {
+    "name": "start-cells-hit",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/start-cells-hit/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL single_red_row 0/2 presses first press 1: [event 5: Lean (some (visit 90,100)) native (some (visit 90,99)) (Lean 161, native 160)]",
+    "status": "SAME"
+   },
+   {
+    "name": "colour-order-reversed",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/colour-order-reversed/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL lever_skips 0/3 presses first press 1: [event 5: Lean (some (hitWire color4 starts4)) native (some (hitWire color1 starts1)) (Lean 91, native 91)]",
+    "status": "SAME"
+   },
+   {
+    "name": "edge-bound-zero",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/edge-bound-zero/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL edge_four_colours_far 0/2 presses first press 1: [event 50: Lean (some (visit 1,96)) native (some (visit 8,96)) (Lean 182, native 168), cell 1,96: Lean som",
+    "status": "SAME"
+   },
+   {
+    "name": "switch-toggles-frameX",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/switch-toggles-frameX/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL single_red_row 1/2 presses first press 1: [cell 90,100: Lean some 136 f18,0 offfalse actfalse w1 wall4 liqnone Lean4Terria.OriginalWorld.TileShape.full nat",
+    "status": "SAME"
+   },
+   {
+    "name": "lever-delta-always-plus",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/lever-delta-always-plus/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL lever_skips 1/3 presses first press 2: [cell 91,99: Lean some 132 f72,0 offfalse actfalse w8 wall4 liqnone Lean4Terria.OriginalWorld.TileShape.full native ",
+    "status": "SAME"
+   },
+   {
+    "name": "deactive-ignores-tile-above",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/deactive-ignores-tile-above/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL lever_skips 0/3 presses first press 1: [unsupported: TileFrame: frame-important tile 21 outside scope, event 91: Lean (some (square 106,92 reset=false)) na",
+    "status": "SAME"
+   },
+   {
+    "name": "lihzahrd-not-refused",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/lihzahrd-not-refused/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL lever_skips 0/3 presses first press 1: [event 70: Lean (some (square 99,92 reset=false)) native (some (visit 100,92)) (Lean 101, native 91), cell 99,92: Le",
+    "status": "SAME"
+   },
+   {
+    "name": "mech-no-pitch-draw",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/mech-no-pitch-draw/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL single_red_row 0/2 presses first press 1: [event 2: Lean (some (played vol1059568432 pan3190467243 pitch0)) native (some (played vol1059568432 pan319046724",
+    "status": "SAME"
+   },
+   {
+    "name": "reactive-no-reframe",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/reactive-no-reframe/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL single_red_row 0/2 presses first press 1: [event 122: Lean (some (visit 103,96)) native (some (square 100,93 reset=false)) (Lean 150, native 160)]",
+    "status": "SAME"
+   },
+   {
+    "name": "start-count-3",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/start-count-3/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL start_cluster 0/2 presses first press 1: [event 14: Lean (some (visit 100,99)) native (some (visit 100,96)) (Lean 49, native 48)]",
+    "status": "SAME"
+   },
+   {
+    "name": "new-cell-count-2",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/new-cell-count-2/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL junctions_square 0/2 presses first press 1: [event 91: Lean (some (visit 92,100)) native (some (visit 90,100)) (Lean 196, native 109), cell 91,100: Lean so",
+    "status": "SAME"
+   },
+   {
+    "name": "square-frame-row-major",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/square-frame-row-major/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL single_red_row 0/2 presses first press 1: [event 18: Lean (some (tileFrame 95,95 reset=false noBreak=false)) native (some (tileFrame 94,96 reset=false noBr",
+    "status": "SAME"
+   },
+   {
+    "name": "tileframe-bound-4",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/tileframe-bound-4/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL edge_four_colours_far 0/2 presses first press 1: [unsupported: TileFrame: frame-important tile 132 outside scope, event 113: Lean none native (some (tileFr",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 15
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalWiringSwitches.lean",
+   "Lean4Terria/OriginalWiringSwitches/Tables.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalWiringSwitches.lean:31: `Outcome.unsupported` before any state change of that hit.",
+     "Lean4Terria/OriginalWiringSwitches.lean:256: plates, timers, sensors, mines, detonators, geysers, …) are reported as unsupported."
+    ]
+   },
+   "default-value": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalWiringSwitches.lean:78: if x < 0 || y < 0 then default else (terrain.tile? x.toNat y.toNat).getD default"
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 341
+}

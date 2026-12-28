@@ -1,0 +1,71 @@
+{
+ "_comment": "leafkit verify adapter for a pre-leafkit leaf (argument order copied from the leaf's controls.py)",
+ "formal": [
+  "Lean4Terria/OriginalMerchantShop.lean",
+  "Lean4Terria/OriginalMerchantShop/Tables.lean"
+ ],
+ "manifests": [
+  "RELEASE.json",
+  "source-sha256.json"
+ ],
+ "receipts": [
+  "build-replay/build-receipt.json"
+ ],
+ "replay": [
+  {
+   "name": "all",
+   "exe": "build-replay/shopreplay",
+   "args": [
+    "survey-txhbmeh2/native.json",
+    "stock-ylw8k74y/stock-scenarios.json",
+    "stock-ylw8k74y/native.json",
+    "add-xvst_cuy/add-scenarios.json",
+    "add-xvst_cuy/native.json",
+    "price-_mpbjfmp/price-scenarios.json",
+    "price-_mpbjfmp/native.json",
+    "buy-2_rmwvdj/buy-scenarios.json",
+    "buy-2_rmwvdj/native.json",
+    "sell-k4krohy9/sell-scenarios.json",
+    "sell-k4krohy9/native.json",
+    "mood-elfj2odm/mood-scenarios.json",
+    "mood-elfj2odm/native.json",
+    "npcinfo-jfir2eed/native.json",
+    "coins-x41il10w/coins-scenarios.json",
+    "coins-x41il10w/native.json",
+    "sort-cjn4nwf8/sort-scenarios.json",
+    "sort-cjn4nwf8/native.json"
+   ],
+   "expectFrom": "replay-14.log"
+  }
+ ],
+ "negatives": {
+  "results": "controls/results.json",
+  "exe": "controls/{name}/replay/shopreplay",
+  "exeSha": "binarySha256",
+  "args": [
+   "survey-txhbmeh2/native.json",
+   "stock-ylw8k74y/stock-scenarios.json",
+   "stock-ylw8k74y/native.json",
+   "add-xvst_cuy/add-scenarios.json",
+   "add-xvst_cuy/native.json",
+   "price-_mpbjfmp/price-scenarios.json",
+   "price-_mpbjfmp/native.json",
+   "buy-2_rmwvdj/buy-scenarios.json",
+   "buy-2_rmwvdj/native.json",
+   "sell-k4krohy9/sell-scenarios.json",
+   "sell-k4krohy9/native.json",
+   "mood-elfj2odm/mood-scenarios.json",
+   "mood-elfj2odm/native.json",
+   "npcinfo-jfir2eed/native.json",
+   "coins-x41il10w/coins-scenarios.json",
+   "coins-x41il10w/native.json",
+   "sort-cjn4nwf8/sort-scenarios.json",
+   "sort-cjn4nwf8/native.json"
+  ],
+  "equivalent": {},
+  "claims": {
+   "total": 45,
+   "DETECTED": 45
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "Lean4Terria/OriginalTileHitEffects.lean": "7f231f7f7f08ebde0b4235993ef889c02a990667a9d53d0b5f1bef007a87b74f",
+  ".lake/original-tile-hit-effects/RemovalProbe.cs": "e1b6e486b2027590e5beec57a635db3e69e814bd571f4ace510182fcc3abe29b",
+  ".lake/original-tile-hit-effects/RemovalPatch.cs": "2654e14e9f21f1df8b4a2ae323bd95ffa020eb3456359373029b25ee8024d063",
+  ".lake/original-tile-hit-effects/capture.py": "7834355b64b252d52412fa4674319c1c40fb47d4e13925982e1fde4edc5f2f8e",
+  ".lake/original-tile-hit-effects/safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+  ".lake/original-tile-hit-effects/Replay.lean": "294f71eafb60ca2057706b234e1b9c8f1158fafb32ca4a7eb7b878bbe6fe393e",
+  ".lake/original-tile-hit-effects/build.py": "5bcb278881d827170354b40bc378b72f042b367e1740d88ea029a6f68c6ce6cb",
+  ".lake/original-tile-hit-effects/mutations.py": "e284c3bc2417e398ed08071f71779776046e213a79b793b5810cf8ea9a179df1",
+  ".lake/original-tile-hit-effects/verify_native.py": "87fb9311f1e2524601bf83650cbb26c0e4475bc2d6bf02f8230a5cfc8ca3eb59",
+  ".lake/original-tile-hit-effects/INTERFACE.md": "f8b06bfa3be08a3bcb687ab81f8bff564abd37e83204c7601b5166978bd53ccc",
+  ".lake/original-tile-hit-effects/REPORT.md": "fd1ac727feb3b57c24fcbcee56ccc3dfcdf7592737983ecc1794f51ee7af6528"
+}

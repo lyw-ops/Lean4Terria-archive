@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/soul-alpha-60/src.lean	2026-11-18 01:32:52
+@@ -132,7 +132,7 @@
+   else if type == 501 then rgba 200 200 200 50
+   else if type == 757 || type == 1306 || inRange 3456 3459 then rgba 255 255 255 200
+   else if inRange 520 522 || inRange 547 549 || type == 575 || type == 1332 || inRange 3453 3455 || type == 3580 then
+-    rgba 255 255 255 50
++    rgba 255 255 255 60
+   else if type == 58 || type == 184 || inRange 1734 1735 || inRange 1867 1868 then rgba 200 200 200 200
+   else if type == 1572 then rgba 200 200 255 125
+   else if type == 787 || type == 1260 then rgba 255 255 255 175

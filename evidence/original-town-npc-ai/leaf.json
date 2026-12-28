@@ -1,0 +1,164 @@
+{
+  "leaf": "OriginalTownNpcAI: town NPC UpdateNPC frame (AI_007 non-attack states, FindFrame town branch, doors) and the Shop / Nurse heal chat buttons",
+  "formal": [
+    "Lean4Terria.OriginalTownNpcAI"
+  ],
+  "sources": {},
+  "driver": "Replay.lean",
+  "probe": "Probe.cs",
+  "patch": "Patch.cs",
+  "captures": [
+    {
+      "name": "main",
+      "cases": "cases.ndjson",
+      "args": [],
+      "timeout": 3600
+    },
+    {
+      "name": "extra",
+      "cases": "cases-extra.ndjson",
+      "args": [],
+      "timeout": 3600
+    }
+  ],
+  "replay": [
+    {
+      "name": "arm64",
+      "args": [
+        "{corpus:main-arm64}",
+        "{corpus:extra-arm64}"
+      ]
+    },
+    {
+      "name": "x86_64",
+      "args": [
+        "{corpus:main-x86_64}",
+        "{corpus:extra-x86_64}"
+      ]
+    }
+  ],
+  "pins": {
+    "main-arm64": "captures/main-arm64-20261120-111240",
+    "main-x86_64": "captures/main-x86_64-20261120-111535",
+    "extra-arm64": "captures/extra-arm64-20261120-234357",
+    "extra-x86_64": "captures/extra-x86_64-20261120-234853"
+  },
+  "negatives": "negatives.json",
+  "equivalent": {
+    "walk-overspeed-x-only": {
+      "why": "inside `if velocity.y == 0` the only binary32 values equal to zero are +0/-0, and ±0 * 0.8f keeps the bits, so dropping `* 0.8` on y stores the same state (IL_26bb: guard velocity.Y != 0f, then Vector2 * 0.8f)",
+      "check": "/usr/bin/python3 -I checks/overspeed_vy_zero.py"
+    },
+    "walk-turn-localAI3": {
+      "why": "dead store: the turn at the remembered x stores localAI[3] = V_78 (180) and the next statement (IL_2a90 → IL_2ad6, not drowning) overwrites localAI[3] = -1f; the drowning path (V_70) is the liquid boundary in the formal walk state, so 180 is never read",
+      "check": "/usr/bin/python3 -I checks/localAI3_dead_store.py"
+    }
+  },
+  "originalMethods": [
+    "Terraria.NPC::UpdateNPC",
+    "Terraria.NPC::AI_007_TownEntities",
+    "Terraria.NPC::FindFrame",
+    "Terraria.WorldGen::OpenDoor",
+    "Terraria.WorldGen::CloseDoor",
+    "Terraria.Main::GetNurseHealCost",
+    "Terraria.Main::NPCChatText_DoNurseHeal",
+    "Terraria.Player::HealEffect"
+  ],
+  "scope": "NPC.UpdateNPC for ordinary town NPCs (AI_007_TownEntities non-attack states incl. doors, chairs, teleport home, danger flight, chats; town FindFrame; town UpdateCollision), WorldGen.OpenDoor/CloseDoor, Shop button table, Nurse heal (GetNurseHealCost, NPCChatText_DoNurseHeal, BuyItem, DelBuff, HealEffect); frame-by-frame vs the original on declared towns",
+  "limits": [
+    "attack states 10/12/13/14/15/24, emote picks, party dance, shimmer: typed boundaries (the replay checks the original enters the same attack state in that frame)",
+    "town pets, slimes, critters and special types (unsupportedType) are not transcribed",
+    "liquids, buffs, multiplayer, tall gates, pressure plates, conveyor belts are boundaries or preconditions",
+    "WorldGen.TileFrame block reframing after a door change is reported as an Effect, not modelled",
+    "FindFrame frame height is 1 in the captures (Main.dedServ = true headless); the client height is a World input",
+    "hostile NPCs stay still in the cases (only town slots are updated)",
+    "the targeted corpus `extra` (gen_extra.py, 122 cases) adds sloped / half tiles (tile column 7) and an initial NPC breath to the probe; the main corpus was captured before those probe additions and does not use them"
+  ],
+  "evidence": [
+    "gen_cases.py",
+    "cases.ndjson",
+    "Patch.cs",
+    "INTERFACE.md",
+    "REPORT.md",
+    "tools/IlFlat.cs",
+    "tools/fold.py",
+    "tools/ilflat.py",
+    "tools/stats.py",
+    "tools/joinbraces.py",
+    "il/fold-AI_007.txt",
+    "il/fold-DelegateMethods.SearchAvoidedByNPCs.txt",
+    "il/fold-GameContent.UI.EmoteBubble.PickNPCEmote.txt",
+    "il/fold-GameContent.UI.EmoteBubble.ProbeBiomes.txt",
+    "il/fold-GameContent.UI.EmoteBubble.ProbeBosses.txt",
+    "il/fold-GameContent.UI.EmoteBubble.ProbeEvents.txt",
+    "il/fold-GameContent.UI.EmoteBubble.ProbeExceptions.txt",
+    "il/fold-GameContent.UI.EmoteBubble.ProbeTownNPCs.txt",
+    "il/fold-GameContent.UI.EmoteBubble.ProbeWeather.txt",
+    "il/fold-NPC.AI.txt",
+    "il/fold-NPC.AI_007_FindGoodRestingSpot.txt",
+    "il/fold-NPC.AI_007_TownEntities_CheckIfWillDrown.txt",
+    "il/fold-NPC.AI_007_TownEntities_GetWalkPrediction.txt",
+    "il/fold-NPC.AI_007_TownEntities_IsInAGoodRestingSpot.txt",
+    "il/fold-NPC.AI_007_TownEntities_TeleportToHome.txt",
+    "il/fold-NPC.AI_007_TownEntities_UpdateSavedStates.txt",
+    "il/fold-NPC.AI_007_TryForcingSitting.txt",
+    "il/fold-NPC.ApplyTileCollision.txt",
+    "il/fold-NPC.CheckActive.txt",
+    "il/fold-NPC.CheckDialogue.txt",
+    "il/fold-NPC.CheckDrowning.txt",
+    "il/fold-NPC.CheckLifeRegen.txt",
+    "il/fold-NPC.Collision_DecideFallThroughPlatforms.txt",
+    "il/fold-NPC.Collision_MoveSlopesAndStairFall.txt",
+    "il/fold-NPC.Collision_MoveWhileDry.txt",
+    "il/fold-NPC.Collision_WalkDownSlopes.txt",
+    "il/fold-NPC.Collision_WaterCollision.txt",
+    "il/fold-NPC.FindFrame.txt",
+    "il/fold-NPC.SolidOrSlopedTileOrPlatform.txt",
+    "il/fold-NPC.TargetClosest.txt",
+    "il/fold-NPC.UpdateCollision.txt",
+    "il/fold-NPC.UpdateHomeTileState.txt",
+    "il/fold-NPC.UpdateNPC.txt",
+    "il/fold-NPC.UpdateNPC_Inner.txt",
+    "il/fold-NPC.UpdateNPC_UpdateGravity.txt",
+    "il/fold-NPC.get_CanBeTalkedTo.txt",
+    "il/fold-NPC.get_CanTalk.txt",
+    "il/fold-NPC.get_isLikeATownNPC.txt",
+    "il/fold-Utils.PlotTileLine.txt",
+    "il/fold-WorldGen.CloseDoor.txt",
+    "il/fold-WorldGen.OpenDoor.txt",
+    "il/il-Terraria.Main.GUIChatDrawInner.txt",
+    "il/il-Terraria.NPC.AI.txt",
+    "il/il-Terraria.NPC.AI_007_FindGoodRestingSpot.txt",
+    "il/il-Terraria.NPC.AI_007_TownEntities.txt",
+    "il/il-Terraria.NPC.AI_007_TownEntities_CheckIfWillDrown.txt",
+    "il/il-Terraria.NPC.AI_007_TownEntities_GetWalkPrediction.txt",
+    "il/il-Terraria.NPC.AI_007_TownEntities_IsInAGoodRestingSpot.txt",
+    "il/il-Terraria.NPC.AI_007_TownEntities_TeleportToHome.txt",
+    "il/il-Terraria.NPC.AI_007_TownEntities_UpdateSavedStates.txt",
+    "il/il-Terraria.NPC.AI_007_TryForcingSitting.txt",
+    "il/il-Terraria.NPC.Collision_DecideFallThroughPlatforms.txt",
+    "il/il-Terraria.NPC.Collision_MoveWhileDry.txt",
+    "il/il-Terraria.NPC.Collision_WalkDownSlopes.txt",
+    "il/il-Terraria.NPC.FindFrame.txt",
+    "il/il-Terraria.NPC.TargetClosest.txt",
+    "il/il-Terraria.NPC.UpdateCollision.txt",
+    "il/il-Terraria.NPC.UpdateHomeTileState.txt",
+    "il/il-Terraria.NPC.UpdateNPC.txt",
+    "il/il-Terraria.NPC.UpdateNPC_Inner.txt",
+    "il/il-Terraria.Player.HealEffect.txt",
+    "il/il-Terraria.WorldGen.CloseDoor.txt",
+    "il/il-Terraria.WorldGen.OpenDoor.txt",
+    "il/il-Terraria.WorldGen.ShiftTallGate.txt",
+    "gen_extra.py",
+    "cases-extra.ndjson",
+    "tools/scan.py",
+    "checks/overspeed_vy_zero.py",
+    "checks/localAI3_dead_store.py",
+    "checks/danger_range_default_unreachable.py",
+    "checks/danger_range_default_unreachable.out"
+  ],
+  "tier": "float",
+  "holes": {
+    "danger-range-200": "UNREACHABLE in scope. AI_007 IL_13b2..13d1: V_19 = 200f only when NPCID.Sets.DangerDetectRange[type] == -1. The formal update accepts only townNPC && aiStyle == 7 && !unsupportedType; per the native table (survey of all 4 captures) and SetDefaults of every id (leafkit NPC export), the only townNPC aiStyle-7 id with -1 is 37 (Old Man), which is unsupportedType; every accepted type (17 18 19 20 22 38 107 108 178 207 208 209 227 228 229 353 550 588) has its own range. Evidence: checks/danger_range_default_unreachable.py (+ .out)."
+  }
+}

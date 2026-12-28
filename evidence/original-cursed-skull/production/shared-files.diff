@@ -1,0 +1,324 @@
+--- a/Lean4Terria/OriginalCombat.lean
++++ b/Lean4Terria/OriginalCombat.lean
+@@ -2,6 +2,7 @@
+ import Lean4Terria.OriginalCombat.Loot
+ import Lean4Terria.OriginalDarkCaster
+ import Lean4Terria.OriginalDungeonMechanic
++import Lean4Terria.OriginalCursedSkull
+ import Lean4Terria.OriginalDungeonSlime
+ import Lean4Terria.OriginalForestBird
+ import Lean4Terria.OriginalForestCritter
+@@ -39,6 +40,7 @@
+   | angryBones (enemy : OriginalAngryBones.Enemy)
+   | darkCaster (enemy : OriginalDarkCaster.Enemy)
+   | dungeonSlime (slime : Slime)
++  | cursedSkull (enemy : OriginalCursedSkull.Enemy)
+   | forestBunny (critter : Critter)
+   | forestBird (bird : Bird) (immune : Nat := 0)
+   | forestSnail (snail : Snail)
+@@ -55,6 +57,7 @@
+   | .angryBones enemy => enemy.body.active
+   | .darkCaster enemy => enemy.body.active
+   | .dungeonSlime slime => slime.active
++  | .cursedSkull enemy => enemy.body.active
+   | .forestBunny critter => critter.active
+   | .forestBird bird _ => bird.active
+   | .forestSnail snail => snail.active
+@@ -70,6 +73,7 @@
+   | .angryBones enemy => enemy.npcType
+   | .darkCaster enemy => enemy.npcType
+   | .dungeonSlime _ => OriginalDungeonSlime.typeId
++  | .cursedSkull _ => OriginalCursedSkull.npcType
+   | .forestBunny critter => critter.type
+   | .forestBird bird _ => bird.kind.typeId
+   | .forestSnail snail => snail.type
+@@ -124,6 +128,9 @@
+   dungeonSlimeBanner : OriginalAngryBones.BannerProgress := {}
+   /-- NPC 71 strikes this tick, in order: `NPCHit1` for `.hit`, `NPCDeath1` for `.killed`. -/
+   dungeonSlimeSounds : Array AngryBonesSound := #[]
++  cursedSkullBanner : OriginalAngryBones.BannerProgress := {}
++  /-- NPC 34 strikes this tick: `NPCHit2` / `NPCDeath2`. -/
++  cursedSkullSounds : Array AngryBonesSound := #[]
+   waterSphereHit : Bool := false
+   waterSphereKilled : Bool := false
+   /-- Indices are native NPC slots, including gaps and inactive occupants. -/
+@@ -178,6 +185,10 @@
+ 
+ def Actor.darkCaster? : Actor → Option OriginalDarkCaster.Enemy
+   | .darkCaster enemy => some enemy
++  | _ => none
++
++def Actor.cursedSkull? : Actor → Option OriginalCursedSkull.Enemy
++  | .cursedSkull enemy => some enemy
+   | _ => none
+ 
+ def Actor.dungeonSlime? : Actor → Option Slime
+@@ -219,6 +230,7 @@
+   | .angryBones enemy => enemy.toCombatNpc
+   | .darkCaster enemy => enemy.toCombatNpc
+   | .dungeonSlime slime => OriginalDungeonSlime.toCombatNpc slime
++  | .cursedSkull enemy => enemy.toCombatNpc
+   | .forestBunny critter =>
+     { active := critter.active, position := critter.position, velocity := critter.velocity
+       width := critter.width, height := critter.height, life := critter.life, lifeMax := critter.lifeMax
+@@ -258,6 +270,7 @@
+     | .angryBones enemy => .angryBones (enemy.applyHit npc (credited := playerInteraction))
+     | .darkCaster enemy => .darkCaster (enemy.applyStrike npc #[target] (credited := playerInteraction))
+     | .dungeonSlime slime => .dungeonSlime (OriginalDungeonSlime.applyHit slime npc (credited := playerInteraction))
++    | .cursedSkull enemy => .cursedSkull (enemy.applyStrike npc (credited := playerInteraction))
+     | .forestBunny critter => .forestBunny { critter with
+         active, life := npc.life, velocity := npc.velocity
+         immune := critter.immune.set! 0 npc.immune, justHit := npc.justHit }
+@@ -318,6 +331,7 @@
+   { state with
+     angryBonesSounds := #[]
+     dungeonSlimeSounds := #[]
++    cursedSkullSounds := #[]
+     waterSphereHit := false
+     waterSphereKilled := false
+     protectedSlots := state.protectedSlots.mapIdx fun i protection =>
+@@ -376,6 +390,7 @@
+   | .angryBones enemy => enemy.contactSource
+   | .darkCaster enemy => enemy.contactSource
+   | .dungeonSlime slime => OriginalDungeonSlime.contactSource slime
++  | .cursedSkull enemy => enemy.contactSource
+   | .tombstoneGhost ghost => some (ghost.damage, "Ghost")
+   | .skeletronPart part =>
+     some (part.damage, if part.typeId == OriginalSkeletron.guardianType then "Dungeon Guardian" else "Skeletron")
+@@ -398,7 +413,8 @@
+ /-- The ordinary local-player General immunity branch of `Update_NPCCollision` and `Hurt`.
+ The actor's tile collision later in the player update resolves the new knockback velocity. -/
+ def State.contact (state : State) (body : Body) (health : Health) (random : UnifiedRandom)
+-    (defense : Int := 0) (view : Option OriginalForestGuideArrow.Viewport := none) : ContactResult := Id.run do
++    (defense : Int := 0) (view : Option OriginalForestGuideArrow.Viewport := none)
++    (immuneToCursed : Bool := false) : ContactResult := Id.run do
+   if health.immune || health.dead then return { body, health, random }
+   let player := owner body
+   let bounds : OriginalStarterMelee.Rect :=
+@@ -414,6 +430,7 @@
+     | .angryBones enemy => OriginalAngryBones.contact enemy body health defense pool random
+     | .darkCaster enemy => OriginalDarkCaster.contact enemy body health defense pool random
+     | .dungeonSlime slime => OriginalDungeonSlime.contact slime body health defense pool random
++    | .cursedSkull enemy => OriginalCursedSkull.contact enemy body health defense pool random immuneToCursed
+     | _ => none
+   if let some hit := dungeonHit then
+     return contactResult hit.body hit.health hit.effects.random hit.damage source hit.effects.dust
+@@ -447,6 +464,9 @@
+       (loot.drops, loot.random)
+     | .dungeonSlime slime =>
+       let loot := OriginalDungeonSlime.dropLoot env { slime with position := npc.position } random
++      (loot.drops, loot.random)
++    | .cursedSkull enemy =>
++      let loot := OriginalCursedSkull.dropLoot env { enemy with body.position := npc.position } random
+       (loot.drops, loot.random)
+     | .tombstoneGhost ghost =>
+       let position := Loot.dropPosition npc.position npc.width npc.height
+@@ -511,6 +531,10 @@
+       let effects := OriginalDungeonSlime.hitEffects slime ((state.dustPool view).occupy priorDust)
+         direction strike.damage strike.npc strike.random
+       (effects.dust, effects.random)
++    | .cursedSkull _ =>
++      let effects := OriginalCursedSkull.hitEffects ((state.dustPool view).occupy priorDust)
++        strike.damage strike.npc strike.random
++      (effects.dust, effects.random)
+     | _ => (#[], strike.random)
+ 
+ private def dropsFromHits (hits : Array OriginalStarterMelee.MeleeHit) : Array Drop :=
+@@ -539,6 +563,12 @@
+     { state with
+       dungeonSlimeBanner := OriginalDungeonSlime.recordBannerKill tally state.dungeonSlimeBanner
+       dungeonSlimeSounds := state.dungeonSlimeSounds.push (if killed then .killed else .hit) }
++  | .cursedSkull enemy =>
++    if !enemy.body.active then state else
++    let tally := killed && (credited || enemy.body.playerInteraction)
++    { state with
++      cursedSkullBanner := enemy.recordBannerKill tally state.cursedSkullBanner
++      cursedSkullSounds := state.cursedSkullSounds.push (if killed then .killed else .hit) }
+   | _ => state
+ 
+ private def State.withHits (state : State) (npcs : Array Npc)
+@@ -565,12 +595,16 @@
+ def State.useWeapon (state : State) (weapon : Weapon) (body : OriginalPlayerCollision.Body)
+     (direction : Int) (held : Bool) (mouse : OriginalCollision.Vector) (grid : Grid)
+     (random : UnifiedRandom) (loot : Loot.Context)
+-    (view : Option OriginalForestGuideArrow.Viewport := none) : State × Array Drop × UnifiedRandom :=
++    (view : Option OriginalForestGuideArrow.Viewport := none) (noItems : Bool := false) : State × Array Drop × UnifiedRandom :=
+   let use := { state.use with direction }.beginFrame
+-  let result := OriginalStarterMelee.useFrame weapon (owner body) use held mouse
++  -- Cursed prevents a new start. An existing swing and its projectile phase continue.
++  let itemInput := held && (!noItems || use.itemAnimation > 0)
++  let result := OriginalStarterMelee.useFrame weapon (owner body) use itemInput mouse
+     (state.actors.map Actor.toNpc) (some grid) random (onKill state loot) (onStrike state view)
+-  let weapon := if result.use.itemAnimation > 0 then some weapon.type else none
+-  let state := { state.withHits result.npcs result.hits body with use := result.use, weapon }
++  -- Failed starts still consume the physical release latch in native ItemCheck.
++  let use : Use := { result.use with releaseUseItem := !held }
++  let weapon := if use.itemAnimation > 0 then some weapon.type else none
++  let state := { state.withHits result.npcs result.hits body with use, weapon }
+   let state := result.stab.elim state (fun stab => state.insertProjectile (.stab stab))
+   (state, dropsFromHits result.hits, result.random)
+ 
+@@ -732,6 +766,17 @@
+             actors := combat.actors
+       | .error why =>
+         npcBoundary := npcBoundary.or (some (index, why))
++    | .cursedSkull enemy =>
++      if !enemy.body.active then continue
++      let skullWorld := { world with frameHeight := 30, frameCount := 3 }
++      match OriginalCursedSkull.update skullWorld #[localPlayer] ⟨random.table, random.inext⟩ enemy with
++      | .ok next =>
++        actors := actors.set! index (.cursedSkull next.enemy)
++        let (table, cursor) := next.random.state
++        random := ⟨table, cursor⟩
++        nearbyActiveNPCs := nearbyActiveNPCs + nearbyAmount next.nearby
++        noSpawnCycle := noSpawnCycle || !next.enemy.body.active
++      | .error why => npcBoundary := npcBoundary.or (some (index, why))
+     | .dungeonSlime slime => if slime.active then
+       -- `FindFrame` reads the 34-pixel frames of the desktop `NPC_71` texture.
+       let slimeWorld := { world with frameHeight := OriginalDungeonSlime.desktopFrameHeight,
+--- a/Lean4Terria/OriginalCursedSkull.lean
++++ b/Lean4Terria/OriginalCursedSkull.lean
+@@ -122,6 +122,26 @@
+ def Enemy.contactSource (enemy : Enemy) : Option (Int × String) :=
+   if enemy.body.active && enemy.body.damage > 0 then some (enemy.body.damage, "Cursed Skull") else none
+ 
++/-- DrawNPCDirect arguments. `source.y` is the runtime frame.Y in pixels. -/
++structure NpcSprite where
++  source : OriginalForestGuideArrow.DustFrame
++  position : Vector
++  origin : Vector
++  rgba : UInt32 := 0xffffffff
++  rotation : Float32
++  scale : Float32
++  flip : Bool
++
++/-- NPC_34 is 28 × 90, with three 28 × 30 frames. Update uses pixel frame.Y. -/
++def npcSprite (enemy : Enemy) (screen : Vector) : NpcSprite :=
++  let n := enemy.body
++  let x := n.position.x - screen.x + single (n.width / 2)
++  let y := n.position.y - screen.y + single n.height - 30 * n.scale +
++    15 * n.scale + 4 + n.gfxOffY
++  { source := ⟨0, n.frameY, 28, 30⟩
++    position := ⟨x, y⟩, origin := ⟨14, 15⟩
++    rotation := n.rotation, scale := n.scale, flip := n.spriteDirection == 1 }
++
+ def cursedBuff : Nat := 23
+ 
+ private def nativeDebuffs : Array Nat :=
+@@ -136,15 +156,7 @@
+   if health.buffType.contains cursedBuff || health.buffType.contains 0 then health.addBuff cursedBuff 240
+   else match health.buffType.findIdx? (fun id => !nativeDebuffs.contains id) with
+     | some index =>
+-      -- Native DelBuff compacts only the first maxBuffs - 1 entries.
+-      let last := health.buffType.size - 1
+-      let firstSlots := { health with
+-        buffType := health.buffType.extract 0 last, buffTime := health.buffTime.extract 0 last }
+-      let compacted := if index < last then firstSlots.delBuff index else firstSlots
+-      let compacted := { compacted with
+-        buffType := compacted.buffType.push (if index == last then 0 else health.buffType[last]!)
+-        buffTime := compacted.buffTime.push (if index == last then 0 else health.buffTime[last]!) }
+-      compacted.addBuff cursedBuff 240
++      (health.delBuff index).addBuff cursedBuff 240
+     | none => health
+ 
+ /-- `StatusFromNPC` rolls after an effective, nonlethal contact. Immunity to
+--- a/Lean4Terria/OriginalForest.lean
++++ b/Lean4Terria/OriginalForest.lean
+@@ -195,6 +195,9 @@
+       if let some enemy := OriginalDarkCaster.spawn id x y then
+         combat := combat.setActor slot (.darkCaster enemy)
+     | 71 => combat := combat.setActor slot (.dungeonSlime (OriginalDungeonSlime.spawn x y))
++    | 34 =>
++      if let some enemy := OriginalCursedSkull.spawn id x y then
++        combat := combat.setActor slot (.cursedSkull enemy)
+     | 46 => combat := combat.setActor slot (.forestBunny (OriginalForestCritter.spawn (critterWorld world header) slot x y))
+     | 359 => combat := combat.setActor slot (.forestSnail (OriginalForestSnail.spawn (critterWorld world header) slot x y))
+     | 68 => combat := combat.setActor slot (.skeletronPart (OriginalSkeletron.spawnGuardian slot x y world.activeTime.toNat))
+--- a/Lean4Terria/OriginalPlayerLiquidHealth.lean
++++ b/Lean4Terria/OriginalPlayerLiquidHealth.lean
+@@ -80,6 +80,9 @@
+   lavaMax : Int := 0
+   buffType : Array Nat := Array.replicate maxBuffs 0
+   buffTime : Array Int := Array.replicate maxBuffs 0
++  /-- ResetEffects / UpdateBuffs flags for this tick, including an expiring Cursed buff. -/
++  noItems : Bool := false
++  cursed : Bool := false
+   onFire : Bool := false
+   honey : Bool := false
+   lavaWet : Bool := false
+@@ -171,12 +174,13 @@
+ 
+ /-! ## Buffs -/
+ 
+-/-- `Player.DelBuff`: clear the slot, then move the live buffs down over the gaps. -/
++/-- `Player.DelBuff`: clear the slot, then compact the first `maxBuffs - 1` slots.
++The final slot is cleared when requested but is not moved by compaction. -/
+ def Health.delBuff (h : Health) (i : Nat) : Health := Id.run do
+   let mut ty := h.buffType.set! i 0
+   let mut tm := h.buffTime.set! i 0
+   let mut free := 0
+-  for j in [:ty.size] do
++  for j in [:ty.size - 1] do
+     if tm[j]! != 0 && ty[j]! != 0 then
+       if free < j then
+         ty := (ty.set! free ty[j]!).set! j 0
+@@ -264,10 +268,11 @@
+     h := { h with immuneTime := h.immuneTime - 1 }
+     if h.immuneTime ≤ 0 then h := { h with immune := false, immuneNoBlink := false }
+   h := { h with hurtCooldowns := h.hurtCooldowns.map fun c => if c > 0 then c - 1 else c }
+-  h := { h with lifeRegen := 0, statLifeMax2 := h.statLifeMax, onFire := false, honey := false, lavaMax := 0 }
++  h := { h with lifeRegen := 0, statLifeMax2 := h.statLifeMax, onFire := false, honey := false, lavaMax := 0, noItems := false, cursed := false }
+   for i in [:h.buffType.size] do
+     if h.buffType[i]! > 0 && h.buffTime[i]! > 0 then
+       h := { h with buffTime := h.buffTime.set! i (h.buffTime[i]! - 1) }
++      if h.buffType[i]! == 23 then h := { h with noItems := true, cursed := true }
+       if h.buffType[i]! == onFireBuff then h := { h with onFire := true }
+       if h.buffType[i]! == honeyBuff then h := { h with honey := true }
+   for i in [:h.buffType.size] do
+--- a/Lean4Terria/OriginalSession.lean
++++ b/Lean4Terria/OriginalSession.lean
+@@ -417,7 +417,8 @@
+   let combat := { combat with
+     angryBonesBanner := banner OriginalAngryBones.bannerId
+     darkCasterBanner := banner OriginalDarkCaster.bannerId
+-    dungeonSlimeBanner := banner OriginalDungeonSlime.bannerId }
++    dungeonSlimeBanner := banner OriginalDungeonSlime.bannerId
++    cursedSkullBanner := banner OriginalCursedSkull.bannerId }
+   let (weather, craftRandom) := OriginalForestClock.finishOrdinaryLoad state.craftRandom header.tenthAnniversary
+   let forest := OriginalForest.start state.terrain combat state.player.body weather.critters
+   let weatherState : Option OriginalForest.WeatherState := windGuidHash.map fun hash =>
+@@ -458,7 +459,8 @@
+   let header := state.terrain.header
+   let banners := #[(OriginalAngryBones.bannerId, state.combat.angryBonesBanner),
+       (OriginalDarkCaster.bannerId, state.combat.darkCasterBanner),
+-      (OriginalDungeonSlime.bannerId, state.combat.dungeonSlimeBanner)].filterMap fun (id, banner) =>
++      (OriginalDungeonSlime.bannerId, state.combat.dungeonSlimeBanner),
++      (OriginalCursedSkull.bannerId, state.combat.cursedSkullBanner)].filterMap fun (id, banner) =>
+     if banner.kills != header.bannerKills.getD id 0 || banner.claimable != header.claimableBanners.getD id 0 then
+       some (id, banner.kills, banner.claimable)
+     else none
+@@ -959,7 +961,7 @@
+       | some (x, y) => ⟨x, y⟩
+       | none => (OriginalCombat.owner body).center + ⟨single state.player.direction, 0⟩
+     let (combat, drops, itemRandom) := state.combat.useWeapon weapon body state.player.direction
+-      mayUse position grid state.itemRandom (state.lootContext grid) viewport
++      mayUse position grid state.itemRandom (state.lootContext grid) viewport (noItems := state.health.noItems)
+     let use := combat.use
+     { state with
+       combat, itemRandom, wallUseHeld := mayUse && target.isSome
+@@ -970,7 +972,14 @@
+   | none =>
+     let use := { state.combat.use with releaseUseItem := !mayUse, itemAnimation := 0 }
+     let state := { state with combat := { state.combat with use, weapon := none } }
+-    state.useSelected selected (mayUse && target.isSome) target bucketSplashReady mouse
++    -- Tool helpers renew at animation 1. Block that renewal while finishing the old swing.
++    let canContinue := !state.health.noItems || state.itemUse.itemAnimation > 1
++    let before := state.itemUse
++    let used := state.useSelected selected (mayUse && target.isSome && canContinue) target bucketSplashReady mouse
++    let timing := if state.health.noItems && before.itemAnimation == 1 then
++        { used.itemUse with itemAnimationMax := before.itemAnimationMax }
++      else used.itemUse
++    { used with itemUse := timing, wallUseHeld := mayUse && target.isSome }
+ 
+ private def State.updatePlayer (state : State) (grid : Grid) (input : Controls) (selected : Nat)
+     (held : Bool) (target : Option Cell) (bucketSplashReady : Bool) (mouse : Option (Float32 × Float32))

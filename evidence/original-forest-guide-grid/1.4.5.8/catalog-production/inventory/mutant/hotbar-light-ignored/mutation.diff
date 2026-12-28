@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/hotbar-light-ignored/src.lean	2026-11-18 03:00:44
+@@ -271,7 +271,7 @@
+     (d : SlotDraw) : Except String (Array Sprite × CoinSlots) := do
+   if ![0, 1, 2, 3, 4, 13, 21].contains d.context then throw s!"ItemSlot.Draw context {d.context} is not transcribed here"
+   let scale := d.scale
+-  let light := if d.light != transparent then d.light else white
++  let light := white
+   let (bw, bh) ← cat.tex "Images/Inventory_Back"
+   let (type, stack) := match d.item with | some i => (i.type, i.stack) | none => (0, 0)
+   let (coins, st) := coins.drawState (if d.context == 21 then 0 else d.slot) d.context type stack

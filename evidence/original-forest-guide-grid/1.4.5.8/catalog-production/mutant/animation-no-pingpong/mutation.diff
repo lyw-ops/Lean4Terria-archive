@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridCatalog.lean	2026-11-18 01:27:13
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant/animation-no-pingpong/Catalog.lean	2026-11-18 01:37:36
+@@ -562,7 +562,7 @@
+     if c < a.ticks then { a with counter := c }
+     else
+       let f := a.frame + 1
+-      let limit := if a.pingPong then a.count * 2 - 2 else a.count
++      let limit := a.count
+       { a with counter := 0, frame := if f ≥ limit then 0 else f }
+ 
+ /-- `Main.itemAnimations` of the animated item types, in type order. -/

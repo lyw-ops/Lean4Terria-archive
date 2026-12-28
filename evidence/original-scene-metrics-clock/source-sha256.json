@@ -1,0 +1,14 @@
+{
+  "Lean4Terria/OriginalSceneMetricsClock.lean": "636695b6e3f3fb48244d0218ba107552a68a067d0b1b83e7415fb198deee5958",
+  ".lake/original-scene-metrics-clock/ClockPatch.cs": "28cd3fbf655a4ddec553c9c80992ccd31fc612b22c0c37ca305ba46bfc44a938",
+  ".lake/original-scene-metrics-clock/ClockProbe.cs": "7a3ec86ea8e131cce00e1184279be06a204a645f3959d807b9c216cc3b01f993",
+  ".lake/original-scene-metrics-clock/capture.py": "70f67672ecc3f9ea0ca4669ec494001adf9257cf9ae6494e4dfca782fe914fe4",
+  ".lake/original-scene-metrics-clock/safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+  ".lake/original-scene-metrics-clock/Replay.lean": "00333f5a9d9dd64978263d71faca03d7471cf2c99b761d4d6557a60e83b7a14c",
+  ".lake/original-scene-metrics-clock/mutations.py": "4d1642e44b31e07f83e1573c264139a457c519f90ed27bac28bc6bbaf047c58b",
+  ".lake/original-scene-metrics-clock/REPORT.md": "019d543f60de6006f26c9c7e496b42605c64343c7fb104d04d695be180f06f5e",
+  ".lake/original-scene-metrics-clock/INTERFACE.md": "3bec110c6c3e232a31b43ac5fd7b6d8959ea52ad8e7dc6037f65931c56bfdc08",
+  ".lake/original-scene-metrics-clock/mutation-results.json": "72f3e33d49eb39b18f44397db8f868d347012b31b76e443cc916e422de1374ef",
+  ".lake/original-scene-metrics-clock/clock-h5ainw2v/native.json": "1e6ebc0cf5f39eb756736c7b15b2009d17993405c47fee83d2382955c635b9d1",
+  ".lake/original-scene-metrics-clock/clock-h5ainw2v/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455"
+}

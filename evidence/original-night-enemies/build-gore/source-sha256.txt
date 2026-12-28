@@ -1,0 +1,4 @@
+d4b008e92bfbeabec00ad359ffd40b9a636b1e681180765e5f4e084f80c9c489  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalNightEnemies.lean
+347a3f0c77b2240f51f6d7a6b9b0025d17981e8e3299707483a9ba17019bc231  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/GoreReplay.lean
+739911118c6c7650663427b6460c57e11c53ae39a66a30c662021100e99d3958  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/build-gore/OriginalNightEnemies.olean
+8633092f7d15d40920796872b42bd5f7a980f34e691916f34759ed2d49f84857  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/build-gore/gorereplay

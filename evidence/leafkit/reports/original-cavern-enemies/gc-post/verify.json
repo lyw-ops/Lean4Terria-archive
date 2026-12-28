@@ -1,0 +1,936 @@
+{
+ "leaf": ".lake/original-cavern-enemies",
+ "time": "2026-11-21T01:27:57",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan Float64: 6 (e.g. Lean4Terria/OriginalCavernEnemies.lean:200: timeLeft := (Float.ofInt world.activeTime * 1.25).toInt64.toInt })"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 906,
+  "unbound": 110,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-cavern-enemies/builds/b1/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 21,
+   "evidence/archived": 100,
+   "evidence/ok": 779,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "38e0ca4b55d903c36a3548b75e70a4cd6fa5094cbc094a040b664c12814d3035"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "cb905640788ed39e20cd54e5e9e8dbf0764cdd91557b0fd8b250938615e94d25"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "63171e46f9f2db1cf901dd316a0284d65a9b078df9e47e41c274c3a1be99f204"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "f35eebf7b49e2b2cf71e95380dbdf7690692c2a9261793e40caa510fac8ad6f8"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "1f51a2c5db7580ebc08676ecdf4c806bb0a7e568de12c01e5becd9ca72b497b8"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "eb57a7aaa1bdffc1052c603d008f6ac6d362e5c169c21314b123e1922d821556"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-mixed-arm64-20261120-234225.corpusSha256",
+    "sha256": "03773ed76e629f783feebdc4e4459820a6989bda857b1f203cb333802e9244eb"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-mixed-arm64-20261120-234225.probeSourceSha256",
+    "sha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-mixed-arm64-20261120-234225.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-mixed-x86_64-20261120-234917.corpusSha256",
+    "sha256": "03773ed76e629f783feebdc4e4459820a6989bda857b1f203cb333802e9244eb"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-mixed-x86_64-20261120-234917.probeSourceSha256",
+    "sha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-mixed-x86_64-20261120-234917.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-flight-arm64-20261120-233314.corpusSha256",
+    "sha256": "1826ca97e269b8e45d4f11f0d48fa878be066dfc29ed8d44499d13e4873ef161"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-flight-arm64-20261120-233314.probeSourceSha256",
+    "sha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-flight-arm64-20261120-233314.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-flight-x86_64-20261120-233626.corpusSha256",
+    "sha256": "1826ca97e269b8e45d4f11f0d48fa878be066dfc29ed8d44499d13e4873ef161"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-flight-x86_64-20261120-233626.probeSourceSha256",
+    "sha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-flight-x86_64-20261120-233626.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-loot-arm64-20261120-234258.corpusSha256",
+    "sha256": "64367dd514f9dc300ab7ab2af02af9f7d8bb3260c92591308ea6716a924b3e32"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-cavern-enemies/captures/bat-loot-arm64-20261120-234258.probeSourceSha256",
+    "sha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-cavern-enemies/gc/GC-20261121-012749.json",
+   "archive": "1 chunk(s)",
+   "members": 208,
+   "archived": 100
+  }
+ ],
+ "replay": [
+  {
+   "name": "mono-bat-mixed-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 60 cases, 74372 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-bat-mixed-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 60 cases, 74372 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-bat-flight-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 300 cases, 1218788 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-bat-flight-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 300 cases, 1218788 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-bat-loot-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-bat-loot-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-natural-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 3 cases, 27529 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-natural-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 3 cases, 27529 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-mixed-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 80 cases, 101368 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-mixed-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 80 cases, 101368 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-flight-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 300 cases, 1143970 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-flight-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 300 cases, 1143970 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-loot-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-loot-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-expert-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 120 cases, 608898 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-expert-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 120 cases, 608898 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-focus-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 100 cases, 403256 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "mono-granite-focus-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 100 cases, 403256 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-bat-mixed",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 60 cases, 74372 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-bat-flight",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 300 cases, 1218788 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-bat-loot",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-granite-natural",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 3 cases, 27529 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-granite-mixed",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 80 cases, 101368 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-granite-flight",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 300 cases, 1143970 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-granite-loot",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-granite-expert",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 120 cases, 608898 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "legacy-granite-focus",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL: 100 cases, 403256 checks, 0 mismatches",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-cavern-enemies/negatives/n1/results.json",
+  "total": 83,
+  "counts": {
+   "DETECTED": 83
+  },
+  "reruns": [
+   {
+    "name": "bounce-x-factor",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-cavern-enemies/gc-post/rebuild/gc-extract/negatives/n1/bounce-x-factor/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "TOTAL: 60 cases, 50326 checks, 23 mismatches",
+    "status": "SAME"
+   },
+   {
+    "name": "g-shell-friction",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-cavern-enemies/gc-post/rebuild/gc-extract/negatives/n1/g-shell-friction/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "TOTAL: 120 cases, 200444 checks, 114 mismatches",
+    "status": "SAME"
+   },
+   {
+    "name": "g-loot-6167-no-prefix",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-cavern-enemies/gc-post/rebuild/gc-extract/negatives/n1/g-loot-6167-no-prefix/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "TOTAL: 80 cases, 101368 checks, 4 mismatches",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "bounce-x-factor",
+    "float state",
+    "DETECTED"
+   ],
+   [
+    "bounce-x-min",
+    "boundary float",
+    "DETECTED"
+   ],
+   [
+    "bounce-y-min",
+    "boundary float",
+    "DETECTED"
+   ],
+   [
+    "steer-once",
+    "branch float",
+    "DETECTED"
+   ],
+   [
+    "steer-x-accel",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "steer-x-cap",
+    "boundary float",
+    "DETECTED"
+   ],
+   [
+    "steer-x-sign",
+    "arith float",
+    "DETECTED"
+   ],
+   [
+    "steer-y-cap",
+    "boundary float",
+    "DETECTED"
+   ],
+   [
+    "steer-y-accel",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "erratic-200",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "erratic-los-ignored",
+    "boundary branch",
+    "DETECTED"
+   ],
+   [
+    "erratic-1000",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "erratic-y-step",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "erratic-x-window",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "erratic-wrap",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "frame-period-5",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "frame-all-five",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "rotation-0.08",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "platforms-solid",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "no-small-x-clear",
+    "branch float",
+    "DETECTED"
+   ],
+   [
+    "stats-defense",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "stats-width",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "hit-dust-30",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "hit-dust-speed",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "death-dust-14",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "death-gore-type",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "gore-yx-order",
+    "callee order",
+    "DETECTED"
+   ],
+   [
+    "loot-depth-meter-90",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "loot-order",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "loot-plain-roll",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "loot-no-amount-draw",
+    "arith branch callee",
+    "DETECTED"
+   ],
+   [
+    "prefix-plain-1in3",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "prefix-pool-short",
+    "branch callee",
+    "DETECTED"
+   ],
+   [
+    "loot-5097-missing",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "canhit-centers",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-stats-life",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-stats-height",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-kb-resist",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-nograv-kept",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "g-expert-roll-5",
+    "callee flag",
+    "DETECTED"
+   ],
+   [
+    "g-expert-no-draw",
+    "branch callee flag",
+    "DETECTED"
+   ],
+   [
+    "g-shell-friction",
+    "flag float",
+    "DETECTED"
+   ],
+   [
+    "g-shell-120",
+    "boundary flag",
+    "DETECTED"
+   ],
+   [
+    "g-shell-gravity",
+    "flag state",
+    "DETECTED"
+   ],
+   [
+    "g-look-no-target",
+    "branch state",
+    "DETECTED"
+   ],
+   [
+    "g-push-no-quarter",
+    "branch float",
+    "DETECTED"
+   ],
+   [
+    "g-detour-8",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "g-detour-recompute",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "g-detour-target-center",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "g-push-0.4",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-chase-speed",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-chase-inertia",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-chase-reciprocal",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-chase-keeps",
+    "branch float state",
+    "DETECTED"
+   ],
+   [
+    "g-detour-inertia",
+    "float state",
+    "DETECTED"
+   ],
+   [
+    "g-detour-collide",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "g-detour-800",
+    "boundary state",
+    "DETECTED"
+   ],
+   [
+    "g-bounce-0.8",
+    "float state",
+    "DETECTED"
+   ],
+   [
+    "g-bounce-y",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-bounce-speed",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-bounce-180",
+    "boundary float",
+    "DETECTED"
+   ],
+   [
+    "g-probe-5",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-probe-margin",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "g-probe-order",
+    "order state",
+    "DETECTED"
+   ],
+   [
+    "g-frame-period",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "g-frame-wrap",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "g-frame-shell-low",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "g-rotation-shell",
+    "flag float",
+    "DETECTED"
+   ],
+   [
+    "g-fall-platforms",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "g-gravity-always",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-normalize-div",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-length-double",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-dust-type",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-dust-frame-wrap",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "g-dust-alive-many",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-dust-death-25",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-dust-death-speed",
+    "float",
+    "DETECTED"
+   ],
+   [
+    "g-loot-statue",
+    "branch flag",
+    "DETECTED"
+   ],
+   [
+    "g-loot-block-range",
+    "boundary flag",
+    "DETECTED"
+   ],
+   [
+    "g-loot-block-no-roll",
+    "branch callee flag",
+    "DETECTED"
+   ],
+   [
+    "g-loot-order",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "g-loot-4400",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "g-loot-6167-no-prefix",
+    "branch callee",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalCavernEnemies.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 6,
+    "first": [
+     "Lean4Terria/OriginalCavernEnemies.lean:200: timeLeft := (Float.ofInt world.activeTime * 1.25).toInt64.toInt }",
+     "Lean4Terria/OriginalCavernEnemies.lean:306: (direction : Int) (dealt : Float) (random : UnifiedRandom) : HitEffects := Id.run do",
+     "Lean4Terria/OriginalCavernEnemies.lean:314: while Float.ofNat i < dealt / Float.ofInt n.lifeMax * 30 do",
+     "Lean4Terria/OriginalCavernEnemies.lean:374: timeLeft := (Float.ofInt world.activeTime * 1.25).toInt64.toInt } }",
+     "Lean4Terria/OriginalCavernEnemies.lean:538: def hitEffect (pool : DustPool) (n : Slime) (direction : Int) (dealt : Float) (random : UnifiedRandom) : HitEffects := Id.run do",
+     "Lean4Terria/OriginalCavernEnemies.lean:549: while Float.ofNat i < dealt / Float.ofInt (n.lifeMax * 50) do"
+    ]
+   }
+  },
+  "allowed": 0
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 83,
+  "categories": {
+   "arith": 2,
+   "boundary": 19,
+   "branch": 14,
+   "callee": 9,
+   "constant": 16,
+   "flag": 12,
+   "float": 29,
+   "order": 4,
+   "state": 12
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 264
+}

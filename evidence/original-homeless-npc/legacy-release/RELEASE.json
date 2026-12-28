@@ -1,0 +1,85 @@
+{
+ "module": "OriginalHomelessNpc",
+ "status": "RELEASED",
+ "date": "2026-11-20",
+ "native": "Terraria 1.4.5.8 desktop, unmodified physical private copy (APFS clone); hashes before/after in each input-integrity.json",
+ "replay": "replay-5.log",
+ "comparisons": {
+  "spawnHomelessNPC (tile families, forced first hit)": 37706,
+  "spawnHomelessNPC (terrain families)": 15671,
+  "spawnHomelessNPC (guards)": 3413,
+  "spawnHomelessNPCHoused: valid/occupied/shared/broken rooms, SpawnTownNPC arrivals, gated worlds, pet newcomers": 16978,
+  "spawnHomelessNPCHoused: pet newcomers with an Old Man standing on the home tile (category compare in IsRoomConsideredOccupiedForNPCIndex)": 1244,
+  "unspawnHomelessNPC": 2873
+ },
+ "scenarios": {
+  "spawn": 1500,
+  "spawn2": 615,
+  "spawn3": 138,
+  "spawn4": 644,
+  "spawn5": 46,
+  "unspawn": 900
+ },
+ "outcomes": {
+  "spawn": {
+   "births": 568,
+   "quickFindHomeGaveAHome": 0,
+   "spawnTownNpcArrivals": 0,
+   "bothRefuse": 0
+  },
+  "spawn2": {
+   "births": 576,
+   "quickFindHomeGaveAHome": 0,
+   "spawnTownNpcArrivals": 0,
+   "bothRefuse": 39
+  },
+  "spawn3": {
+   "births": 33,
+   "quickFindHomeGaveAHome": 0,
+   "spawnTownNpcArrivals": 0,
+   "bothRefuse": 0
+  },
+  "spawn4": {
+   "births": 480,
+   "quickFindHomeGaveAHome": 115,
+   "spawnTownNpcArrivals": 80,
+   "bothRefuse": 0
+  },
+  "spawn5": {
+   "births": 46,
+   "quickFindHomeGaveAHome": 18,
+   "spawnTownNpcArrivals": 0,
+   "bothRefuse": 0
+  }
+ },
+ "negativeControls": {
+  "total": 66,
+  "detected": 62,
+  "survivorsWithReason": {
+   "announcement-range": "Next(6) vs Next(5) consumes the same single sample; the variant only picks the chat line, which no native observable carries (IL_07eb..07f1: Main.rand.Next(6))",
+   "housed-new-npc-category-zero": "UNCOVERED, not equivalent: the new NPC's own housing category (1 for a pet) is read only by IsRoomConsideredOccupiedForNPCIndex when another NPC's home equals the best spot; no capture reached that (46 spawn5 cases built for it: 18 homed elsewhere, 28 refused earlier by ScoreRoom). Pet newcomers are otherwise covered (sample-category path)",
+   "housed-new-npc-not-homeless": "QuickFindHome writes `homeless` of the new NPC on every path (IL_01f1 / IL_0211 / IL_0227), so its input value is never read",
+   "housed-event-ignored": "AchievementsHelper.NotifyProgressionEvent(8) has no observable in the capture; `progressionEvent` follows OriginalHousing.quickFindHome (homed iff event 8) and is not covered natively here"
+  },
+  "buildFailures": 0,
+  "survivorsUnexplained": 0,
+  "note": "with the final sources; detections were obtained against the first five capture families, the 4 survivors were rerun against all six (spawn5 added last, a superset)"
+ },
+ "sourceHashes": {
+  "Lean4Terria/OriginalHomelessNpc.lean": "4272a626fbac50507c7a37e06fb3effe254f95715c6deb2ce381b2fc98f7478c"
+ },
+ "typedBoundaries": [
+  "WorldGen.SpawnTownNPC(LastFoundHouse, true): the caller runs it (OriginalTownNpcSpawn.spawnTownNPC) and passes .notSpawned (result 0, touched nothing, drew nothing) or .spawned rngAfter (result 1); both differentially verified (80 arrivals with a valid empty room: timeout 54000, stream, slot, position, home and flags equal; every other case is a result-0 refusal that touched nothing). Results 2-5 are outside the module (the replay refuses to proceed on them)",
+  "WorldGen.QuickFindHome: spawnHomelessNPCHoused runs the read-only OriginalHousing.quickFindHome and returns the shared room statics; verified against vanilla including valid free rooms, occupied rooms, a town pet sharing, bystanders (homeless / homed Old Man, Travelling Merchant) and broken rooms. The plain spawnHomelessNPC keeps the home and is valid only for worlds with no valid room around the home tile",
+  "NPC.NewNPC internals: two Main.rand draws (three for the town pets 637/638/656, +1 in a getGoodWorld world), slot from the caller (slotFor: GetAvailableNPCSlot start 1); announcement text and broadcast; the progression event raised by QuickFindHome is derived from OriginalHousing and not natively observed here"
+ ],
+ "limits": [
+  "prioritizedTownNPCType 160 (Truffle) crashes QuickFindHome in the headless host (CheckSpecialTownNPCSpawningConditions needs mushroom-biome scans) and is excluded from the declared worlds",
+  "prioritized types 37 and 142 (no NewNPC draws in the town leaf's table) are not exercised",
+  "the Travel TileMap view is capped at 12 rows below the ground (the spot search never reads deeper); the housing view carries the full ground depth",
+  "a native NullReferenceException in the room check (a flood reaching a tile with no Tile object) is replayed as a Lean refusal (counted per family in outcomes.bothRefuse), not as a value",
+  "depends on OriginalTravelMerchant, OriginalHousing, OriginalHousingTables, OriginalTownNpcSpawn (replay only) as they are in the working tree"
+ ],
+ "history": "2026-11-20: first release with QuickFindHome assumed unchanged (supersedes: captures taken without WorldGen.lastMaxTilesY and ContentSamples in the host, so no room check could succeed). Root review found the hole; this version routes QuickFindHome through OriginalHousing, recaptures every family with a corrected host and adds the SpawnTownNPC arrival family.",
+ "controls": "controls/results.json"
+}

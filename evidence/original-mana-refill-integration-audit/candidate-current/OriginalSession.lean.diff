@@ -1,0 +1,88 @@
+--- reviewed/Lean4Terria/OriginalSession.lean
++++ candidate/Lean4Terria/OriginalSession.lean
+@@ -156,6 +156,9 @@
+   itemRandom : UnifiedRandom := UnifiedRandom.seed 0
+   /-- Previous UpdateBuffs heat plus the latest pickup's bonus/duration. -/
+   manaHeat : OriginalManaHeat.State := {}
++  /-- This update's full-mana sound request (vanilla event25, not a desktop sound slot). -/
++  manaRefillSound : Bool := false
++  manaRefillLights : Array OriginalManaRefillEffects.Light := #[]
+   craftRandom : UnifiedRandom := UnifiedRandom.seed 0
+   unlockedBiomeTorches : Bool := false
+   ateArtisanBread : Bool := false
+@@ -1284,6 +1287,18 @@
+   | none => state
+   | some input => { state with candleInteraction :=
+       OriginalCandleInteraction.endUpdate state.candleInteraction input.mouseInterface }
++
++/-- OwnerOnlyCode's placement preview uses the raw tile target, including over UI.
++It only writes Enabled; an earlier hover's explicit ID/Text/Push must survive. -/
++private def State.enableCandlePlacementIcon (state : State) (selected : Nat)
++    (mouse : Option (Float32 × Float32)) : State :=
++  let target := mouse.map fun (x,y) =>
++    ({ x := (max 5 (min ((state.terrain.header.width : Int) - 5) (x / 16).toInt32.toInt)).toNat
++       y := (max 5 (min ((state.terrain.header.height : Int) - 5) (y / 16).toInt32.toInt)).toNat } : Cell)
++  let item := ((state.equipped selected).map (·.item)).getD 0
++  if OriginalCandlePlacement.enableCursorIcon { body := state.player.body, item, target } then
++    { state with candleInteraction := { state.candleInteraction with cursorItemIconEnabled := true } }
++  else state
+ 
+ private def State.updatePlayer (state : State) (grid : Grid) (input : Controls) (selected : Nat)
+     (held : Bool) (target : Option Cell) (bucketSplashReady : Bool) (mouse : Option (Float32 × Float32))
+@@ -1343,9 +1358,20 @@
+     { stream := state.itemRandom }
+   let body := state.player.body
+   let manaBuff := activeBuffs.any fun (id, time) => id == 6 && time > 0
++  let manaBefore := health.statMana
+   let (health, rng) := health.advanceMana (body.isConsideredStandingStill || body.hasGrapple) manaBuff rng
+-    (isUsingItem := state.itemUse.itemAnimation > 0)
+-  let state := { state with health, itemRandom := rng.stream, healthEvents := regenEvent.toArray }
++    (isUsingItem := state.itemUse.itemAnimation > 0) (consumeRefillScaleRolls := false)
++  -- emit owns both the five scale rolls and successful NewDust allocations. With a
++  -- disabled headless pool it naturally retains precisely the five scale rolls.
++  let refill := OriginalManaRefillEffects.emit {
++    restored := health.statMana > manaBefore, mana := health.statMana, maximum := health.statManaMax
++    itemAnimation := state.itemUse.itemAnimation, position := body.position
++    width := body.width, height := body.height }
++    { state.combat.dustPool viewport with enabled := viewport.isSome } rng.stream
++  let state := { state with
++    health, itemRandom := refill.random, healthEvents := regenEvent.toArray
++    manaRefillSound := refill.sound.isSome
++    combat := { state.combat with manaRefillDust := state.combat.manaRefillDust ++ refill.particles } }
+   let state := if regenEvent.isSome then state.registerDeath grid else state
+   let state := (state.refreshInventory.beginMove input).grabItems selected
+   -- LookForTileInteractions is after dropItemCheck/GrabItems and before
+@@ -1401,6 +1427,7 @@
+         else used
+       -- IL_083a..0852: not on an update that dropped an item (JustDroppedAnItem), nor when CCed.
+       let frame := (client.map (·.heldItemFrame)).getD fun _ => ⟨0, 0⟩
++      let used := if client.isSome then used.enableCandlePlacementIcon selected mouse else used
+       used.emitHeldItemLight selected viewport frame
+   let state := state.finishCandleInteractions client
+   return { state with health := { state.health with statLife := min health.statLife health.statLifeMax2 } }
+@@ -1418,6 +1445,7 @@
+   let state := { state with
+     openStorage, banks, foregroundEdits := #[], bucketSplash := none
+     collected := false, healthEvents := #[], throwStarted := false
++    manaRefillSound := false, manaRefillLights := #[]
+     selectionMenuTick := false, blackFade := false
+     -- DoUpdateInWorld_Inner increments GameUpdateCount before anything else.
+     updateCount := state.updateCount + 1
+@@ -1489,9 +1517,16 @@
+       let next := p.advance ⟨position.x - previousPlayerPosition.x, position.y - previousPlayerPosition.y⟩ view
+       if next.particle.active then some next.particle else none
+     | none => #[]
++  let refill : Array OriginalManaRefillEffects.Advanced := match projectileViewport with
++    | some view => state.combat.manaRefillDust.map fun p =>
++        p.advance state.player.body.velocity state.playerLiquid.wet view
++    | none => #[]
++  let manaRefillDust := refill.filterMap fun p => if p.particle.active then some p.particle else none
++  let manaRefillLights := refill.filterMap (·.light)
+   let state := { state with
+     worldItems := OriginalWorldItemLiquid.update grid state.worldItems (state.dayTime && !header.remixWorld)
+-    combat := { state.combat with guideDust, manaDust }
++    combat := { state.combat with guideDust, manaDust, manaRefillDust }
++    manaRefillLights
+     forest := state.forest.map fun forest =>
+       let townCount := state.combat.residents.countP fun (n : OriginalForestGuide.Resident) =>
+         n.active && n.kind != OriginalForestGuide.Kind.oldMan

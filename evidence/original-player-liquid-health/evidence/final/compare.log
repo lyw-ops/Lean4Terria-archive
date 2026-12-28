@@ -1,0 +1,13 @@
+water_drown_full     PASS 1780/1780 frames  residual draws {'dead: 0': 37, 3: 1740}  apart {'wet entry/exit (splash)': 1, 'outside +5 event (also in dry_control)': 1, 'death (KillMe)': 1}
+water_recover        PASS  670/ 670 frames  residual draws {3: 666}  apart {'wet entry/exit (splash)': 3, 'outside +5 event (also in dry_control)': 1}
+water_death_quick    PASS  100/ 100 frames  residual draws {'dead: 0': 79, 3: 19}  apart {'wet entry/exit (splash)': 1, 'death (KillMe)': 1}
+honey_drown          PASS  600/ 600 frames  residual draws {'dead: 0': 96, 3: 501}  apart {'wet entry/exit (splash)': 1, 'outside +5 event (also in dry_control)': 1, 'death (KillMe)': 1}
+honey_recover        PASS  610/ 610 frames  residual draws {3: 607}  apart {'wet entry/exit (splash)': 2, 'outside +5 event (also in dry_control)': 1}
+wet_head_dry         PASS  200/ 200 frames  residual draws {3: 199}  apart {'wet entry/exit (splash)': 1}
+head_liquid_1        PASS   40/  40 frames  residual draws {3: 39}  apart {'wet entry/exit (splash)': 1}
+lava_stand           PASS   80/  80 frames  residual draws {'dead: 0': 39, 3: 39}  apart {'wet entry/exit (splash)': 1, 'death (KillMe)': 1}
+lava_walk_400        PASS  575/ 575 frames  residual draws {3: 571, 5: 1}  apart {'wet entry/exit (splash)': 2, 'outside +5 event (also in dry_control)': 1}
+lava_burn_death      PASS  360/ 360 frames  residual draws {'dead: 0': 176, 3: 180, 5: 1}  apart {'wet entry/exit (splash)': 2, 'death (KillMe)': 1}
+lava_then_water      PASS  160/ 160 frames  residual draws {3: 158, 5: 1}  apart {'wet entry/exit (splash)': 1}
+dry_control          PASS  700/ 700 frames  residual draws {3: 698, 5: 1}  apart {'outside +5 event (also in dry_control)': 1}
+12/12 scenarios, 5875/5875 frames match

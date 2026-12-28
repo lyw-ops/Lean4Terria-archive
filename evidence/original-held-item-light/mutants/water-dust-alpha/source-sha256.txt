@@ -1,0 +1,4 @@
+58505b7d3eb41d2627c318c9be44a8ab4be97b2eb62109385ba3d6fcf7caaffe  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-dust-alpha/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+ea2979cdd359dfdc9cdd2b4a2c84b4868f589b48b1846bb5f1eacbab4ee1fd55  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-dust-alpha/OriginalHeldItemLight.olean
+b277d70b8cecd1b764ec304ee85db953174b87f262aea7a0f8cea66dd2fdc5c9  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-dust-alpha/replay

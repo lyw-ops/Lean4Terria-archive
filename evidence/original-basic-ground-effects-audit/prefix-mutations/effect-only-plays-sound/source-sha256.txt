@@ -1,0 +1,4 @@
+bd3d3e7ac0a819afd9211f8e42a4b70391a48059b9d9e5a1a354bb1d833b8c20  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/effect-only-plays-sound/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+9c0f39f36fc1d5f713fd262a324d6fd37ce288536122f4b8e43a19fa8d46f121  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/effect-only-plays-sound/OriginalTileHitEffects.olean
+4263b2bcf12662b1eef64b8c595f6e79d8fb78d3d01fa7dd2fcb41e55b45e47f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/effect-only-plays-sound/prefixreplay

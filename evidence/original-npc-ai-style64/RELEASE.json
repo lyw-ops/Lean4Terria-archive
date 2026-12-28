@@ -1,0 +1,348 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-npc-ai-style64",
+ "module": "Lean4Terria.OriginalNpcAiStyle64",
+ "time": "2026-11-21T03:13:45",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.NPC::AI (aiStyle 64 branch, IL_31fd6..IL_32c25)",
+  "Terraria.Utils::Distance(Rectangle,Vector2)",
+  "Terraria.Entity::DirectionFrom",
+  "Terraria.Utils::SafeNormalize",
+  "Terraria.Utils::ToTileCoordinates",
+  "Terraria.WorldGen::InWorld(int,int,int)",
+  "Terraria.Utils::FloatIntersect"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalNpcAiStyle64",
+   "path": "Lean4Terria/OriginalNpcAiStyle64.lean",
+   "sha256": "78bd8d12b64393b62a1c14d27e3498dc935f24043991ca4653d23ca8b2520774",
+   "oleanSha256": "e7babdd5fa1f391f9d049581c901a60b06bc3c9ad777e502e26c51fe491c678e",
+   "cSha256": "481adc23be0c00259889fbf860938800551b126c6a6bb12411f55d7751b7f4ff",
+   "objectSha256": "c37ebccd8db017c49523208d4a29d21f312b73475691f9c497bc4a1648d275a3"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-npc-ai-style64/builds/b4",
+  "receiptSha256": "c67388dee5e71668a3325c0e60112db24b1148d682b3821e300521d8239309bb",
+  "executableSha256": "76977fa2405fc12b811fd27f81accfee91bcf58f6192bb34cbbffd173b65de08",
+  "linkRspSha256": "6aea7e54ece11cb7ccfa33d2ed1d9e7fcf338dbe4c0aa567d94db5e8f5edb637",
+  "units": 4,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 403872,
+  "linkcheck": {
+   "path": ".lake/original-npc-ai-style64/builds/b4/linkcheck.json",
+   "sha256": "285649c2081bcad251648b5f0c542cce2b59ab1432f892015714abfc8a0df104"
+  }
+ },
+ "captures": {
+  ".lake/original-npc-ai-style64/captures/main-arm64-20261121-025520": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "512445c27fa67320e01125a59f358d691b6b6a039429b6f2b2cba1a63e4333b3",
+   "records": 68,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "512445c27fa67320e01125a59f358d691b6b6a039429b6f2b2cba1a63e4333b3",
+   "records": 68,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520": {
+   "capture": "s1",
+   "arch": "arm64",
+   "corpusSha256": "f6ba6d5b5aa64f0befca3d858a5877423a8739b23721c6d10ec650c617b99807",
+   "records": 520,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/s1-x86_64-20261121-025549": {
+   "capture": "s1",
+   "arch": "x86_64",
+   "corpusSha256": "4d87f50e0a1651ba3a9c61dd690739424426f41b02f51a254de107de8b979819",
+   "records": 520,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/s2-arm64-20261121-025520": {
+   "capture": "s2",
+   "arch": "arm64",
+   "corpusSha256": "c83815444304cf28da4ff1a27c130051408de4b4bc46f2779425a57411f234a5",
+   "records": 520,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/s2-x86_64-20261121-025548": {
+   "capture": "s2",
+   "arch": "x86_64",
+   "corpusSha256": "8ce1da5f87c2f9aee53fa57928354c9099fdecf05aeffda5b79ffbd170cc6aee",
+   "records": 520,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/x-arm64-20261121-025520": {
+   "capture": "x",
+   "arch": "arm64",
+   "corpusSha256": "ad2c5df01d53575d45377447003d8cb348c4a53b529c036ee3a05bac04de284b",
+   "records": 784,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  },
+  ".lake/original-npc-ai-style64/captures/x-x86_64-20261121-025556": {
+   "capture": "x",
+   "arch": "x86_64",
+   "corpusSha256": "ad2c5df01d53575d45377447003d8cb348c4a53b529c036ee3a05bac04de284b",
+   "records": 784,
+   "probeSourceSha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": true,
+  "s1": false,
+  "s2": false,
+  "x": true
+ },
+ "replay": [
+  {
+   "name": "main-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/main-arm64-20261121-025520/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 68 trajectories 68 frames 43440",
+   "stdoutLines": [
+    "PASS records 68 trajectories 68 frames 43440"
+   ]
+  },
+  {
+   "name": "main-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 68 trajectories 68 frames 43440",
+   "stdoutLines": [
+    "PASS records 68 trajectories 68 frames 43440"
+   ]
+  },
+  {
+   "name": "s1-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 520 trajectories 0 frames 520",
+   "stdoutLines": [
+    "PASS records 520 trajectories 0 frames 520"
+   ]
+  },
+  {
+   "name": "s1-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/s1-x86_64-20261121-025549/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 520 trajectories 0 frames 520",
+   "stdoutLines": [
+    "PASS records 520 trajectories 0 frames 520"
+   ]
+  },
+  {
+   "name": "s2-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/s2-arm64-20261121-025520/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 520 trajectories 0 frames 520",
+   "stdoutLines": [
+    "PASS records 520 trajectories 0 frames 520"
+   ]
+  },
+  {
+   "name": "s2-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/s2-x86_64-20261121-025548/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 520 trajectories 0 frames 520",
+   "stdoutLines": [
+    "PASS records 520 trajectories 0 frames 520"
+   ]
+  },
+  {
+   "name": "x-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/x-arm64-20261121-025520/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 784 trajectories 0 frames 784",
+   "stdoutLines": [
+    "PASS records 784 trajectories 0 frames 784"
+   ]
+  },
+  {
+   "name": "x-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "args": [
+    ".lake/original-npc-ai-style64/captures/x-x86_64-20261121-025556/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 784 trajectories 0 frames 784",
+   "stdoutLines": [
+    "PASS records 784 trajectories 0 frames 784"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-npc-ai-style64/negatives/n1",
+  "resultsSha256": "d89326ccab05ff29b59110bfed252d3abe8655055970c719e1cc315c8cd2c510",
+  "total": 66,
+  "DETECTED": 64,
+  "SURVIVED": 2,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 0,
+  "equivalent": {
+   "float-sqrt-single": {
+    "why": "(float)Math.Sqrt((double)x) equals the correctly rounded float square root for every binary32 x (53 >= 2*24+2), so Float32.sqrt gives identical bits; checks/sqrt_equiv.c verifies it exhaustively over all 2^32 patterns",
+    "check": "sh checks/run.sh sqrt_equiv"
+   },
+   "arith-shr-vs-div": {
+    "why": "the Faeling only compares its centre tile with 40 and maxTiles-40 (>= 40 in any world); (int)v >> 4 and (int)v / 16 differ only for negative v, where both are below every such threshold; checks/shr_equiv.c verifies it exhaustively over all int32 for the thresholds 40, 160, 4160, 8360",
+    "check": "sh checks/run.sh shr_equiv"
+   }
+  },
+  "holes": {}
+ },
+ "scanNotes": {
+  "Float64": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalNpcAiStyle64.lean:350: if !day || Float.lt (ws + 10.0) (s.posY / k16).toFloat then"
+   ]
+  }
+ },
+ "scope": "NPC.AI() on aiStyle 64: Firefly 355, Lightning Bug 358, Lavafly 654, Faeling 677 (inline branch, no AI_064 method), with the pure helpers Utils.Distance(Rectangle,Vector2), Entity.DirectionFrom, Vector2.Normalize/Distance/Length, Utils.SafeNormalize, Utils.ToTileCoordinates, WorldGen.InWorld ported in the module; NetMode/dayTime/worldSurface/maxTiles/maxNPCs/tile/tileSolid/TargetClosest/player/npc/AddLight are Callees",
+ "limits": [
+  "Patch.cs replaces the bodies of NPC.FindFrame, CombatText.NewText(string) and Dust.NewDust by no-ops (sprite frame, damage-number fonts and the client dust pool are absent headless; none is read by the branch) and Lighting.AddLight by a recorder (the light engine is client-only): the branch's own light requests are compared, the engine is not modelled",
+  "Mono quirk: the probe runs the TownNPCProfiles static constructor once with Main.dedServ = true before the first NewNPC (the default-constructed headless host cannot load it otherwise)",
+  "Main.tileSolid is set by the probe for the fixture's tile types (dirt, stone, grass, wood = 0, 1, 2, 30); the headless host does not run the tile-property initialiser. Other tile types are not exercised",
+  "scripted hits unprotect the critter (dontTakeDamage) only for the hit; hostile NPCs the script spawns would otherwise kill it on contact (NPCLoot needs a client player)",
+  "arm64 and x86_64 corpora differ only in the sign of NaN results (CPU default NaN: 0x7FC00000 vs 0xFFC00000) in a handful of single calls built with NaN inputs; the replay compares NaN = NaN",
+  "positions are kept finite (float to int conversion of NaN/inf differs between architectures); NaN appears only in velocity, ai[], localAI[] and scale inputs",
+  "netMode 0 is the captured mode; netMode 1 single calls skip the wander block, netMode 2 is not captured (same code path as 0)",
+  "players are the standard player plus an optional second player (slot 1 or 254); hostile NPCs are type 1 (damage 7, hostile) and 22 (friendly, damage 10) in slots from NewNPC, 199, 150 or 5"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "main-arm64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/main-arm64-20261121-025520/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 68 trajectories 68 frames 43440"
+   },
+   {
+    "name": "main-x86_64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 68 trajectories 68 frames 43440"
+   },
+   {
+    "name": "s1-arm64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 520 trajectories 0 frames 520"
+   },
+   {
+    "name": "s1-x86_64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/s1-x86_64-20261121-025549/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 520 trajectories 0 frames 520"
+   },
+   {
+    "name": "s2-arm64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/s2-arm64-20261121-025520/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 520 trajectories 0 frames 520"
+   },
+   {
+    "name": "s2-x86_64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/s2-x86_64-20261121-025548/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 520 trajectories 0 frames 520"
+   },
+   {
+    "name": "x-arm64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/x-arm64-20261121-025520/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 784 trajectories 0 frames 784"
+   },
+   {
+    "name": "x-x86_64",
+    "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+    "args": [
+     ".lake/original-npc-ai-style64/captures/x-x86_64-20261121-025556/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 784 trajectories 0 frames 784"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-npc-ai-style64/negatives/n1/results.json"
+  }
+ }
+}

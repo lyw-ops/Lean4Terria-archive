@@ -1,0 +1,62 @@
+[
+  {
+    "name": "omit-jump-rng",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 50: Main.rand table and index afterAIRng: Lean (#[0, 1511110245, 976007778, 63736291, 1636861366, 2133773911, 288601086, 303231585, 545394459, 1093791468, 997596786,"
+  },
+  {
+    "name": "omit-horizontal-damping",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 50: position: Lean ((52787.000000, 1196307200), 9569.299805, 1175815475); original ((52785.398438, 1196306790), 9569.299805, 1175815475)"
+  },
+  {
+    "name": "omit-vertical-damping",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 50: position: Lean ((52785.398438, 1196306790), 9566.299805, 1175812403); original ((52785.398438, 1196306790), 9569.299805, 1175815475)"
+  },
+  {
+    "name": "reverse-turn-condition",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 50: directions: Lean (-1, -1, -1, -1); original (1, -1, 1, -1)"
+  },
+  {
+    "name": "dungeon-slime-ai-speed",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 2: AI slots: Lean (3266969600, 0, 1065353216, 0); original (3267362816, 0, 1065353216, 0)"
+  },
+  {
+    "name": "generic-slime-animation",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 1: animation: Lean (0, 1.000000, 1065353216); original (0, 0.000000, 0)"
+  },
+  {
+    "name": "guide-regeneration-six",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: hurt-regen tick 1: friendlyRegen: Lean 6; original 1"
+  },
+  {
+    "name": "early-regeneration",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: hurt-regen tick 180: life / effects: Lean (221, 250, 0, 10, 0, false, false, 0); original (220, 250, 0, 10, 0, false, false, 0)"
+  },
+  {
+    "name": "omit-check-active",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 1: active / timeLeft: Lean (true, 937, false); original (true, 749, false)"
+  },
+  {
+    "name": "hostile-classification",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: flat-right tick 1: combat friendliness: Lean false; original true"
+  }
+]

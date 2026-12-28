@@ -1,0 +1,4 @@
+64f917c55039ae28d249a439f4fe1c85c5f20e622e8a9e5d1933eba4a7357bbf  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-dust-opaque/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+2842017a022026f765ba0ee3600d984d4ca4a3b148a250bb87e4310b8be5bf1c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-dust-opaque/OriginalHeldItemLight.olean
+ba59f6064282a39325af710fff818f41b4266fe99d8395a8ea9cbe700c549c7b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-dust-opaque/replay

@@ -1,0 +1,51 @@
+{
+  "status": "RELEASED_SCOPED_MODULE_FOR_ROOT_INTEGRATION",
+  "createdUtc": "2026-11-19T05:31:44.712328+00:00",
+  "source": "~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalNightEnemies.lean",
+  "sourceSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+  "binding": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/final-binding.json",
+  "bindingSha256": "b277d6b6ac9a8af4fb4f6570d5df178bb72d3c5b52e50839eea80f19aceb2752",
+  "report": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/REPORT.md",
+  "reportSha256": "6543327a7ae79a5913f2e188887b61abbd0b9f045615a0937a8f9822a7279781",
+  "interface": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/INTERFACE.md",
+  "interfaceSha256": "3e52224485f8b071f2a06212527504778384fe9c6327383b30d4d8d3ef72417a",
+  "statusFileSha256": "40b00f52b2129483211be5a1b55ed6f65f44e7334b0c37b56f8da29bdbef2001",
+  "referenceDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "types": [
+    3,
+    2
+  ],
+  "positiveExecutables": 7,
+  "positiveRuntimeInvocations": 17,
+  "positiveAllPassed": true,
+  "compiledLinkedRuntimeNegativeControls": 13,
+  "negativeAllDetected": true,
+  "continuousNpcTicks": 30272,
+  "continuousNpcCalls": 32672,
+  "fullNpcLootCalls": 8192,
+  "fullSoundMatrixCalls": 504,
+  "defaultMetadataRecords": 2,
+  "rootCallerIntegrated": false,
+  "wholeFamilyComplete": false,
+  "wholeGameComplete": false,
+  "physicalGpuVerified": false,
+  "physicalAudioVerified": false,
+  "realSaveVerified": false,
+  "edits": [
+    "NEW Lean4Terria/OriginalNightEnemies.lean",
+    ".lake/original-night-enemies/"
+  ],
+  "uncovered": [
+    "variants/negative net IDs",
+    "Expert/Master",
+    "special seeds/events/multiplayer authority",
+    "Blood Moon and overridden door permissions",
+    "tall gate388",
+    "honey/lava/shimmer/NPC buffs",
+    "shared CombatText exhaustion/equipped lethal contact",
+    "global banner/bestiary/achievement/map bookkeeping",
+    "status tint",
+    "root scene/native/save integration"
+  ],
+  "nextOwner": "existing root/Claude integration; no new Codex feature expansion"
+}

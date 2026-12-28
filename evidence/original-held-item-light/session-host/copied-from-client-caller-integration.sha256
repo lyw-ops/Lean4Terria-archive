@@ -1,0 +1,6 @@
+e2db2eec43596bd2d10c9d69570d5db11e33abe28e0c3a9e9f6e25a3da500e11  ../../client-caller-integration/capture.py
+f675a041763ffda158457d53e9c876e516cc5255a1fc27984e3d7ce9bda91ade  ../../client-caller-integration/scenarios.py
+031e3ee9d4e88bbf78ea90271b69895003273bf9c627e1b584ba6f19fbb58848  ../../client-caller-integration/base_probe.py
+457f0daa46e7d45783a025b51a5fa751740bd834eec262a117a76adee0694ec8  ../../client-caller-integration/capture_opening.py
+8d6f142a1d696d179557d62b36f7c29f9940b41ceedc0b74b8b280735a07f4df  ../../client-caller-integration/safeio.py
+170333e32d3c05761d7bb5e68f50da3f6b3668a7c1c68451d3b5a72db1c80a9e  ../../client-caller-integration/Patch.cs

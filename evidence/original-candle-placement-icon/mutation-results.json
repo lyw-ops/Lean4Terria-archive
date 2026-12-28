@@ -1,0 +1,50 @@
+[
+  {
+    "name": "skip-owner-caller-gate",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case6 148-notAllowed raw write request: Lean true, original false"
+  },
+  {
+    "name": "skip-no-building",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case4 148-noBuilding raw write request: Lean true, original false"
+  },
+  {
+    "name": "enable-all-selected-types",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case15 148-empty-last-frame raw write request: Lean true, original false"
+  },
+  {
+    "name": "water-only",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case29 3117-baseline raw write request: Lean false, original true"
+  },
+  {
+    "name": "omit-reach",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case18 148-out-of-range raw write request: Lean true, original false"
+  },
+  {
+    "name": "omit-tile-target-desired",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case25 smart-continuity raw write request: Lean true, original false"
+  },
+  {
+    "name": "use-never-enables",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case0 148-baseline raw write request: Lean false, original true"
+  },
+  {
+    "name": "out-of-reach-only",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: case0 148-baseline raw write request: Lean false, original true"
+  }
+]

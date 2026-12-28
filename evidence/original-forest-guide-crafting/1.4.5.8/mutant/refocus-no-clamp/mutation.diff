@@ -1,0 +1,4 @@
+297c297
+<   if focus ≥ st.numAvailable then focus := (st.numAvailable : Int) - 1
+---
+>   if false then focus := (st.numAvailable : Int) - 1

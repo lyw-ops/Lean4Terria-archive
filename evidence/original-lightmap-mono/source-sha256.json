@@ -1,0 +1,15 @@
+{
+  "Lean4Terria/OriginalLightMap.lean": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+  ".lake/original-lightmap-mono/MonoLightProbe.cs": "44165f2b9f5ccaecdd39562094ee60d5c8050ca5f6b4c215d88ad9df049676db",
+  ".lake/original-lightmap-mono/capture_mono.py": "f6ca5dbc77327524b52801f6715354a28da5018fd6db06e3da8c155553b43459",
+  ".lake/original-lightmap-mono/gen_targets.py": "33baa2c2b0d8336affad55773c1b1d05cc61b214642728035277f356b072e10f",
+  ".lake/original-lightmap-mono/targets.txt": "ba51625897376dc96dcb269ea8d6aa34519aff0bbe46b74bd8a616787402ea12",
+  ".lake/original-lightmap-mono/targets.json": "6b25467bebbec20d177b279ecc121507b8726fdfce645eb242469d156c753a5e",
+  ".lake/original-lightmap-mono/safeio.py": "39bc7e597d7741e72adb93e815b8735d1d9a209183df80ffe157edef9efb6006",
+  ".lake/original-lightmap-mono/build.py": "e1244dd51aa63bc0378ab6b37c1690195ae007b532c32a40ef79d05337036344",
+  ".lake/original-lightmap-mono/ReplayLightMap.lean": "b7907378b17f2564deec5d8c9d71a493affd61789d28387d340bd49116180663",
+  ".lake/original-lightmap-mono/mono_release.py": "15dabaaedf56a08912c8e68ab7ae3ec56932d47a1a4846b5d8b48bce57b21a8c",
+  ".lake/original-lightmap-mono/REPORT.md": "8ee301fce3fb79b7bbd5875ec20bc416e174d594ad8063c0908a8778d17a0a7c",
+  ".lake/original-lightmap-mono/INTERFACE.md": "cc926830d6f3f196ed1b8e4cb53c13504de50ce140336fd0d151e06c27e545cd",
+  ".lake/original-lightmap-mono/controls/double-water/OriginalLightMap.lean": "3824f8ce7aeb670b3c4e32b087e94269441ee282bfbc0f46308bc6f08d571da8"
+}

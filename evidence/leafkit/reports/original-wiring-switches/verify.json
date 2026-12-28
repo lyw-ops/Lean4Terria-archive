@@ -1,0 +1,122 @@
+{
+ "leaf": ".lake/original-wiring-switches",
+ "time": "2026-11-20T10:58:57",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 2 (e.g. Lean4Terria/OriginalWiringSwitches.lean:31: `Outcome.unsupported` before any state change of that hit.)",
+  "scan default-value: 1 (e.g. Lean4Terria/OriginalWiringSwitches.lean:78: if x < 0 || y < 0 then default else (terrain.tile? x.toNat y.toNat).getD def)",
+  "leaf safeio.py refuses aliased paths and `.lake` is now a symlink/missing: rerun its scripts via ~/Documents/ChatGPT/Lean4Terria/.lake.nosync/original-wiring-switches"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [
+  "no-dedup-counts"
+ ],
+ "hashes": {
+  "checked": 56,
+  "unbound": 2,
+  "manifests": [
+   "RELEASE.json",
+   "evidence-sha256.json",
+   "source-sha256.json",
+   "SHA256SUMS-release-v2.txt",
+   ".lake/original-wiring-switches/build/build-receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 29,
+   "evidence/ok": 25,
+   "formal/ok": 2
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.replayBinarySha256",
+    "sha256": "c931f86c2424419cbbcc8a4ff00532b1cae4478108b95a8acb5be4336c785afe"
+   }
+  ]
+ },
+ "replay": [
+  {
+   "name": "main",
+   "exe": ".lake/original-wiring-switches/build/wiringreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "total 17/17 presses; 1965 native events compared",
+   "expected": 8,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-wiring-switches/controls-r4/results.json",
+  "total": 15,
+  "counts": {
+   "DETECTED": 15
+  },
+  "reruns": [
+   {
+    "name": "neighbour-order-up-first",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/neighbour-order-up-first/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL junctions_square 0/2 presses first press 1: [event 5: Lean (some (visit 100,99)) native (some (visit 100,101)) (Lean 109, native 109)]",
+    "status": "SAME"
+   },
+   {
+    "name": "deactive-ignores-tile-above",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/deactive-ignores-tile-above/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL lever_skips 0/3 presses first press 1: [unsupported: TileFrame: frame-important tile 21 outside scope, event 91: Lean (some (square 106,92 reset=false)) na",
+    "status": "SAME"
+   },
+   {
+    "name": "tileframe-bound-4",
+    "recorded": "DETECTED",
+    "exe": "controls-r4/tileframe-bound-4/build/wiringreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL edge_four_colours_far 0/2 presses first press 1: [unsupported: TileFrame: frame-important tile 132 outside scope, event 113: Lean none native (some (tileFr",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalWiringSwitches.lean",
+   "Lean4Terria/OriginalWiringSwitches/Tables.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalWiringSwitches.lean:31: `Outcome.unsupported` before any state change of that hit.",
+     "Lean4Terria/OriginalWiringSwitches.lean:256: plates, timers, sensors, mines, detonators, geysers, …) are reported as unsupported."
+    ]
+   },
+   "default-value": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalWiringSwitches.lean:78: if x < 0 || y < 0 then default else (terrain.tile? x.toNat y.toNat).getD default"
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 35
+}

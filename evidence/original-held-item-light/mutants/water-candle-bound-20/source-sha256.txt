@@ -1,0 +1,4 @@
+1d07523c422bf3151d0a57ca2c033c9b8c581c8fc475a0933e85be3e3df1628b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-candle-bound-20/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+0c01dcf0d30cab8fdca6a9c88bc5681d66118d43f4408d9d4e63a2a27ebf9c2f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-candle-bound-20/OriginalHeldItemLight.olean
+26eb0f647f1e7dd243051b2160f78a3ff5fb6fcaedbc6c8dc12fc3a7afa741eb  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-candle-bound-20/replay

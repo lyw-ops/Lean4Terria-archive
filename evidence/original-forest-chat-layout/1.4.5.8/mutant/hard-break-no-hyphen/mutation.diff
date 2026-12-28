@@ -1,0 +1,4 @@
+299c299
+<       b := { b with working := b.working.push '-' }
+---
+>       b := { b with working := b.working }

@@ -1,0 +1,227 @@
+{
+ "leaf": ".lake.nosync/original-eye-of-cthulhu",
+ "time": "2026-11-20T10:34:29",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan Float64: 7 (e.g. Lean4Terria/OriginalEyeOfCthulhu.lean:87: private def atan2f (y x : Float32) : Float32 := (Float.atan2 y.toFloat x.toFlo)",
+  "scan constant-provider: 1 (e.g. Lean4Terria/OriginalEyeOfCthulhu.lean:160: replaceable : Nat → Bool := fun _ => false)"
+ ],
+ "reject": [],
+ "hashes": {
+  "checked": 360,
+  "unbound": 53,
+  "summary": {
+   "dependency/ok": 28,
+   "evidence/ok": 331,
+   "formal/ok": 1
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "7c4c75210b6f5aafd5a809ec4623a998ad2ef118846576486335cde8576801df"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "260bbf45121e11f260cabdd9f484bc405a213bbdf799ce0c170b4c73fe797b03"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "25d9a3518729f794e205d0d4b642219fce95f11031a9a3e0ce52062349c89f9b"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "363596ab8d5905475d03b672163ccd8e8f4353d8e4165dd094b8b74b03b8add8"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "db80df65d783b7eaf84eb3f02f60c2204dcb69724475d802d55171586af2bcb2"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "3cfd5758ef2699ad1a67a448434992619a06f2da0284d55fac9cba6e5b446d64"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015.corpusSha256",
+    "sha256": "dfe9ee5120ee3b49a8bd3f2d093d89ed41cf2b683c7926b6c35b55f1951137d5"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015.probeSourceSha256",
+    "sha256": "b992da45617b6a2309b5fe6bee83d2342142764372e4bc16668acf969b786eee"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015.patchedTerrariaExeSha256",
+    "sha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833.corpusSha256",
+    "sha256": "dfe9ee5120ee3b49a8bd3f2d093d89ed41cf2b683c7926b6c35b55f1951137d5"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833.probeSourceSha256",
+    "sha256": "b992da45617b6a2309b5fe6bee83d2342142764372e4bc16668acf969b786eee"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833.patchedTerrariaExeSha256",
+    "sha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701.corpusSha256",
+    "sha256": "19f183d8db4803ee9f8155979a4d4a708427b88afb0c849e3922f5ce2fadd7f8"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701.probeSourceSha256",
+    "sha256": "4e25120d417d93d0f9fa03bc116053823b4efa8eee806baf7e169a08a1941500"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701.patchedTerrariaExeSha256",
+    "sha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/terrain-x86_64-20261120-031727.corpusSha256",
+    "sha256": "19f183d8db4803ee9f8155979a4d4a708427b88afb0c849e3922f5ce2fadd7f8"
+   },
+   {
+    "json": "RELEASE.json.captures..lake.nosync/original-eye-of-cthulhu/captures/terrain-x86_64-20261120-031727.probeSourceSha256",
+    "sha256": "4e25120d417d93d0f9fa03bc116053823b4efa8eee806baf7e169a08a1941500"
+   }
+  ]
+ },
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "rc": 0,
+   "summary": "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines",
+   "missingExpected": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "rc": 0,
+   "summary": "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines",
+   "missingExpected": [],
+   "status": "PASS"
+  },
+  {
+   "name": "terrain-arm64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "rc": 0,
+   "summary": "PASS natural 12 cases/46 lines, summon 33 cases/126 lines",
+   "missingExpected": [],
+   "status": "PASS"
+  },
+  {
+   "name": "terrain-x86_64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "rc": 0,
+   "summary": "PASS natural 12 cases/46 lines, summon 33 cases/126 lines",
+   "missingExpected": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/results.json",
+  "total": 28,
+  "counts": {
+   "DETECTED": 26,
+   "SURVIVED": 2
+  },
+  "reruns": [
+   {
+    "name": "rotation-wrap-float32",
+    "recorded": "SURVIVED",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/rotation-wrap-float32/build/replay",
+    "rc": 0,
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "netspam-no-limit",
+    "recorded": "SURVIVED",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/netspam-no-limit/build/replay",
+    "rc": 0,
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "servant-timer-100",
+    "recorded": "DETECTED",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/servant-timer-100/build/replay",
+    "rebuilt": true,
+    "rebuiltSameHash": true,
+    "rc": 1,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 11 (fight fight): line 1449 Lean rng 24 0,1019840280,1835750791,1751023233,1723592458,294321474,1173234273,1524396849,1256146722,595953037,1226192340,170976628,1703694066,1524796",
+    "status": "SAME"
+   },
+   {
+    "name": "potions-5-15",
+    "recorded": "DETECTED",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/potions-5-15/build/replay",
+    "rebuilt": true,
+    "rebuiltSameHash": true,
+    "rc": 1,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 11 (fight fight): line 9724 Lean item 28 6 0 1174756352 1165537280 1069547520 3229194650 native item 28 7 0 1174756352 1165537280 1069547520 3229194650",
+    "status": "SAME"
+   },
+   {
+    "name": "luck-ignored",
+    "recorded": "DETECTED",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/luck-ignored/build/replay",
+    "rebuilt": true,
+    "rebuiltSameHash": true,
+    "rc": 1,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 18 (loot ): line 1 Lean rng 24 0,1258665945,1353340990,409304301,1792100766,1341139627,603751428,1038845432,1484286077,150929912,1619102907,1067716272,156058107,704939573,1782788",
+    "status": "SAME"
+   }
+  ],
+  "rerunCount": 5
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalEyeOfCthulhu.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 7,
+    "first": [
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:87: private def atan2f (y x : Float32) : Float32 := (Float.atan2 y.toFloat x.toFloat).toFloat32",
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:88: private def sqrtf (x : Float32) : Float32 := (Float.sqrt x.toFloat).toFloat32",
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:275: timeLeft := (Float.ofInt activeTime * 1.25).toInt64.toInt",
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:309: let tw := Float.ofInt (sWidth / 16)",
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:310: let th := Float.ofInt (sHeight / 16)",
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:723: let screen : Rect := ⟨(cx.toFloat - Float.ofInt sWidth * 0.5 - Float.ofNat n.width).toInt64.toInt,",
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:724: (cy.toFloat - Float.ofInt sHeight * 0.5 - Float.ofNat n.height).toInt64.toInt,"
+    ]
+   },
+   "constant-provider": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalEyeOfCthulhu.lean:160: replaceable : Nat → Bool := fun _ => false"
+    ]
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 11
+}

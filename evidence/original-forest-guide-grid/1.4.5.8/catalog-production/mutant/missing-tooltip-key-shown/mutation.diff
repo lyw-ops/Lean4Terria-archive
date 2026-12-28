@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridCatalog.lean	2026-11-18 01:27:13
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant/missing-tooltip-key-shown/Catalog.lean	2026-11-18 01:36:18
+@@ -504,7 +504,7 @@
+   -- so a key missing from the language becomes `LocalizedText(key, key)` whose `SetValue` writes
+   -- `EnglishValue = key`: `HasValue` (`EnglishValue != Key`) is false and the item has no tooltip lines. A loaded
+   -- English text keeps `EnglishValue` = its value (≠ its key).
+-  if let some key := it.tipKey.filter dict.exists then
++  if let some key := it.tipKey then
+     let lines := ((← text dict te key).splitOn "\n").toArray
+     for i in [0:lines.size] do
+       if i == 0 && defs.inSet "usesCursedByPlanteraTooltip" t && !env.downedPlantBoss then L := L.push (← tipT 59)

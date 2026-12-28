@@ -1,0 +1,4 @@
+6d11f124fad20cb9df2388f4e90fc9844afb8786145e077f19f260b0a8b84499  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/happy-fun-torch-ignored/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+2169f6730c5c7ea527dc9a656a8fe8eaaa0f7c58872bc9af8c36ce5a7dfd8644  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/happy-fun-torch-ignored/OriginalHeldItemLight.olean
+817a1c14ff7d187d2165848a67d9c556b7bbe16e143fcda47d453f2b5d964046  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/happy-fun-torch-ignored/replay

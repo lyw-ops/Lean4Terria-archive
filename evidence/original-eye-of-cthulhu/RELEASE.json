@@ -1,0 +1,234 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake.nosync/original-eye-of-cthulhu",
+ "module": "Lean4Terria.OriginalEyeOfCthulhu",
+ "time": "2026-11-20T03:19:06",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.Player::SummonItemCheck",
+  "Terraria.Player::ItemCheck_UseBossSpawners",
+  "Terraria.NPC::SpawnOnPlayer",
+  "Terraria.NPC::SpawnBoss",
+  "Terraria.NPC::NewNPC",
+  "Terraria.NPC::GetAvailableNPCSlot",
+  "Terraria.NPC/Spawner::GetSpawnArea",
+  "Terraria.NPC/Spawner::HasTileSpawnSpace",
+  "Terraria.NPC/Spawner::CheckNotSpawningOnScreen",
+  "Terraria.Main::UpdateTime (IL0758..end slice)",
+  "Terraria.Main::UpdateWorld_NPCs",
+  "Terraria.NPC::UpdateProtectedSpawnSlots",
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::AI (aiStyle 4)",
+  "Terraria.NPC::AI_005_EaterOfSouls (type 5)",
+  "Terraria.NPC::TargetClosest",
+  "Terraria.NPC::FindFrame",
+  "Terraria.NPC::UpdateNPC_UpdateTrails",
+  "Terraria.NPC::CheckActive",
+  "Terraria.Dust::NewDust",
+  "Terraria.Gore::NewGore",
+  "Terraria.NPC::checkDead",
+  "Terraria.NPC::NPCLoot",
+  "Terraria.NPC::NPCLoot_DropItems (ItemDropDatabase EoC rules)",
+  "Terraria.NPC::DoDeathEvents",
+  "Terraria.NPC::DoDeathEvents_DropBossPotionsAndHearts",
+  "Terraria.NPC::DoDeathEvents_CelebrateBossDeath",
+  "Terraria.NPC::NPCLoot_DropMoney",
+  "Terraria.NPC::NPCLoot_DropHeals",
+  "Terraria.Item::NewItem"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalEyeOfCthulhu",
+   "path": "Lean4Terria/OriginalEyeOfCthulhu.lean",
+   "sha256": "662a5c755a13da4765c41259d7dbb2cc8950a7e7c03fa8048179515ea2107d06",
+   "oleanSha256": "7c4c75210b6f5aafd5a809ec4623a998ad2ef118846576486335cde8576801df",
+   "cSha256": "260bbf45121e11f260cabdd9f484bc405a213bbdf799ce0c170b4c73fe797b03",
+   "objectSha256": "25d9a3518729f794e205d0d4b642219fce95f11031a9a3e0ce52062349c89f9b"
+  }
+ ],
+ "build": {
+  "dir": ".lake.nosync/original-eye-of-cthulhu/builds/b3",
+  "receiptSha256": "363596ab8d5905475d03b672163ccd8e8f4353d8e4165dd094b8b74b03b8add8",
+  "executableSha256": "db80df65d783b7eaf84eb3f02f60c2204dcb69724475d802d55171586af2bcb2",
+  "linkRspSha256": "3cfd5758ef2699ad1a67a448434992619a06f2da0284d55fac9cba6e5b446d64",
+  "units": 30,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  }
+ },
+ "captures": {
+  ".lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "dfe9ee5120ee3b49a8bd3f2d093d89ed41cf2b683c7926b6c35b55f1951137d5",
+   "records": 317,
+   "probeSourceSha256": "b992da45617b6a2309b5fe6bee83d2342142764372e4bc16668acf969b786eee",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490",
+   "integrityUnchanged": true
+  },
+  ".lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "dfe9ee5120ee3b49a8bd3f2d093d89ed41cf2b683c7926b6c35b55f1951137d5",
+   "records": 317,
+   "probeSourceSha256": "b992da45617b6a2309b5fe6bee83d2342142764372e4bc16668acf969b786eee",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490",
+   "integrityUnchanged": true
+  },
+  ".lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701": {
+   "capture": "terrain",
+   "arch": "arm64",
+   "corpusSha256": "19f183d8db4803ee9f8155979a4d4a708427b88afb0c849e3922f5ce2fadd7f8",
+   "records": 45,
+   "probeSourceSha256": "4e25120d417d93d0f9fa03bc116053823b4efa8eee806baf7e169a08a1941500",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490",
+   "integrityUnchanged": true
+  },
+  ".lake.nosync/original-eye-of-cthulhu/captures/terrain-x86_64-20261120-031727": {
+   "capture": "terrain",
+   "arch": "x86_64",
+   "corpusSha256": "19f183d8db4803ee9f8155979a4d4a708427b88afb0c849e3922f5ce2fadd7f8",
+   "records": 45,
+   "probeSourceSha256": "4e25120d417d93d0f9fa03bc116053823b4efa8eee806baf7e169a08a1941500",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "7df3cb20f5392f15dc0e93337ae44b97cfd75995ed250102689a9ef5a2746490",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": true,
+  "terrain": true
+ },
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "args": [
+    ".lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015/corpus.ndjson"
+   ],
+   "expect": "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines",
+   "stdoutLines": [
+    "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "args": [
+    ".lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833/corpus.ndjson"
+   ],
+   "expect": "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines",
+   "stdoutLines": [
+    "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines"
+   ]
+  },
+  {
+   "name": "terrain-arm64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "args": [
+    ".lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701/corpus.ndjson"
+   ],
+   "expect": "PASS natural 12 cases/46 lines, summon 33 cases/126 lines",
+   "stdoutLines": [
+    "PASS natural 12 cases/46 lines, summon 33 cases/126 lines"
+   ]
+  },
+  {
+   "name": "terrain-x86_64",
+   "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+   "args": [
+    ".lake.nosync/original-eye-of-cthulhu/captures/terrain-x86_64-20261120-031727/corpus.ndjson"
+   ],
+   "expect": "PASS natural 12 cases/46 lines, summon 33 cases/126 lines",
+   "stdoutLines": [
+    "PASS natural 12 cases/46 lines, summon 33 cases/126 lines"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake.nosync/original-eye-of-cthulhu/negatives/n2",
+  "resultsSha256": "9ec934870df3a48ee22968294e074871b6f59b066416a2cd3a4fa78150b4d7e0",
+  "total": 28,
+  "DETECTED": 26,
+  "SURVIVED": 2,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "equivalent": {
+   "rotation-wrap-float32": "no float32 lies in (6.2829999923706055, 6.283]: the double test against 6.283 and the float32 test against 6.283f agree for every float32 angle",
+   "netspam-no-limit": "single player never raises netSpam above 0 (only multiplayer sends increment it), so netSpam > 5 and netSpam > 15 are both false whenever netUpdate is already set"
+  }
+ },
+ "scanNotes": {
+  "Float64": {
+   "count": 7,
+   "first": [
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:87: private def atan2f (y x : Float32) : Float32 := (Float.atan2 y.toFloat x.toFloat).toFloat32",
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:88: private def sqrtf (x : Float32) : Float32 := (Float.sqrt x.toFloat).toFloat32",
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:275: timeLeft := (Float.ofInt activeTime * 1.25).toInt64.toInt",
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:309: let tw := Float.ofInt (sWidth / 16)",
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:310: let th := Float.ofInt (sHeight / 16)",
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:723: let screen : Rect := ⟨(cx.toFloat - Float.ofInt sWidth * 0.5 - Float.ofNat n.width).toInt64.toInt,",
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:724: (cy.toFloat - Float.ofInt sHeight * 0.5 - Float.ofNat n.height).toInt64.toInt,"
+   ]
+  },
+  "constant-provider": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalEyeOfCthulhu.lean:160: replaceable : Nat → Bool := fun _ => false"
+   ]
+  }
+ },
+ "scope": "Classic single player, desktop client: summon accept/deny, natural spawn through the real UpdateTime slice, both Eye phases with transformation, servants, dashes, dawn and dead-target retreat, despawn, frames, trails, active checks, death sound/loot/downedBoss1/announcements; every tick compares NPC fields, slot births, Main.rand, dust, gore, items and chat",
+ "limits": [
+  "Expert/Master/FTW/remix branches are not transcribed (Except.error / unreachable in Classic)",
+  "audio device off: sound requests are typed outputs, not natively recorded; an audible NPCHit/roar pitch draw is the caller's playSound hook",
+  "HitEffect/StrikeNPC belong to combat; kills here set life 0 and call checkDead as StrikeNPC does",
+  "global drop rules are only modelled quiet (pre-hardmode, no seasons); other states throw",
+  "boss health bar and music are typed requests derived from the actor (INTERFACE.md), not natively compared"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "arm64",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+    "args": [
+     ".lake.nosync/original-eye-of-cthulhu/captures/main-arm64-20261120-023015/corpus.ndjson"
+    ],
+    "expect": "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines"
+   },
+   {
+    "name": "x86_64",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+    "args": [
+     ".lake.nosync/original-eye-of-cthulhu/captures/main-x86_64-20261120-024833/corpus.ndjson"
+    ],
+    "expect": "PASS fight 6 cases/55128 lines, loot 300 cases/4992 lines, natural 5 cases/20 lines, summon 6 cases/21 lines"
+   },
+   {
+    "name": "terrain-arm64",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+    "args": [
+     ".lake.nosync/original-eye-of-cthulhu/captures/terrain-arm64-20261120-031701/corpus.ndjson"
+    ],
+    "expect": "PASS natural 12 cases/46 lines, summon 33 cases/126 lines"
+   },
+   {
+    "name": "terrain-x86_64",
+    "exe": ".lake.nosync/original-eye-of-cthulhu/builds/b3/replay",
+    "args": [
+     ".lake.nosync/original-eye-of-cthulhu/captures/terrain-x86_64-20261120-031727/corpus.ndjson"
+    ],
+    "expect": "PASS natural 12 cases/46 lines, summon 33 cases/126 lines"
+   }
+  ],
+  "negatives": {
+   "results": ".lake.nosync/original-eye-of-cthulhu/negatives/n2/results.json"
+  }
+ }
+}

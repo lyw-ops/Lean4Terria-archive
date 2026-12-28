@@ -1,0 +1,4 @@
+d6a70a4ef73e0b2c975d8d2707e77785765733c1188ce532b61f1a91a9ac8e00  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/ash-grass-bound-two/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+77f85b83a717cc6835c36abaee954749485232d81760d0d9efc0dd2d051de041  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/ash-grass-bound-two/OriginalTileHitEffects.olean
+81de1dc42d0c73288744813ee80f617db58f48183bcca8f12b720a0c21d8354e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/ash-grass-bound-two/prefixreplay

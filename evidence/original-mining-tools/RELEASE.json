@@ -1,0 +1,58 @@
+{
+ "module": "Lean4Terria.OriginalMiningTools",
+ "status": "RELEASED",
+ "game": "Terraria 1.4.5.8 desktop (Classic, single player)",
+ "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+ "sources": {
+  "Lean4Terria/OriginalMiningTools.lean": "9d63d03b6226395a32616829f9f5caaedb9554b905268c8669b36ae34628a45c",
+  "Lean4Terria/OriginalMiningTools/Tables.lean": "c9fdd8c233d6bb1025ac667edbce5ed06ac13410841c41d5cf3bf9eaf8c85eaf"
+ },
+ "closureModules": 31,
+ "replayBinarySha256": "4499fd79575a41b2e1ba800fb8ccf5db8dc57ca2c49ab96943f17288995eda2b",
+ "frames": {
+  "main": "total 4544/4544",
+  "goodworld": "total 680/680"
+ },
+ "controls": {
+  "no-adddamage-draw": "DETECTED",
+  "no-centre-reroll": "DETECTED",
+  "no-transform-guard": "DETECTED",
+  "hellstone-power-55": "DETECTED",
+  "demonite-surface-gate": "DETECTED",
+  "dirt-single-power": "DETECTED",
+  "reach-no-minus-one": "DETECTED",
+  "prune-only-on-break": "DETECTED",
+  "no-clear-mining-cache": "DETECTED",
+  "item-time-from-animation": "DETECTED",
+  "pound-release-kept": "DETECTED",
+  "single-hitobject": "SURVIVED",
+  "sort-no-buffer-clear": "SURVIVED",
+  "no-lava-on-hellstone": "DETECTED",
+  "no-cursor-icon": "DETECTED"
+ },
+ "equivalentControls": {
+  "single-hitobject": {
+   "label": "equivalent",
+   "reason": "ActuallyUseMiningTool's HitObject(x,y,1) and PickTile_DetermineDamage's HitObject(x,y,1) are the same call with no change in between; HitObject is idempotent (find or Prepare the same buffer). The first call only matters when PickTile is not reached (type 504, tileAxe/tileHammer targets), all of which this module reports as unsupported."
+  }
+ },
+ "untestableControls": {
+  "sort-no-buffer-clear": {
+   "label": "untestable",
+   "reason": "Not equivalent: SortSlots' buffer branch clears the new buffer slot order[500] only when all 501 HitTile slots hold entries. No capture reaches 501 live slots (at most 3 cells inside the 60-frame life), so this branch is unreached and the mutant cannot be detected here. The translation is checked against the IL only (HitTile.SortSlots IL_001b..IL_0035), not natively. Relabelled after the Root review (root-review/REVIEW.md)."
+  }
+ },
+ "controlRerun": "controls/rerun.json",
+ "gates": {
+  "capture main: installed binaries unchanged": true,
+  "capture main-repeat: installed binaries unchanged": true,
+  "capture goodworld: installed binaries unchanged": true,
+  "replay main: all frames": true,
+  "replay goodworld: all frames": true,
+  "build closure: no source drift since the build": true,
+  "negative controls: all detected or explained": true
+ },
+ "evidence": "evidence-sha256.json",
+ "interface": "INTERFACE.md",
+ "report": "REPORT.md"
+}

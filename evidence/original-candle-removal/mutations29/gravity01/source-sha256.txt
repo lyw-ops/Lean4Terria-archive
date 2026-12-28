@@ -1,0 +1,4 @@
+242fe9cb82b17e4dcaef3f39d7490f3b7f5eda40c1acf0f81352b1054d749ef2  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/mutations29/gravity01/OriginalHeldItemLight.lean
+2627467e2e34024d4114694d944050bd2f19123bd9921f5eff9e4487e719566a  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/LifecycleReplay.lean
+6586e9fc83ff0058c7ec245551f1fc92a4fafd81cab0d5242320ff37b97cb040  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/mutations29/gravity01/OriginalHeldItemLight.olean
+d4ede43e50403fb74101f18076c4183265ebb28b8d51be203e29b3592c0d0857  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/mutations29/gravity01/lifecyclereplay

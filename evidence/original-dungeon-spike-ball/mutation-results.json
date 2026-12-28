@@ -1,0 +1,62 @@
+[
+  {
+    "name": "integer-half-width",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: position: Lean ((52775.000000, 1196304128), 9549.000000, 1175794688); original ((52774.500000, 1196304000), 9549.000000, 1175794688)"
+  },
+  {
+    "name": "omit-initial-rng",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: Main.rand table and index afterAIRng: Lean (#[0, 706686037, 1703417010, 708787427, 1213861835, 718890330, 1542591043, 1012399930, 1807397961, 266425966, 200065363,"
+  },
+  {
+    "name": "omit-horizontal-initial-reversal",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: directions: Lean (1, -1, 1, 1, -1); original (-1, -1, -1, 1, -1)"
+  },
+  {
+    "name": "omit-initial-anchor-shift",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: position: Lean ((52774.500000, 1196304000), 9541.799805, 1175787315); original ((52774.500000, 1196304000), 9574.799805, 1175821107)"
+  },
+  {
+    "name": "hardcode-initial-phase-15",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-6 tick 15: position: Lean ((52774.500000, 1196304000), 9455.994141, 1175699450); original ((52766.101562, 1196301850), 9464.394531, 1175708052)"
+  },
+  {
+    "name": "add-gravity",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: position: Lean ((52774.500000, 1196304000), 9575.099609, 1175821414); original ((52774.500000, 1196304000), 9574.799805, 1175821107)"
+  },
+  {
+    "name": "use-terrain-collision",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: oldVelocity: Lean ((0.000000, 0), -7.200000, 3236324967); original ((0.000000, 0), 0.000000, 0)"
+  },
+  {
+    "name": "update-old-velocity",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: oldVelocity: Lean ((0.000000, 0), -7.200000, 3236324967); original ((0.000000, 0), 0.000000, 0)"
+  },
+  {
+    "name": "vulnerable-to-weapons",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: combat flags: Lean (false, false, true, true); original (false, true, true, true)"
+  },
+  {
+    "name": "omit-check-active",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: seed-0 tick 1: active / timeLeft: Lean (true, 937, false); original (true, 749, false)"
+  }
+]

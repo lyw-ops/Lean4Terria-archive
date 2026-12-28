@@ -1,0 +1,10 @@
+{
+  "Lean4Terria/OriginalSession.lean": "4a89d44608c1ae19d99fd1209b2e15e05c9f13a9ce49f51787c534d77b8c0cae",
+  "Lean4Terria/OriginalCandleInteraction.lean": "ea135b6cf48d773f093fdd955f919e5a95b4daffda991c16f50b77626b0dcfd7",
+  "Lean4Terria/OriginalPlayerLiquidHealth.lean": "14e83e31bfe0164d4075857af3e64cde746d01a29e4defd9663f39523251ab55",
+  "Lean4Terria/OriginalHeldItemLight.lean": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+  "Lean4Terria/OriginalBankMining.lean": "9a3e65cca3bd32c7fae92b0d3a119fc8a44226b419963e2e53c408cc1f1add3d",
+  "Lean4Terria/OriginalChestMining.lean": "f02c4564606a48cd292942e0a2b8cf7d7d2e54700839234051ede380e197d36a",
+  "Lean4Terria/OriginalHammerForeground.lean": "d0924f1675e7a3901cbc25f5e6d03d0b0201e6763c3fe6c9fe92b37e70e0ee89",
+  ".lake/forest-desktop-integration/candle-removal-interaction/Replay.lean": "89ed67240db6be955d3a324b3c95d7f5f5569a928e03d785b41730ca8e8df12b"
+}

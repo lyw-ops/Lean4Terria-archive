@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/stack-text-x-11/src.lean	2026-11-18 03:01:13
+@@ -302,7 +302,7 @@
+     if d.context != 37 && (stack > 1 || st.stackTextDrawFadeOverload > 0) && count.isNone then
+       let ts := scale * st.stackTextScale
+       let fade := if st.stackTextDrawFadeOverload > 0 then st.stackTextDrawFadeOverload else 1
+-      out := out ++ (← shadowText font (toString stack) (d.x + 10 * scale) (d.y + (single 26 + ls) * scale)
++      out := out ++ (← shadowText font (toString stack) (d.x + 11 * scale) (d.y + (single 26 + ls) * scale)
+         (scaleColor light fade) ts ts 0 ls)
+     if d.context == 13 then
+       let label := if d.slot + 1 == 10 then "0" else toString (d.slot + 1)

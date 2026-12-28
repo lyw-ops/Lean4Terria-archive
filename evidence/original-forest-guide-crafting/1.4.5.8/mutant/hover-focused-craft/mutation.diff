@@ -1,0 +1,4 @@
+321c321
+<   if st.focusRecipe == (i : Int) && st.guideItem.isNone then
+---
+>   if st.focusRecipe == (i : Int) then

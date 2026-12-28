@@ -1,0 +1,226 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-world-gen-terrain",
+ "module": "Lean4Terria.OriginalWorldGenTerrain",
+ "time": "2026-11-21T00:36:06",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.WorldGen::TileRunner",
+  "Terraria.WorldGen::PlaceWall",
+  "Terraria.WorldGen::SquareWallFrame",
+  "Terraria.Framing::WallFrame",
+  "Terraria.WorldGen::CanBeClearedDuringGeneration",
+  "Terraria.GameContent.Biomes.TerrainPass::ApplyPass",
+  "Terraria.GameContent.Biomes.TerrainPass::GenerateWorldSurfaceOffset"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalWorldGenTerrain",
+   "path": "Lean4Terria/OriginalWorldGenTerrain.lean",
+   "sha256": "16659416f2b8690ded05cdbbf9fba77a2630e99f4a02844965904f66d4d27360",
+   "oleanSha256": "8931789d6d21dc28216bcaea9b73aeaf6d4c316ef0ce914de97212cee5fe9515",
+   "cSha256": "b0c8493951d97d0e32f276d2a48832b85d897016cb1e5ed86a7d89c56b249fe5",
+   "objectSha256": "a9d814a7411b007a812610db4b197db7f4ebeae99c5cdc08b67eb6dd77c3edac"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-world-gen-terrain/builds/b1",
+  "receiptSha256": "aadc2987213312482ca8e24106624e6bca603507a559ca41a7c5fe755b104f75",
+  "executableSha256": "3c92822d11b8a167466841a5444456f6cb1c6a689ea0ab635403ba1196874580",
+  "linkRspSha256": "43fbc6c59bd2a95e387a9250c5f3f852f4b448a38f794bc51a220fbae9e5d1d1",
+  "units": 3,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 840544,
+  "linkcheck": {
+   "path": ".lake/original-world-gen-terrain/builds/b1/linkcheck.json",
+   "sha256": "f7d6e18754a75372aca544a442e85dbaa1f10f757ba8135cbeb00c6a120b38b8"
+  }
+ },
+ "captures": {
+  ".lake/original-world-gen-terrain/captures/main-arm64-20261120-230312": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "c516a4a6d9be9aaa74d960cf0cb5079ceea9c9d569b0747d991eb60b0b924271",
+   "records": 1,
+   "probeSourceSha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-world-gen-terrain/captures/main-x86_64-20261120-230313": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "c516a4a6d9be9aaa74d960cf0cb5079ceea9c9d569b0747d991eb60b0b924271",
+   "records": 1,
+   "probeSourceSha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-world-gen-terrain/captures/tenth-arm64-20261120-230313": {
+   "capture": "tenth",
+   "arch": "arm64",
+   "corpusSha256": "2a8a56aab19ebec91ca98ca9a37fdd9046fdb0430713df9fc2bb0e71cb2ef54b",
+   "records": 1,
+   "probeSourceSha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-world-gen-terrain/captures/tenth-x86_64-20261120-230809": {
+   "capture": "tenth",
+   "arch": "x86_64",
+   "corpusSha256": "2a8a56aab19ebec91ca98ca9a37fdd9046fdb0430713df9fc2bb0e71cb2ef54b",
+   "records": 1,
+   "probeSourceSha256": "830d9c2d80a4416927b703fa7ecbfd326e1e0bdceb417dffdba0b5ba9dc8d384",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": true,
+  "tenth": true
+ },
+ "replay": [
+  {
+   "name": "arm64-main",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "args": [
+    ".lake/original-world-gen-terrain/captures/main-arm64-20261120-230312/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 1, checks 58087",
+   "stdoutLines": [
+    "PASS records 1, checks 58087"
+   ]
+  },
+  {
+   "name": "x86_64-main",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "args": [
+    ".lake/original-world-gen-terrain/captures/main-x86_64-20261120-230313/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 1, checks 58087",
+   "stdoutLines": [
+    "PASS records 1, checks 58087"
+   ]
+  },
+  {
+   "name": "arm64-tenth",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "args": [
+    ".lake/original-world-gen-terrain/captures/tenth-arm64-20261120-230313/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 1, checks 201",
+   "stdoutLines": [
+    "PASS records 1, checks 201"
+   ]
+  },
+  {
+   "name": "x86_64-tenth",
+   "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+   "args": [
+    ".lake/original-world-gen-terrain/captures/tenth-x86_64-20261120-230809/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 1, checks 201",
+   "stdoutLines": [
+    "PASS records 1, checks 201"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-world-gen-terrain/negatives/n1",
+  "resultsSha256": "4c88b25138864f84134b88e7a21d651a5f64b0cd5a0507a4cc26c063730ca820",
+  "total": 40,
+  "DETECTED": 40,
+  "SURVIVED": 0,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 0,
+  "equivalent": {},
+  "holes": {}
+ },
+ "scanNotes": {
+  "comment-marker": {
+   "count": 3,
+   "first": [
+    "Lean4Terria/OriginalWorldGenTerrain.lean:9: ignoreTileType)` 100668338 — every branch: the drunk / remix / getGood strength and step",
+    "Lean4Terria/OriginalWorldGenTerrain.lean:201: - `WorldGen.CanBeClearedDuringGeneration(type, x, y, ignoreDungeons)`.",
+    "Lean4Terria/OriginalWorldGenTerrain.lean:752: is applied to `progress`; the localized message is not modelled)."
+   ]
+  },
+  "catch-all-constant": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalWorldGenTerrain.lean:652: | _, _ => none"
+   ]
+  }
+ },
+ "scope": "TileRunner every branch on 18 sessions (2800 calls) incl. 400 direct Framing.WallFrame calls; 480 GenerateWorldSurfaceOffset calls; 13 Terrain passes on 4200x1200 comparing the whole tile array, every Main/GenVars output, progress and RNG state; tenth-anniversary band supplement (200 calls)",
+ "limits": [
+  "WorldGen.Reset/clearWorld and every other pass are not covered",
+  "DungeonUtils (dual-dungeon seeds): typed callees, not provided",
+  "Framing.Initialize lookups are an input with native values in the corpus",
+  "localized progress message not compared",
+  "out-of-range world index faults are representable but not exercised natively (TileRunner clamps to [1, max-1))"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "arm64-main",
+    "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+    "args": [
+     ".lake/original-world-gen-terrain/captures/main-arm64-20261120-230312/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 1, checks 58087"
+   },
+   {
+    "name": "x86_64-main",
+    "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+    "args": [
+     ".lake/original-world-gen-terrain/captures/main-x86_64-20261120-230313/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 1, checks 58087"
+   },
+   {
+    "name": "arm64-tenth",
+    "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+    "args": [
+     ".lake/original-world-gen-terrain/captures/tenth-arm64-20261120-230313/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 1, checks 201"
+   },
+   {
+    "name": "x86_64-tenth",
+    "exe": ".lake/original-world-gen-terrain/builds/b1/replay",
+    "args": [
+     ".lake/original-world-gen-terrain/captures/tenth-x86_64-20261120-230809/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 1, checks 201"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-world-gen-terrain/negatives/n1/results.json"
+  }
+ }
+}

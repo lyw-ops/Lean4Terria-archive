@@ -1,0 +1,134 @@
+[
+  {
+    "scenario": "client_pick_water-real-client-audio-off",
+    "exitCode": 0,
+    "frames": 152,
+    "firstDifferenceTick": null,
+    "field": null,
+    "leanCursor": null,
+    "nativeCursor": null,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_water-la99k9tj",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_pick_water-la99k9tj.log"
+  },
+  {
+    "scenario": "client_pick_peace-real-client-audio-off",
+    "exitCode": 0,
+    "frames": 152,
+    "firstDifferenceTick": null,
+    "field": null,
+    "leanCursor": null,
+    "nativeCursor": null,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_peace-mbofhl5t",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_pick_peace-mbofhl5t.log"
+  },
+  {
+    "scenario": "client_pick_shadow-real-client-audio-off",
+    "exitCode": 0,
+    "frames": 152,
+    "firstDifferenceTick": null,
+    "field": null,
+    "leanCursor": null,
+    "nativeCursor": null,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_shadow-y43unn1t",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_pick_shadow-y43unn1t.log"
+  },
+  {
+    "scenario": "client_support_shadow-real-client-audio-off",
+    "exitCode": 0,
+    "frames": 152,
+    "firstDifferenceTick": null,
+    "field": null,
+    "leanCursor": null,
+    "nativeCursor": null,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_support_shadow-etfw1ypf",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_support_shadow-etfw1ypf.log"
+  },
+  {
+    "scenario": "client_bench_pair-real-client-audio-off",
+    "exitCode": 0,
+    "frames": 152,
+    "firstDifferenceTick": null,
+    "field": null,
+    "leanCursor": null,
+    "nativeCursor": null,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_bench_pair-x6spuho1",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_bench_pair-x6spuho1.log"
+  },
+  {
+    "scenario": "client_hammer_nested-real-client-audio-off",
+    "exitCode": 0,
+    "frames": 216,
+    "firstDifferenceTick": null,
+    "field": null,
+    "leanCursor": null,
+    "nativeCursor": null,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_hammer_nested-j47r_zkn",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_hammer_nested-j47r_zkn.log"
+  },
+  {
+    "scenario": "client_pick_water-real-client-audio-on",
+    "exitCode": 1,
+    "frames": 152,
+    "firstDifferenceTick": 51,
+    "field": "UpdatePlayers cursor and table",
+    "leanCursor": 7,
+    "nativeCursor": 8,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_water-t_8_ljy8",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_pick_water-t_8_ljy8.log"
+  },
+  {
+    "scenario": "client_pick_peace-real-client-audio-on",
+    "exitCode": 1,
+    "frames": 152,
+    "firstDifferenceTick": 51,
+    "field": "UpdatePlayers cursor and table",
+    "leanCursor": 7,
+    "nativeCursor": 8,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_peace-ez_jwakt",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_pick_peace-ez_jwakt.log"
+  },
+  {
+    "scenario": "client_pick_shadow-real-client-audio-on",
+    "exitCode": 1,
+    "frames": 152,
+    "firstDifferenceTick": 51,
+    "field": "UpdatePlayers cursor and table",
+    "leanCursor": 7,
+    "nativeCursor": 8,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_shadow-fb3hndc9",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_pick_shadow-fb3hndc9.log"
+  },
+  {
+    "scenario": "client_support_shadow-real-client-audio-on",
+    "exitCode": 1,
+    "frames": 152,
+    "firstDifferenceTick": 48,
+    "field": "UpdatePlayers cursor and table",
+    "leanCursor": 1,
+    "nativeCursor": 2,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_support_shadow-wrimrznl",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_support_shadow-wrimrznl.log"
+  },
+  {
+    "scenario": "client_bench_pair-real-client-audio-on",
+    "exitCode": 1,
+    "frames": 152,
+    "firstDifferenceTick": 43,
+    "field": "UpdatePlayers cursor and table",
+    "leanCursor": 12,
+    "nativeCursor": 13,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_bench_pair-2gye2lyq",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_bench_pair-2gye2lyq.log"
+  },
+  {
+    "scenario": "client_hammer_nested-real-client-audio-on",
+    "exitCode": 1,
+    "frames": 216,
+    "firstDifferenceTick": 68,
+    "field": "UpdatePlayers cursor and table",
+    "leanCursor": 51,
+    "nativeCursor": 52,
+    "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_hammer_nested-3lzywuuw",
+    "log": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/candle-client-integration/client-replay-20261119-013958-56076/run-client_hammer_nested-3lzywuuw.log"
+  }
+]

@@ -1,0 +1,10 @@
+{"kind":"scan","seedFrom":1,"seedTo":2001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":2001,"seedTo":4001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":4001,"seedTo":6001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":6001,"seedTo":8001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":8001,"seedTo":10001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":10001,"seedTo":12001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":12001,"seedTo":14001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":14001,"seedTo":16001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":16001,"seedTo":18001,"net":189,"x":200,"playerX":3840}
+{"kind":"scan","seedFrom":18001,"seedTo":20001,"net":189,"x":200,"playerX":3840}

@@ -1,0 +1,202 @@
+{
+ "leaf": ".lake/original-town-npc-spawn",
+ "time": "2026-11-20T15:51:06",
+ "format": "legacy+adapter",
+ "defects": [
+  "bound file missing: .lake/original-town-npc-spawn/replay.log (SHA256SUMS:13)"
+ ],
+ "notes": [
+  "mutant town-party-roll-missing not re-run: no stored mutant source and no unique old/new",
+  "scan comment-marker: 2 (e.g. Lean4Terria/OriginalTownNpcSpawn.lean:31: Typed boundaries (declared, not modelled):)",
+  "scan Float64: 2 (e.g. Lean4Terria/OriginalTownNpcSpawn.lean:376: let mut bottom : Float := Float.ofInt (bestY + k))"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [
+  "homeless-lookup-ignores-timeout"
+ ],
+ "hashes": {
+  "checked": 97,
+  "unbound": 17,
+  "manifests": [
+   "RELEASE.json",
+   "SHA256SUMS",
+   ".lake/original-town-npc-spawn/build-replay/build-receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 15,
+   "evidence/missing": 1,
+   "evidence/ok": 80,
+   "formal/ok": 1
+  },
+  "problems": [
+   {
+    "where": "SHA256SUMS:13",
+    "path": ".lake/original-town-npc-spawn/replay.log",
+    "expected": "ce5d6cd7d475b6e5275bc0cf6dcce9dd914c199cf04d1bdb7deec999dd954e15",
+    "category": "evidence",
+    "guessed": false,
+    "status": "missing"
+   }
+  ],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.captures.survey.nativeSha256",
+    "sha256": "2048d97ae41b5c2d444ee45eead684c4ac860fd233313ecac51d22b8ebb69d28"
+   },
+   {
+    "json": "RELEASE.json.captures.survey.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures.survey.probeSha256",
+    "sha256": "42aab0cc18d482f8a3689a00d9b525072712a3f27d3198861edbd6e29e3393a0"
+   },
+   {
+    "json": "RELEASE.json.captures.hand.nativeSha256",
+    "sha256": "757e4e9a249b02db463c6b57f69132e0544ba4a12ece475f79d0da4a227f2dbf"
+   },
+   {
+    "json": "RELEASE.json.captures.hand.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures.hand.probeSha256",
+    "sha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1"
+   },
+   {
+    "json": "RELEASE.json.captures.extra.nativeSha256",
+    "sha256": "cf17546ceaa13ffa8d52c5a294850d5be14cc84d41d5b52d60754e3b3bb690af"
+   },
+   {
+    "json": "RELEASE.json.captures.extra.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures.extra.probeSha256",
+    "sha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1"
+   },
+   {
+    "json": "RELEASE.json.captures.random.nativeSha256",
+    "sha256": "f10760a4fc943d5f685f804560930dbaa093fffffc32e4e32b0742372fb26394"
+   },
+   {
+    "json": "RELEASE.json.captures.random.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures.random.probeSha256",
+    "sha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1"
+   },
+   {
+    "json": "RELEASE.json.captures.targeted.nativeSha256",
+    "sha256": "d63844ab52965a473295476f81146d62c6132eda90853bc43cf40c036991c1a3"
+   },
+   {
+    "json": "RELEASE.json.captures.targeted.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures.targeted.probeSha256",
+    "sha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1"
+   },
+   {
+    "json": "RELEASE.json.replay.binarySha256",
+    "sha256": "7592387bf56a92fb7c54abe4b2a72e224b6b7286c71da275f4cfbaa6f146dc6d"
+   },
+   {
+    "json": "RELEASE.json.replay.replaySourceSha256",
+    "sha256": "ef9bdac7fa1325aebe1ff6f23686e3780f9404edc33ed35771ecb1ade95d4c95"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "all",
+   "exe": ".lake/original-town-npc-spawn/build-replay/townreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "390295 comparisons, all equal; births 419; SpawnTownNPC results seen [0:432 1:29 2:23 5:197]",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-town-npc-spawn/controls/results.json",
+  "total": 65,
+  "counts": {
+   "DETECTED": 64,
+   "SURVIVED": 1
+  },
+  "reruns": [
+   {
+    "name": "spawn-occupied-check-dropped",
+    "recorded": "SURVIVED",
+    "exe": "controls/spawn-occupied-check-dropped/replay/townreplay",
+    "rebuilt": "kit-scratch",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "try-period-inclusive",
+    "recorded": "DETECTED",
+    "exe": "controls/try-period-inclusive/replay/townreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST DIFFERENCE: merchant-full step 2 try npcSpawnDelay: lean 20 native 0",
+    "status": "SAME"
+   },
+   {
+    "name": "newnpc-no-protect-mark",
+    "recorded": "DETECTED",
+    "exe": "controls/newnpc-no-protect-mark/replay/townreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST DIFFERENCE: merchant-gold step 2 try npc: lean [1,17,true,false,152,150,0,true,false,1159200768,1159069696,0,true] native [1,17,true,false,152,150,0,true,",
+    "status": "SAME"
+   },
+   {
+    "name": "town-party-roll-missing",
+    "recorded": "DETECTED",
+    "exe": "controls/town-party-roll-missing/replay/townreplay",
+    "status": "UNREBUILDABLE",
+    "why": "no stored mutant source and no unique old/new"
+   }
+  ],
+  "equivalent": {
+   "spawn-occupied-check-dropped": "SpawnTownNPC IL_01ab IsRoomConsideredAlreadyOccupied(bestX, bestY, prioritized) can only be true for an incompatible active homed NPC whose home is exactly (bestX, bestY); ScoreRoom (IL_0080, same typ"
+  },
+  "rerunCount": 4
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalTownNpcSpawn.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalTownNpcSpawn.lean:31: Typed boundaries (declared, not modelled):",
+     "Lean4Terria/OriginalTownNpcSpawn.lean:34: given name and the variation are not modelled), after the `getGoodWorld` `Next(3)` roll which is modelled. The new"
+    ]
+   },
+   "Float64": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalTownNpcSpawn.lean:376: let mut bottom : Float := Float.ofInt (bestY + k)",
+     "Lean4Terria/OriginalTownNpcSpawn.lean:380: while Float.ofInt yy < bottom do"
+    ]
+   }
+  },
+  "allowed": 1
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 65
+}

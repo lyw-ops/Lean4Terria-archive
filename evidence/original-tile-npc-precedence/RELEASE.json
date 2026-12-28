@@ -1,0 +1,31 @@
+{
+  "status": "RELEASED",
+  "date": "2026-11-19",
+  "owner": "/root/mana_heat",
+  "scope": ".lake/original-tile-npc-precedence/ only",
+  "productionFilesModified": [],
+  "manifestSha256": "49b9a4a5a4e72e44f89da3b891c8bb85210ee8b7ec1e100351d4d41327ebbfb8",
+  "files": 1389,
+  "results": {
+    "cases": 12,
+    "updates": 43,
+    "draws": 54,
+    "checkpoints": 474,
+    "events": 633
+  },
+  "checks": [
+    "12 native processes exit 0",
+    "43 complete Player.Update calls",
+    "54 original Hover/UI phases",
+    "474 original/phase checkpoints",
+    "all input hashes unchanged",
+    "retained-data semantic validation pass"
+  ],
+  "unverified": [
+    "production caller integration / Lean equality",
+    "complete GPU DrawMouseOver/DoDraw rendering",
+    "all NPC tooltip eligibility cases",
+    "audio-supported matrix"
+  ],
+  "workingFilesReleased": true
+}

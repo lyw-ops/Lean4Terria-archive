@@ -1,0 +1,4 @@
+278c278
+<     (item.any fun x => !x.favorite && material x.item.toNat)
+---
+>     (item.any fun x => material x.item.toNat)

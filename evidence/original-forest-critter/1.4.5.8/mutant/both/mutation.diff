@@ -1,0 +1,8 @@
+669,671c669,671
+<     if !(dist < 200) then continue
+<     if !o.noTileCollide && !canHit g me oc then continue
+<     if dist ≥ 200 then continue
+---
+>     if false then continue
+>     if false then continue
+>     if false then continue

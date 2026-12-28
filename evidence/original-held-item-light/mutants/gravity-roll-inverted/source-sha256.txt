@@ -1,0 +1,4 @@
+3836bf95f224d2cd4a3645dc26edf1a524cb3a9dd429426d6cdf98bb7ccbcdae  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/gravity-roll-inverted/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+565042e6d6b80ee6c2e5c3b4da4560ea2cdffdbc1b78298d9aa588ee2131f8b3  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/gravity-roll-inverted/OriginalHeldItemLight.olean
+8cc4b2891eddc2d54173bc3be7560e2ad238364aed17f70a29a5e39798052a32  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/gravity-roll-inverted/replay

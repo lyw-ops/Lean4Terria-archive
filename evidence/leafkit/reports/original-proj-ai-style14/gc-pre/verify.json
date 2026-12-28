@@ -1,0 +1,433 @@
+{
+ "leaf": ".lake/original-proj-ai-style14",
+ "time": "2026-11-21T02:19:07",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "replay main-arm64 reports refusals/skips: PASS records 745 trajectories 28 refusals 17 frames 19180",
+  "replay main-x86_64 reports refusals/skips: PASS records 745 trajectories 28 refusals 17 frames 19180",
+  "replay s2-arm64 reports refusals/skips: PASS records 700 trajectories 0 refusals 0 frames 700",
+  "replay s2-x86_64 reports refusals/skips: PASS records 700 trajectories 0 refusals 0 frames 700",
+  "replay s3-arm64 reports refusals/skips: PASS records 700 trajectories 0 refusals 0 frames 700",
+  "replay s3-x86_64 reports refusals/skips: PASS records 700 trajectories 0 refusals 0 frames 700",
+  "replay s4-arm64 reports refusals/skips: PASS records 700 trajectories 0 refusals 0 frames 700",
+  "replay s4-x86_64 reports refusals/skips: PASS records 700 trajectories 0 refusals 0 frames 700",
+  "scan comment-marker: 2 (e.g. Lean4Terria/OriginalProjAiStyle14.lean:18: the same original method and are not ported here), so a caller can tell \"not )",
+  "scan Float64: 3 (e.g. Lean4Terria/OriginalProjAiStyle14.lean:50: def kStopLo : Float := Float.ofBits 0xBF847AE147AE147B)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 228,
+  "unbound": 43,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-proj-ai-style14/builds/b2/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 1,
+   "evidence/ok": 221,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "a11335a7d70259a6e01a4800ad37c7a0a6fdba7d7c129dbbb9038c0adc927c11"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "a31b2cb743da3b1a2dc8a31de6559456d4bcda9bea18db4b2964133e04afbe36"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "3252c055df3758baec236f32ea8adb068ce3fee903b1740e0baae132602cb751"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "6ab40a1a9b1424de8a3375cfef8e3857b60da5c5d4d1a9a89b9f6e6492bc2b94"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "6eed84d28c04125b65be0be357611e9f45a04ad5f4d681c4ad34eb9e7804160f"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "c9295ad37e838b3b0ea951cf79b18d2aa239979811022bfa1dca216870e59d8f"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-arm64-20261121-021448.corpusSha256",
+    "sha256": "563792a8f3899d13ecdd655417e37367a7289f478248af4263bb1d77b3844bd3"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-arm64-20261121-021448.probeSourceSha256",
+    "sha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-arm64-20261121-021448.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-arm64-20261121-021448.patchedTerrariaExeSha256",
+    "sha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448.corpusSha256",
+    "sha256": "563792a8f3899d13ecdd655417e37367a7289f478248af4263bb1d77b3844bd3"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448.probeSourceSha256",
+    "sha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448.patchedTerrariaExeSha256",
+    "sha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448.corpusSha256",
+    "sha256": "9508cbae333d3ef8283b7b01d88df6c7788e75c2a09dd08836c3c0fbcbc6ce5a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448.probeSourceSha256",
+    "sha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448.patchedTerrariaExeSha256",
+    "sha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/s2-x86_64-20261121-021448.corpusSha256",
+    "sha256": "9508cbae333d3ef8283b7b01d88df6c7788e75c2a09dd08836c3c0fbcbc6ce5a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-proj-ai-style14/captures/s2-x86_64-20261121-021448.probeSourceSha256",
+    "sha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "main-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 745 trajectories 28 refusals 17 frames 19180",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 745 trajectories 28 refusals 17 frames 19180"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "main-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 745 trajectories 28 refusals 17 frames 19180",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 745 trajectories 28 refusals 17 frames 19180"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "s2-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "s2-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "s3-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "s3-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "s4-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "s4-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-proj-ai-style14/negatives/n2/results.json",
+  "total": 24,
+  "counts": {
+   "DETECTED": 24
+  },
+  "reruns": [
+   {
+    "name": "ai0-ge-5",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-proj-ai-style14/negatives/n2/ai0-ge-5/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 0: frame 4: velocity.Y Lean 1082549862 native 1082130432; input {\"fixture\":{\"h\":150,\"rock\":90,\"scene\":\"flat\",\"seed\":42,\"surface\":60,\"w\":20",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 1,
+  "mutantKinds": [
+   [
+    "ai0-ge-5",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "ai0-nan-order",
+    "float NaN order",
+    "DETECTED"
+   ],
+   [
+    "ai0-reset-6",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ai0-reset-dropped",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "rolling-vy-ne",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "rolling-vx-guard-dropped",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "friction-ulp",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "friction-div",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "stop-hi-float32",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "stop-lo-float32",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "stop-or",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "stop-flag-not-set",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "gravity-ulp",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "gravity-sign",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "gravity-outside-block",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "spin-ulp",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "spin-sign",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "spin-before-physics",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "cap-ulp",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "cap-nan-order",
+    "float NaN order",
+    "DETECTED"
+   ],
+   [
+    "guard-type-dropped",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "guard-aistyle-dropped",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "rolling-vy-signed-zero",
+    "float compare",
+    "DETECTED"
+   ],
+   [
+    "cap-moved-before-gravity",
+    "order",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalProjAiStyle14.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalProjAiStyle14.lean:18: the same original method and are not ported here), so a caller can tell \"not ported\" from \"ported and unchanged\". There are no",
+     "Lean4Terria/OriginalProjAiStyle14.lean:20: `Main.rand` counter is unchanged across every call)."
+    ]
+   },
+   "Float64": {
+    "count": 3,
+    "first": [
+     "Lean4Terria/OriginalProjAiStyle14.lean:50: def kStopLo : Float := Float.ofBits 0xBF847AE147AE147B",
+     "Lean4Terria/OriginalProjAiStyle14.lean:51: def kStopHi : Float := Float.ofBits 0x3F847AE147AE147B",
+     "Lean4Terria/OriginalProjAiStyle14.lean:64: if Float.lt kStopLo s.velX.toFloat && Float.lt s.velX.toFloat kStopHi then"
+    ]
+   }
+  },
+  "allowed": 0
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 24,
+  "categories": {
+   "arith": 3,
+   "boundary": 1,
+   "branch": 4,
+   "callee": 1,
+   "compare": 3,
+   "constant": 7,
+   "flag": 1,
+   "float": 9,
+   "order": 4,
+   "state": 1
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 2
+}

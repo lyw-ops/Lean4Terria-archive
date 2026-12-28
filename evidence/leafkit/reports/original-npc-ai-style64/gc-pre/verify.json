@@ -1,0 +1,639 @@
+{
+ "leaf": ".lake/original-npc-ai-style64",
+ "time": "2026-11-21T03:16:25",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan Float64: 1 (e.g. Lean4Terria/OriginalNpcAiStyle64.lean:350: if !day || Float.lt (ws + 10.0) (s.posY / k16).toFloat then)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 524,
+  "unbound": 43,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-npc-ai-style64/builds/b4/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 1,
+   "evidence/ok": 517,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "e7babdd5fa1f391f9d049581c901a60b06bc3c9ad777e502e26c51fe491c678e"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "481adc23be0c00259889fbf860938800551b126c6a6bb12411f55d7751b7f4ff"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "c37ebccd8db017c49523208d4a29d21f312b73475691f9c497bc4a1648d275a3"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "c67388dee5e71668a3325c0e60112db24b1148d682b3821e300521d8239309bb"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "76977fa2405fc12b811fd27f81accfee91bcf58f6192bb34cbbffd173b65de08"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "6aea7e54ece11cb7ccfa33d2ed1d9e7fcf338dbe4c0aa567d94db5e8f5edb637"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-arm64-20261121-025520.corpusSha256",
+    "sha256": "512445c27fa67320e01125a59f358d691b6b6a039429b6f2b2cba1a63e4333b3"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-arm64-20261121-025520.probeSourceSha256",
+    "sha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-arm64-20261121-025520.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-arm64-20261121-025520.patchedTerrariaExeSha256",
+    "sha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520.corpusSha256",
+    "sha256": "512445c27fa67320e01125a59f358d691b6b6a039429b6f2b2cba1a63e4333b3"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520.probeSourceSha256",
+    "sha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/main-x86_64-20261121-025520.patchedTerrariaExeSha256",
+    "sha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520.corpusSha256",
+    "sha256": "f6ba6d5b5aa64f0befca3d858a5877423a8739b23721c6d10ec650c617b99807"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520.probeSourceSha256",
+    "sha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/s1-arm64-20261121-025520.patchedTerrariaExeSha256",
+    "sha256": "d654b6c011932c12f98c9e1aaf961096db4d6e6a2130d7d39d79533b1ec4f9dc"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/s1-x86_64-20261121-025549.corpusSha256",
+    "sha256": "4d87f50e0a1651ba3a9c61dd690739424426f41b02f51a254de107de8b979819"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-npc-ai-style64/captures/s1-x86_64-20261121-025549.probeSourceSha256",
+    "sha256": "591ea41fc995f7ce04e94f13e802a5c3053d2023c061cd2f69dadfab94e5a357"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "main-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 68 trajectories 68 frames 43440",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "main-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 68 trajectories 68 frames 43440",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "s1-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 520 trajectories 0 frames 520",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "s1-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 520 trajectories 0 frames 520",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "s2-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 520 trajectories 0 frames 520",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "s2-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 520 trajectories 0 frames 520",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x-arm64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 784 trajectories 0 frames 784",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x-x86_64",
+   "exe": ".lake/original-npc-ai-style64/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS records 784 trajectories 0 frames 784",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-npc-ai-style64/negatives/n1/results.json",
+  "total": 66,
+  "counts": {
+   "DETECTED": 64,
+   "SURVIVED": 2
+  },
+  "reruns": [
+   {
+    "name": "float-sqrt-single",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-npc-ai-style64/negatives/n1/float-sqrt-single/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "arith-shr-vs-div",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-npc-ai-style64/negatives/n1/arith-shr-vs-div/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "nan-gt-unordered",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-npc-ai-style64/negatives/n1/nan-gt-unordered/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 36: frame 0: localAI[1] Lean 1065353216 native 0; input {\"day\":true,\"fixture\":{\"h\":150,\"rock\":90,\"scene\":\"cave\",\"seed\":42,\"surface\":60,\"w\"",
+    "status": "SAME"
+   }
+  ],
+  "equivalenceChecks": {
+   "float-sqrt-single": {
+    "rc": 0,
+    "tail": "float sqrt equivalence: 0 differing of 2^32\n"
+   },
+   "arith-shr-vs-div": {
+    "rc": 0,
+    "tail": "shr/div threshold equivalence: 0 differing\n"
+   }
+  },
+  "equivalent": {
+   "float-sqrt-single": "(float)Math.Sqrt((double)x) equals the correctly rounded float square root for every binary32 x (53 >= 2*24+2), so Float32.sqrt gives identical bits; checks/sqrt_equiv.c verifies it exhaustively over ",
+   "arith-shr-vs-div": "the Faeling only compares its centre tile with 40 and maxTiles-40 (>= 40 in any world); (int)v >> 4 and (int)v / 16 differ only for negative v, where both are below every such threshold; checks/shr_eq"
+  },
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "nan-gt-unordered",
+    "NaN compare float",
+    "DETECTED"
+   ],
+   [
+    "nan-lt-unordered",
+    "NaN compare float",
+    "DETECTED"
+   ],
+   [
+    "nan-le-unordered",
+    "NaN compare float",
+    "DETECTED"
+   ],
+   [
+    "nan-eq-unordered",
+    "NaN compare float",
+    "DETECTED"
+   ],
+   [
+    "const-k001-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "const-k09-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "const-k03-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "const-kLb1-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "const-kLv1-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "const-kFf2-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "const-k79-eighty",
+    "constant arith",
+    "DETECTED"
+   ],
+   [
+    "const-kNeg02-ulp",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "float-sqrt-single",
+    "float arith",
+    "SURVIVED"
+   ],
+   [
+    "float-normalize-axis",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "float-recip-div",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "float-ease-order",
+    "float arith order",
+    "DETECTED"
+   ],
+   [
+    "boundary-le-timer",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-far-700",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-far-1000",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-far-850",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-above-player",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-glow-gt3",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-timer1",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-edge-left",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-edge-right",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-edge-top",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-edge-bottom",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-scan-100",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "boundary-scan-150",
+    "boundary compare",
+    "DETECTED"
+   ],
+   [
+    "state-speed-cap-x",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "branch-flag2",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-liquid",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-solid",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-day-arm",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-netmode",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-rotation-type",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-faeling-type",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-scan-damage",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-scan-friendly",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-scan-active",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-player-active",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-collide-x",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "branch-glow-type",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "order-draw-swap",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "order-target-after-draw",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "state-netupdate",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "state-scale",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "state-scan-netupdate",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "state-scan-cooldown",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "flag-edge-clear",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "flag-top-clear",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "state-top-velocity",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "callee-face",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "callee-light-args",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "callee-light-tile",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "constant-draw-range",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "constant-timer-range",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "constant-scale-range",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "constant-loop-up",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "constant-loop-down",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "constant-npc-loop",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "constant-inworld-fluff",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "arith-shr-vs-div",
+    "arith",
+    "SURVIVED"
+   ],
+   [
+    "arith-int-mul",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "arith-dirfrom",
+    "arith order",
+    "DETECTED"
+   ],
+   [
+    "arith-direction",
+    "arith",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalNpcAiStyle64.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalNpcAiStyle64.lean:350: if !day || Float.lt (ws + 10.0) (s.posY / k16).toFloat then"
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 66,
+  "categories": {
+   "arith": 9,
+   "boundary": 13,
+   "branch": 13,
+   "callee": 3,
+   "compare": 17,
+   "constant": 15,
+   "flag": 2,
+   "float": 15,
+   "order": 4,
+   "state": 6
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 58
+}

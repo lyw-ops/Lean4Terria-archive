@@ -1,0 +1,7 @@
+{
+ "_comment": "leafkit tiers: verify checks a leaf against the tier its leaf.json (or legacy adapter) declares. Categories are the normalised mutant kinds (kit/tier.py CATEGORIES).",
+ "float": {"arches": ["arm64", "x86_64"], "minMutants": 15, "minCategories": 5, "requiredCategories": {"float": 2},
+           "why": "float code: CPU-dependent NaN/rounding paths need both architectures and float-specific controls"},
+ "int": {"arches": ["arm64"], "minMutants": 10, "minCategories": 4, "requiredCategories": {}, "forbidFloat": true,
+         "why": "integer/bool-only code is architecture-independent: arm64 only, fewer controls"}
+}

@@ -1,0 +1,123 @@
+import Lean4Terria.OriginalMiningTools
+import Lean4Terria.OriginalHealingPotions
+import Lean4Terria.OriginalItemUse
+
+/-!
+# Player item actions: the `ItemCheck` / `Player.Update` dispatch owned by main B
+
+Glue between the session's per-update player step and the released action leaves. Every action keeps the
+leaf's own state types; the session owns the fields and calls these entries at the native positions.
+
+* Pickaxes (`OriginalMiningTools`, Root ACCEPT-WITH-NOTES, sources `9d63d03b…`/`c9fdd8c2…`): the
+  `ItemCheck` caller recipe that the leaf's native replay verified on all 4544 + 680 frames —
+  `Timing.advance held useAnimation` (start/renew, then both decrements), `toolTime := itemTime`,
+  `releaseUseItem := !controlUseItem`, then `ItemCheck_UseMiningTools`; a returned `itemTime` is stored
+  directly (`itemTimeMax` untouched).
+* Quick heal / quick mana (`OriginalHealingPotions`, Root ACCEPT-WITH-NOTES, `165e5dbd…`): the
+  `Player.Update` key gates IL_0d87..0dd3 (desktop `Player.Update`, `.lake/original-mining/1.4.5.8/il`):
+  `if controlQuickHeal { if releaseQuickHeal QuickHeal(); releaseQuickHeal = false } else releaseQuickHeal = true`,
+  then the same for mana. The radial-quickbar path (IL_14e9/14f9, gamepad) is not wired.
+
+Outside this module (the session decides): routing a pickaxe target that the leaf reports `unsupported`
+(chests, banks, trees, gravestones, …) to its owner before accepting any partial result, sharing ONE
+`Player.hitTile` table between pickaxe/hammer/axe (`OriginalMiningTools.State.hits`), and the swing sound /
+swing dust draws of `ItemCheck` outside `ItemCheck_UseMiningTools`.
+-/
+namespace Lean4Terria.OriginalPlayerActions
+
+open OriginalCollision (Vector)
+
+/-! ## Dispatch -/
+
+/-- What `ItemCheck` does with the held item type, for the actions wired here. -/
+inductive Action where
+  | pickaxe (pick : OriginalMiningTools.Pickaxe)
+  | none
+deriving Inhabited
+
+/-- `Item.SetDefaults` stats of the pickaxes the mining leaf verified natively. -/
+def actionOf (itemType : Nat) : Action :=
+  match itemType with
+  | 3509 => .pickaxe OriginalMiningTools.copperPickaxe
+  | 1 => .pickaxe OriginalMiningTools.ironPickaxe
+  | 3521 => .pickaxe OriginalMiningTools.goldPickaxe
+  | 103 => .pickaxe OriginalMiningTools.nightmarePickaxe
+  | _ => .none
+
+/-! ## Pickaxe use -/
+
+/-- The local player's fields the pickaxe path reads, as they are when `ItemCheck` starts this frame. -/
+structure PickaxeInput where
+  timing : OriginalItemUse.Timing
+  /-- `controlUseItem` of this update. -/
+  held : Bool
+  poundRelease : Bool
+  position : Vector
+  width : Nat := 20
+  height : Nat := 42
+  pickSpeed : Float32
+  noBuilding : Bool
+  /-- `Player.tileTargetX/Y`. -/
+  target : Int × Int
+
+structure PickaxeResult where
+  /-- The player as `ItemCheck_UseMiningTools` saw it on entry (after the swing bookkeeping). -/
+  swing : OriginalMiningTools.Swing
+  timing : OriginalItemUse.Timing
+  /-- `Player.releaseUseItem` after `ItemCheck` (`!controlUseItem`). -/
+  releaseUseItem : Bool
+  outcome : OriginalMiningTools.Outcome
+
+/-- One `ItemCheck` of a held pickaxe (the verified caller recipe, then `ItemCheck_UseMiningTools`). -/
+def usePickaxe (rules : OriginalMiningTools.Rules) (pick : OriginalMiningTools.Pickaxe) (input : PickaxeInput)
+    (state : OriginalMiningTools.State) : PickaxeResult :=
+  let timing := input.timing.advance input.held pick.useAnimation
+  let swing : OriginalMiningTools.Swing :=
+    { position := input.position, width := input.width, height := input.height
+      itemAnimation := timing.itemAnimation, toolTime := timing.itemTime
+      controlUseItem := input.held, releaseUseItem := !input.held, poundRelease := input.poundRelease
+      noBuilding := input.noBuilding, pickSpeed := input.pickSpeed, target := input.target }
+  let outcome := OriginalMiningTools.useMiningTools rules pick swing state
+  let timing := match outcome.itemTime with
+    | some t => { timing with itemTime := t }
+    | none => timing
+  { swing, timing, releaseUseItem := !input.held, outcome }
+
+/-! ## Quick heal / quick mana -/
+
+structure QuickKeys where
+  controlQuickHeal : Bool
+  releaseQuickHeal : Bool
+  controlQuickMana : Bool
+  releaseQuickMana : Bool
+deriving BEq, Repr, Inhabited
+
+structure QuickResult where
+  player : OriginalHealingPotions.Player
+  rng : OriginalPlayerLiquidHealth.Rng
+  keys : QuickKeys
+  /-- Ordered effects of the QuickHeal call, then of the QuickMana call. -/
+  effects : Array OriginalHealingPotions.Effect
+
+/-- `Player.Update` IL_0d87..0dd3: the QuickHeal gate, then the QuickMana gate. -/
+def quickKeys (player : OriginalHealingPotions.Player) (rng : OriginalPlayerLiquidHealth.Rng)
+    (keys : QuickKeys) : QuickResult := Id.run do
+  let mut player := player
+  let mut rng := rng
+  let mut keys := keys
+  let mut effects : Array OriginalHealingPotions.Effect := #[]
+  if keys.controlQuickHeal then
+    if keys.releaseQuickHeal then
+      let o := OriginalHealingPotions.quickHeal player rng
+      player := o.player; rng := o.rng; effects := effects ++ o.effects
+    keys := keys
+  else keys := { keys with releaseQuickHeal := true }
+  if keys.controlQuickMana then
+    if keys.releaseQuickMana then
+      let o := OriginalHealingPotions.quickMana player rng
+      player := o.player; rng := o.rng; effects := effects ++ o.effects
+    keys := { keys with releaseQuickMana := false }
+  else keys := { keys with releaseQuickMana := true }
+  return { player, rng, keys, effects }
+
+end Lean4Terria.OriginalPlayerActions

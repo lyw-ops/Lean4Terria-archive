@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/coin-whole-strip/src.lean	2026-11-18 03:00:37
+@@ -228,7 +228,7 @@
+     Except String (Array Sprite × Float32) := do
+   let tex := s!"Images/Coin_{type - 71}"
+   let (tw, th) ← cat.tex tex
+-  let fh := th / 8
++  let fh := th
+   let fr : OriginalForestChatLayout.Rect := ⟨0, frame * fh, tw, fh⟩
+   let fit : Float32 :=
+     if natF tw > 32 || natF fh > 32 then (if tw > fh then 32 / natF tw else 32 / natF fh) else 1

@@ -1,0 +1,4 @@
+cc19e7eebcb4ed739dd3a8d9d2112b11636cfea6bb2916635787a0a69d27492f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/atlas-row-missing/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+0a7e15990f78f617c5fe468eafc7347b7b005a97dc144912a8fd309abdbf8c63  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/atlas-row-missing/OriginalHeldItemLight.olean
+470a791a7a80cf000888292e4c4daff9a6cd346dadada2c3804472664f3f8442  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/atlas-row-missing/replay

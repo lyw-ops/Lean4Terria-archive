@@ -1,0 +1,584 @@
+{
+ "leaf": ".lake/original-accessory-movement",
+ "time": "2026-11-20T22:40:41",
+ "format": "leafkit/1",
+ "defects": [
+  "negatives claim SURVIVED=3 but results have 2"
+ ],
+ "notes": [
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalAccessoryMovement.lean:26: `runSoundDelay`) are not modelled; they draw `Main.rand` and do not feed )",
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalAccessoryMovement.lean:82: | _ => none)"
+ ],
+ "reject": [],
+ "holes": {
+  "ceiling-stop-0.02": "UNREACHABLE in scope (Root decision 2026-11-20: accepted, not extended to slopes). Update IL_8d5d reads Collision.up and then stores velocity.Y = 0.01 (IL_8d6a). Between Player.SlopingCollision (IL_8c6b) and IL_8d5d only StepConveyorBelt runs and nothing stores Collision.up. Player.SlopingCollision "
+ },
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 359,
+  "unbound": 46,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-accessory-movement/builds/b1/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 8,
+   "evidence/archived": 40,
+   "evidence/ok": 305,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "7f10e4204708835f4ca8e6e718d76a15d46aa1263bf648259ae09d57323aaea4"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "2eaa2ef6d64abb017f16f5d5dfd82202c19f0ddb61b9929d70006ffcbafac179"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "653fc66a73c0a264ebf074821eb4c7f9a6465d6d27fa270da3388fe70ef1ecfa"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "e98901384ec078534fdf25ac2d664d1e95182571684328950532202849d6fba5"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "200be67e62abeab1f6fd07b5d3bac12e0d225a522e043b3838cf3dc9dad603eb"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "8b15c0d71bde358c9894adb6b4d1cafe506248655b2a7cc91d84b5b5e3e41b33"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-dyscbm8j.corpusSha256",
+    "sha256": "aa3201ba15b2a4d6c424c0a0211aa999ee3957493f57d445351f197277a3e203"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-dyscbm8j.probeSourceSha256",
+    "sha256": "b6b12529875269343a38d82c9c4c4ec5a39be2cc51b7cd303e2fc9097d63edb1"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-dyscbm8j.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-x86_64-sn0l3bti.corpusSha256",
+    "sha256": "aa3201ba15b2a4d6c424c0a0211aa999ee3957493f57d445351f197277a3e203"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-x86_64-sn0l3bti.probeSourceSha256",
+    "sha256": "b6b12529875269343a38d82c9c4c4ec5a39be2cc51b7cd303e2fc9097d63edb1"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-x86_64-sn0l3bti.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-pn0majn3.corpusSha256",
+    "sha256": "1b7c196f7a13d48ca2a6364a4aa81e7af742d79e715ae42563f07c9100ce98f7"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-pn0majn3.probeSourceSha256",
+    "sha256": "1e25c08f7b2f743663524a7549b9d0c2e40e12e1f0ec4bc021b02165ff7241de"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-pn0majn3.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-x86_64-zf_3gjw1.corpusSha256",
+    "sha256": "1b7c196f7a13d48ca2a6364a4aa81e7af742d79e715ae42563f07c9100ce98f7"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-x86_64-zf_3gjw1.probeSourceSha256",
+    "sha256": "1e25c08f7b2f743663524a7549b9d0c2e40e12e1f0ec4bc021b02165ff7241de"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-x86_64-zf_3gjw1.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-bi0woftv.corpusSha256",
+    "sha256": "a536885a0ed5a64fff466e9e7ae12d124a51ae9b2d5fbd310873929dfe0c7e28"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-accessory-movement/captures/traj-arm64-bi0woftv.probeSourceSha256",
+    "sha256": "c19a4b4ded45adad57abb3643a6c510dec49d9d6a87a4147a33f322d1e2f1a92"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-accessory-movement/gc/GC-20261120-224026.json",
+   "archive": "1 chunk(s)",
+   "members": 1516,
+   "archived": 40
+  }
+ ],
+ "replay": [
+  {
+   "name": "traj-20261127-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261127-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261126-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261126-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261124-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261124-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261123-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261123-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261121-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-20261121-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-accessory-movement/negatives/n1/results.json",
+  "total": 42,
+  "counts": {
+   "DETECTED": 39,
+   "SURVIVED": 2,
+   "HOLE": 1
+  },
+  "reruns": [
+   {
+    "name": "refresh-autojump-dropped",
+    "recorded": "SURVIVED",
+    "exe": ".lake/leafkit/reports/original-accessory-movement/gc-post/rebuild/gc-extract/negatives/n1/refresh-autojump-dropped/build/replay",
+    "fromArchive": true,
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "wallslide-epsilon",
+    "recorded": "SURVIVED",
+    "exe": ".lake/leafkit/reports/original-accessory-movement/gc-post/rebuild/gc-extract/negatives/n1/wallslide-epsilon/build/replay",
+    "fromArchive": true,
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "ceiling-stop-0.02",
+    "recorded": "HOLE",
+    "exe": ".lake/leafkit/reports/original-accessory-movement/gc-post/rebuild/gc-extract/negatives/n1/ceiling-stop-0.02/build/replay",
+    "fromArchive": true,
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "jumpBoost-speed-6.5",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-accessory-movement/gc-post/rebuild/gc-extract/negatives/n1/jumpBoost-speed-6.5/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL case 1 frame 0 ctl 01000 items #[1163, 975, 984, 3201, 976]: [jumpSpeed lean 40D00000 native 40D051EC]",
+    "status": "SAME"
+   },
+   {
+    "name": "dash-decay-0.99",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-accessory-movement/gc-post/rebuild/gc-extract/negatives/n1/dash-decay-0.99/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL case 4 frame 74 ctl 11000 items #[3200, 159, 212, 984]: [pos.x lean 44285623 native 44285844, pos.y lean 449945C2 native 449945C3, vel.x lean 41839129 nati",
+    "status": "SAME"
+   },
+   {
+    "name": "refresh-assigns",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-accessory-movement/gc-post/rebuild/gc-extract/negatives/n1/refresh-assigns/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL case 29 frame 27 ctl 01000 items #[984]: [cja.cloud lean 0 native 1]",
+    "status": "SAME"
+   }
+  ],
+  "equivalenceChecks": {
+   "wallslide-epsilon": {
+    "rc": 0,
+    "tail": "checked 33554432 float32 g in [0.0625,1): 0 differences\n"
+   }
+  },
+  "equivalent": {
+   "refresh-autojump-dropped": "ResetEffects clears justJumped and the start-jump block of JumpMovement sets it only under sliding || vy == 0, which already refreshes the double jumps, so (autoJump && justJumped) adds nothing (Root ",
+   "wallslide-epsilon": "-g + 1E-05f and -g + nextafter(1E-05f) are bit-identical for every float32 g in [0.0625, 1) (exhaustive, checks/wallslide_epsilon.py)"
+  },
+  "rerunCount": 6,
+  "mutantKinds": [
+   [
+    "jumpBoost-speed-6.5",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "jumpBoost-height-19",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "jumpSpeedBoost-dropped",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "blizzard-height-1.4",
+    "state flag",
+    "DETECTED"
+   ],
+   [
+    "cloud-height-0.7",
+    "state flag",
+    "DETECTED"
+   ],
+   [
+    "sandstorm-height-x2",
+    "state flag",
+    "DETECTED"
+   ],
+   [
+    "fart-height-x3",
+    "state flag",
+    "DETECTED"
+   ],
+   [
+    "sail-height-1.2",
+    "state flag",
+    "DETECTED"
+   ],
+   [
+    "extra-jump-priority",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "refresh-autojump-dropped",
+    "branch flag",
+    "SURVIVED"
+   ],
+   [
+    "air-clear-dropped",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "cancel-visuals-dropped",
+    "branch state",
+    "DETECTED"
+   ],
+   [
+    "wall-jump-direction",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "hold-jump-speed",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "run-boost-sandstorm",
+    "constant arith",
+    "DETECTED"
+   ],
+   [
+    "run-boost-blizzard",
+    "constant arith",
+    "DETECTED"
+   ],
+   [
+    "sandstorm-flag-dropped",
+    "constant arith",
+    "DETECTED"
+   ],
+   [
+    "sandstorm-turn-lock",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "dash-speed-16",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "eoc-dash-speed-14",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "dash-decay-0.99",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "dash-delay-21",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "double-tap-window-14",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "dash-wall-halving-dropped",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "eoc-timer-14",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "wallslide-epsilon",
+    "float epsilon",
+    "SURVIVED"
+   ],
+   [
+    "claws-slide-speed",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "wall-upper-tile-dropped",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "ninja-gear-additive",
+    "table constant",
+    "DETECTED"
+   ],
+   [
+    "tiger-gear-plus1",
+    "table constant",
+    "DETECTED"
+   ],
+   [
+    "flurry-boots-dropped",
+    "table constant",
+    "DETECTED"
+   ],
+   [
+    "horseshoe-balloon-no-fall",
+    "table constant",
+    "DETECTED"
+   ],
+   [
+    "release-flags-swapped",
+    "flag order",
+    "DETECTED"
+   ],
+   [
+    "move-speed-not-on-max",
+    "flag state",
+    "DETECTED"
+   ],
+   [
+    "gfx-offset-clamp-30",
+    "boundary constant",
+    "DETECTED"
+   ],
+   [
+    "ceiling-stop-0.02",
+    "constant",
+    "HOLE"
+   ],
+   [
+    "fall-ignores-horseshoe",
+    "callee flag",
+    "DETECTED"
+   ],
+   [
+    "velocity-clamp-16",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "conveyor-round-trip-dropped",
+    "float rounding",
+    "DETECTED"
+   ],
+   [
+    "conveyor-gfx-threshold-3",
+    "boundary float compare",
+    "DETECTED"
+   ],
+   [
+    "resize-round-trip-dropped",
+    "float rounding",
+    "DETECTED"
+   ],
+   [
+    "refresh-assigns",
+    "state",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalAccessoryMovement.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalAccessoryMovement.lean:26: `runSoundDelay`) are not modelled; they draw `Main.rand` and do not feed back into movement."
+    ]
+   },
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalAccessoryMovement.lean:82: | _ => none"
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 42,
+  "categories": {
+   "arith": 5,
+   "boundary": 3,
+   "branch": 5,
+   "callee": 1,
+   "compare": 1,
+   "constant": 18,
+   "flag": 10,
+   "float": 9,
+   "order": 2,
+   "state": 9
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 96
+}

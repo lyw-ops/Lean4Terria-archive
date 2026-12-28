@@ -1,0 +1,31 @@
+{
+  "status": "RELEASED",
+  "formalSource": "Lean4Terria/OriginalOuterWeather.lean",
+  "formalSourceSha256": "2fcea4c4f7671b33511c9b446847231ef56e8d53ccf4965eac89689577609dd0",
+  "frozenDependencies": {
+    "OriginalForestClock.lean": "b82bef5cd51b081b7e71728194aa9611e82b2dc00304f2e3d86e9dad00969e98",
+    "OriginalSlimeRain.lean": "32057b6f9732e3253730f19ec6ef7ffc07db60c70a7631c7248104defc4f8c50",
+    "OriginalWorldWeather.lean": "19377fc67cbffcde3e1fba0aa2fe9a2922a5fb4f8b6919c7133a647d7586f896"
+  },
+  "acceptedCompleteMethods": 33116,
+  "weatherHelperCalls": 32396,
+  "cameraGetterCalls": 720,
+  "continuousCalls": 17664,
+  "continuousTraces": 18,
+  "compiledLinkedRuntimeNegatives": 20,
+  "callerIntegrated": false,
+  "completeFrame": false,
+  "completeGame": false,
+  "evidence": {
+    "build-positive-camera/receipt.json": "e183ba4eb1f20b01858de83a8b4efa96b1125e73113ede2924845c0212ff5b90",
+    "build-positive/receipt.json": "d08b56a931fe5fd8a3671c68319782ef480142374019bcf6de46b9e530f8a6eb",
+    "capture-l6_zh2w1/native.json": "79b40889533adda47598cf177df7e014960debad53e0b3d59afdb8182c877d12",
+    "capture-r1488anj/native.json": "8778c103b5c8fe5e1443822b8d0dda3eca3d9ad29a176bbc04ce8f076ea89006",
+    "capture-yj33wffc/native.json": "7f44412f8148e6071c1a099ce0ac41b3d1f27701cdf53be5e805c657f2625879",
+    "capture-79ccofit/native.json": "9a97673414f53b2b755a9f0a44a3fa2a1ff3eeb544cfcb73cd60363ec97778f1",
+    "negative-controls-fixed/results.json": "f8f3da27ded774c85064f41bd1bc77f6a8b17953c705ed93879a3e468a956eb3",
+    "INTERFACE.md": "d8e24e1b729aae9f0f14e6598085fe2e5d18505ee2fc76dcc5e5bf2e669f0a7a",
+    "STATE-ORDER.md": "a3175f3b73ad79c03c06201e38ad1b5f31215c3d2042fde4b422de3ffcce1b2b",
+    "REPORT.md": "0c93a7f9adbfd0667028d8e8e77dc54d2833b778800a061035fa57fdd0d7c4d0"
+  }
+}

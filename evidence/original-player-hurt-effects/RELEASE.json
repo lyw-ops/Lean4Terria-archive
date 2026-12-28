@@ -1,0 +1,96 @@
+{
+  "status": "RELEASE",
+  "owner": "/root/scene_metrics_clock",
+  "formalSources": {
+    "Lean4Terria/OriginalPlayerHurtEffects.lean": "dafd3cd1e19bb1d7ef7bd7d5d5914046811303c2910ff7bae0fc75672a6f2d7f",
+    "Lean4Terria/OriginalBloodDust.lean": "9751af862ef89de08b174b39c22b615c83389a671f144ea4c3ece25b15b3e9aa"
+  },
+  "actualFrozenBuildReceipt": "frozen-build/receipt.json",
+  "frozenBuildReceiptSha256": "b89dad02218a73f10640e353cce57d43e4923f3f2250d092fbbdc4fb5943648a",
+  "frozenBinarySha256": "e1ed60ffab9e59bff4ef3c475d487022b17ae0a36efb84dd1b8d56d4ee691918",
+  "nativeStatistics": {
+    "formalSources": {
+      "Lean4Terria/OriginalPlayerHurtEffects.lean": "dafd3cd1e19bb1d7ef7bd7d5d5914046811303c2910ff7bae0fc75672a6f2d7f",
+      "Lean4Terria/OriginalBloodDust.lean": "9751af862ef89de08b174b39c22b615c83389a671f144ea4c3ece25b15b3e9aa"
+    },
+    "blood": {
+      "path": "blood-sg1o_2sq/native.json",
+      "sha256": "9c3e81c6dffdb1b445922df73fc9aef1341a9258cb9ab9419580084f3427c813",
+      "scenarios": 17,
+      "updates": 2190,
+      "draws": 2072,
+      "sprites": 10755,
+      "colorPairs": 84
+    },
+    "hurt": {
+      "path": "hurt-q2x50h6l/native.json",
+      "sha256": "06231d6e819d73310ecab3b464f1d48fe3d5b84cd763d0384bba7409d06b87d2",
+      "wholePlayHurtSound": 507,
+      "wholeHurtAttempts": 230,
+      "expectedFontErrors": 6,
+      "timelines": 7,
+      "ticks": 1050,
+      "draws": 798,
+      "sprites": 2486,
+      "otherTextAttempts": 63,
+      "audioOperations": 460
+    }
+  },
+  "finalFormalCompiledLinkedRuntimeNegatives": 21,
+  "controls": "controls/results.json",
+  "controlsComparisonProgram": "Replay.controls-baseline.lean",
+  "finalPositiveProgram": "Replay.lean (adds exact raw HP stage check; same final two formal module sources)",
+  "callerMethodParityCount": 8,
+  "officialVsRecordingTemplateAudioMethodParityCount": 56,
+  "guardReceipts": [
+    {
+      "path": "blood-sg1o_2sq/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-2mtq4cfu/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-a_7hf_d7/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-drdyvv8k/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-merkli37/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-q2x50h6l/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-s9d66jb6/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "hurt-x8uj_36g/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "voice-audit/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    }
+  ],
+  "rawLifeBoundary": "prefix-life-boundary.json; old OriginalPlayerHurtText left frozen for Root/Claude",
+  "sharedFilesChangedByThisWorker": false,
+  "scope": "ordinary client method execution with declared no-device/no-GPU resource projections, not whole desktop/GUI/listening/local KillMe",
+  "handoff": "Root/Claude owns integration; this worker stops, no appended Codex task"
+}

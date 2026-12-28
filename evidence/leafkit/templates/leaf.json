@@ -1,0 +1,23 @@
+{
+ "leaf": "short description of the assigned leaf",
+ "tier": "float | int  (see templates/tiers.json: float = both arches + ~15 controls, int = arm64 + ~10)",
+ "formal": ["Lean4Terria.OriginalYourLeaf"],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [{"name": "main", "cases": "cases.ndjson", "args": [], "timeout": 3600}],
+ "replay": [
+  {"name": "arm64", "args": ["{corpus:main-arm64}"]},
+  {"name": "x86_64", "args": ["{corpus:main-x86_64}"]}
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {"name": {"why": "argument", "check": "optional command, exit 0 = proved"}},
+ "holes": {"name": "why it cannot be detected with the current fixtures (not equivalent)"},
+ "scanAllow": {"Float64": ["regex of lines where the original also uses double"]},
+ "originalMethods": ["Terraria.Type::Method"],
+ "scope": "what is covered",
+ "limits": ["what is not covered, and why"],
+ "evidence": ["gen_cases.py"]
+}

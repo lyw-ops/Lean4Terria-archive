@@ -1,0 +1,219 @@
+{
+ "client-water-candle": {
+  "ticks": 928,
+  "liveAfterEmit": 3752,
+  "lights": 903,
+  "updateDust": 928,
+  "sha256": "9a62447b96c74f09db3c37c55a7f47f5f1f4df4cd89a15b5a9da2ab0b98fed71"
+ },
+ "client-peace-candle": {
+  "ticks": 928,
+  "liveAfterEmit": 2668,
+  "lights": 823,
+  "updateDust": 928,
+  "sha256": "f7f19f507c5a21ecc706c92c4f7611d8f531cdc5304c9a2e737a8c727756e734"
+ },
+ "client-shadow-candle": {
+  "ticks": 928,
+  "liveAfterEmit": 0,
+  "lights": 823,
+  "updateDust": 928,
+  "sha256": "681e01d45ec5bbb87306e0645b5efd6d5560f2cfc3ab3fb5d2ced5b972c03e72"
+ },
+ "client-candle": {
+  "ticks": 928,
+  "liveAfterEmit": 1026,
+  "lights": 823,
+  "updateDust": 928,
+  "sha256": "185289a038dabf865fe72d86e5807ef867bd9fcf2d30b6d277b634523bbc0526"
+ },
+ "client-platinum-candle": {
+  "ticks": 928,
+  "liveAfterEmit": 1223,
+  "lights": 823,
+  "updateDust": 928,
+  "sha256": "e965d4cc4ca4f27bbde2718a64bac29e0979631cabd1089de6339a9bb0a50239"
+ },
+ "client-torch": {
+  "ticks": 928,
+  "liveAfterEmit": 926,
+  "lights": 823,
+  "updateDust": 928,
+  "sha256": "3f0e5a711cdef5ecae5cae74576b8d2cb35e4d209d9a4f2a2c37a3a1d017228d"
+ },
+ "client-every-torch": {
+  "ticks": 3600,
+  "liveAfterEmit": 3559,
+  "lights": 2805,
+  "updateDust": 3600,
+  "sha256": "c66eb27a947c04124f9a7ca3e6b068b8b848afd88118caf0cbb9f8172be28dc8"
+ },
+ "client-biome-torch": {
+  "ticks": 1050,
+  "liveAfterEmit": 520,
+  "lights": 1050,
+  "updateDust": 1050,
+  "sha256": "1357be5ab77bef74daf692bd0272828189d283ee31577b3a6d81509e571f1195"
+ },
+ "client-biome-torch-remix": {
+  "ticks": 60,
+  "liveAfterEmit": 7,
+  "lights": 60,
+  "updateDust": 60,
+  "sha256": "569c8888d36d7dd9612c37dc29c6d9de577b1e39040bca5c324c007b9d389c5e"
+ },
+ "client-glowsticks": {
+  "ticks": 510,
+  "liveAfterEmit": 0,
+  "lights": 450,
+  "updateDust": 510,
+  "sha256": "643b8d009128f16ea48d68302e49cb845f281d868f44715350815170def641b9"
+ },
+ "client-switching": {
+  "ticks": 1229,
+  "liveAfterEmit": 1595,
+  "lights": 980,
+  "updateDust": 1229,
+  "sha256": "79ba99d1e4fcb94ebd405739673033bc9020f3a65500df72cee5fc33986e01a3"
+ },
+ "client-rotation": {
+  "ticks": 800,
+  "liveAfterEmit": 1779,
+  "lights": 800,
+  "updateDust": 800,
+  "sha256": "18a761d17e3f8dc5d8388304fc62747f9b65f04b3b4586b1c13c02cb71ab82cf"
+ },
+ "client-torch-types-long": {
+  "ticks": 7200,
+  "liveAfterEmit": 20326,
+  "lights": 7200,
+  "updateDust": 7200,
+  "sha256": "1d08774f5324a92753700af612e30e0dda4cc936c67f9cc20b0477ac06769452"
+ },
+ "client-water-candle-long": {
+  "ticks": 3000,
+  "liveAfterEmit": 11211,
+  "lights": 3000,
+  "updateDust": 3000,
+  "sha256": "b09f56678af4a1623523e91e3f1b7a1fa4327b1076dd206cc1744b6fc1581e1b"
+ },
+ "client-peace-candle-long": {
+  "ticks": 3000,
+  "liveAfterEmit": 9751,
+  "lights": 3000,
+  "updateDust": 3000,
+  "sha256": "1afc62d44781f672a960686372de6b286ccf5b11837b08018b797117944a7ca3"
+ },
+ "client-bottom-edge": {
+  "ticks": 2160,
+  "liveAfterEmit": 6397,
+  "lights": 2160,
+  "updateDust": 2160,
+  "sha256": "cd558453b4e444b4d60440ac5f59789d897155fb7ee528829831b4ba10657fe9"
+ },
+ "client-offscreen": {
+  "ticks": 320,
+  "liveAfterEmit": 0,
+  "lights": 320,
+  "updateDust": 0,
+  "sha256": "308df00790caa7215976c4dcc30390524d07ace9335e57bc5151920e04dab843"
+ },
+ "client-edge": {
+  "ticks": 400,
+  "liveAfterEmit": 2664,
+  "lights": 400,
+  "updateDust": 0,
+  "sha256": "f1ec2f37ae8945459a9cf11236da006b3929cf5c16e0b149e1d14c5c1dd2ff5a"
+ },
+ "client-pool-full": {
+  "ticks": 900,
+  "liveAfterEmit": 0,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "a162a942ed22cde6d8935f7828830ffffae4d89a73ecd31ee88e698edfd50f1e"
+ },
+ "client-pool-last": {
+  "ticks": 900,
+  "liveAfterEmit": 876,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "5b7c16f93f2d9b1404763a386249fa8f01d9b860051aed130b8dfbd9978d316a"
+ },
+ "client-pool-first": {
+  "ticks": 900,
+  "liveAfterEmit": 892,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "1d38f02c4a92a24bc08dfeef0c93913aebf80054a54c710b5910cbfc2fe489e0"
+ },
+ "client-pool-50": {
+  "ticks": 900,
+  "liveAfterEmit": 28196,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "24b8030871bbf1e94c52b2502a2bb9d27413216895039ad0a9bb935a3ad486ba"
+ },
+ "client-pool-60": {
+  "ticks": 900,
+  "liveAfterEmit": 25579,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "d3aa5a7cf1601250a07881686de0b9527cc62ac77728615932947945fdfcbbe5"
+ },
+ "client-pool-70": {
+  "ticks": 900,
+  "liveAfterEmit": 22760,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "6d48e3cce6f7a5eee734178bcb68975d2a26589d5c1a9c5dd4d38b6a040b2151"
+ },
+ "client-pool-80": {
+  "ticks": 900,
+  "liveAfterEmit": 13720,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "0979d861a8e4b343e6ac8f20edf5f491665fb5d482a90819c0e102e2f52276a7"
+ },
+ "client-pool-90": {
+  "ticks": 900,
+  "liveAfterEmit": 8780,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "4666c0965164fff4deca6cf568a1b4e7415d1703c44d5af6f2295fa56293a70a"
+ },
+ "client-pool-boundary": {
+  "ticks": 900,
+  "liveAfterEmit": 36736,
+  "lights": 900,
+  "updateDust": 0,
+  "sha256": "1774ad157cd3a687abbfa279627af560784ae995c1cce3f0ecc8802b9a8524c5"
+ },
+ "host-sentinel-gameMenu-dedServ": {
+  "ticks": 1950,
+  "liveAfterEmit": 0,
+  "lights": 1580,
+  "updateDust": 0,
+  "sha256": "7aab903b7bc1e9272289e82759319d91dcb0d732839ceb96ddc0d370c8ca6ab2"
+ },
+ "host-sentinel-netMode2-dedServ": {
+  "ticks": 1950,
+  "liveAfterEmit": 0,
+  "lights": 1580,
+  "updateDust": 0,
+  "sha256": "d47d895e8f6521309673a7942c9909363f2bbff7b815384739dff730d63c6552"
+ },
+ "host-sentinel-gameMenu-window": {
+  "ticks": 1950,
+  "liveAfterEmit": 0,
+  "lights": 1580,
+  "updateDust": 0,
+  "sha256": "2ca17598edc57a4ad7a68ecd6a122191a5e4ade8f0900e2f8de54d9899e71e21"
+ },
+ "host-declared-location": {
+  "ticks": 1740,
+  "liveAfterEmit": 0,
+  "lights": 1740,
+  "updateDust": 0,
+  "sha256": "b88540600c8ee8cc10f048a43f2c01b3bfe41e05ec07009934425c7f3c5b6919"
+ }
+}

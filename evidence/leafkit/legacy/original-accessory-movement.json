@@ -1,0 +1,80 @@
+{
+ "_comment": "leafkit verify adapter (hand-checked; replay/args from the leaf's controls.py and REVIEW.md)",
+ "formal": [
+  "Lean4Terria/OriginalAccessoryMovement.lean"
+ ],
+ "module": "Lean4Terria.OriginalAccessoryMovement",
+ "driver": "ReplayTraj.lean",
+ "receipts": [
+  "build-r10/receipt.json"
+ ],
+ "replay": [
+  {
+   "name": "traj-arm64-bi0woftv",
+   "exe": "build-r10/ReplayTraj",
+   "args": [
+    "traj-arm64-bi0woftv/corpus.txt",
+    "3"
+   ],
+   "expectFrom": "traj-arm64-bi0woftv/replay-r10.txt"
+  },
+  {
+   "name": "traj-arm64-9q1wdh1n",
+   "exe": "build-r10/ReplayTraj",
+   "args": [
+    "traj-arm64-9q1wdh1n/corpus.txt",
+    "3"
+   ],
+   "expectFrom": "traj-arm64-9q1wdh1n/replay-r10.txt"
+  },
+  {
+   "name": "traj-arm64-a84mwq6_",
+   "exe": "build-r10/ReplayTraj",
+   "args": [
+    "traj-arm64-a84mwq6_/corpus.txt",
+    "3"
+   ],
+   "expectFrom": "traj-arm64-a84mwq6_/replay-r10.txt"
+  }
+ ],
+ "negatives": {
+  "results": "negatives.ndjson",
+  "exe": [
+   "negatives-run2b/{name}/build/ReplayTraj",
+   "negatives-run2/{name}/build/ReplayTraj",
+   "negatives-run1/{name}/build/ReplayTraj"
+  ],
+  "exeSha": "executableSha256",
+  "mutantSource": [
+   "negatives-run2b/{name}/OriginalAccessoryMovement.lean",
+   "negatives-run2/{name}/OriginalAccessoryMovement.lean",
+   "negatives-run1/{name}/OriginalAccessoryMovement.lean"
+  ],
+  "argsList": [
+   [
+    "traj-arm64-bi0woftv/corpus.txt",
+    "3"
+   ],
+   [
+    "traj-arm64-9q1wdh1n/corpus.txt",
+    "3"
+   ],
+   [
+    "traj-arm64-a84mwq6_/corpus.txt",
+    "3"
+   ]
+  ],
+  "driver": "ReplayTraj.lean",
+  "module": "Lean4Terria.OriginalAccessoryMovement",
+  "equivalent": {
+   "wallslide-epsilon": {
+    "why": "-g + 1E-05f and -g + nextafter(1E-05f) are bit-identical for every float32 g in [0.0625, 1) (exhaustive)",
+    "check": "/usr/bin/python3 -I ~/Documents/ChatGPT/Lean4Terria/.lake.nosync/leafkit/legacy/checks/wallslide_epsilon.py"
+   }
+  },
+  "claims": {
+   "total": 38,
+   "DETECTED": 33
+  }
+ }
+}

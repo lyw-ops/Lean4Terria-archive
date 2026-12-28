@@ -1,0 +1,1494 @@
+import Lean4Terria.OriginalBankMining
+import Lean4Terria.OriginalChestMining
+import Lean4Terria.OriginalChests
+import Lean4Terria.OriginalCombat
+import Lean4Terria.OriginalDarkCasterEffects
+import Lean4Terria.OriginalCrafting
+import Lean4Terria.OriginalForest
+import Lean4Terria.OriginalHammerForeground
+import Lean4Terria.OriginalHeldItemLight
+import Lean4Terria.OriginalItemThrow
+import Lean4Terria.OriginalLiquid
+import Lean4Terria.OriginalLiquidBuckets
+import Lean4Terria.OriginalPlacement
+import Lean4Terria.OriginalCandlePlacement
+import Lean4Terria.OriginalPlayerDeath
+import Lean4Terria.OriginalPlayerLiquidHealth
+import Lean4Terria.OriginalPlayerRandom
+import Lean4Terria.OriginalManaHeat
+import Lean4Terria.OriginalPlayerWet
+import Lean4Terria.OriginalRecipeCraft
+import Lean4Terria.OriginalSceneMetricsClock
+import Lean4Terria.OriginalSelectedItemState
+import Lean4Terria.OriginalSpawn
+import Lean4Terria.OriginalStorage
+import Lean4Terria.OriginalTileRules
+import Lean4Terria.OriginalTree
+import Lean4Terria.OriginalWallWork
+import Lean4Terria.OriginalWorldItemLiquid
+
+namespace Lean4Terria.OriginalSession
+
+open OriginalCollision (Grid single tileIndex)
+open OriginalBanks (Stores)
+open OriginalItemUse (Timing)
+open OriginalItems (WorldItems)
+open OriginalMining (Cell CopperPick HitCache)
+open OriginalPlayerMovement (Controls)
+open OriginalPlayerLiquidHealth (Health Event)
+open OriginalWorld (Chest Sign Terrain)
+open OriginalPlayerDeath (GravestonePlacement)
+
+inductive OpenStorage where
+  | chest (index : Nat)
+  | bank (furniture : OriginalBanks.Placed)
+  deriving BEq, Repr
+
+private def OpenStorage.source : OpenStorage → OriginalCrafting.Source
+  | .chest index => .chest index
+  | .bank furniture => .bank furniture.kind
+
+structure ThrowInput where
+  controls : OriginalItemThrow.Controls
+  /-- Hotbar selection before processing this frame's hotbar inputs. -/
+  priorSelected : Nat
+
+/-- `Main.Camera.ScaledPosition` / `ScaledSize` for `Main.GetAreaToLight` and `Main.BlackFadeDist`. -/
+structure SceneCamera where
+  position : Float32 × Float32
+  size : Float32 × Float32
+  /-- The world-load skyblock threshold switch of the scene scan. -/
+  skyblockLowTiles : Bool := false
+
+/-- What the desktop client's input phase leaves for one local `Player.Update`. -/
+structure ClientInput where
+  /-- Actual `SelectedItemState.Select` calls this update reaches before IL_1678, in call order:
+  the hotbar click's `changeItem` (IL_1308), a held number key (IL_1535) and a nonzero hotbar
+  scroll (IL_164f). A repeated request for the current slot is still an event. -/
+  selects : Array Nat := #[]
+  /-- Physical `TriggersSet.MouseLeft`, before any interface filter. -/
+  mouseLeft : Bool := false
+  /-- `Player.mouseInterface` as the preceding draw left it. -/
+  mouseInterface : Bool := false
+  camera : Option SceneCamera := none
+  /-- `Item.GetDrawHitbox` of a held light item: the size of its whole item texture. Only the
+  window client has textures; it places `Player.itemLocation` for the held light's dust. -/
+  heldItemFrame : Nat → OriginalHeldItemLight.ItemFrame := fun _ => ⟨0, 0⟩
+
+structure ContactDeathText where
+  playerName : String := "Player"
+  templates : Array String := #[]
+  date : String := ""
+
+structure State where
+  terrain : Terrain
+  player : OriginalPlayerMovement.State
+  playerLiquid : OriginalPlayerWet.Liquid := {}
+  health : Health := {}
+  healthEvents : Array Event := #[]
+  corpse : Option OriginalPlayerDeath.CorpseVelocities := none
+  contactDeathText : ContactDeathText := {}
+  /-- Accepted type-5 dust allocations in the local player phase. -/
+  contactDeathDust : Nat := 0
+  itemUse : Timing := {}
+  combat : OriginalCombat.State := {}
+  forest : Option OriginalForest.State := none
+  miningHits : HitCache := {}
+  swapHits : HitCache := {}
+  wallFrames : OriginalWallWork.WallFrames := {}
+  hammerHits : OriginalHammerForeground.HitTile := {}
+  poundRelease : Bool := false
+  tileFrameNumbers : OriginalHammerForeground.TileFrameNumbers := {}
+  wallUseHeld : Bool := false
+  tileReplacement : Bool := true
+  throwRelease : Bool := false
+  throwNoThrow : Nat := 0
+  throwCursorSelected : Bool := false
+  throwAnimation : Bool := false
+  throwStarted : Bool := false
+  throwDelayUse : Bool := false
+  /-- `Player.selectedItemState`. Only the client entry `stepClient` drives it. -/
+  selection : OriginalSelectedItemState.State := {}
+  /-- The client entry owns `selection`. Headless drivers declare the slot on every step instead. -/
+  selectionLive : Bool := false
+  /-- `Main.blockMouse`: sticky until the physical left button is released. -/
+  blockMouse : Bool := false
+  lastItemUseAttemptSuccess : Bool := false
+  /-- The latest client update reached `SelectedItemState.Select`'s `PlaySound(12)`. -/
+  selectionMenuTick : Bool := false
+  /-- LightingEngine `_state` with `Main.mapDelay` and `Main.renderCount`. -/
+  sceneClock : OriginalSceneMetricsClock.State := {}
+  /-- `Main.renderNow`. -/
+  renderNow : Bool := false
+  /-- `DoUpdateInWorld_Inner` calls since the world was entered (`GameUpdateCount - 65536`). -/
+  updateCount : Nat := 0
+  /-- `_playerSceneMetrics` of a session without a forest phase. -/
+  plainSceneMetrics : Option OriginalSceneWaterStyle.Metrics := none
+  /-- `Main.BlackFadeCameraTeleport` ran during the latest update. -/
+  blackFade : Bool := false
+  /-- `Player.itemLocation` as the latest held-light `ItemCheck` left it. -/
+  itemLocation : OriginalCollision.Vector := ⟨0, 0⟩
+  /-- `Player.spelunkerTimer` (Spelunker Glowstick). -/
+  spelunkerTimer : Nat := 0
+  inventory : OriginalItems.Inventory := OriginalItems.starterInventory
+  coinAndAmmo : OriginalItems.Inventory := Array.replicate 8 none
+  chests : Array Chest := #[]
+  signs : Array Sign := #[]
+  signsChanged : Bool := false
+  banks : Stores := {}
+  openStorage : Option OpenStorage := none
+  mouseItem : Option OriginalItems.Stack := none
+  inventoryRefreshTicks : Nat := 0
+  worldItems : WorldItems := #[]
+  itemRandom : UnifiedRandom := UnifiedRandom.seed 0
+  /-- Previous UpdateBuffs heat plus the latest pickup's bonus/duration. -/
+  manaHeat : OriginalManaHeat.State := {}
+  craftRandom : UnifiedRandom := UnifiedRandom.seed 0
+  unlockedBiomeTorches : Bool := false
+  ateArtisanBread : Bool := false
+  liquids : Option OriginalLiquid.Runtime := none
+  bucketSplash : Option OriginalLiquidBuckets.Sound := none
+  collected : Bool := false
+  foregroundEdits : Array (Nat × Nat) := #[]
+
+private def State.applyLiquidChanges (state : State) (runtime : OriginalLiquid.Runtime)
+    (changes : Array OriginalLiquid.Change) : State := Id.run do
+  let (drops, runtime) := runtime.takeDrops
+  let (_, runtime) := runtime.takeSpawns
+  let mut worldItems := state.worldItems
+  for drop in drops do
+    let position := ⟨single (drop.x * 16), single (drop.y * 16)⟩
+    let velocity := ⟨single drop.drawX * 0.1, single drop.drawY * 0.1⟩
+    worldItems := OriginalItems.spawnStackWithVelocity worldItems position velocity
+      (.ofItem drop.item.toUInt16 drop.stack) drop.wet
+  let edits := changes.filterMap fun change =>
+    if change.before.id != change.after.id || change.before.frame != change.after.frame ||
+        change.before.shape != change.after.shape || change.before.actuated != change.after.actuated then
+      some (change.x, change.y)
+    else none
+  let tileFrameNumbers := changes.foldl (fun frames change =>
+    if change.before.id != change.after.id then frames.erase (change.x, change.y) else frames)
+    state.tileFrameNumbers
+  return { state with
+    terrain := runtime.terrain
+    liquids := some runtime
+    worldItems, tileFrameNumbers
+    foregroundEdits := state.foregroundEdits ++ edits }
+
+private def State.commitLiquids (state : State) (runtime : OriginalLiquid.Runtime) : State :=
+  let (changes, runtime) := runtime.takeChanges
+  state.applyLiquidChanges runtime changes
+
+private def State.trackTerrain (state : State) : Terrain :=
+  if state.liquids.isSome || !state.tileFrameNumbers.isEmpty then state.terrain.trackEdits else state.terrain
+
+private def State.adoptTerrain (state : State) (terrain : Terrain)
+    (frameCells : Option (List (Nat × Nat)) := none) : State := Id.run do
+  let (terrain, written) := terrain.finishEdits
+  let tileFrameNumbers := written.foldl (fun frames (x, y) =>
+    if (state.terrain.tile? x y).bind (·.id) != (terrain.tile? x y).bind (·.id) then
+      frames.erase (x, y) else frames) state.tileFrameNumbers
+  let state := { state with terrain, tileFrameNumbers }
+  let some runtime := state.liquids | return state
+  let cells := written.toList.eraseDups.filter fun (x, y) =>
+    terrain.tile? x y != runtime.terrain.tile? x y
+  if cells.isEmpty then return state
+  let (_, runtime, itemRandom) := runtime.adoptEditWithRandom (fun _ => terrain) cells state.itemRandom frameCells
+  let state := { state with
+    itemRandom
+    foregroundEdits := state.foregroundEdits ++ cells.toArray }
+  return state.commitLiquids runtime
+
+def State.wallHits (state : State) : OriginalWallWork.WallHits := state.hammerHits.walls
+
+def State.carriedItems (state : State) : OriginalItems.Inventory := state.inventory ++ state.coinAndAmmo
+
+def State.setCarriedItems (state : State) (items : OriginalItems.Inventory) : State :=
+  { state with inventory := items.extract 0 state.inventory.size
+               coinAndAmmo := items.extract state.inventory.size items.size }
+
+private def isSignTile (tile : OriginalWorld.Tile) : Bool :=
+  tile.id.any (fun id => id == 55 || id == 85 || id == 425 || id == 573)
+
+/-- `Sign.ReadSign` reduces either column to the sign's saved upper-left tile. -/
+def State.signOrigin (state : State) (cell : Cell) : Option Cell := do
+  let tile ← state.terrain.tile? cell.x cell.y
+  guard (isSignTile tile)
+  let (fx, fy) ← tile.frame
+  let x := (cell.x : Int) - (fx.tdiv 18).tmod 2
+  let y := (cell.y : Int) - fy.tdiv 18
+  guard (x ≥ 0 && y ≥ 0)
+  let origin : Cell := ⟨x.toNat, y.toNat⟩
+  guard ((state.terrain.tile? origin.x origin.y).any isSignTile)
+  return origin
+
+def State.signAt (state : State) (origin : Cell) : Option Sign :=
+  state.signs.find? fun sign => sign.x == Int.ofNat origin.x && sign.y == Int.ofNat origin.y
+
+/-- Allocate a blank record on first interaction, or replace the text of an existing sign. -/
+def State.writeSign (state : State) (origin : Cell) (text : String) : State :=
+  if state.signOrigin origin != some origin then state else
+  let record : Sign := ⟨text, origin.x, origin.y⟩
+  let signs := match state.signs.findIdx? (fun sign => sign.x == record.x && sign.y == record.y) with
+    | some slot => state.signs.set! slot record
+    | none => if state.signs.size < 32000 then state.signs.push record else state.signs
+  { state with signs, signsChanged := state.signsChanged || signs != state.signs }
+
+def State.chestAt (state : State) (cell : Cell) : Option Nat :=
+  OriginalChests.atTarget state.terrain state.chests state.player.body cell
+
+def State.openChest (state : State) : Option Nat :=
+  match state.openStorage with
+  | some (.chest index) => some index
+  | _ => none
+
+/-- Commit a rename only while the named world container is still open. -/
+def State.renameOpenChest (state : State) (index : Nat) (name : String) : State := Id.run do
+  if state.openChest != some index then return state
+  let some chest := state.chests[index]? | return state
+  if chest.isVacant then return state
+  return { state with chests := state.chests.set! index { chest with name } }
+
+def State.storageAt (state : State) (cell : Cell) : Option OpenStorage :=
+  (state.chestAt cell).map .chest |>.orElse fun _ =>
+    (OriginalBanks.atTarget state.terrain state.player.body cell).map .bank
+
+def State.toggleStorage (state : State) (target : OpenStorage) : State :=
+  let opened := state.openStorage.map OpenStorage.source
+  { state with openStorage := if opened == some target.source then none else some target }
+
+/-- TileInteractionsUse tests slots 0–58 first, including the cursor,
+then the active Void Bag. The Shadow Key is reusable. -/
+def State.unlockChest (state : State) (cell : Cell) : Option State := do
+  let index ← OriginalChests.atTarget state.terrain state.chests state.player.body cell
+    (includeLocked := true)
+  let chest ← state.chests[index]?
+  let key ← OriginalChests.unlockKey state.terrain chest
+  let carried := state.carriedItems
+  let isKey (slot : Option OriginalItems.Stack) := slot.any (fun stack => stack.item == key && stack.count > 0)
+  let consume (slot : Option OriginalItems.Stack) := slot.bind fun stack =>
+    if stack.count > 1 then some { stack with count := stack.count - 1 } else none
+  if let some slot := carried.findIdx? isKey then
+    let terrain ← OriginalChests.unlock state.trackTerrain chest
+    let state := if key == 329 then state
+      else state.setCarriedItems (carried.set! slot (consume carried[slot]!))
+    return ({ state with foregroundEdits := #[] } : State).adoptTerrain terrain
+  if isKey state.mouseItem then
+    let terrain ← OriginalChests.unlock state.trackTerrain chest
+    let mouseItem := if key == 329 then state.mouseItem else consume state.mouseItem
+    return ({ state with mouseItem, foregroundEdits := #[] } : State).adoptTerrain terrain
+  guard (OriginalBanks.hasBag carried OriginalBanks.openVoidBag)
+  let vault := state.banks.items .voidVault
+  let slot ← vault.findIdx? isKey
+  let terrain ← OriginalChests.unlock state.trackTerrain chest
+  let banks := if key == 329 then state.banks
+    else state.banks.replace .voidVault (vault.set! slot (consume vault[slot]!))
+  return ({ state with banks, foregroundEdits := #[] } : State).adoptTerrain terrain
+
+inductive StorageInteraction where
+  | toggled
+  | unlocked
+
+def State.interactStorage (state : State) (cell : Cell) : Option (State × StorageInteraction) := do
+  if let some target := state.storageAt cell then
+    return (state.toggleStorage target, .toggled)
+  return (← state.unlockChest cell, .unlocked)
+
+def State.openStorageItems (state : State) : Option OriginalItems.Inventory := do
+  match ← state.openStorage with
+  | .bank furniture => return state.banks.items furniture.kind
+  | .chest index =>
+    let chest ← state.chests[index]?
+    guard (chest.items.all (·.all (fun item => (OriginalChests.stack? item).isSome)))
+    return chest.items.map (·.bind OriginalChests.stack?)
+
+def State.replaceOpenStorage (state : State) (slots : OriginalItems.Inventory) : State := Id.run do
+  match state.openStorage with
+  | some (.bank furniture) =>
+    return { state with banks := state.banks.replace furniture.kind slots }
+  | some (.chest index) =>
+    let some chest := state.chests[index]? | return state
+    let chest := { chest with items := slots.map (·.map OriginalChests.ofStack) }
+    return { state with chests := state.chests.set! index chest }
+  | none => return state
+
+def State.storageActionWithGlow (state : State) (action : OriginalStorage.Action)
+    (multipliers : OriginalItemSorting.DamageMultipliers := {}) : State × Array (Nat × Float32) := Id.run do
+  let some slots := state.openStorageItems | return (state, #[])
+  if action == .sortItems then
+    let sorted := OriginalItemSorting.sortChestWithGlow multipliers slots
+    return (state.replaceOpenStorage sorted.slots, sorted.glow)
+  let preserveFavorites := match state.openStorage with
+    | some (.bank furniture) => furniture.kind.keepsFavorites
+    | _ => false
+  if action == .lootAll then
+    let result := OriginalStorage.lootAll state.carriedItems slots state.banks.voidVault
+      (state.openChest.isSome && state.banks.voidVaultEnabled) preserveFavorites
+    let state := state.setCarriedItems result.inventory
+    let state := { state with banks := state.banks.replace .voidVault result.vault }
+    return (state.replaceOpenStorage result.container, #[])
+  let (inventory, slots) :=
+    OriginalStorage.apply action state.carriedItems slots state.openChest.isNone
+  return ((state.setCarriedItems inventory).replaceOpenStorage slots, #[])
+
+def State.storageAction (state : State) (action : OriginalStorage.Action) : State :=
+  (state.storageActionWithGlow action).1
+
+def State.shiftStorage (state : State) (slot : Nat) (intoStorage : Bool) : Option State := do
+  let slots ← state.openStorageItems
+  let carried := state.carriedItems
+  let (inventory, updated) := if intoStorage then OriginalStorage.deposit carried slots slot
+    else OriginalStorage.loot carried slots slot
+  guard (updated != slots || inventory != carried)
+  return (state.setCarriedItems inventory).replaceOpenStorage updated
+
+def State.craftingChests (state : State) (nearbyEnabled : Bool) : Array Nat :=
+  OriginalChests.craftingSources state.terrain state.player.body.position state.chests
+    state.openChest nearbyEnabled
+
+/-- The open container precedes the open Void Bag, nearby personal banks,
+and nearby world chests. One personal inventory is counted only once. -/
+def State.craftingStorage (state : State) (nearbyEnabled : Bool) : OriginalCrafting.Storage := Id.run do
+  let inventory := state.carriedItems
+  let opened := state.openStorage.map OpenStorage.source
+  let mut order := opened.toArray
+  let voidSource := OriginalCrafting.Source.bank .voidVault
+  if opened != some voidSource && OriginalBanks.hasBag inventory OriginalBanks.openVoidBag then
+    order := order.push voidSource
+  if nearbyEnabled then
+    for kind in OriginalBanks.nearby state.terrain state.player.body inventory do
+      let source := OriginalCrafting.Source.bank kind
+      if !order.contains source then order := order.push source
+    for index in state.craftingChests true do
+      if state.openChest != some index then order := order.push (.chest index)
+  return { chests := state.chests, banks := state.banks, order }
+
+def State.craftingEnvironment (state : State) : OriginalRecipeCatalog.Env :=
+  let body := state.player.body
+  let (zoneSnow, zoneGraveyard) := OriginalRecipeCatalog.biomeFlagsAt state.terrain body
+  let header := state.terrain.header
+  OriginalRecipeCatalog.catalog.envAt state.terrain body.position.x body.position.y body.width body.height
+    { zoneSnow, zoneGraveyard, unlockedBiomeTorches := state.unlockedBiomeTorches,
+      mechdusa := header.remixWorld && header.forTheWorthy }
+    (extra := if state.ateArtisanBread then 4 else 0)
+
+def State.availableRecipes (state : State) (nearbyEnabled : Bool) : Array Nat :=
+  OriginalRecipeCatalog.catalog.query state.craftingEnvironment state.carriedItems
+    (state.craftingStorage nearbyEnabled)
+
+/-- The global generator restored between named update phases. -/
+def State.outerRandom (state : State) : UnifiedRandom :=
+  ((state.forest.bind (·.weather)).map (·.random)).getD state.craftRandom
+
+def State.withOuterRandom (state : State) (random : UnifiedRandom) : State :=
+  { state with craftRandom := random, forest := state.forest.map fun forest =>
+      { forest with weather := forest.weather.map fun weather => { weather with random } } }
+
+def State.craftRecipe (state : State) (nearbyEnabled : Bool) (index requested : Nat) : Option State := do
+  let (result, craftRandom) := OriginalRecipeCatalog.catalog.craft state.craftingEnvironment
+    state.carriedItems state.mouseItem (state.craftingStorage nearbyEnabled) index requested state.outerRandom
+  guard result.crafted
+  return { (state.setCarriedItems result.inventory).withOuterRandom craftRandom with
+    mouseItem := result.mouseItem, chests := result.chests, banks := result.banks }
+
+def State.copperPick (state : State) : CopperPick :=
+  ⟨state.itemUse, state.miningHits⟩
+
+/-- `inventory[index]` of the original 59-slot array. Slot 58 is the cursor mirror that
+`dropItemCheck` refreshes from `Main.mouseItem`; this session keeps the one cursor stack. -/
+def State.inventorySlot (state : State) (index : Nat) : Option OriginalItems.Stack :=
+  if index == 58 then state.mouseItem else state.carriedItems[index]?.join
+
+/-- The slot a headless driver's declared hotbar choice stands for. A client session passes the
+real `selectedItem` and reads that slot alone. -/
+private def State.heldIndex (state : State) (selected : Nat) : Nat :=
+  if state.selectionLive then selected else if state.mouseItem.isSome then 58 else selected
+
+/-- `Player.HeldItem`. For a client session `selected` is the effective `selectedItem`; a cursor
+item only counts once `SelectedItemState.Update` has moved the selection to slot 58. -/
+def State.equipped (state : State) (selected : Nat) : Option OriginalItems.Stack :=
+  if state.selectionLive then state.inventorySlot selected
+  else state.mouseItem.or (state.inventory[selected]?.join)
+
+private def State.playerDropPosition (state : State) : OriginalCollision.Vector :=
+  let body := state.player.body
+  let center := body.position + ⟨single body.width / 2, single body.height / 2⟩
+  ⟨center.x - 8, center.y - 8⟩
+
+private def State.spawnItemAtPlayer (state : State) (stack : OriginalItems.Stack) : State :=
+  let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+  let (worldItems, itemRandom) := OriginalItems.spawnStackAt state.worldItems
+    state.playerDropPosition stack state.itemRandom (some grid)
+  { state with worldItems, itemRandom }
+
+/-- Return an item held by a closing interface, throwing any remainder at the player. -/
+def State.returnInterfaceItem (state : State) (stack : OriginalItems.Stack) : State :=
+  let received := OriginalItems.receive state.carriedItems state.banks.voidVault
+    state.banks.voidVaultEnabled stack
+  let state := { state.setCarriedItems received.carried with
+    banks := state.banks.replace .voidVault received.vault }
+  received.remainder.map (state.spawnItemAtPlayer ·) |>.getD state
+
+/-- Native SortCoins returns leftover coins through GetOrDropItem before SortAmmo. -/
+def State.sortCarried (state : State) (multipliers : OriginalItemSorting.DamageMultipliers := {})
+    (locked : Bool := false) : State × Array (Nat × Float32) := Id.run do
+  if locked then return (state, #[])
+  let (inventory, coins) := OriginalItemSorting.prepareInventoryCoins state.carriedItems
+  let state := coins.foldl State.returnInterfaceItem (state.setCarriedItems inventory)
+  let sorted := OriginalItemSorting.sortInventorySlots multipliers state.carriedItems
+  return (state.setCarriedItems sorted.slots, sorted.glow)
+
+private def worldSpawn (terrain : Terrain) : OriginalSpawn.Spawn :=
+  let header := terrain.header
+  let grid := Grid.ofTerrain terrain OriginalTileRules.collision
+  OriginalSpawn.worldSpawn grid OriginalTileRules.canHurtAtSpawn header.spawnX header.spawnY
+
+private def spawnBody (spawn : OriginalSpawn.Spawn) : OriginalPlayerCollision.Body :=
+  let position := spawn.position 20 42
+  { position, velocity := ⟨0, 0⟩, fallStart := tileIndex position.y }
+
+/-- Start a regular-world character at the world's shared spawn. The caller
+can apply spawn clearance before retrying when the spawn is blocked. -/
+def start (terrain : Terrain) : Except String State := do
+  let spawn := worldSpawn terrain
+  if spawn.requiresClearance then throw "World spawn requires clearance."
+  let seed := OriginalWorld.numericSeed terrain.header.seed
+  let itemRandom := UnifiedRandom.seed seed
+  return { terrain, itemRandom, player := { body := spawnBody spawn }, health := ({} : Health).spawn true
+           combat := { npcRandom := OriginalGreenSlime.Rng.seed seed, projectileRandom := itemRandom } }
+
+/-- The desktop world entry settles liquids before finding the spawn and
+starts the per-world `UpdateLiquid` stream. -/
+def startWithLiquids (terrain : Terrain) (loaderRng : UnifiedRandom) : Except String State := do
+  let seed := OriginalWorld.numericSeed terrain.header.seed
+  let (runtime, report) := OriginalLiquid.Runtime.load terrain seed loaderRng
+    (hooks := OriginalLiquid.objectHooks)
+  let (changes, runtime) := runtime.takeChanges
+  let state ← start runtime.terrain
+  return { state.applyLiquidChanges runtime changes with craftRandom := report.loaderRandom }
+
+/-- Load the resident slots and the ordinary forest's independent phase streams.
+The desktop caller supplies the independent wind hash to enable the outer weather update. -/
+def startArchive (archive : OriginalWorld.Archive) (loaderRng : UnifiedRandom)
+    (windGuidHash : Option Int32 := none) : Except String State := do
+  let header := archive.terrain.header
+  let (background, loaderRng) := OriginalForestClock.rollCloudBackground header.cloudBackgroundActive loaderRng
+  let state ← startWithLiquids archive.terrain loaderRng
+  let combat := state.combat.loadNpcs (← archive.readNpcs)
+  let banner (id : Nat) : OriginalAngryBones.BannerProgress :=
+    { kills := header.bannerKills.getD id 0, claimable := header.claimableBanners.getD id 0 }
+  let combat := { combat with
+    angryBonesBanner := banner OriginalAngryBones.bannerId
+    darkCasterBanner := banner OriginalDarkCaster.bannerId
+    dungeonSlimeBanner := banner OriginalDungeonSlime.bannerId
+    cursedSkullBanner := banner OriginalCursedSkull.bannerId }
+  let (weather, craftRandom) := OriginalForestClock.finishOrdinaryLoad state.craftRandom header.tenthAnniversary
+  let forest := OriginalForest.start state.terrain combat state.player.body weather.critters
+  let weatherState : Option OriginalForest.WeatherState := windGuidHash.map fun hash =>
+    let saved : OriginalForestClock.SavedWeather := ⟨header.cloudBackgroundActive, header.cloudCount, header.windSpeedTarget⟩
+    let dry := OriginalForestClock.dryWeatherFromLoad saved background weather hash
+    let ambience := OriginalForestAmbience.desktopStart craftRandom header.tenthAnniversary
+    { dry, ambience := ambience.ambience, random := ambience.random }
+  let forest := { forest with weather := weatherState, loadedCloudBackground := background.active }
+  return { state with combat, forest := some forest, craftRandom }
+
+def State.dayTime (state : State) : Bool :=
+  (state.forest.map (·.clock.dayTime)).getD state.terrain.header.dayTime
+
+def State.downedSkeletron (state : State) : Bool :=
+  state.terrain.header.downedSkeletron || state.combat.skeletronDefeated
+
+private def residentRecord (n : OriginalForestGuide.Resident) : OriginalWorld.SavedTownNpc :=
+  { typeId := n.kind.typeId, name := n.name, position := (n.position.x, n.position.y)
+    homeless := n.homeless, homeTile := n.homeTile, variation := n.variation
+    homelessDespawn := n.homelessDespawn }
+
+def State.saveProgress (state : State) : OriginalWorld.SaveProgress :=
+  let clock := state.forest.map fun forest =>
+    (forest.clock.time, forest.clock.dayTime, forest.clock.moonPhase)
+  let weather := (state.forest.bind (·.weather)).map fun runtime =>
+    (runtime.dry.cloudBackground.active.toInt32.toInt, runtime.dry.clouds, runtime.dry.windTarget)
+  let residents := state.combat.actors.zipIdx.filterMap fun (actor, slot) => do
+    let n ← actor.resident?
+    guard (!(state.combat.oldManChanged && n.kind == .oldMan))
+    guard (!(state.combat.mechanicRescued && n.kind == .mechanic))
+    return (slot, residentRecord n)
+  let newResidents := if state.combat.mechanicRescued then
+      state.combat.residents.filterMap fun n => if n.active && n.kind == .mechanic then some (residentRecord n) else none
+    else #[]
+  let oldMan := if state.combat.oldManChanged then
+      some ((state.combat.residents.find? (fun n => n.active && n.kind == .oldMan)).map residentRecord)
+    else none
+  let header := state.terrain.header
+  let banners := #[(OriginalAngryBones.bannerId, state.combat.angryBonesBanner),
+      (OriginalDarkCaster.bannerId, state.combat.darkCasterBanner),
+      (OriginalDungeonSlime.bannerId, state.combat.dungeonSlimeBanner),
+      (OriginalCursedSkull.bannerId, state.combat.cursedSkullBanner)].filterMap fun (id, banner) =>
+    if banner.kills != header.bannerKills.getD id 0 || banner.claimable != header.claimableBanners.getD id 0 then
+      some (id, banner.kills, banner.claimable)
+    else none
+  { clock, weather, anglerQuest := state.forest.bind (·.anglerQuest), residents, newResidents, oldMan
+    downedSkeletron := state.combat.skeletronDefeated, savedMechanic := state.combat.mechanicRescued, banners }
+
+private def State.beginMove (state : State) (input : Controls) : State :=
+  let header := state.terrain.header
+  let player : OriginalPlayerWet.Player := ⟨state.player, state.playerLiquid⟩
+  let prepared := player.prepare header.width header.surface
+  let player := prepared.move.beginOnFoot input (state.combat.use.itemAnimation == 0)
+  let use := state.combat.use.changeDir (OriginalCombat.owner state.player.body) player.direction
+  { state with player, combat := { state.combat with use } }
+
+private def combatWorld (state : State) (grid : Grid) : OriginalGreenSlime.World :=
+  { grid, dayTime := state.dayTime, worldSurface := state.terrain.header.surface
+    rockLayer := state.terrain.header.rockLayer, frameHeight := 26 }
+
+/-- Spawn an ordinary Green Slime at a world-pixel point, with its feet at that point. -/
+def State.addGreenSlime (state : State) (x y : Int) : State :=
+  let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+  { state with combat := state.combat.addSlime (combatWorld state grid) x y }
+
+private def State.finishMove (state : State) : State :=
+  let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+  let player : OriginalPlayerWet.Player := ⟨state.player, state.playerLiquid⟩
+  let player := (player.contact grid).finish grid
+  { state with player := player.move, playerLiquid := player.liquid }
+
+def State.move (state : State) (input : Controls) : State :=
+  (state.beginMove input).finishMove
+
+private def State.spawnGroundDrop (state : State) (cell : Cell) (item : UInt16) : State :=
+  let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+  let (worldItems, itemRandom) := OriginalItems.spawnBlock state.worldItems cell item state.itemRandom (some grid)
+  { state with worldItems, itemRandom }
+
+private def State.spawnGravestoneGhost (state : State) :
+    OriginalPlayerDeath.SpawnGravestoneGhost := fun mining _ =>
+  let player : OriginalGhostSpawn.Player := { slot := 0, body := state.player.body, heldItem := 3509 }
+  let world : OriginalGhostSpawn.World := {
+    grid := Grid.ofTerrain mining.terrain OriginalTileRules.collision
+    houseWall := OriginalWallWork.Tables.wallHouse
+    players := #[player]
+    npcSlot := fun index =>
+      if mining.spawnedGhosts.any (·.slot == index) then { active := true }
+      else
+        let actor := state.combat.actors[index]?.getD .empty
+        { active := actor.active, protection := state.combat.protectedSlots[index]?.getD 0 } }
+  let result := OriginalGhostSpawn.spawnOnPlayer world player mining.random
+  match result.ghost with
+  | none => { mining with random := result.random }
+  | some ghost => { mining with
+      random := result.random
+      activeGhosts := mining.activeGhosts + 1, spawnedGhosts := mining.spawnedGhosts.push ghost }
+
+private def State.useGravestonePick (state : State) (held : Bool) (cell : Cell)
+    (id : UInt16) : State × Option UInt16 := Id.run do
+  let timing := state.itemUse.advance held 23
+  let updated := { state with itemUse := timing }
+  if !(held && timing.itemAnimation > 0 && timing.itemTime == 0 &&
+      OriginalMining.inToolRange state.player.body cell 5 3 (-1)) then return (updated, none)
+  let world : OriginalPlayerDeath.GravestoneMiningWorld := {
+    terrain := state.trackTerrain, items := state.worldItems, random := state.itemRandom, signs := state.signs
+    activeGhosts := state.combat.ghosts.countP (·.active) }
+  let rules : OriginalMining.WorldRules := { surface := state.terrain.header.surface }
+  let spawnGhost := state.spawnGravestoneGhost
+  let strike := if id == 85 then OriginalPlayerDeath.hitGravestone rules world state.miningHits cell 35 spawnGhost
+    else OriginalPlayerDeath.hitGravestoneSupport rules world state.miningHits cell 35 spawnGhost
+  let mined := strike.world
+  let broken := (mined.terrain.tile? cell.x cell.y).all (·.id.isNone)
+  let drop := if !broken then none
+    else if id == 85 then mined.removals[0]?.map (·.item)
+    else OriginalMining.itemForGround id
+  let terrain := if broken then OriginalPlacement.reframeAfterRemoval mined.terrain cell else mined.terrain
+  let combat := mined.spawnedGhosts.foldl (fun combat ghost => combat.setActor ghost.slot (.tombstoneGhost ghost)) state.combat
+  let updated := { updated with
+    itemUse := { timing with itemTime := 15 }, miningHits := strike.hits, combat
+    worldItems := mined.items, itemRandom := mined.random
+    signs := mined.signs, signsChanged := state.signsChanged || mined.signs != state.signs }
+  return (updated.adoptTerrain terrain, drop)
+
+/-- Use the selected Copper Pickaxe on the current terrain. The item result
+describes the direct break. Further objects may drop when they lose support. -/
+def State.useCopperPick (state : State) (held : Bool) (target : Option Cell) :
+    State × Option UInt16 := Id.run do
+  if state.terrain.header.gameMode == 0 then
+    if let some cell := target then
+      if let some id := (state.terrain.tile? cell.x cell.y).bind (·.id) then
+        let support := (id == 0 || id == 1) && cell.y > 0 &&
+          (state.terrain.tile? cell.x (cell.y - 1)).any (·.id == some 85)
+        if id == 85 || support then return state.useGravestonePick held cell id
+  let world : OriginalChestMining.World := {
+    terrain := state.trackTerrain, items := state.worldItems, random := state.itemRandom, chests := state.chests }
+  let (copperPick, mined) :=
+    OriginalChestMining.advance state.copperPick state.player.body
+      { surface := state.terrain.header.surface } world held target
+  let updated := { state with
+    -- ActuallyUseMiningTool (IL_0413..0423) stores itemTime directly: itemTimeMax keeps its value.
+    itemUse := { copperPick.toTiming with itemTimeMax := state.itemUse.itemTimeMax }
+    miningHits := copperPick.hits
+    worldItems := mined.items
+    itemRandom := mined.random
+    chests := mined.chests
+    openStorage := state.openStorage.filter fun storage =>
+      match storage with
+      | .chest index => !mined.freed.contains index
+      | .bank _ => true }
+  let some cell := target | return (updated.adoptTerrain mined.terrain, none)
+  let some id := (state.terrain.tile? cell.x cell.y).bind (·.id)
+    | return (updated.adoptTerrain mined.terrain, none)
+  if (mined.terrain.tile? cell.x cell.y).any (·.id.isSome) then
+    return (updated.adoptTerrain mined.terrain, none)
+  let terrain := OriginalPlacement.reframeAfterRemoval mined.terrain cell
+  let drop := if OriginalChestMining.isContainerTile id then mined.drops[0]?.map (·.1)
+    else if OriginalBankMining.owns id then
+      (OriginalBankMining.dropFor id 0).filter fun item => mined.drops.any (·.1 == item)
+    else OriginalMining.itemForGround id
+  return (updated.adoptTerrain terrain, drop)
+
+private def State.grabItems (state : State) (selected : Nat) : State :=
+  let slotEmpty := (state.equipped selected).isNone
+  let result := OriginalItems.grabInto state.player.body
+    (slotEmpty && state.itemUse.itemAnimation > 0) state.banks.voidVaultEnabled
+    state.carriedItems state.banks.voidVault state.worldItems
+    (state.health.statManaMax - state.health.statMana).toNat
+  let health := if result.healed == 0 then state.health
+    else { state.health with statLife := min state.health.statLifeMax2 (state.health.statLife + result.healed) }
+  let health := if result.manaStars == 0 then health
+    else { ((state.manaHeat.apply 0.2 2).buffTime.elim health fun time => health.addBuff 396 time) with
+      statMana := min health.statManaMax (health.statMana + 100 * result.manaStars) }
+  -- The local heal and mana texts each consume two samples.
+  let itemRandom := (OriginalPlayerLiquidHealth.Rng.skip { stream := state.itemRandom }
+    (2 * (result.healed / 20 + result.manaStars))).stream
+  { state.setCarriedItems result.carried with
+    banks := state.banks.replace .voidVault result.vault
+    worldItems := result.items
+    health, itemRandom
+    manaHeat := if result.manaStars == 0 then state.manaHeat else (state.manaHeat.apply 0.2 2).state
+    collected := result.collected }
+
+private def State.refreshInventory (state : State) : State :=
+  let ticks := (state.inventoryRefreshTicks + 1) % 10
+  let inventory := if ticks == 0 then
+      state.inventory.map (fun slot => slot.filter (·.count > 0))
+    else state.inventory
+  let mouseItem := if ticks == 0 && state.selectionLive then state.mouseItem.filter (·.count > 0)
+    else state.mouseItem
+  { state with inventory, mouseItem, inventoryRefreshTicks := ticks }
+
+private def State.replaceUsedStack (state : State) (selected : Nat) (stack : Option OriginalItems.Stack) : State :=
+  if state.heldIndex selected == 58 then
+    -- A client's cursor keeps the emptied `(type, 0)` stack like any inventory slot; the periodic
+    -- cleanup of `refreshInventory` turns it to air.
+    { state with mouseItem := if state.selectionLive then stack else stack.filter (·.count > 0) }
+  else { state with inventory := state.inventory.set! selected stack }
+
+private def State.spawnBucketOverflow (state : State)
+    (overflow : Option OriginalLiquidBuckets.Overflow) : State :=
+  match overflow with
+  | none => state
+  | some drop =>
+    let velocity : OriginalCollision.Vector := ⟨single drop.drawX * 0.1, single drop.drawY * 0.1⟩
+    let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+    let position := state.playerDropPosition
+    let worldItems := OriginalItems.spawnStackWithVelocity state.worldItems
+      position velocity drop.stack (OriginalItems.spawnWet grid position)
+    { state with worldItems }
+
+private def State.useBucket (state : State) (selected : Nat) (stack : OriginalItems.Stack) (held : Bool)
+    (target : Option Cell) (soundStarts : Bool) : State := Id.run do
+  let some runtime := state.liquids
+    | return { state with itemUse := state.itemUse.advance false 0 false }
+  let carry : OriginalLiquidBuckets.Carry :=
+    { inventory := state.carriedItems, mouse := state.mouseItem
+      selected := state.heldIndex selected }
+  let result := OriginalLiquidBuckets.advance runtime state.itemRandom state.itemUse carry
+    { held, target, body := state.player.body, soundStarts }
+  if !result.used then return { state with itemUse := result.timing }
+  let state := { state.setCarriedItems (result.carry.inventory.map (·.filter (·.count > 0))) with
+    mouseItem := result.carry.mouse.filter (·.count > 0)
+    itemUse := result.timing
+    itemRandom := result.playerRandom
+    bucketSplash := result.sound }
+  -- On pickup GetOrDropItem runs before framing. On pour it runs afterwards.
+  if stack.item == 205 then
+    return (state.spawnBucketOverflow result.overflow).commitLiquids result.liquids
+  return (state.commitLiquids result.liquids).spawnBucketOverflow result.overflow
+
+private def State.acceptWallWork (state : State) (work : OriginalWallWork.Work) : State :=
+  let state := { state with wallFrames := work.frames, itemRandom := work.random, worldItems := work.items }
+  if work.changed.isEmpty then state
+  else { state with
+    terrain := work.terrain
+    liquids := state.liquids.map fun runtime => runtime.adoptWallEdits work.terrain work.changed.toList }
+
+private def State.useWallItem (state : State) (selected : Nat) (stack : OriginalItems.Stack) (held pressed : Bool)
+    (target : Option Cell) (mouse : Option (Float32 × Float32)) : State := Id.run do
+  let header := state.terrain.header
+  let progress : OriginalWallWork.Progress := ⟨state.downedSkeletron, header.downedGolem⟩
+  let stored x y := some (OriginalWallWork.fallbackWallNumber header.id x y)
+  let work : OriginalWallWork.Work := {
+    terrain := state.terrain, frames := state.wallFrames, random := state.itemRandom, items := state.worldItems }
+  if (OriginalWallWork.Tables.hammerStats stack.item).isSome then
+    let mouse := mouse.getD <| (target.map fun cell =>
+      (single (16 * cell.x + 8 : Nat), single (16 * cell.y + 8 : Nat))).getD (0, 0)
+    let hammered := OriginalHammerForeground.hammer { work with terrain := work.terrain.trackEdits }
+      stored state.tileFrameNumbers state.hammerHits state.poundRelease state.player.body
+      state.itemUse stack.item { held, pressed, target, mouse } progress
+    let state := state.acceptWallWork { hammered.work with terrain := hammered.work.terrain.finishEdits.1 }
+    let state := { state with tileFrameNumbers := hammered.frames }
+    let state := if let some cell := hammered.shaped then
+        let pos := (cell.x, cell.y)
+        let shaped := state.adoptTerrain hammered.work.terrain (some [pos])
+        if shaped.foregroundEdits.contains pos then shaped
+        else { shaped with foregroundEdits := shaped.foregroundEdits.push pos }
+      else state
+    let body := state.player.body
+    let body := match hammered.push with
+      | none => body
+      | some push => { body with
+          position := { body.position with y := push.y }
+          gfxOffY := body.gfxOffY + push.gfxOffY }
+    let (miningHits, swapHits) := match hammered.cleared with
+      | none => (state.miningHits, state.swapHits)
+      | some cell => (state.miningHits.forget cell, state.swapHits.forget cell)
+    let miningHits := if hammered.wallHit.isSome || hammered.cleared.isSome then
+      miningHits.prune (Grid.ofTerrain state.terrain OriginalTileRules.collision) else miningHits
+    return { state with
+      player := { state.player with body }
+      hammerHits := hammered.hits, itemUse := hammered.timing, poundRelease := hammered.poundRelease
+      miningHits, swapHits }
+  let placed := OriginalWallWork.place work stored state.player.body state.itemUse stack held target
+    state.tileReplacement progress
+  let state := { state.acceptWallWork placed.work with itemUse := placed.timing }
+  let state := state.replaceUsedStack selected placed.stack
+  return state
+
+private def State.useSelected (state : State) (selected : Nat)
+    (held : Bool) (target : Option Cell) (bucketSplashReady : Bool) (mouse : Option (Float32 × Float32)) : State := Id.run do
+  let pressed := held && !state.wallUseHeld
+  let state := { state with wallUseHeld := held }
+  let some stack := state.equipped selected
+    | return { state with itemUse := state.itemUse.advance false 0 false }
+  if OriginalLiquidBuckets.isBucket stack.item then
+    return state.useBucket selected stack held target bucketSplashReady
+  if stack.item == OriginalItems.copperPickaxe then
+    let used := (state.useCopperPick held target).1
+    if state.itemUse.itemTime ≤ 1 && used.itemUse.itemTime > 0 then
+      return { used with hammerHits := used.hammerHits.prune used.terrain }
+    return used
+  if stack.item == OriginalItems.copperAxe then
+    let strike := OriginalTree.advance state.trackTerrain state.player.body state.itemUse
+      state.miningHits state.worldItems state.itemRandom held target
+    let state := { state with
+      worldItems := strike.felled.items
+      itemRandom := strike.felled.random
+      itemUse := strike.timing
+      miningHits := strike.hits }
+    return state.adoptTerrain strike.felled.terrain
+  if (OriginalWallWork.Tables.wallItem stack.item).isSome || (OriginalWallWork.Tables.hammerStats stack.item).isSome then
+    return state.useWallItem selected stack held pressed target mouse
+  if (OriginalChestMining.placeFor stack.item).isSome then
+    let placed := OriginalChestMining.place state.trackTerrain state.chests state.player.body
+      state.itemUse stack held target
+    let state := { state with chests := placed.chests, itemUse := placed.timing }
+    return (state.replaceUsedStack selected placed.stack).adoptTerrain placed.terrain
+  if OriginalCandlePlacement.isCandleItem stack.item then
+    -- Water, Peace and Shadow Candles: the 15-frame use starts whether or not a table top is in
+    -- reach; `advance` draws no randoms and keeps the emptied stack until the animation ends.
+    let placed := OriginalCandlePlacement.advance state.trackTerrain state.player.body state.itemUse stack held target
+    let state := { state with itemUse := placed.timing }
+    let state := match placed.boundary with
+      | some why => { state with combat := { state.combat with
+          npcBoundary := state.combat.npcBoundary.or (some (0, s!"candle placement: {why}")) } }
+      | none => state
+    return (state.replaceUsedStack selected placed.stack).adoptTerrain placed.terrain
+  let placementTile := match stack.item with
+    | 36 => some 18
+    | 94 => some 19
+    | item => (OriginalBanks.tileForItem item).orElse fun _ => OriginalMining.stableTileForItem item
+  let some tile := placementTile
+    | return { state with itemUse := state.itemUse.advance false 0 false }
+  let hasCopperPick := state.inventory.any fun slot =>
+    slot.any (fun stack => stack.item == OriginalItems.copperPickaxe && stack.count > 0)
+  let result := OriginalPlacement.advance state.trackTerrain state.player.body state.itemUse stack tile
+    held target hasCopperPick state.swapHits
+  let state := { state with
+    itemUse := result.timing
+    swapHits := result.swapHits }
+  let state := state.replaceUsedStack selected result.stack
+  let state := if let (some cell, some drop) := (target, result.drop) then
+      { state.spawnGroundDrop cell drop with miningHits := state.miningHits.forget cell }
+    else state
+  return state.adoptTerrain result.terrain
+
+private def State.dropDeathCoins (state : State) (grid : Grid) : State := Id.run do
+  let body := state.player.body
+  let position := ⟨single body.position.x.toInt32.toInt + single (body.width / 2) - 8,
+    single body.position.y.toInt32.toInt + single (body.height / 2) - 8⟩
+  let wet := OriginalItems.spawnWet grid position
+  let mut items := state.worldItems
+  let mut rng := state.itemRandom
+  let mut lostCoins := 0
+  let mut inventory := state.carriedItems.push state.mouseItem
+  for slot in [:inventory.size] do
+    let some stack := inventory[slot]! | continue
+    if !stack.isCoin || stack.count == 0 then continue
+    let keep := match state.terrain.header.gameMode with
+      | 1 => stack.count / 4
+      | 2 => 0
+      | _ => stack.count / 2
+    let (vx, next) := rng.next (-20) 21
+    let (vy, next) := next.next (-20) 1
+    rng := next
+    let dropped := { stack with count := stack.count - keep, favorite := false }
+    lostCoins := lostCoins + dropped.count * 100 ^ (stack.item.toNat - 71)
+    items := OriginalItems.spawnStackWithVelocity items position ⟨single vx * 0.2, single vy * 0.2⟩ dropped wet
+    inventory := inventory.set! slot (if keep > 0 then some { stack with count := keep } else none)
+  let cursor := inventory[inventory.size - 1]!
+  let state := state.setCarriedItems (inventory.extract 0 (inventory.size - 1))
+  return { state with
+    worldItems := items, itemRandom := rng, mouseItem := cursor
+    health := { state.health with lostCoins } }
+
+private def ContactDeathText.inscription (text : ContactDeathText) (worldName killer : String)
+    (index : Option Nat) : String :=
+  let line := (index.bind (text.templates[·]?)).map (fun template =>
+    let generic := String.intercalate text.playerName <|
+      (template.splitOn "{0}").map fun fragment => fragment.replace "{1}" worldName
+    s!"{generic} by {killer}.")
+  OriginalPlayerDeath.gravestoneInscription (line.getD "DeathSource.NPC") text.date
+
+private def State.registerDeath (state : State) (grid : Grid)
+    (contact : Option (Int × String) := none) : State := Id.run do
+  let carriedCopper := (state.carriedItems.push state.mouseItem).foldl (init := 0) (fun amount slot =>
+    match slot with
+    | some stack => if stack.isCoin then amount + stack.count * 100 ^ (stack.item.toNat - 71) else amount
+    | none => amount)
+  let (state, message) := match contact with
+    | some (direction, _) =>
+      let (corpse, itemRandom) := OriginalPlayerDeath.corpseVelocities direction state.itemRandom
+      let itemRandom := OriginalPlayerDeath.consumeBloodDustAllocations state.contactDeathDust itemRandom
+      let (message, itemRandom) := OriginalPlayerDeath.deathTextIndex state.contactDeathText.templates.size itemRandom
+      ({ state with corpse := some corpse, itemRandom }, message)
+    | none => (state, none)
+  let state := state.dropDeathCoins grid
+  let state := match state.mouseItem with
+    | none => state
+    | some stack =>
+      let (items, remainder) := OriginalItems.store state.carriedItems stack
+      { state.setCarriedItems items with mouseItem := remainder }
+  let state := { state with
+    health := { state.health with deathsPVE := state.health.deathsPVE + 1 }, openStorage := none }
+  let some (direction, killer) := contact | return state
+  let inscription := state.contactDeathText.inscription state.terrain.header.name killer message
+  let (grave, itemRandom) := OriginalPlayerDeath.throwGravestone state.player.body direction carriedCopper
+    state.itemRandom inscription
+  return { state with combat := state.combat.insertProjectile (.gravestone grave), itemRandom }
+
+private def State.breakGravestoneObstacle (state : State) (grid : Grid)
+    (x y : Nat) (tile : OriginalWorld.Tile) : State := Id.run do
+  let some id := tile.id | return state
+  let random := state.combat.projectileRandom
+  let (frameX, frameY) := tile.frame.getD (0, 0)
+  let activeCount := fun (typeId : Int) => state.combat.actors.countP
+    fun (actor : OriginalCombat.Actor) => actor.active && actor.typeId == typeId
+  let graveyard := state.forest.any fun forest => (forest.playerFlags.lookup "ZoneGraveyard").getD false
+  let wormType := if graveyard then 606 else 357
+  let mut remaining := random
+  let mut item : Option UInt16 := none
+  let mut unsupported : Option String := none
+  if id == 3 || id == 185 then
+    let pileWithBait := (frameY == 0 && frameX < 214) ||
+      (frameY == 18 && (frameX < 214 || frameX ≥ 1368))
+    if (id == 3 || pileWithBait) && activeCount wormType < 5 then
+      let (worm, next) := remaining.next 0 (if id == 3 then 400 else 6)
+      remaining := next
+      if worm == 0 then unsupported := some "worm from a gravestone footprint"
+    if id == 3 then
+      if activeCount 377 < 5 then
+        let (grasshopper, next) := remaining.next 0 100
+        remaining := next
+        if grasshopper == 0 then unsupported := some "grasshopper from a gravestone footprint"
+      if frameX == 144 then item := some 5 else
+        let (seeds, next) := remaining.next 0 2
+        remaining := next
+        if seeds == 0 && state.carriedItems.any (Option.any fun stack => stack.item == 281 || stack.item == 986) then
+          item := some 283
+  else
+    unsupported := some s!"tile {id} broken by gravestone placement"
+  let (items, random) := match item with
+    | none => (state.worldItems, remaining)
+    | some item =>
+      let position := ⟨single (16 * x), single (16 * y)⟩
+      let (drop, random) := OriginalItems.rollDropAt position (OriginalItems.Stack.ofItem item 1) remaining (some grid)
+      (OriginalItems.insertDrop state.worldItems drop, random)
+  { state with worldItems := items, combat := { state.combat with
+      projectileRandom := random, npcBoundary := state.combat.npcBoundary.or (unsupported.map (0, ·)) } }
+
+private def State.placeGravestone (initial : State) (placement : GravestonePlacement) : State := Id.run do
+  let mut state := initial
+  let mut terrain := state.terrain.trackEdits
+  for (x, y, frameX, frameY) in placement.frames do
+    let some tile := terrain.tile? x y | return state
+    state := state.breakGravestoneObstacle (Grid.ofTerrain terrain OriginalTileRules.collision) x y tile
+    let some next := terrain.replaceTile x y
+      { OriginalMining.clearGround tile with id := some 85, frame := some (frameX, frameY) } | return state
+    terrain := next
+  -- The placement runs in UpdateProjectiles, including terrain framing it triggers.
+  let playerRandom := state.itemRandom
+  let edited := ({ state with itemRandom := state.combat.projectileRandom } : State).adoptTerrain terrain
+  let edited := edited.writeSign ⟨placement.x, placement.y⟩ placement.inscription
+  return { edited with
+    combat := { edited.combat with projectileRandom := edited.itemRandom }
+    itemRandom := playerRandom }
+
+private def State.lootContext (state : State) (grid : Grid) : OriginalCombat.Loot.Context :=
+  { grid := some grid, needsLife := state.health.statLife < state.health.statLifeMax2
+    needsMana := state.health.statMana < state.health.statManaMax
+    bloodMoon := state.terrain.header.bloodMoon }
+
+private def State.advanceProjectiles (initial : State)
+    (viewport : Option OriginalForestGuideArrow.Viewport) : State := Id.run do
+  let mut state := initial
+  for index in [:state.combat.projectiles.size] do
+    let slot := state.combat.projectiles[index]!
+    if !slot.active then continue
+    let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+    if let .gravestone grave := slot then
+      let result := grave.step grid
+      if let some placement := result.placement then
+        state := state.placeGravestone placement
+      let slot := OriginalCombat.Projectile.gravestone result.projectile
+      let combat := state.combat
+      let random := if result.collided then (combat.projectileRandom.next 0 3).2 else combat.projectileRandom
+      let combat := { combat with
+        projectiles := combat.projectiles.set! index slot, projectileRandom := random }
+      state := { state with combat }
+    else
+      let (combat, drops) := state.combat.advanceProjectile index grid state.player.body
+        state.health.dead (state.lootContext grid) viewport
+      state := { state with combat, worldItems := drops.foldl OriginalItems.insertDrop state.worldItems }
+  return state
+
+/-- `Player.HeldItem.type` as `SceneMetrics.AddPlayerEffects` reads it for the PerspectivePlayer. -/
+private def State.heldType (state : State) : Nat :=
+  ((state.equipped state.selection.selected).map (·.item.toNat)).getD 0
+
+/-- The shared `_playerSceneMetrics` (`Main.SceneMetrics` without a separate tracking camera). -/
+def State.sceneMetrics (state : State) : Option OriginalSceneWaterStyle.Metrics :=
+  match state.forest with
+  | some forest => forest.sceneMetrics
+  | none => state.plainSceneMetrics
+
+/-- `Main.UpdateSceneMetrics` for the local player: the visual area around the camera, the
+biome centre at `LocalPlayer.Center`, NPC positions and the PerspectivePlayer's held item.
+`SceneMetrics.Scan` returns its cache when both `GameUpdateCount` and the centre repeat, before
+`AddPlayerEffects` can look at a newly selected item. Capture and the object-tracking camera are
+outside this session. -/
+def State.mainUpdateSceneMetrics (state : State) (camera : SceneCamera)
+    (gameUpdateCount : Option Nat := none) : State :=
+  let area := OriginalSceneWaterStyle.visualScanArea camera.position camera.size
+  -- Hooks.OnWorldLoad sets the counter to 65536; DoUpdateInWorld_Inner increments it first.
+  let count := gameUpdateCount.getD (65536 + state.updateCount)
+  match state.forest with
+  | some forest =>
+    { state with forest := some (forest.scanScene state.terrain state.player.body state.combat
+        state.heldType (some area) camera.skyblockLowTiles (some count)) }
+  | none =>
+    let header := state.terrain.header
+    let world := OriginalSceneWaterStyle.World.ofTerrain state.terrain header.infectedSeed camera.skyblockLowTiles
+    let body := state.player.body
+    let center := OriginalSceneWaterStyle.playerCenter (body.position.x, body.position.y) body.width body.height
+    let metrics := OriginalSceneWaterStyle.scan world state.plainSceneMetrics count center (some area)
+    { state with plainSceneMetrics := some metrics }
+
+/-- One actual `Lighting.LightTiles` call, which always reaches `LightingEngine.ProcessArea`.
+Only the engine's state 1 requests the scene metrics; every call advances the state. -/
+def State.lightTiles (state : State) (camera : SceneCamera) : State :=
+  let step := state.sceneClock.processArea
+  let state := { state with sceneClock := step.state }
+  if step.updateSceneMetrics then state.mainUpdateSceneMetrics camera else state
+
+/-- The lighting calls of one world `Main.DoDraw`. `renderNow` first runs two extra passes
+(IL_0390..03bf, writing `renderCount = 99` around them) and is cleared at IL_03cd; the
+ordinary pass follows at IL_0eac. No pause, map, inventory or death branch precedes it. -/
+def State.drawLighting (state : State) (camera : SceneCamera) : State :=
+  let state := if state.renderNow then
+      let marked (state : State) : State :=
+        { state with sceneClock := { state.sceneClock with renderCount := 99 } }
+      marked ((marked state).lightTiles camera |>.lightTiles camera)
+    else state
+  ({ state with renderNow := false } : State).lightTiles camera
+
+/-- `Main.StartCameraTransitionForPlayerTeleport` as `Player.Spawn` calls it for the local
+player with no camera pan. At `Main.BlackFadeDist` or beyond, `BlackFadeCameraTeleport` sets
+`renderNow`, clears the light buffers without touching the engine state, and calls
+`Main.UpdateSceneMetrics` directly; `Main.screenPosition` is still the camera of the place the
+player left. The following `UpdateBiomesIfMovedEnoughForBlackFade` rescans only strictly
+beyond that distance, which always repeats the count and centre of the scan above. A nearer
+respawn pans the camera instead; that pan is not part of this session. -/
+private def State.cameraTeleport (state : State) (origin : OriginalCollision.Vector)
+    (camera : SceneCamera) : State :=
+  let position := state.player.body.position
+  let dx := origin.x - position.x
+  let dy := origin.y - position.y
+  let distance := (dx * dx + dy * dy).toFloat.sqrt.toFloat32
+  let diagonal := (camera.size.1 * camera.size.1 + camera.size.2 * camera.size.2).toFloat.sqrt.toFloat32
+  if distance ≥ diagonal / 2 + 100 then
+    ({ state with renderNow := true, blackFade := true } : State).mainUpdateSceneMetrics camera
+  else state
+
+private def State.revive (state : State) (camera : Option SceneCamera := none) : State :=
+  let spawn := worldSpawn state.terrain
+  -- Player.Spawn resets RabbitOrderFrameHelper and chooses the idle frame and delay.
+  let (_, random) := state.itemRandom.next 1 4
+  let (_, random) := random.next 180 3600
+  let revived : State := { state with
+    player := { body := spawnBody spawn, direction := state.player.direction }
+    playerLiquid := {}
+    corpse := none
+    itemUse := {}
+    -- Player.Spawn does not touch releaseUseItem: a client keeps what the last ItemCheck left.
+    combat := { state.combat.clearStabs with
+      use := if state.selectionLive then { releaseUseItem := state.combat.use.releaseUseItem } else {}
+      weapon := none }
+    throwAnimation := false
+    throwDelayUse := false
+    itemRandom := random
+    health := state.health.spawn false }
+  match camera with
+  | some camera => revived.cameraTeleport state.player.body.position camera
+  | none => revived
+
+/-- `SelectedItemState` inputs from the session: IsAir of inventory 0..57 and of the cursor
+mirror, plus the item-use fields the state machine reads and writes. Reuse delay, channelling
+and pending reuse belong to items this session does not run. -/
+private def State.selectionInput (state : State) (controlUseItem : Bool) :
+    OriginalSelectedItemState.Input :=
+  let air (slot : Option OriginalItems.Stack) : Bool := slot.all fun stack => stack.count == 0 || stack.item == 0
+  let carried := state.carriedItems
+  { context := {
+      itemAnimation := state.itemUse.itemAnimation, itemTime := state.itemUse.itemTime
+      itemTimeMax := state.itemUse.itemTimeMax, controlUseItem
+      releaseUseItem := state.combat.use.releaseUseItem, blockMouse := state.blockMouse
+      lastItemUseAttemptSuccess := state.lastItemUseAttemptSuccess }
+    inventoryAir := ((Array.range 58).map fun index => air carried[index]?.join).push (air state.mouseItem)
+    mouseAir := air state.mouseItem }
+
+private def State.selectionBoundary (state : State) (why : String) : State :=
+  { state with combat := { state.combat with
+      npcBoundary := state.combat.npcBoundary.or (some (0, s!"selected item state: {why}")) } }
+
+/-- The local control phase before `dropItemCheck`: `TriggersSet.CopyInto`'s MouseLeft branch
+(IL_01c9..01ee), then this update's `SelectedItemState.Select` calls. Returns `controlUseItem`
+as that branch leaves it. -/
+private def State.clientSelects (state : State) (client : ClientInput) : State × Bool := Id.run do
+  let (blockMouse, control) :=
+    OriginalSelectedItemState.mouseControls state.blockMouse client.mouseLeft client.mouseInterface
+  let mut state := { state with blockMouse }
+  for slot in client.selects do
+    match OriginalSelectedItemState.select state.selection (state.selectionInput control) slot with
+    | .ok out =>
+      state := { state with
+        selection := out.state, selectionMenuTick := state.selectionMenuTick || out.menuTick }
+    | .error why => state := state.selectionBoundary why
+  return (state, control)
+
+/-- `SelectedItemState.Update` at Player.Update IL_1678, after `dropItemCheck` refreshed the
+cursor mirror and before ResetEffects' readers. `delayUseItem` has already cleared
+`controlUseItem` in CopyInto (IL_022b..0244); IL_1c0c arms it again while the cursor is over an
+interface. Returns the `controlUseItem` that `ItemCheck` will see. -/
+private def State.clientSelectionUpdate (state : State) (client : ClientInput) (control : Bool) :
+    State × Bool :=
+  let control := control && !state.throwDelayUse
+  let delayed (state : State) : State :=
+    { state with throwDelayUse := state.throwDelayUse || client.mouseInterface }
+  match OriginalSelectedItemState.update state.selection (state.selectionInput control) with
+  | .error why => (delayed (state.selectionBoundary why), control)
+  | .ok out =>
+    let context := out.context
+    let itemUse := if out.changed then
+        { state.itemUse with itemTime := context.itemTime.toNat, itemTimeMax := context.itemTimeMax.toNat }
+      else state.itemUse
+    let use := { state.combat.use with releaseUseItem := context.releaseUseItem }
+    let use := if out.changed then
+        { use with itemTime := context.itemTime.toNat, itemTimeMax := context.itemTimeMax.toNat }
+      else use
+    (delayed { state with
+      selection := out.state, itemUse, blockMouse := context.blockMouse
+      lastItemUseAttemptSuccess := context.lastItemUseAttemptSuccess
+      combat := { state.combat with use } }, context.controlUseItem)
+
+private def State.throwEnvironment (state : State) (grid : Grid) : OriginalItemThrow.Env := {
+  grid
+  body := state.player.body
+  direction := state.player.direction
+  world := state.worldItems
+  rng := state.itemRandom }
+
+private def State.applyDroppedItems (state : State) (drop : OriginalItemThrow.Result) : State :=
+  { state.setCarriedItems drop.state.inventory with
+    mouseItem := drop.state.mouse
+    itemRandom := drop.rng
+    worldItems := drop.world }
+
+/-- Explicitly return the cursor item when closing an inventory outside the frame loop. -/
+def State.returnMouseItem (state : State) : State :=
+  if state.mouseItem.isNone then state
+  else
+    let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+    let drop := OriginalItemThrow.dropItemCheck {} (state.throwEnvironment grid) {
+      inventory := state.carriedItems
+      mouse := state.mouseItem }
+    state.applyDroppedItems drop
+
+private def State.checkThrow (state : State) (grid : Grid) (input : ThrowInput) (held : Bool) : State :=
+  let canDrop := state.itemUse.itemAnimation == 0 && state.itemUse.itemTime == 0
+  let drop := OriginalItemThrow.step canDrop input.controls (state.throwEnvironment grid) {
+      inventory := state.carriedItems
+      mouse := state.mouseItem
+      selected := if state.selectionLive then state.selection.selected
+        else if state.throwCursorSelected then 58 else input.priorSelected
+      releaseThrow := state.throwRelease
+      noThrow := state.throwNoThrow }
+  let itemUse := if drop.startedAnimation then
+      { state.itemUse with itemAnimation := 10, itemAnimationMax := 10 }
+    else state.itemUse
+  { state.applyDroppedItems drop with
+    itemUse
+    throwRelease := drop.state.releaseThrow
+    throwNoThrow := drop.state.noThrow
+    throwCursorSelected := if canDrop && !drop.startedAnimation then drop.state.mouse.isSome
+      else state.throwCursorSelected
+    throwAnimation := drop.startedAnimation || state.throwAnimation
+    throwStarted := drop.startedAnimation
+    throwDelayUse := drop.blockedItemUse || (held && state.throwDelayUse) }
+
+private def State.updateSelectedItem (state : State) (grid : Grid) (selected : Nat)
+    (held : Bool) (target : Option Cell) (bucketSplashReady : Bool)
+    (mouse : Option (Float32 × Float32)) (viewport : Option OriginalForestGuideArrow.Viewport) : State :=
+  let mayUse := held && !state.throwDelayUse
+  -- ItemCheck's start gate (IL_0451..0488) and ItemCheck_AutoReuseLogic (IL_0027) both stop at
+  -- HasBufferedChange, like Cursed: the running animation ends and nothing new starts.
+  let noStart := state.health.noItems || (state.selectionLive && state.selection.hasBuffered)
+  let stack := state.equipped selected
+  match stack.bind (fun item => OriginalStarterMelee.weaponOf? item.item.toNat) with
+  | some weapon =>
+    let body := state.player.body
+    let position := match mouse with
+      | some (x, y) => ⟨x, y⟩
+      | none => (OriginalCombat.owner body).center + ⟨single state.player.direction, 0⟩
+    let (combat, drops, itemRandom) := state.combat.useWeapon weapon body state.player.direction
+      mayUse position grid state.itemRandom (state.lootContext grid) viewport (noItems := noStart)
+    let use := combat.use
+    { state with
+      combat, itemRandom, wallUseHeld := mayUse && target.isSome
+      worldItems := drops.foldl OriginalItems.insertDrop state.worldItems
+      player := { state.player with direction := use.direction }
+      itemUse := { itemAnimation := use.itemAnimation, itemAnimationMax := use.itemAnimationMax
+                   itemTime := use.itemTime, itemTimeMax := use.itemTimeMax } }
+  | none =>
+    let use := { state.combat.use with releaseUseItem := !mayUse, itemAnimation := 0 }
+    let state := { state with combat := { state.combat with use, weapon := none } }
+    -- Tool helpers renew at animation 1. Block that renewal while finishing the old swing.
+    let canContinue := !noStart || state.itemUse.itemAnimation > 1
+    let before := state.itemUse
+    let used := state.useSelected selected (mayUse && target.isSome && canContinue) target bucketSplashReady mouse
+    let timing := if noStart && before.itemAnimation == 1 then
+        { used.itemUse with itemAnimationMax := before.itemAnimationMax }
+      else used.itemUse
+    { used with itemUse := timing, wallUseHeld := mayUse && target.isSome }
+
+/-- `ItemCheck` IL_0833..0852: `AnimatePlayerAndGetItemFrame` places `Player.itemLocation`, then
+`ItemCheck_EmitHeldItemLight(inventory[selectedItem])` runs after this update's start and
+`itemAnimation` decrement and before the owner-only use code. Torches and the water and peace
+candles draw from the UpdatePlayers stream on every update, also on a host without a window,
+where `Dust.NewDust` returns its sentinel. Mounts, pulleys, stealth, reversed gravity and the
+shimmer, temple and underground-desert torch styles are outside this session. -/
+private def State.emitHeldItemLight (state : State) (selected : Nat)
+    (viewport : Option OriginalForestGuideArrow.Viewport)
+    (frame : Nat → OriginalHeldItemLight.ItemFrame) : State :=
+  let item := ((state.equipped selected).map (·.item.toNat)).getD 0
+  match OriginalHeldItemLight.coverage item with
+  | .untouched => state
+  | _ =>
+  let body := state.player.body
+  let header := state.terrain.header
+  let zone := fun name => (state.forest.bind (·.playerFlags.lookup name)).getD false
+  let holder : OriginalHeldItemLight.Holder := {
+    position := body.position, width := body.width, height := body.height, velocity := body.velocity
+    direction := state.player.direction, gfxOffY := body.gfxOffY, wet := state.playerLiquid.wet
+    itemAnimation := state.itemUse.itemAnimation, itemLocation := state.itemLocation
+    spelunkerTimer := state.spelunkerTimer }
+  let ambient : OriginalHeldItemLight.Ambient := {
+    worldSurface := header.surface, underworldLayer := (header.height : Int) - 200
+    remixWorld := header.remixWorld }
+  let biome : OriginalHeldItemLight.Biome := {
+    usingBiomeTorches := state.unlockedBiomeTorches
+    dungeon := zone "ZoneDungeon", glowshroom := zone "ZoneGlowshroom", hallow := zone "ZoneHallow"
+    corrupt := zone "ZoneCorrupt", crimson := zone "ZoneCrimson", snow := zone "ZoneSnow"
+    jungle := zone "ZoneJungle", desert := zone "ZoneDesert" }
+  let pool := { state.combat.dustPool viewport with enabled := viewport.isSome }
+  let out := OriginalHeldItemLight.update viewport.isNone item (frame item) holder
+    state.itemUse.itemAnimationMax ambient biome pool state.itemRandom
+  { state with
+    itemRandom := out.random, itemLocation := out.itemLocation, spelunkerTimer := out.spelunkerTimer
+    combat := { state.combat with guideDust := state.combat.guideDust ++ out.dust } }
+
+private def State.updatePlayer (state : State) (grid : Grid) (input : Controls) (selected : Nat)
+    (held : Bool) (target : Option Cell) (bucketSplashReady : Bool) (mouse : Option (Float32 × Float32))
+    (throwInput : Option ThrowInput) (viewport : Option OriginalForestGuideArrow.Viewport)
+    (client : Option ClientInput := none) : State := Id.run do
+  let visual := state.manaHeat.visuals state.itemRandom
+    { state.combat.dustPool viewport with enabled := viewport.isSome }
+    state.player.body.position state.player.body.width state.player.body.height
+  let state := { state with
+    itemRandom := visual.random
+    combat := { state.combat with manaDust := state.combat.manaDust ++ visual.particles } }
+  if state.health.dead then
+    let (health, event) := state.health.deadFrame
+    let state := { state with
+      health, healthEvents := event.toArray
+      manaHeat := state.manaHeat.updateEffects 0 }
+    -- The local control block (IL_0bb0..1882) is not reached: no CopyInto, Select or Update.
+    return if event.isSome then state.revive (client.bind (·.camera)) else state
+  -- UpdateBuffs applies the control flags even on the tick it decrements a buff to zero.
+  let state := { state with health := state.health.resetEffects }
+  -- UpdateBiomes uses the preceding scene snapshot. Do not OR the newly selected
+  -- item here: held candles enter that snapshot only when SceneMetrics scans.
+  let zones := (state.forest.map (·.candleZones)).getD {}
+  let state := match OriginalCandleBuffs.refresh
+      { types := state.health.buffType, times := state.health.buffTime } { zones } with
+    | .ok slots => { state with health := { state.health with buffType := slots.types, buffTime := slots.times } }
+    | .error why => { state with combat := { state.combat with
+        npcBoundary := state.combat.npcBoundary.or (some (0, s!"candle Buff refresh: {why}")) } }
+  let activeBuffs := state.health.buffType.zip state.health.buffTime
+  let manaHeatTime := ((activeBuffs.find? fun (id,time) => id == 396 && time > 0).map (·.2)).getD 0
+  let state := { state with manaHeat := state.manaHeat.updateEffects manaHeatTime }
+  let shimmering := activeBuffs.any fun (id, time) => id == 353 && time > 0
+  let crowdControlled := activeBuffs.any fun (id, time) =>
+    time > 0 && (id == 47 || id == 149 || id == 156 || id == 353)
+  let (state, held) := match client with
+    | some client => state.clientSelects client
+    | none => (state, held)
+  let state := match throwInput with
+    | some throwInput => state.checkThrow grid throwInput held
+    | none => state
+  let (state, held) := match client with
+    | some client => state.clientSelectionUpdate client held
+    | none => (state, held)
+  -- The AFK test (IL_202f..20a9) follows ResetEffects: Select has zeroed the counter (IL_0089),
+  -- and a drop's SetItemAnimation(10) inside dropItemCheck already counts as item use.
+  let forest := state.forest.map fun forest =>
+    let forest := if client.any (!·.selects.isEmpty) then { forest with afkCounter := 0 } else forest
+    forest.trackAfk state.player.body false state.itemUse.itemAnimation input
+  let state := { state with forest }
+  let selected := if state.selectionLive then state.selection.selected
+    else if state.throwStarted then (throwInput.map (·.priorSelected)).getD selected else selected
+  let (health, regenEvent, rng) := state.health.updateBuffs.updateLifeRegen state.player.body.velocity.x
+    { stream := state.itemRandom }
+  let body := state.player.body
+  let manaBuff := activeBuffs.any fun (id, time) => id == 6 && time > 0
+  let (health, rng) := health.advanceMana (body.isConsideredStandingStill || body.hasGrapple) manaBuff rng
+  let state := { state with health, itemRandom := rng.stream, healthEvents := regenEvent.toArray }
+  let state := if regenEvent.isSome then state.registerDeath grid else state
+  let state := (state.refreshInventory.beginMove input).grabItems selected
+  let contact := state.combat.contact state.player.body state.health state.itemRandom (view := viewport)
+  let body := contact.body
+  let state := { state with
+    player := { state.player with body }
+    combat := { state.combat with guideDust := state.combat.guideDust ++ contact.dust }
+    health := contact.health, healthEvents := state.healthEvents ++ contact.events, itemRandom := contact.random }
+  -- The current contact branch always assigns the signed horizontal knockback before KillMe.
+  let state := match contact.killer with
+    | some name => state.registerDeath grid (some (if body.velocity.x < 0 then -1 else 1, name))
+    | none => state
+  let drowning := OriginalPlayerLiquidHealth.drownCollision grid body.position body.width body.height
+  let lava := OriginalPlayerLiquidHealth.lavaCollision grid body.position body.width body.height
+  let (health, events, rng) := state.health.liquidChecks drowning lava 0 { stream := state.itemRandom }
+  let hit := OriginalPlayerWet.wetCollision grid body.position body.width body.height
+  let health := health.afterWet hit
+  let state := { state with health, itemRandom := rng.stream, healthEvents := state.healthEvents ++ events }
+  let state := if regenEvent.isNone && contact.killer.isNone && health.dead then state.registerDeath grid else state
+  let player : OriginalPlayerWet.Player := ⟨state.player, { state.playerLiquid with lavaWet := lava }⟩
+  let player := player.contactWith hit
+  let before := player.move.body
+  let itemRandom := OriginalPlayerRandom.crackedBrickCheck grid before shimmering state.itemRandom
+  let player := player.finish grid
+  let itemRandom := OriginalPlayerRandom.floorVisuals grid before player.move.body player.liquid.wet itemRandom
+  let state := { state with player := player.move, playerLiquid := player.liquid, itemRandom }
+  let state := if !crowdControlled && (state.equipped selected).all (·.item != 2269) then
+      { state with itemRandom := OriginalPlayerRandom.otherItemRevolverDecay state.itemRandom }
+    else state
+  if health.dead then return state
+  let state := if crowdControlled then
+      let itemUse := { state.itemUse with itemAnimation := 0, itemAnimationMax := 0 }
+      let use := { state.combat.use with itemAnimation := 0, itemAnimationMax := 0 }
+      { state with itemUse, combat := { state.combat with use, weapon := none } }
+    else if state.throwAnimation then
+      let itemUse := state.itemUse.advance false 0 false
+      let use := { state.combat.use with releaseUseItem := !held, itemAnimation := 0 }
+      { state with
+        itemUse, throwAnimation := itemUse.itemAnimation > 0, wallUseHeld := held
+        combat := { state.combat with use, weapon := none } }
+    else
+      let before := state.itemUse.itemAnimation
+      let used := state.updateSelectedItem grid selected held target bucketSplashReady mouse viewport
+      -- ItemCheck IL_04b3..04d4 stores ItemCheck_TryStartUse's result when the start gate passes.
+      -- Every implemented item starts once it passes, either from rest or renewed at animation 1.
+      let used := if before ≤ 1 && used.itemUse.itemAnimation > before then
+          { used with lastItemUseAttemptSuccess := true }
+        else used
+      -- IL_083a..0852: not on an update that dropped an item (JustDroppedAnItem), nor when CCed.
+      let frame := (client.map (·.heldItemFrame)).getD fun _ => ⟨0, 0⟩
+      used.emitHeldItemLight selected viewport frame
+  return { state with health := { state.health with statLife := min health.statLife health.statLifeMax2 } }
+
+private def State.stepWith (state : State) (input : Controls) (selected : Nat)
+    (held : Bool) (target : Option Cell) (bucketSplashReady : Bool)
+    (mouse : Option (Float32 × Float32)) (throwInput : Option ThrowInput)
+    (windGuidHash : Option Int32)
+    (projectileViewport : Option OriginalForestGuideArrow.Viewport) (talkNPC : Int)
+    (client : Option ClientInput) : State :=
+  let openStorage := state.openStorage.filter fun storage => match storage with
+    | .chest index => state.chests[index]?.any (OriginalChests.inOpenRange state.terrain state.player.body)
+    | .bank furniture => OriginalBanks.inOpenRange state.terrain state.player.body furniture
+  let banks := state.banks.updateVoidVaultInfo state.carriedItems
+  let state := { state with
+    openStorage, banks, foregroundEdits := #[], bucketSplash := none
+    collected := false, healthEvents := #[], throwStarted := false
+    selectionMenuTick := false, blackFade := false
+    -- DoUpdateInWorld_Inner increments GameUpdateCount before anything else.
+    updateCount := state.updateCount + 1
+    combat := state.combat.updateProtectedSpawnSlots }
+  let forest := state.forest.map fun forest =>
+    let body := state.player.body
+    forest.advanceWeather state.terrain.header body state.health.statLifeMax.toNat windGuidHash
+  let state := { state with forest }
+  let previousPlayerPosition := state.player.body.position
+  let state := state.updatePlayer (Grid.ofTerrain state.terrain OriginalTileRules.collision)
+    input selected held target bucketSplashReady mouse throwInput projectileViewport client
+  -- Later readers of HeldItem see the selection SelectedItemState.Update just left.
+  let selected := if state.selectionLive then state.selection.selected else selected
+  let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+  let header := state.terrain.header
+  let world := combatWorld state grid
+  let body := state.player.body
+  let townWorld : Option OriginalForestGuide.World := state.forest.map fun forest =>
+    { grid, dungeon := header.dungeon, dayTime := state.dayTime, eclipse := header.eclipse
+      downedSkeletron := state.downedSkeletron, downedEye := header.downedEye
+      downedEvilBoss := header.downedEvilBoss, downedQueenBee := header.downedQueenBee
+      downedGoblins := header.downedGoblins, crimson := header.crimson
+      time := forest.clock.time, surface := header.surface, rockLayer := header.rockLayer
+      cloudBackgroundActive := forest.weather.any (fun weather => weather.dry.cloudBackground.active > 0)
+      raining := header.raining, hardMode := header.hardMode
+      players := #[{ position := body.position, width := body.width, height := body.height,
+                     canBeTalkedTo := !state.health.dead, life := state.health.statLife,
+                     lifeMax := state.health.statLifeMax2,
+                     selectedItem := ((state.equipped selected).map (fun (stack : OriginalItems.Stack) => stack.item.toNat)).getD 0,
+                     zones := forest.playerFlags }] }
+  let state : State := match state.forest with
+    | none => state
+    | some forest =>
+      let heldItem := ((state.equipped selected).map (fun (stack : OriginalItems.Stack) => stack.item)).getD 0
+      let (forest, combat) := forest.spawn state.terrain world body state.health.dead heldItem state.combat
+      { state with forest := some forest, combat }
+  let combat := state.combat.advanceNpcs world body state.health.dead
+    state.itemUse.itemAnimation (state.lootContext grid) townWorld
+    (state.forest.map fun _ => OriginalForest.critterWorld world header)
+    ((state.forest.map (·.clock.time)).getD header.time) projectileViewport talkNPC
+  let (state, combat) : State × OriginalCombat.State := match OriginalDoor.applyTerrain state.trackTerrain combat.npcTileEdits with
+    | .ok terrain => (state.adoptTerrain terrain (some (combat.npcTileEdits.toList.map fun (e : OriginalDoor.TileEdit) => (e.x, e.y))), combat)
+    | .error why => (state, { combat with npcBoundary := combat.npcBoundary.or (some (0, why)) })
+  -- Main.DoUpdateInWorld_Inner runs UpdateGores between NPCs and projectiles.
+  let combat := match combat.gorePool.advance
+      (Grid.ofTerrain state.terrain OriginalTileRules.collision) combat.goreLoadedTypes with
+    | .ok gorePool => { combat with gorePool }
+    | .error why => { combat with npcBoundary := combat.npcBoundary.or (some (0, why)) }
+  let state := ({ state with
+    worldItems := combat.npcDrops.foldl OriginalItems.insertDrop state.worldItems
+    combat := { combat with npcDrops := #[] } } : State).advanceProjectiles projectileViewport
+  let grid := Grid.ofTerrain state.terrain OriginalTileRules.collision
+  let guideDust := match projectileViewport with
+    | some view => state.combat.guideDust.filterMap fun (dust : OriginalForestGuideArrow.DustParticle) =>
+      if dust.request.typeId == 172 || dust.request.typeId == 6 then
+        let next := OriginalDarkCaster.advanceDust dust view
+        if next.active then some next.particle else none
+      else if OriginalHeldItemLight.handlesDust dust.request.typeId then
+        -- The other flame and torch dust a held light item creates.
+        let next := OriginalHeldItemLight.advance dust view
+          { worldSurface := header.surface, underworldLayer := (header.height : Int) - 200
+            remixWorld := header.remixWorld }
+        if next.active then some next.particle else none
+      else dust.advance view
+    | none => #[]
+  let manaDust := match projectileViewport with
+    | some view => state.combat.manaDust.filterMap fun p =>
+      let position := state.player.body.position
+      let next := p.advance ⟨position.x - previousPlayerPosition.x, position.y - previousPlayerPosition.y⟩ view
+      if next.particle.active then some next.particle else none
+    | none => #[]
+  let state := { state with
+    worldItems := OriginalWorldItemLiquid.update grid state.worldItems (state.dayTime && !header.remixWorld)
+    combat := { state.combat with guideDust, manaDust }
+    forest := state.forest.map fun forest =>
+      let townCount := state.combat.residents.countP fun (n : OriginalForestGuide.Resident) =>
+        n.active && n.kind != OriginalForestGuide.Kind.oldMan
+      OriginalForest.State.advanceTime forest header state.health.statLifeMax2.toNat townCount }
+  let state := if state.forest.any (·.ranTownCensus) && !state.downedSkeletron then
+      { state with combat := state.combat.trySpawnOldMan header.dungeon }
+    else state
+  let state := match state.liquids with
+    | none => state
+    | some runtime => state.commitLiquids runtime.tickFrame
+  -- The client scans from the draw's Lighting clock (`drawLighting`). A headless host has no
+  -- draw: its driver's one scene scan per update is kept here.
+  if client.isSome then state else
+  { state with forest := state.forest.map fun forest =>
+      let selectedItem := ((state.equipped selected).map (fun stack => stack.item.toNat)).getD 0
+      OriginalForest.State.scanScene forest state.terrain state.player.body state.combat selectedItem }
+
+/-- One Classic preview tick, from player input through world item motion. The caller declares
+`Player.selectedItem` and `controlUseItem` for this update, as a headless host does. -/
+def State.step (state : State) (input : Controls) (selected : Nat)
+    (held : Bool) (target : Option Cell) (bucketSplashReady : Bool := false)
+    (mouse : Option (Float32 × Float32) := none) (throwInput : Option ThrowInput := none)
+    (windGuidHash : Option Int32 := none)
+    (projectileViewport : Option OriginalForestGuideArrow.Viewport := none) (talkNPC : Int := -1) : State :=
+  state.stepWith input selected held target bucketSplashReady mouse throwInput windGuidHash
+    projectileViewport talkNPC none
+
+/-- The state `Player.Spawn(SpawningIntoWorld)` leaves for the first world draw: the entry
+`BlackFadeCameraTeleport` set `renderNow` and, given the camera, scanned the scene with the held
+item; Lighting.Initialize left the engine at state 0. From here the session owns the real
+`SelectedItemState`. -/
+def State.enterClient (state : State) (camera : Option SceneCamera := none) : State :=
+  -- WorldGen.clearWorld leaves Main.mapDelay = 2 on every world load (IL_0057).
+  -- A new Player's releaseUseItem is false until its first ItemCheck writes `!controlUseItem`.
+  let state := { state with
+    selectionLive := true, renderNow := true
+    sceneClock := { state.sceneClock with mapDelay := 2 }
+    combat := { state.combat with use := { state.combat.use with releaseUseItem := false } } }
+  match camera with
+  | none => state
+  | some camera =>
+    -- Main.DrawMenu reset the metrics; the entry BlackFadeCameraTeleport then scans with the
+    -- PerspectivePlayer while GameUpdateCount still holds its pre-load value, 0 in a fresh process.
+    let forest := state.forest.map fun forest => { forest with sceneMetrics := none }
+    let state := { state with forest, plainSceneMetrics := none }
+    state.mainUpdateSceneMetrics camera (some 0)
+
+/-- One desktop-client update. `SelectedItemState` runs inside `Player.Update` from the actual
+Select events, the physical mouse button and the previous draw's `mouseInterface`; item use,
+drops and every later HeldItem reader take the effective `selectedItem`. The scene metrics are
+left to the draw's `drawLighting`. -/
+def State.stepClient (state : State) (input : Controls) (client : ClientInput)
+    (target : Option Cell) (throwControls : OriginalItemThrow.Controls)
+    (bucketSplashReady : Bool := false) (mouse : Option (Float32 × Float32) := none)
+    (windGuidHash : Option Int32 := none)
+    (projectileViewport : Option OriginalForestGuideArrow.Viewport := none) (talkNPC : Int := -1) : State :=
+  let state := { state with selectionLive := true }
+  let selected := state.selection.selected
+  state.stepWith input selected client.mouseLeft target bucketSplashReady mouse
+    (some ⟨throwControls, selected⟩) windGuidHash projectileViewport talkNPC (some client)
+
+end Lean4Terria.OriginalSession

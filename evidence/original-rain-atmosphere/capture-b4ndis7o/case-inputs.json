@@ -1,0 +1,92 @@
+[
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -5.5,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -5,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.999,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -19,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -21,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -21.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -35,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -37,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -37.5,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  }
+]

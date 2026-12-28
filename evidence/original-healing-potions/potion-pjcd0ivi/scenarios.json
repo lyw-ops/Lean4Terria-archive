@@ -1,0 +1,1 @@
+{"scenarios":[{"name":"smoke-heal","spec":{"life":100,"lifeMax":500,"inv":[[3,188,5],[4,28,3]]},"steps":[{"op":"getHeal"},{"op":"heal"},{"op":"tick"},{"op":"heal"}]}]}

@@ -1,0 +1,86 @@
+{
+ "receiptSha256": "025117112bfb55aa36bb92c5bdce7b53be1387e681080929b85fe71ce8ce40a5",
+ "executableSha256": "ab568e7a07cc5fb23089dbea6fcb5c2177fb6a989bae84e78b4e81042a7f2cd5",
+ "changedSinceHurtR4": {
+  "Lean4Terria/OriginalAngryBones.lean": {
+   "sha256": "e757c3d0e2331d673ec81e2320f5fd60502eeb50338db5dcbbdcdc30609b0700",
+   "inHurtR4": "cbc110f343c4d7262b3833b5d8af53b4e67f3f12f9442e9dbe622dd7a421f181"
+  },
+  "Lean4Terria/OriginalCombat.lean": {
+   "sha256": "a6cad46da9b23c1a9c506bc62e8d319e814d7df5544ade05d5839e06d47a574e",
+   "inHurtR4": "34999257605e32e1e1612276638d3e181f89ff6a615cce768ee39a14309af5ea"
+  },
+  "Lean4Terria/OriginalCombat/Loot.lean": {
+   "sha256": "b40cdeb3d1e9ad16c58b92cf94f74d5d8ef52796aa62b9e00e1d17cc8e8dfa4b",
+   "inHurtR4": "692b80e2db8394b213a051e19181ad3d32a91dbee53fa284eac47bf254251402"
+  },
+  "Lean4Terria/OriginalDesktop.lean": {
+   "sha256": "167c514bf5366bdfada53840512f9873ddec499e0e4ad74fc4d1eab5b32d4943",
+   "inHurtR4": "540cd74b347fb99105f6e81e3434dd8807ebe2fc0a6a343d4fdbd3762a21ab22"
+  },
+  "Lean4Terria/OriginalForest.lean": {
+   "sha256": "ee85d158d9f02982318616650e137a215d2f4f3027999e05661db4a113d6ae64",
+   "inHurtR4": "4dd6db4258b9f0da52dd306f11402872d6599b0880715e1a367c7bce5015e985"
+  },
+  "Lean4Terria/OriginalForestSpawn.lean": {
+   "sha256": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+   "inHurtR4": "6ed5a7ba1cc91eba307f202e706cf57bf6898d0839c717dd942e117ed32a44dd"
+  },
+  "Lean4Terria/OriginalGreenSlime.lean": {
+   "sha256": "c5eba33825512aa1c05fbca67181a91b5fe7b50d46d44f7e6443861e177af4f1",
+   "inHurtR4": "9847ee19444d83e196bfa7daa65009aeb3ea2cad69dc56a44dca30e798ec8de6"
+  },
+  "Lean4Terria/OriginalLuck.lean": {
+   "sha256": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f",
+   "inHurtR4": null
+  },
+  "Lean4Terria/OriginalNpcSound.lean": {
+   "sha256": "e29cc0d72d4f63b49a8bdded3c1d7db078a970a28af587b48fe855f6e548debf",
+   "inHurtR4": null
+  },
+  "Lean4Terria/OriginalNpcSoundTable.lean": {
+   "sha256": "2efc22f2898f73da57b95544769f154b1c61d4ad3b94584f93eb38718327067f",
+   "inHurtR4": null
+  },
+  "Lean4Terria/OriginalPlayerDeath.lean": {
+   "sha256": "001eee569a19738ddbf02ae24ced4d626ac8dc0530cfab63483476f42eaff308",
+   "inHurtR4": "476ca7bfa479a723da804929f0a8fe66ef7deb808ce708fd7810065be4e8d146"
+  },
+  "Lean4Terria/OriginalPlayerFile.lean": {
+   "sha256": "f1fa17dcf66138203c0b376e0826029e3537436412ab4899e0e37219cbf44a59",
+   "inHurtR4": "49fbaac1f389e8184f1b0a05c9ebaed79e8776342d03aaa9d7a9a7ef3721422d"
+  },
+  "Lean4Terria/OriginalPlayerLiquidHealth.lean": {
+   "sha256": "98defee43b09ddb40d01ec70b0bd80b3f40b58dd9c4e1aa9e0a307a1eea8b1e6",
+   "inHurtR4": "21167fcbb70b82efc2b017d761a16b420c862f7e5465850016516eef7a08c9ca"
+  },
+  "Lean4Terria/OriginalPlayerRandom.lean": {
+   "sha256": "cde3f88fdecc7045eff5cb2aa1d36b1f59d718ad18c38e7cc183fb74e299dc3f",
+   "inHurtR4": "6558e004ddba5bf0bdf4a63b2eea5b9dcceb0c09bef403ff80c68dae913bb048"
+  },
+  "Lean4Terria/OriginalSceneWaterStyle.lean": {
+   "sha256": "9c5d5b32ea5dd0587c2afab6d0771d2a48ddb60aad2c8fe206bc6fd645e72dee",
+   "inHurtR4": "8817c2374548d6fa03fa4c380e344bad9654e78febd54041ac86f55a1ec12b49"
+  },
+  "Lean4Terria/OriginalSession.lean": {
+   "sha256": "4f90c5f7b827bcda23280dffa2c637b551869df3a6727ac30dc65f1d6de8148b",
+   "inHurtR4": "9b56c386cd54d0c2418119c2eb1c074024a7fb9a1f793767e7326740d6b31708"
+  },
+  "Lean4Terria/OriginalStarterMelee.lean": {
+   "sha256": "1d08c7c9f265c667575777dae99117bedfbf52a89dbc05e51b9f157e7e6b989f",
+   "inHurtR4": "9b96f41ad932f440c46e86884cc42c93560c0b9ce29ff2356179a3bdaae05fd8"
+  },
+  "Lean4Terria/OriginalTorchLuck.lean": {
+   "sha256": "c9bd6bd9ef0f1e51da9facc1ad38c8c8e3f9265e2397c1d41fb190658a862900",
+   "inHurtR4": null
+  },
+  "Lean4Terria/OriginalTownCombat.lean": {
+   "sha256": "a39fdefe1002654482f8f68b099a86d1967da1ba25eba0567160954d0808caa6",
+   "inHurtR4": "b3831190593d1b3165fa5bf78ab10057f35cf35b214ab528f8ad89d9c0709e86"
+  },
+  "native/desktop.c": {
+   "sha256": "685996cb3b0ca87c3a005df9c33028cf8ccfcd9f49d6ae6a0267873702b03d77",
+   "inHurtR4": "a0377d4d0806e9c105e9e122145a85edbd8473158e5ec28c7d38f762497788fe"
+  }
+ }
+}

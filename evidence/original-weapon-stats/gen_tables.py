@@ -1,0 +1,127 @@
+"""Generate Lean4Terria/OriginalWeaponStats/Tables.lean.
+ * the prefix multiplier chain of Item.TryGetPrefixStatMultipliersForItem is read from its IL
+   (il-Terraria.Item.TryGetPrefixStatMultipliersForItem.txt, dumped from the installed Terraria.exe),
+   and is cross-checked against the native TryGet records of the survey capture;
+ * the base item rows, the rollable-prefix pools and the damage-class kind come from the survey capture.
+usage: gen_tables.py SURVEY_NATIVE_JSON OUT.lean"""
+import json, re, struct, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+ARG = {2: "dmg", 3: "kb", 4: "useTime", 5: "scale", 6: "shootSpeed", 7: "mana", 8: "crit", 9: "tag", 10: "armorPen"}
+DEFAULT = dict(dmg=1.0, kb=1.0, useTime=1.0, scale=1.0, shootSpeed=1.0, mana=1.0, crit=0, tag=0, armorPen=0)
+
+
+def f32(x):
+    return struct.unpack("<f", struct.pack("<f", x))[0]
+
+
+def bits(x):
+    return struct.unpack("<I", struct.pack("<f", x))[0]
+
+
+def chain():
+    ins = []
+    for line in (ROOT / "il-Terraria.Item.TryGetPrefixStatMultipliersForItem.txt").read_text().splitlines():
+        m = re.match(r"\s*IL_(\w+)\s+(\S+)\s*(.*)", line)
+        if m:
+            ins.append((int(m.group(1), 16), m.group(2), m.group(3).strip()))
+    blocks, i = {}, 0
+    while i < len(ins) and ins[i][0] < 0x7A5:
+        if ins[i][1] == "ldarg.1" and ins[i + 1][1] == "ldc.i4" and ins[i + 2][1].startswith("bne.un"):
+            pre, j, sets = int(ins[i + 1][2]), i + 3, []
+            while ins[j][0] < 0x7A5 and ins[j][1] in ("ldarg.2", "ldarg.3", "ldarg.s"):
+                a = {"ldarg.2": 2, "ldarg.3": 3}.get(ins[j][1]) or int(ins[j][2])
+                (_, vop, vtext), (_, store, _) = ins[j + 1], ins[j + 2]
+                assert (vop, store) in (("ldc.r4", "op56"), ("ldc.i4", "op54")), (pre, ins[j:j + 3])
+                sets.append((ARG[a], f32(float(vtext)) if vop == "ldc.r4" else int(vtext)))
+                j += 3
+            assert pre not in blocks
+            blocks[pre] = sets
+            i = j
+        else:
+            i += 1
+    return blocks
+
+
+def lean_f(x):
+    return f"Float32.ofBits {bits(x)}"
+
+
+def main(survey, out):
+    d = json.loads(Path(survey).read_text())
+    blocks = chain()
+    # cross-check against the native TryGet table: every field of every prefix id -3 .. 300
+    value_ids = {62: 1.05, 69: 1.05, 73: 1.05, 77: 1.05}
+    tbl = {t["pre"]: t["o"] for t in d["table"]}
+    order = list(ARG.values())
+    for pre, o in tbl.items():
+        want = dict(DEFAULT)
+        for k, v in blocks.get(pre, []):
+            want[k] = v
+        got = o[:9]
+        for idx, k in enumerate(order):
+            native = got[idx]
+            if isinstance(native, str):
+                assert native == f"f32:{bits(want[k])}", (pre, k, native, want[k])
+            else:
+                assert native == want[k], (pre, k, native, want[k])
+    print("IL chain matches the native TryGet table for", len(tbl), "ids;", len(blocks), "blocks")
+    rows = []
+    for item in d["items"]:
+        r, mults = item["row"], item["mults"]
+        melee, ranged, magic, summon = (r[k] for k in ("melee", "ranged", "magic", "summon"))
+        pv = d["probeVals"]
+        kind = 0
+        if ranged and not melee:
+            cands = []
+            for name, fn in (("plain", lambda p: p["rangedDamage"]),
+                             ("bow", lambda p: f32(f32(f32(p["rangedDamage"] / p["rangedMultDamage"]) + p["arrowDamageAdditiveStack"]) * p["rangedMultDamage"]) * p["arrowDamage"]),
+                             ("gun", lambda p: f32(p["rangedDamage"] * p["bulletDamage"])),
+                             ("spec", lambda p: f32(p["rangedDamage"] * p["rocketDamage"]))):
+                ok = True
+                for probe, got in zip(pv, mults):
+                    p = {k: struct.unpack("<f", struct.pack("<I", int(v[4:])))[0] for k, v in probe.items()}
+                    # float32 arithmetic step by step
+                    if name == "bow":
+                        q = f32(f32(f32(f32(p["rangedDamage"] / p["rangedMultDamage"]) + p["arrowDamageAdditiveStack"]) * p["rangedMultDamage"]) * p["arrowDamage"])
+                    else:
+                        q = f32(fn(p))
+                    ok = ok and got == f"f32:{bits(q)}"
+                if ok:
+                    cands.append(name)
+            assert len(cands) == 1, (item["id"], cands)
+            kind = ["plain", "bow", "gun", "spec"].index(cands[0])
+        flags = melee + 2 * ranged + 4 * magic + 8 * summon + 16 * r["accessory"] + 32 * r["vanity"]
+        rows.append(",".join(str(x) for x in (
+            item["id"], r["type"], r["damage"], r["useAnimation"], r["useTime"], r["reuseDelay"], r["mana"],
+            int(r["knockBack"][4:]), int(r["scale"][4:]), int(r["shootSpeed"][4:]), r["crit"], r["bonusTagDamage"],
+            r["armorPenetration"], r["rare"], r["value"], flags, r["useAmmo"], r["ammo"], item["pool"], kind)))
+    lines = ["-- GENERATED by gen_tables.py from the installed Terraria.exe 1.4.5.8; never edit by hand.",
+             "-- Chain: IL of Item.TryGetPrefixStatMultipliersForItem. Items/pools: native survey capture.",
+             "import Lean4Terria.OriginalWeaponStats.Model", "", "namespace Lean4Terria.OriginalWeaponStats.Tables", "",
+             "private def f (bits : UInt32) : Float32 := Float32.ofBits bits", "",
+             "/-- `(prefix, multipliers)` in the order the original tests them. -/",
+             "def chain : Array (Nat × Mult) := #["]
+    entries = []
+    for pre, sets in blocks.items():
+        fields = []
+        for k, v in sets:
+            fields.append(f"{k} := f {bits(v)}" if isinstance(v, float) else f"{k} := {v}")
+        entries.append(f"  ({pre}, {{ {', '.join(fields)} }})")
+    lines.append(",\n".join(entries) + "]")
+    lines += ["", "/-- Rollable-prefix pools in the order of `Item.GetRollablePrefixes`' categories:",
+              "swords, spears, guns and bows, magic, summons, boomerangs, Terrarian-yoyo group, accessories. -/",
+              "def pools : Array (Array Nat) := #[", ",\n".join("  #[" + ", ".join(map(str, p["ids"])) + "]" for p in d["pools"]) + "]", "",
+              "/-- One base item per line (`Item.SetDefaults(type)`), type 1 .. ItemID.Count - 1:",
+              "id,type,damage,useAnimation,useTime,reuseDelay,mana,knockBack bits,scale bits,shootSpeed bits,crit,",
+              "bonusTagDamage,armorPenetration,rare,value,flags (melee 1, ranged 2, magic 4, summon 8, accessory 16, vanity 32),",
+              "useAmmo,ammo,pool (-1 none),ranged kind (0 plain, 1 arrow, 2 bullet, 3 specialist). -/",
+              'def itemRows : String :=', '"' + "\\n".join(rows) + '"', "",
+              f"def itemCount : Nat := {d['itemCount']}", "", "end Lean4Terria.OriginalWeaponStats.Tables", ""]
+    Path(out).write_text("\n".join(lines))
+    print("wrote", out, len(rows), "items")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridLayout.lean	2026-11-18 01:26:38
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/wire-offset-down/src.lean	2026-11-18 01:33:54
+@@ -952,7 +952,7 @@
+   if it.trapSigned then
+     let (ww, wh) ← cat.tex "Images/Wires"
+     let dx := single frame.w * 0.45 * 1 * s * 1
+-    let dy := single frame.h * 0.45 * -1 * s * 1
++    let dy := single frame.h * 0.45 * 1 * s * 1
+     out := out.push (drawScaled "Images/Wires" ww wh (cx + dx) (cy + dy) (some ⟨4, 58, 8, 8⟩) (scaleColor c 1) 4 4 s s)
+   -- ItemID.Sets.DrawUnsafeIndicator: Extra_258 at the top-right corner, 4 px further in
+   if it.unsafeIndicator then

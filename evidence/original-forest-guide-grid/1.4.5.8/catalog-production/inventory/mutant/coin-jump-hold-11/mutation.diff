@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/coin-jump-hold-11/src.lean	2026-11-18 03:00:59
+@@ -152,7 +152,7 @@
+         e := { e with stack }
+         if e.textAnimFrame == 0 then e := { e with textAnimFrame := textAnimKeys.size - 1 }
+       if jumpTriggerStart ≤ e.textAnimFrame && e.textAnimFrame ≤ jumpTriggerEnd then
+-        e := { e with jumpAnimHold := jumpAnimHoldTime }
++        e := { e with jumpAnimHold := 11 }
+         if e.jumpAnimFrame == 0 then e := { e with jumpAnimFrame := jumpAnimKeys.size - 1 }
+     let mut st : CoinDrawState := {
+       stackTextScale := textAnimKeys[e.textAnimFrame]!, coinYOffset := jumpAnimKeys[e.jumpAnimFrame]! * jumpScale,

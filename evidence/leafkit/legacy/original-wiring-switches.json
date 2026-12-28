@@ -1,0 +1,38 @@
+{
+ "_comment": "leafkit verify adapter (hand-checked; replay/args from the leaf's controls.py and REVIEW.md)",
+ "formal": [
+  "Lean4Terria/OriginalWiringSwitches.lean",
+  "Lean4Terria/OriginalWiringSwitches/Tables.lean"
+ ],
+ "module": "Lean4Terria.OriginalWiringSwitches",
+ "driver": "replay/WiringReplay.lean",
+ "receipts": [
+  "build/build-receipt.json"
+ ],
+ "sums": [
+  "SHA256SUMS-release-v2.txt"
+ ],
+ "replay": [
+  {
+   "name": "main",
+   "exe": "build/wiringreplay",
+   "args": [
+    "replay/replay-input.json"
+   ],
+   "expectFrom": "replay/replay-final.log"
+  }
+ ],
+ "negatives": {
+  "results": "controls-r4/results.json",
+  "exe": "controls-r4/{name}/build/wiringreplay",
+  "mutantSource": "controls-r4/{name}/mirror/Lean4Terria/OriginalWiringSwitches.lean",
+  "argsList": [
+   [
+    "replay/replay-input.json"
+   ]
+  ],
+  "driver": "replay/WiringReplay.lean",
+  "module": "Lean4Terria.OriginalWiringSwitches",
+  "timeout": 300
+ }
+}

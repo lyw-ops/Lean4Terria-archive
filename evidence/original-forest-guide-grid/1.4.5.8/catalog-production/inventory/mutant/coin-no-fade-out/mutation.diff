@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/coin-no-fade-out/src.lean	2026-11-18 03:01:06
+@@ -141,7 +141,7 @@
+     if !(e.type == type && e.drawActive != 0) then
+       let mut restart := true
+       if type != 0 && e.fadeItemType == type && e.drawActive != 0 then restart := false
+-      e := { e with fadeItemType := if type == 0 && e.drawActive != 0 && commonCoins.contains e.type then e.type else 0 }
++      e := { e with fadeItemType := 0 }
+       if e.fadeItemType != 0 then restart := false
+       e := { e with type }
+       if e.drawActive == 0 then e := { e with stack }

@@ -1,0 +1,22 @@
+{
+ "module": {
+  "Lean4Terria/OriginalWiringSwitches.lean": "64e0bafcd001cf01b900942be007f37b454cce9564f4da12d6b6267467144828",
+  "Lean4Terria/OriginalWiringSwitches/Tables.lean": "85bc39fc2c4512243c5c95ea0e64035e615a3b1535ccb993e16af65a56027e39"
+ },
+ "harness": {
+  ".lake/original-wiring-switches/build_replay.py": "c77b4c6b5569dd2f4bd17d65fb01722b60d5607fb1ce0a4a17019c4151c66150",
+  ".lake/original-wiring-switches/controls.py": "dace5092e8c7778f953218b038d274ee6eff643c9214c782a1aa55c1cca88869",
+  ".lake/original-wiring-switches/native/WiringPatch.cs": "f13cc37f538dedeae79b86251f494cd30abea3626646a5d9ca5da4b095b8d66d",
+  ".lake/original-wiring-switches/native/WiringProbe.cs": "080ea531739c3c593f169bf0901a3727e8b10f3c1327c0a16542493c09583ac5",
+  ".lake/original-wiring-switches/native/capture.py": "3eb8b0b1dc7cc001f81dd0fd6bbb981fac84bb2be001b7a43749cc2653f22018",
+  ".lake/original-wiring-switches/native/gen_tables.py": "23cafa8d10e32c5801494652abb8b3458b981054600939384add96f53e84bb2a",
+  ".lake/original-wiring-switches/native/scenarios.py": "0f91e9e19bc6fd67606e66668f9050fac936c71e7d2fb2639be17db7ac88ba23",
+  ".lake/original-wiring-switches/release.py": "6069c53fc9e4fa4336c7a6865d80d59caeed916903c9d7d21b353c402df88996",
+  ".lake/original-wiring-switches/replay/WiringReplay.lean": "4260bcc7d836de72be6ff939b44e1c8d64fd617c112adde39082a5f3894bd2ae",
+  ".lake/original-wiring-switches/replay/compact.py": "8a5bd6fab8a9f803567afcdccdd8b410ee3068fdcdc08e27ec0a53143564586f",
+  ".lake/original-wiring-switches/rerun_controls.py": "dc36c5acd62517d9ad01de0fb51a8f408ae01952119a0a2457ebe53e6509d192",
+  ".lake/original-wiring-switches/tools/Consts.cs": "7995758664d3c389ea9130cbc81b651839cfe60cc241b8c989862b7a6735358c",
+  ".lake/original-wiring-switches/tools/ILDump.cs": "84fe825a0974119b19e12d1b30bc8f27b4f157c493a515e0cee6f87b46983400",
+  ".lake/original-wiring-switches/tools/ildump.py": "050022023e73e428a0aea8d59aa6519ad390d43a0483b6bec5637bfc09e22a3b"
+ }
+}

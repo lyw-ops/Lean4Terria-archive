@@ -1,0 +1,4 @@
+ba4e29e554a9478dc0ebc0413473cb5174797f67b2ed4c9f08ca0519ba82a23d  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/rotated-point-without-gfx/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+1e787039ef6423f3122a28e91a7bc11db820092c1d43920cb8d71c251a58c902  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/rotated-point-without-gfx/OriginalHeldItemLight.olean
+2329de59e44a90c2a034a172ca8c3a702682b7899e09295e15b8d101440c55e4  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/rotated-point-without-gfx/replay

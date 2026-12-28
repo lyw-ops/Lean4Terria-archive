@@ -1,0 +1,3 @@
+#!/bin/sh
+# leafkit wrapper: isolated Python, no bytecode next to the sources.
+exec /usr/bin/python3 -I -B "$(dirname "$0")/leafkit.py" "$@"

@@ -1,0 +1,245 @@
+[
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0,
+    "wind": 0.3,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0,
+    "wind": 0.3,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0,
+    "wind": 0.37,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0,
+    "wind": 0.37,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0,
+    "wind": 0.4,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0,
+    "wind": 0.4,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.4,
+    "wind": 0.3,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.4,
+    "wind": 0.3,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.4,
+    "wind": 0.37,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.4,
+    "wind": 0.37,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.4,
+    "wind": 0.4,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.4,
+    "wind": 0.4,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.45,
+    "wind": 0.3,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.45,
+    "wind": 0.3,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.45,
+    "wind": 0.37,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.45,
+    "wind": 0.37,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.45,
+    "wind": 0.4,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.45,
+    "wind": 0.4,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.5,
+    "wind": 0.3,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.5,
+    "wind": 0.3,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.5,
+    "wind": 0.37,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.5,
+    "wind": 0.37,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.5,
+    "wind": 0.4,
+    "storm": false,
+    "windy": true
+  },
+  {
+    "action": "UpdateWindyDayState",
+    "alpha": 0.5,
+    "wind": 0.4,
+    "storm": true,
+    "windy": true
+  },
+  {
+    "action": "NewRain",
+    "seed": 42,
+    "stale": true
+  },
+  {
+    "action": "NewRain",
+    "seed": 1147,
+    "stale": true
+  },
+  {
+    "action": "NewRain",
+    "seed": -17,
+    "stale": true
+  },
+  {
+    "action": "NewRainForced",
+    "seed": 42,
+    "stale": true
+  },
+  {
+    "action": "NewRainForced",
+    "seed": 1147,
+    "stale": true
+  },
+  {
+    "action": "NewRainForced",
+    "seed": -17,
+    "stale": true
+  },
+  {
+    "action": "MakeRain",
+    "seed": 42,
+    "stale": true
+  },
+  {
+    "action": "MakeRain",
+    "seed": 1147,
+    "stale": true
+  },
+  {
+    "action": "MakeRain",
+    "seed": -17,
+    "stale": true
+  },
+  {
+    "action": "ClearRain",
+    "seed": 42,
+    "stale": true
+  },
+  {
+    "action": "ClearRain",
+    "seed": 1147,
+    "stale": true
+  },
+  {
+    "action": "ClearRain",
+    "seed": -17,
+    "stale": true
+  },
+  {
+    "action": "AllowRain",
+    "seed": 42,
+    "stale": true
+  },
+  {
+    "action": "AllowRain",
+    "seed": 1147,
+    "stale": true
+  },
+  {
+    "action": "AllowRain",
+    "seed": -17,
+    "stale": true
+  }
+]

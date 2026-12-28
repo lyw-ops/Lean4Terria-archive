@@ -1,0 +1,49 @@
+{
+ "module": "OriginalTravelMerchant",
+ "date": "2026-11-20",
+ "native": "Terraria 1.4.5.8 desktop, unmodified physical private copy (APFS clone); hashes before/after in each input-integrity.json",
+ "replay": "replay-5.log",
+ "comparisons": {
+  "setupTravelShop": 8001,
+  "spawnTravelNPC": 8281,
+  "spawnTravelNPC_terrainFamilies": 5612,
+  "unspawnTravelNPC": 3858,
+  "canAddAndAdjust": 1838
+ },
+ "scenarios": {
+  "shop": 8000,
+  "spawn": 1500,
+  "spawnForcedFirstHit": 300,
+  "spawn2": 935,
+  "unspawn": 800,
+  "canAdd": 1238,
+  "adjust": 600
+ },
+ "negativeControls": {
+  "total": 50,
+  "detected": 49,
+  "equivalent": [
+   "shop-painting-not-last"
+  ],
+  "buildFailures": 0,
+  "note": "14 controls survived the first run (thin coverage: homes on air, no platforms/half bricks/slopes/holes, narrow or shallow worlds); closed with 915 terrain cases + direct CanAdd/AdjustSlotRarities captures; search-top-clamp then needed 20 more wide cases. The other 48 ran against the 915-case spawn2 (a subset of the final 935)."
+ },
+ "sourceHashes": {
+  "Lean4Terria/OriginalTravelMerchant.lean": "ab8e5534b8b97ae757e60bcb6e31d1cac4d5eb15d58fddc93a74db14b02dd33e",
+  "Lean4Terria/OriginalTravelMerchant/Model.lean": "f67898e9271871c0b7c5c87187188f70d9287a832626acead027e4cc6d255451",
+  "Lean4Terria/OriginalTravelMerchant/Tables.lean": "3be3b3a2959e3662dd0a72d5aa93f36873e4cbc70b0039b311e4fdfa90ef87a6",
+  "Lean4Terria/OriginalTravelMerchant/TileTables.lean": "8d599ccfda1d3b5084f6000efec7738fb225313df4f0e4be7e19ce0639270b10"
+ },
+ "typedBoundaries": [
+  "NPC.NewNPC(368) internals: its observable effects are modelled (2 draws from Main.rand, 3 in a getGoodWorld world; position; home fields written by SpawnTravelNPC), the drawn name and the chat broadcast are not",
+  "NetMessage.SendTravelShop / SendData are no-ops (netMode 0)",
+  "NPC.sWidth/sHeight/safeRange are the host values 1920/1200/62/39"
+ ],
+ "limits": [
+  "tiles are the fields type/active/inactive/liquid/halfBrick/slope with tileSolid/tileSolidTop from the host tables; a null tile read other than through SolidTile/SolidTiles would crash the original and is not modelled",
+  "town NPC candidate flags (townNPC) are inputs; HasRoom is modelled as the last SetRoom per NPC type",
+  "host fixtures: Main.Assets and Main.chatMonitor are null-proxies, Lang initialised en-US, NPC.spawnSlotProtected cleared per case"
+ ],
+ "controls": "controls/results.json",
+ "status": "RELEASED"
+}

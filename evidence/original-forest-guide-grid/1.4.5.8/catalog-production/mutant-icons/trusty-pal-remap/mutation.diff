@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/trusty-pal-remap/src.lean	2026-11-18 01:33:15
+@@ -269,7 +269,7 @@
+ /-- `ItemSlot.GetTrustyPalGlowColor()` -/
+ def trustyPalGlow (rt : IconRuntime) : Color :=
+   let t := wrappedLerp 0 1 (frac (rt.globalTimeWrappedHourly / 3))
+-  let fadeIn := 0 + (1 - 0) * lerpValue 0.2 1 t
++  let fadeIn := 0 + (1 - 0) * lerpValue 0.25 1 t
+   scale (scale (hslToRgb (frac (0.04 + 0.07 * t)) 1 0.5 127) 0.5) fadeIn
+ 
+ end Lean4Terria.OriginalItemIcon

@@ -1,0 +1,200 @@
+{
+ "mutants": [
+  {
+   "name": "servant-timer-100",
+   "kind": "constant",
+   "why": "Eye releases a servant every 110 hover ticks",
+   "old": "if a.body.ai3 >= 110 then",
+   "new": "if a.body.ai3 >= 100 then"
+  },
+  {
+   "name": "phase-threshold-049",
+   "kind": "boundary",
+   "why": "phase two starts below half life",
+   "old": "if single a.body.life < single a.body.lifeMax * 0.5 then",
+   "new": "if single a.body.life < single a.body.lifeMax * 0.49 then"
+  },
+  {
+   "name": "gore-order-reversed",
+   "kind": "order",
+   "why": "transformation gores are 8, 7, 6 per pass",
+   "old": "for g in [8, 7, 6] do",
+   "new": "for g in [6, 7, 8] do"
+  },
+  {
+   "name": "hover-height-190",
+   "kind": "constant",
+   "why": "phase-one hover point is 200 px above the player",
+   "old": "let num13 := tcy - 200 - vec.y",
+   "new": "let num13 := tcy - 190 - vec.y"
+  },
+  {
+   "name": "phase2-hover-199",
+   "kind": "boundary",
+   "why": "phase-two hover lasts 200 ticks",
+   "old": "if a.body.ai2 >= 200 then",
+   "new": "if a.body.ai2 >= 199 then"
+  },
+  {
+   "name": "dawn-rise-005",
+   "kind": "constant",
+   "why": "retreat accelerates upward by 0.04",
+   "old": "velocity.y := a.body.velocity.y - f0_04",
+   "new": "velocity.y := a.body.velocity.y - f0_05"
+  },
+  {
+   "name": "dust-roll-6",
+   "kind": "constant",
+   "why": "ambient eye dust is Next(5) == 0",
+   "old": "let (roll, fx1) := fx.next 0 5",
+   "new": "let (roll, fx1) := fx.next 0 6"
+  },
+  {
+   "name": "rotation-wrap-float32",
+   "kind": "precision",
+   "why": "the upper wrap test is done in double against 6.283",
+   "old": "else if num7.toFloat > 6.283 then num7 := num7 - f6_283",
+   "new": "else if num7 > f6_283 then num7 := num7 - f6_283"
+  },
+  {
+   "name": "spawn-inner-49",
+   "kind": "constant",
+   "why": "SpawnOnPlayer tries 50 tiles per outer pass",
+   "old": "let inner : Nat := 50",
+   "new": "let inner : Nat := 49"
+  },
+  {
+   "name": "spawn-safe-uses-scan-y",
+   "kind": "quirk",
+   "why": "the safe-rectangle test uses the picked y, not the scanned row",
+   "old": "if last || !safe.contains x y then",
+   "new": "if last || !safe.contains x yy then"
+  },
+  {
+   "name": "trail-old-position",
+   "kind": "flag",
+   "why": "trail slot 0 is the moved position",
+   "old": "oldPos := pos.set! 0 a.body.position",
+   "new": "oldPos := pos.set! 0 a.body.oldPosition"
+  },
+  {
+   "name": "screen-rect-narrow",
+   "kind": "boundary",
+   "why": "CheckActive screen box is sWidth + 2 * width",
+   "old": "sWidth + n.width * 2, sHeight + n.height * 2⟩",
+   "new": "sWidth + n.width, sHeight + n.height * 2⟩"
+  },
+  {
+   "name": "trophy-9",
+   "kind": "constant",
+   "why": "trophy is 1/10",
+   "old": "#[(1360, 10, 1, 1),",
+   "new": "#[(1360, 9, 1, 1),"
+  },
+  {
+   "name": "evil-swapped",
+   "kind": "flag",
+   "why": "crimson worlds drop crimtane",
+   "old": "(if env.crimson then #[(880, 1, 30, 90), (2171, 1, 1, 3)] else #[(56, 1, 30, 90), (59, 1, 1, 3)])",
+   "new": "(if !env.crimson then #[(880, 1, 30, 90), (2171, 1, 1, 3)] else #[(56, 1, 30, 90), (59, 1, 1, 3)])"
+  },
+  {
+   "name": "potions-5-15",
+   "kind": "boundary",
+   "why": "healing potions Next(5, 16)",
+   "old": "let (potions, r) := random.next 5 16",
+   "new": "let (potions, r) := random.next 5 15"
+  },
+  {
+   "name": "hearts-plus-4",
+   "kind": "constant",
+   "why": "hearts are Next(5) + 5",
+   "old": "for _ in [0:(hearts + 5).toNat] do",
+   "new": "for _ in [0:(hearts + 4).toNat] do"
+  },
+  {
+   "name": "downed-not-set",
+   "kind": "flag",
+   "why": "DoDeathEvents sets downedBoss1",
+   "old": "    downed := true\n",
+   "new": "    downed := downed\n"
+  },
+  {
+   "name": "servant-grid-16",
+   "kind": "constant",
+   "why": "servant aims on an 8-pixel grid",
+   "old": "let q (v : Float32) : Float32 := single (i32 (v / 8) * 8)",
+   "new": "let q (v : Float32) : Float32 := single (i32 (v / 16) * 16)"
+  },
+  {
+   "name": "servant-acc-004",
+   "kind": "constant",
+   "why": "servant acceleration 0.03",
+   "old": "let acc : Float32 := f0_03",
+   "new": "let acc : Float32 := f0_04"
+  },
+  {
+   "name": "servant-dust-30",
+   "kind": "constant",
+   "why": "servant dust is Next(40) == 0",
+   "old": "let (roll, fx1) := fx.next 0 40",
+   "new": "let (roll, fx1) := fx.next 0 30"
+  },
+  {
+   "name": "servant-slot-start-1",
+   "kind": "boundary",
+   "why": "NewNPC for a servant searches from slot 0",
+   "old": "newNPC env (i32 v2.x) (i32 v2.y) servantType 0",
+   "new": "newNPC env (i32 v2.x) (i32 v2.y) servantType 1"
+  },
+  {
+   "name": "boss-timeleft-10x",
+   "kind": "constant",
+   "why": "SpawnBoss multiplies timeLeft by 20",
+   "old": "body.timeLeft := a.body.timeLeft * 20",
+   "new": "body.timeLeft := a.body.timeLeft * 10"
+  },
+  {
+   "name": "netspam-no-limit",
+   "kind": "boundary",
+   "why": "NetUpdateIgnoreSpamLimit compares against ticks * limit",
+   "old": "a.netSpam > n * netSpamLimit",
+   "new": "a.netSpam > n"
+  },
+  {
+   "name": "eye-frame-8",
+   "kind": "boundary",
+   "why": "eye frame changes at counter 7",
+   "old": "if n.frameCounter < 7 then n := { n with frameY := 0 }",
+   "new": "if n.frameCounter < 8 then n := { n with frameY := 0 }"
+  },
+  {
+   "name": "phase2-damage-24",
+   "kind": "constant",
+   "why": "phase-two contact damage is 23 in Classic",
+   "old": "def phase2Damage : Int := 23",
+   "new": "def phase2Damage : Int := 24"
+  },
+  {
+   "name": "dash-decel-097",
+   "kind": "constant",
+   "why": "phase-one dash slows by 0.98",
+   "old": "let v : Vector := ⟨v.x * f0_98, v.y * f0_98⟩\n        a := { a with body.velocity := ⟨zeroSmall v.x, zeroSmall v.y⟩ }\n      else\n        a := { a with body.rotation := atan2f a.body.velocity.y a.body.velocity.x - f1_57 }\n      if a.body.ai2 >= 150 then",
+   "new": "let v : Vector := ⟨v.x * f0_97, v.y * f0_97⟩\n        a := { a with body.velocity := ⟨zeroSmall v.x, zeroSmall v.y⟩ }\n      else\n        a := { a with body.rotation := atan2f a.body.velocity.y a.body.velocity.x - f1_57 }\n      if a.body.ai2 >= 150 then"
+  },
+  {
+   "name": "retarget-not-on-dead",
+   "kind": "flag",
+   "why": "the eye retargets when its target is dead",
+   "old": "if n0.target < 0 || n0.target == 255 || tgt0.dead || !tgt0.active then",
+   "new": "if n0.target < 0 || n0.target == 255 || !tgt0.active then"
+  },
+  {
+   "name": "luck-ignored",
+   "kind": "flag",
+   "why": "drop rules roll with the player's luck",
+   "old": "let (roll, res) := OriginalCombat.Loot.rollLuck luck (d : Int) { random := r }",
+   "new": "let (roll, res) := OriginalCombat.Loot.rollLuck 0 (d : Int) { random := r }"
+  }
+ ]
+}

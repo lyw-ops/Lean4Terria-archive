@@ -1,0 +1,242 @@
+{
+  "traces": [
+    {
+      "name": "dry-wind-reset-hp100",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "life": 100,
+        "windCounter": 2,
+        "extreme": 1,
+        "weatherCounter": 2
+      },
+      "steps": 1024
+    },
+    {
+      "name": "rain-hp120",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "life": 120,
+        "alpha": 0.1,
+        "rainStrength": 0.1,
+        "wind": 0.8,
+        "windCounter": 1,
+        "weatherCounter": 1
+      },
+      "steps": 1024
+    },
+    {
+      "name": "rain-hp400",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "life": 400,
+        "alpha": 0.5,
+        "rainStrength": 0.5,
+        "wind": 0.8,
+        "windCounter": 1,
+        "weatherCounter": 1
+      },
+      "steps": 1024
+    },
+    {
+      "name": "rain-hp500",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "life": 500,
+        "alpha": 1.0,
+        "rainStrength": 1.0,
+        "wind": 0.8,
+        "windCounter": 1,
+        "weatherCounter": 1
+      },
+      "steps": 1024
+    },
+    {
+      "name": "natural-positive-storm",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "storm": true,
+        "rainStrength": 1,
+        "alpha": 1,
+        "wind": 0.8,
+        "windCounter": 1,
+        "extreme": 0
+      },
+      "steps": 4096
+    },
+    {
+      "name": "natural-negative-storm",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "storm": true,
+        "rainStrength": 0.9,
+        "alpha": 0.9,
+        "wind": -0.8,
+        "windCounter": 1,
+        "extreme": 1
+      },
+      "steps": 2048
+    },
+    {
+      "name": "graveyard-lightning",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "graveyard": 1,
+        "windCounter": 1
+      },
+      "steps": 1024
+    },
+    {
+      "name": "forced-lightning-repeat",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "force": true
+      },
+      "steps": 256,
+      "actions": [
+        "NewLightning",
+        "UpdateWeather"
+      ],
+      "advanceTicks": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "rise-full-decay",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "lightningSpeed": 0.2
+      },
+      "steps": 1024
+    },
+    {
+      "name": "unfocused-lightning",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "thunderDelay": 1,
+        "thunderDistance": 50,
+        "lightningSpeed": 0.2,
+        "selected": false
+      },
+      "steps": 256
+    },
+    {
+      "name": "unfocused-allowed-thunder",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "thunderDelay": 1,
+        "thunderDistance": 50,
+        "lightningSpeed": 0.2,
+        "selected": false,
+        "playUnfocused": true
+      },
+      "steps": 256
+    },
+    {
+      "name": "cloudlayer-rain-rate60",
+      "input": {
+        "action": "updateCloudLayer",
+        "tickStep": 1,
+        "cloudBG": 2,
+        "alpha": 1,
+        "dayRate": 60,
+        "raining": true,
+        "net": 2
+      },
+      "steps": 1024
+    },
+    {
+      "name": "cloudlayer-storm-entry",
+      "input": {
+        "action": "updateCloudLayer",
+        "tickStep": 1,
+        "cloudBG": -2,
+        "alpha": 0.5,
+        "dayRate": 2,
+        "raining": true,
+        "storm": true
+      },
+      "steps": 1024
+    },
+    {
+      "name": "cloudlayer-dry-rate0",
+      "input": {
+        "action": "updateCloudLayer",
+        "tickStep": 1,
+        "cloudBG": 1,
+        "dayRate": 0
+      },
+      "steps": 256
+    },
+    {
+      "name": "cloudlayer-weather-order",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "cloudBG": -2,
+        "alpha": 1,
+        "raining": true,
+        "storm": true,
+        "rainStrength": 1,
+        "wind": 0.8
+      },
+      "steps": 1024,
+      "actions": [
+        "updateCloudLayer",
+        "UpdateWeather"
+      ],
+      "advanceTicks": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "freeze-wind-lantern",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "freezeWind": true,
+        "lantern": true,
+        "alpha": 0.5,
+        "rainStrength": 0.5,
+        "wind": 0.85,
+        "windCounter": 1
+      },
+      "steps": 512
+    },
+    {
+      "name": "client-thunder",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "net": 1,
+        "thunderDelay": 1,
+        "lightningSpeed": 0.2
+      },
+      "steps": 256
+    },
+    {
+      "name": "background-one",
+      "input": {
+        "action": "UpdateWeather",
+        "tickStep": 1,
+        "background": 1,
+        "thunderDelay": 1,
+        "lightningSpeed": 0.2,
+        "windCounter": 1
+      },
+      "steps": 512
+    }
+  ]
+}

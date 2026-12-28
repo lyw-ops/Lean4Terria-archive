@@ -1,0 +1,266 @@
+{
+  "package": "OriginalPlayerArmorDraw",
+  "status": "RELEASED (independent leaf, not integrated)",
+  "nativeExecutable": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "runtime": "shipped macOS Mono 6.13.0 (main/bac5187f), arm64 and x86_64 (Rosetta)",
+  "formalSources": {
+    "Lean4Terria/OriginalPlayerArmorDraw.lean": "1c557f8b6ffd183eaf97bc75c6039d54c505e639257190b28298078429afa9b3",
+    "Lean4Terria/OriginalPlayerArmorDraw/Basic.lean": "99866acd28a667995d87ace9c4b73026d4c1ab4520022b6a97859e52f9892ebc",
+    "Lean4Terria/OriginalPlayerArmorDraw/Tables.lean": "e9afc4e9b36b77d5946c882df753ea17cd873ea343991c9fb59d2cff11ec31a9"
+  },
+  "pinnedDependencies": {
+    "Lean4Terria/OriginalPlayerEquipment/Model.lean": "f12712ba02baf4a5cdd4072536f5c3f9146892d0e13c2cf763722b734583dac9"
+  },
+  "build": {
+    "dir": "~/Documents/ChatGPT/Lean4Terria/.lake/original-player-armor-draw/build-r6",
+    "receiptSha256": "c64dbd6170915e49a37f24a2e84545e068e88aa70caa6082908169139ab97315",
+    "executableSha256": "94c38bcf4d5323fd3e875a8658b00aab000dee2e030da73e6866a7b5c7556ab0",
+    "responseFileSha256": "07be2b5bc42caaac40bc5229e7afa869a25421896ff2d9625d6dc18ab505decf"
+  },
+  "nativeReplays": {
+    "mono-arm64-4kx0y80o": {
+      "arch": "arm64",
+      "seed": "20261119",
+      "casesPerOrientationLoop": "200",
+      "corpusSha256": "6461227cf5ebbd4aa3794dfa37d78fbcb1e4a0ec2acd40293750a46b1fa991ae",
+      "probeSourceSha256": "ade9fadc12e22ced758711aa95f99037013e2046e2f89df82a5ded3b05a80551",
+      "probeExeSha256": "03c2ff7fc590bfb165ab30342b4bb9c098cd0dd8b1e0be5e3d5cde6d1b97aa8b",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "432dc6956052cb87649bace8427f25d9ce01ce22083ed767979172fb9bf4ebab",
+      "cases": 800,
+      "failures": 0,
+      "inScopePasses": 642,
+      "perFamily": {
+        "armor": "pass 150 fail 0 outOfScope 49 nativeError 1",
+        "bare": "pass 200 fail 0 outOfScope 0 nativeError 0",
+        "loadout-share": "pass 136 fail 0 outOfScope 61 nativeError 3",
+        "vanity": "pass 156 fail 0 outOfScope 43 nativeError 1"
+      }
+    },
+    "mono-x86_64-xeo7vd3f": {
+      "arch": "x86_64",
+      "seed": "20261119",
+      "casesPerOrientationLoop": "200",
+      "corpusSha256": "6461227cf5ebbd4aa3794dfa37d78fbcb1e4a0ec2acd40293750a46b1fa991ae",
+      "probeSourceSha256": "ade9fadc12e22ced758711aa95f99037013e2046e2f89df82a5ded3b05a80551",
+      "probeExeSha256": "093f16192d2da7aa1eeec6ec1a18777869f117a12df4e7acbf32239190e7dbc1",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "432dc6956052cb87649bace8427f25d9ce01ce22083ed767979172fb9bf4ebab",
+      "cases": 800,
+      "failures": 0,
+      "inScopePasses": 642,
+      "perFamily": {
+        "armor": "pass 150 fail 0 outOfScope 49 nativeError 1",
+        "bare": "pass 200 fail 0 outOfScope 0 nativeError 0",
+        "loadout-share": "pass 136 fail 0 outOfScope 61 nativeError 3",
+        "vanity": "pass 156 fail 0 outOfScope 43 nativeError 1"
+      }
+    },
+    "mono-arm64-ein8tnn9": {
+      "arch": "arm64",
+      "seed": "4242",
+      "casesPerOrientationLoop": "40",
+      "corpusSha256": "8de2b5cfebe3236a120eb4f66e2cf805ac1434ddda5679b8ebe362643f306476",
+      "probeSourceSha256": "9847a630715f1553b001e3a45074c84697c809c3c2d10f805a7bb9b87c3a31c2",
+      "probeExeSha256": "cda66cff9fae1c5305affe3cab231f3d305fbc7c3ab384320c64e72dfa2a696d",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "84c4590c3d15b8122b0777b4de66bb8def0d57e22f51c32ddd0e4f280c987dbf",
+      "cases": 200,
+      "failures": 0,
+      "inScopePasses": 167,
+      "perFamily": {
+        "armor": "pass 28 fail 0 outOfScope 12 nativeError 0",
+        "bare": "pass 40 fail 0 outOfScope 0 nativeError 0",
+        "direct-body": "pass 38 fail 0 outOfScope 2 nativeError 0",
+        "loadout-share": "pass 28 fail 0 outOfScope 11 nativeError 1",
+        "vanity": "pass 33 fail 0 outOfScope 7 nativeError 0"
+      }
+    },
+    "mono-x86_64-g88jfj2n": {
+      "arch": "x86_64",
+      "seed": "4242",
+      "casesPerOrientationLoop": "40",
+      "corpusSha256": "8de2b5cfebe3236a120eb4f66e2cf805ac1434ddda5679b8ebe362643f306476",
+      "probeSourceSha256": "9847a630715f1553b001e3a45074c84697c809c3c2d10f805a7bb9b87c3a31c2",
+      "probeExeSha256": "1c4f637cb395693fae9a32fe428a49f79c0a92313abe2b5a81eac4c348b22543",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "84c4590c3d15b8122b0777b4de66bb8def0d57e22f51c32ddd0e4f280c987dbf",
+      "cases": 200,
+      "failures": 0,
+      "inScopePasses": 167,
+      "perFamily": {
+        "armor": "pass 28 fail 0 outOfScope 12 nativeError 0",
+        "bare": "pass 40 fail 0 outOfScope 0 nativeError 0",
+        "direct-body": "pass 38 fail 0 outOfScope 2 nativeError 0",
+        "loadout-share": "pass 28 fail 0 outOfScope 11 nativeError 1",
+        "vanity": "pass 33 fail 0 outOfScope 7 nativeError 0"
+      }
+    },
+    "mono-arm64-q_pszkae": {
+      "arch": "arm64",
+      "seed": "20261120",
+      "casesPerOrientationLoop": "200",
+      "corpusSha256": "8df211e6acc5069165a0c6906575995d9a7ebb96672e2dd7131fa5bc0ce1be20",
+      "probeSourceSha256": "e3eff378ef033ac39f73999f5c51db7b7934e8dcf38ddc75cb24c274c2c0bcca",
+      "probeExeSha256": "030297c409e432ecc1c33741d8bd6d9ee252874730db079c0e5b5e8dd7080637",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "19f607dd9684a1272e7505e6f3ee79d1f157c7a1b7bf059e5f75f7e8e65fe824",
+      "cases": 1200,
+      "failures": 0,
+      "inScopePasses": 1024,
+      "perFamily": {
+        "armor": "pass 158 fail 0 outOfScope 40 nativeError 2",
+        "bare": "pass 200 fail 0 outOfScope 0 nativeError 0",
+        "direct-body": "pass 173 fail 0 outOfScope 26 nativeError 1",
+        "direct-head": "pass 177 fail 0 outOfScope 23 nativeError 0",
+        "loadout-share": "pass 163 fail 0 outOfScope 36 nativeError 1",
+        "vanity": "pass 153 fail 0 outOfScope 45 nativeError 2"
+      }
+    },
+    "mono-x86_64-68omi2qg": {
+      "arch": "x86_64",
+      "seed": "20261120",
+      "casesPerOrientationLoop": "200",
+      "corpusSha256": "8df211e6acc5069165a0c6906575995d9a7ebb96672e2dd7131fa5bc0ce1be20",
+      "probeSourceSha256": "e3eff378ef033ac39f73999f5c51db7b7934e8dcf38ddc75cb24c274c2c0bcca",
+      "probeExeSha256": "73f176e88e8e25dde9d551b8331e066097022464977a6a15cd6976f36e9cf2c3",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "19f607dd9684a1272e7505e6f3ee79d1f157c7a1b7bf059e5f75f7e8e65fe824",
+      "cases": 1200,
+      "failures": 0,
+      "inScopePasses": 1024,
+      "perFamily": {
+        "armor": "pass 158 fail 0 outOfScope 40 nativeError 2",
+        "bare": "pass 200 fail 0 outOfScope 0 nativeError 0",
+        "direct-body": "pass 173 fail 0 outOfScope 26 nativeError 1",
+        "direct-head": "pass 177 fail 0 outOfScope 23 nativeError 0",
+        "loadout-share": "pass 163 fail 0 outOfScope 36 nativeError 1",
+        "vanity": "pass 153 fail 0 outOfScope 45 nativeError 2"
+      }
+    }
+  },
+  "totals": {
+    "cases": 4400,
+    "inScopePasses": 3666,
+    "failures": 0
+  },
+  "negativeControls": {
+    "run2 (final corpora q_pszkae + 68omi2qg)": {
+      "detected": [
+        "anchor-y-plus-one",
+        "bare-composite-order",
+        "bare-legs-drop-legPosition",
+        "composite-female-row-shift",
+        "composite-frame5-column",
+        "composite-headgear-offset-sign",
+        "eyelid-frame-rows",
+        "facing-effect-swapped",
+        "hair-front-frame-26",
+        "hair-light-gameMenu",
+        "headVect-factor",
+        "helmet-skin-colour",
+        "helmet-src-height",
+        "loadout-share-ignores-favorite",
+        "old-torso-gender-texture",
+        "setmatch-female-legs",
+        "setmatch-robe-legs",
+        "shadow-transparency-threshold",
+        "vanity-armor-priority-swapped"
+      ],
+      "survived": [
+        "armor-light-sample-double-y",
+        "hair-dye-packed-head0",
+        "hatHair-table-entry",
+        "immune-alpha-shadow",
+        "legs-offset-dropped"
+      ]
+    },
+    "survivorAnalysis": {
+      "armor-light-sample-double-y": "EQUIVALENT (proved): trunc(trunc(a)/16) == trunc(a/16) for every real a; both truncate toward zero and a/16 is exact in binary. Corpus includes negative coordinates.",
+      "immune-alpha-shadow": "EQUIVALENT within scope: every GetImmuneAlpha result (eyes, eye whites, head, body skin, legs, hair) is overwritten with Transparent when shadow > 0 (BoringSetup IL_29c1), the only case the mutation changes.",
+      "hatHair-table-entry": "UNREACHABLE within scope: the mutated entry is head 13 (stacked hat), which drawHead returns as OutOfScope.",
+      "hair-dye-packed-head0": "UNREACHABLE via items: needs player.head == 0, but no item has headSlot 0 (bare players have head -1). Not proven for direct head writes.",
+      "legs-offset-dropped": "UNREACHABLE within scope: legsOffset is non-zero only for legs 226, a glow-mask id returned as OutOfScope."
+    },
+    "run1": "kept in negatives.ndjson[0:24] (17 detected / 7 survived; 2 of those were corpus gaps fixed by run2)"
+  },
+  "boundaries": [
+    "OutOfScope branches listed in INTERFACE.md are explicit results, never values",
+    "native probe errors (NullReferenceException in real draw code from stand-in TextureAssets arrays left null) are excluded and counted as nativeError",
+    "texture pixels are not modelled: Tex is the TextureAssets identity; only Players[skin,15] size is used (eyelid frame)"
+  ],
+  "pending": [
+    "rest of PlayerFrame (frame animation is an input)",
+    "other PlayerDrawLayers",
+    "DrawDataCache rendering/shaders",
+    "Main.rand effect spawns",
+    "Main session wiring"
+  ],
+  "reviewFollowUp": {
+    "date": "2026-11-20",
+    "review": "root-review/REVIEW.md",
+    "immuneAlphaPublic": {
+      "probeSha256": "289a2759b8deff9cc710defe1cb612d391ec8c07b5304e32dbaae47a81fd76ed",
+      "captureSha256": "f39512724d666929b6bbddd5fff798c459d2b5b8d29e4c5bf3ed10f40c2c9182",
+      "replaySha256": "f631c3657780b35cdda901a9bb4e5b84fc9fe1ce40f43dc06790780ec200f90d",
+      "buildReceiptSha256": "d929ac30c47eb05d4eab4cbf11ef129f2399ef23af245fe2ad3ba4c31899315b",
+      "executableSha256": "6639e1716c3e2abf29eb4f8dae614ff1c717e0868c4b0ef478f2bf151b039db4",
+      "corpora": {
+        "immune-arm64-zhit4upz": {
+          "corpusSha256": "72ba2e6ec73dbc5b1e87f86e904b8e609d0cda0e96934ee9a2ca48f0c55a2472",
+          "replaySha256": "306492b66d1aa4d23395abfa1c2b9708d49f1563a020f6e6df32430814dd26d4",
+          "result": "20000 cases, 19368 shadow>0, TOTAL failures 0",
+          "replayI2Sha256": "306492b66d1aa4d23395abfa1c2b9708d49f1563a020f6e6df32430814dd26d4",
+          "runtimeconfigRecordSha256": "c233602c36a7b5da14b22c250de8a821d5d629e7a2ccf3d71709fba76349b751"
+        },
+        "immune-x86_64-scoh66y3": {
+          "corpusSha256": "72ba2e6ec73dbc5b1e87f86e904b8e609d0cda0e96934ee9a2ca48f0c55a2472",
+          "replaySha256": "306492b66d1aa4d23395abfa1c2b9708d49f1563a020f6e6df32430814dd26d4",
+          "result": "20000 cases, 19368 shadow>0, TOTAL failures 0",
+          "replayI2Sha256": "306492b66d1aa4d23395abfa1c2b9708d49f1563a020f6e6df32430814dd26d4",
+          "runtimeconfigRecordSha256": "16adf617a851a45233d36233a03626f286bc4c090c4b69711ac144f18583fdcb"
+        }
+      },
+      "negatives": {
+        "ndjsonSha256": "0c8ca70d451da0d44445a48a53bef2b9840a5efba2e91ed934bd733f97693753",
+        "total": 6,
+        "detected": 5,
+        "survivedEquivalent": [
+          "immune-alpha-shadow-ge"
+        ]
+      },
+      "evidenceBuild": {
+        "dir": "build-i2",
+        "receiptSha256": "8947ecbfe80cb55b5c97dc9f18a9527c0c1ee1f5812b8dbef453e500c16942e5",
+        "executableSha256": "6639e1716c3e2abf29eb4f8dae614ff1c717e0868c4b0ef478f2bf151b039db4",
+        "mirroredDataless": {
+          "Lean4Terria.OriginalPlayerArmorDraw.Tables": {
+            "from": "~/Documents/ChatGPT/Lean4Terria/.lake/original-player-armor-draw/build-r6/src/Lean4Terria/OriginalPlayerArmorDraw/Tables.lean",
+            "sha256": "e9afc4e9b36b77d5946c882df753ea17cd873ea343991c9fb59d2cff11ec31a9",
+            "releasedSha256": "e9afc4e9b36b77d5946c882df753ea17cd873ea343991c9fb59d2cff11ec31a9",
+            "copy": "cp -c -p"
+          }
+        },
+        "sameExecutableAs": "build-i1"
+      },
+      "buildScriptSha256": "171a84e4a8dc7c31b1740edcb09778cc9968b3e40e84d00f200c69c880ce9416"
+    },
+    "relabels": {
+      "immune-alpha-shadow": "equivalent inside BoringSetup; detected on the public-function corpus",
+      "hair-dye-packed-head0": "unreachable (untestable): no item produces head 0"
+    }
+  },
+  "reportSha256": "1dc9131dd56c913a4db3668c739da5a0829d7fe4b1bace32cd886d56889c4c68"
+}

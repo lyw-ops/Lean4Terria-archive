@@ -1,0 +1,7 @@
+{"mutants": [
+ {"name": "kebab-case-name", "kind": "order|boundary|constant|flag|rounding|NaN", "why": "what real mistake it models",
+  "old": "exact text, must occur exactly once in the formal module", "new": "replacement"},
+ {"name": "second-module-example", "module": "Lean4Terria.OriginalYourLeaf.Tables", "old": "...", "new": "..."},
+ {"name": "patch-example", "patch": "mutants/foo.diff"},
+ {"name": "whole-file-example", "replace": "mutants/Foo.lean"}
+]}

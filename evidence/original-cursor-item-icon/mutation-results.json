@@ -1,0 +1,134 @@
+[
+  {
+    "name": "mouse-plus-sixteen",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationX: Lean 1099893310, original 1094587515"
+  },
+  {
+    "name": "ignore-icon-push",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationX: Lean 1098781819, original 1094587515"
+  },
+  {
+    "name": "omit-hitbox-center",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationX: Lean 1086324736, original 1094587515"
+  },
+  {
+    "name": "fixed-one-scale",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationW: Lean 1094713344, original 1094461686"
+  },
+  {
+    "name": "wrong-sixteen-fit",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationW: Lean 1091995436, original 1094461686"
+  },
+  {
+    "name": "ignore-npc-guard",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix577 sprite count: Lean 1, original 0"
+  },
+  {
+    "name": "ignore-mouse-interface",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix578 sprite count: Lean 1, original 0"
+  },
+  {
+    "name": "raw-type-instead-of-display-air",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix580 sprite count: Lean 0, original 1"
+  },
+  {
+    "name": "mirror-base-candle",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix2 sprite0 color/effects: Lean (4294967295, 1), original (4294967295, 0)"
+  },
+  {
+    "name": "selected-alpha-overrides-explicit-icon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix583 sprite0 color/effects: Lean (1263225675, 0), original (4294967295, 0)"
+  },
+  {
+    "name": "verify-before-entry-guards",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache648 after cache: Lean (0, 148, 1120403456, 1128792064), original (10, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "stationary-cache-counts-down",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache609 after cache: Lean (9, 148, 1120403456, 1128792064), original (10, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "cache-anchor-follows-mouse",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache631 after cache: Lean (9, 148, 1120534528, 1128792064), original (9, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "four-pixels-clears-cache",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache643 after cache: Lean (0, 148, 1120403456, 1128792064), original (9, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "manhattan-cache-distance",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache645 after cache: Lean (0, 148, 1120403456, 1128792064), original (9, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "cache-ignores-selection",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache647 after cache: Lean (10, 148, 1120403456, 1128792064), original (0, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "cached-path-uses-display-air",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache651 sprite count: Lean 1, original 0"
+  },
+  {
+    "name": "skip-draw-verification",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: cache631 after cache: Lean (10, 148, 1120403456, 1128792064), original (9, 148, 1120403456, 1128792064)"
+  },
+  {
+    "name": "clock-speed-sixteen",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: tick0 after updates clock: Lean (1059179200, 1, 1065178733), original (1059145646, 1, 1065168667)"
+  },
+  {
+    "name": "single-lower-clamp",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: controlled CursorColor boundary clock: Lean (1058642330, 1, 1065017672), original (1058642330, -1, 1065017672)"
+  },
+  {
+    "name": "strict-upper-clamp",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: controlled CursorColor boundary clock: Lean (1065353216, 1, 1066192077), original (1065353216, -1, 1066192077)"
+  },
+  {
+    "name": "missing-final-scale-offset",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: tick0 after updates clock: Lean (1059145646, 1, 1063490945), original (1059145646, 1, 1065168667)"
+  }
+]

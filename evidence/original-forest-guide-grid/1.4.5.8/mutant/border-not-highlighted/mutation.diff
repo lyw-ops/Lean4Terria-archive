@@ -1,0 +1,4 @@
+1031c1031
+<   sp := sp ++ (← panelSprites cat (d .searchPanel).dims searchPanelColor (if st.writing then ourFavoriteColor else searchPanelColor))
+---
+>   sp := sp ++ (← panelSprites cat (d .searchPanel).dims searchPanelColor (if st.writing then searchPanelColor else searchPanelColor))

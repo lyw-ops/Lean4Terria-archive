@@ -1,0 +1,285 @@
+{
+ "run": "held-lbbau2e3",
+ "control": "passed",
+ "mutants": [
+  {
+   "name": "water-candle-bound-20",
+   "mistake": "the Water Candle rolls Next(20) like an ordinary candle",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 37 after emit RNG cursor: Lean 18, original 25",
+   "passedBefore": 1
+  },
+  {
+   "name": "candle-animation-bound-ignored",
+   "mistake": "the candle roll stays at its idle bound while itemAnimation > 0",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 660 after emit RNG cursor: Lean 21, original 28",
+   "passedBefore": 1
+  },
+  {
+   "name": "torch-bound-20",
+   "mistake": "a torch rolls Next(20) instead of Next(30)",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-torch tick 99 after emit RNG cursor: Lean 6, original 53",
+   "passedBefore": 6
+  },
+  {
+   "name": "peace-animation-bound-ignored",
+   "mistake": "the Peace Candle keeps Next(10) during the placement swing",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 766 after emit RNG cursor: Lean 34, original 42",
+   "passedBefore": 2
+  },
+  {
+   "name": "no-gravity-roll-after-sentinel",
+   "mistake": "Main.rand.Next(3) is skipped when NewDust returned its sentinel",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-biome-torch tick 282 after emit RNG cursor: Lean 40, original 41",
+   "passedBefore": 8
+  },
+  {
+   "name": "stealth-gate-dropped",
+   "mistake": "the dust roll ignores Player.stealth < 1",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 605 after emit RNG cursor: Lean 11, original 10",
+   "passedBefore": 1
+  },
+  {
+   "name": "peace-keeps-item-location",
+   "mistake": "the Peace Candle does not move Player.itemLocation",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 0 itemLocation after the call: Lean #[1195906048, 1170784256], original #[1195905024, 1170784256]",
+   "passedBefore": 2
+  },
+  {
+   "name": "peace-candle-emits-when-wet",
+   "mistake": "the Peace / Shadow Candle branch ignores Entity.wet",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 500 after emit RNG cursor: Lean 21, original 20",
+   "passedBefore": 2
+  },
+  {
+   "name": "water-candle-stops-when-wet",
+   "mistake": "the Water Candle is extinguished by water like a candle",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 500 after emit RNG cursor: Lean 32, original 33",
+   "passedBefore": 1
+  },
+  {
+   "name": "flame-speed-redraw-omitted",
+   "mistake": "NewDust does not draw Next(-10, 6) for the flame dust types",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 18 after emit RNG cursor: Lean 26, original 27",
+   "passedBefore": 2
+  },
+  {
+   "name": "dust-edit-order",
+   "mistake": "the caller subtracts 1.5 before scaling the dust velocity",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 after emit dust slot 0 velocity: Lean #[3201763902, 3213004637], original #[3201763902, 3221519073]",
+   "passedBefore": 1
+  },
+  {
+   "name": "gravity-roll-inverted",
+   "mistake": "noGravity is set when Next(3) is zero",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 after emit dust slot 0 noGravity: Lean false, original true",
+   "passedBefore": 1
+  },
+  {
+   "name": "rotated-point-without-gfx",
+   "mistake": "RotatedRelativePoint does not add gfxOffY to the point",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 788 Lighting.AddLight(Vector2) requests: Lean #[(#[1195916862, 1170847744], #[0, 1056964608, 1065353216], false)], original #[(#[1195916862, 1170835456], #[0, 1056964608, 1065353216], false)]",
+   "passedBefore": 1
+  },
+  {
+   "name": "candle-dust-uses-torch-offsets",
+   "mistake": "candle dust starts at the torch offsets (-16 / +6)",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 after emit dust slot 0 position: Lean #[1195908096, 1170751488], original #[1195907584, 1170751488]",
+   "passedBefore": 1
+  },
+  {
+   "name": "atlas-row-missing",
+   "mistake": "dust types above 99 keep the unwrapped atlas frame",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 after emit dust slot 0 frame: Lean #[1720, 20, 8, 8], original #[720, 50, 8, 8]",
+   "passedBefore": 1
+  },
+  {
+   "name": "rainbow-dust-keeps-gravity",
+   "mistake": "Rainbow Torch dust is not forced to noGravity",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-every-torch tick 2108 after emit dust slot 0 noGravity: Lean false, original true",
+   "passedBefore": 7
+  },
+  {
+   "name": "hold-location-ignores-texture",
+   "mistake": "the window client uses the dedicated-server 20 px hold offset",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 itemLocation before the call: Lean #[1195908608, 1170784256], original #[1195905536, 1170784256]",
+   "passedBefore": 1
+  },
+  {
+   "name": "swing-phase-threshold",
+   "mistake": "the first swing phase ends at a quarter instead of 0.333",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 665 itemLocation before the call: Lean #[1195912064, 1170847744], original #[1195912064, 1170876416]",
+   "passedBefore": 1
+  },
+  {
+   "name": "flame-dust-gravity",
+   "mistake": "flame dust falls with the ordinary 0.1 instead of 0.05",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 44 after UpdateDust dust slot 0 velocity: Lean #[0, 3217702257], original #[0, 3218121688]",
+   "passedBefore": 2
+  },
+  {
+   "name": "peace-dust-light-style",
+   "mistake": "Peace Candle dust lights with torch style 14",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 18 UpdateDust Lighting.AddLight requests: Lean #[(3201, 400, #[1062880253, 1040774002, 1053650218])], original #[(3201, 400, #[1062880253, 0, 1062880253])]",
+   "passedBefore": 2
+  },
+  {
+   "name": "happy-fun-torch-ignored",
+   "mistake": "happyFunTorchTime does not silence the held torch",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-every-torch tick 120 after emit RNG cursor: Lean 44, original 35",
+   "passedBefore": 7
+  },
+  {
+   "name": "biome-torch-order",
+   "mistake": "the dungeon is tested before the shimmer in BiomeTorchHoldStyle",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-biome-torch tick 980 after emit RNG cursor: Lean 37, original 38",
+   "passedBefore": 8
+  },
+  {
+   "name": "water-torches-extinguished",
+   "mistake": "Sets.WaterTorches is not consulted for a wet player",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-every-torch tick 1290 after emit RNG cursor: Lean 8, original 9",
+   "passedBefore": 7
+  },
+  {
+   "name": "spelunker-timer-threshold",
+   "mistake": "the Spelunker Glowstick timer wraps after eleven updates",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-glowsticks tick 179 spelunkerTimer: Lean 10, original 0",
+   "passedBefore": 10
+  },
+  {
+   "name": "viewport-test-dropped",
+   "mistake": "NewDust is attempted for a position outside the screen margin",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-biome-torch tick 282 after emit RNG cursor: Lean 48, original 41",
+   "passedBefore": 8
+  },
+  {
+   "name": "torch-light-without-velocity-y",
+   "mistake": "the torch light position drops Entity.velocity.Y",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-torch tick 360 Lighting.AddLight(Vector2) requests: Lean #[(#[1195917184, 1170746368], #[1065353216, 1064514355, 1061997773], false)], original #[(#[1195917184, 1170737152], #[1065353216, 1064514355, 1061997773], false)]",
+   "passedBefore": 6
+  },
+  {
+   "name": "dust-scale-decay",
+   "mistake": "UpdateDust shrinks noGravity dust by 0.03 instead of 0.04",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 after UpdateDust dust slot 0 scale: Lean 1062668862, original 1062501089",
+   "passedBefore": 1
+  },
+  {
+   "name": "flame-dust-opaque",
+   "mistake": "Dust.GetAlpha returns the light colour with alpha 255 for flame dust",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-peace-candle tick 18 after emit dust slot 0 Dust.GetAlpha: Lean #[4294967295, 4291320360, 4280161290], original #[436207615, 432560680, 421401610]",
+   "passedBefore": 2
+  },
+  {
+   "name": "gem-dust-alpha-as-flame",
+   "mistake": "gem torch dust (59..65) takes the flame GetAlpha branch",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-every-torch tick 150 after emit dust slot 0 Dust.GetAlpha: Lean #[436207615, 432560680, 421401610], original #[2610666395, 2608412184, 1182726]",
+   "passedBefore": 7
+  },
+  {
+   "name": "water-dust-alpha",
+   "mistake": "Water Candle dust GetAlpha uses alpha 100 instead of 150",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-water-candle tick 0 after emit dust slot 0 Dust.GetAlpha: Lean #[1694169850, 1694169850, 1694169850], original #[2533030650, 2533030650, 2533030650]",
+   "passedBefore": 1
+  },
+  {
+   "name": "screen-bottom-kill-dropped",
+   "mistake": "dust below the screen stays alive",
+   "compiledAndLinked": true,
+   "exit": 1,
+   "detected": true,
+   "firstDifference": "uncaught exception: MISMATCH client-bottom-edge tick 71 after UpdateDust live dust slots: Lean #[0, 1, 2, 3, 4], original #[1, 2, 3, 4]",
+   "passedBefore": 16
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "formal": {
+    "Lean4Terria/OriginalTileLightSources.lean": "70456dc8efe7aa57f5a1aa5b24f1304f5248cbac507ccde9308fd18b14cfdfaa",
+    "Lean4Terria/OriginalTileLightSources/Basic.lean": "0b578fc303737eb79bd1d2b8892a7afcaceb2fdfeea2442de10448ba2532b702",
+    "Lean4Terria/OriginalTileLightSources/Arms.lean": "584c6dd99935aeae716f8eae40d44edfdca48b71f93b86c1374975fd8a9e3235"
+  },
+  "pinnedDependencies": {
+    "Lean4Terria/OriginalLightMap.lean": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+    "Lean4Terria/OriginalTileLightMask.lean": "862a2a8482c3585961784783e3c6926ae5c00e635f76cd2296d65ea8a3a484a1"
+  },
+  "evidence": {
+    "SourcesProbe.cs": "448109861f78f42eae0a1a70c961ffa3070f8ad4f3201641e90a36f7aaeacf12",
+    "capture_sources.py": "1b6f5c05fbafc2ee8e48d3fa2d9b6abc0cf7b89e11eb61e65cd3b9ab504de1dd",
+    "safeio.py": "3376c7ff229b69c14f18e3f31dba48a3a7ff2356c9fb582bbd386aa22d25a334",
+    "ReplaySources.lean": "ef266a2e46a47d798ef3f8a4461b44752b75c59be7a3ef5d21add5c59afb1951",
+    "build.py": "0e19fca730b1c47610f30e554e5c8239ea603ca6331d180373dec39385eb23d0",
+    "negatives.py": "155c9fde3a4021b40af5ac8687b34d468d9a7ca6dcb0a6333442fb428f2e6186",
+    "gen_arms.py": "3894b051b9abfd999bda3d225af31539ef3fdfadbc922a92de64f184e7845ca4",
+    "dispatch_map.py": "53defe2450859cd633d8d2f750e8744695de3091681d73751074c713b9db799f",
+    "dispatch.json": "3d2c3f555bad29cf82ddc508dfe8e95daeffddae79e46b9dc93c1b0c17f3ebec",
+    "DumpBits.cs": "630ddd1e8716c1650471750a7c6ad296cf6d991f52e8b159073bc6ec7ee27c37",
+    "dump.py": "d2babbbda6b86f2833a73ed9843a3e13dbf6661a7e14c92e68961603ce64d0e7",
+    "negatives.ndjson": "e7eb33f2afd6fc51e6bb50e2970be0db835c1b68bdb198cfd1d53cda0110934e",
+    "INTERFACE.draft.md": "d2812ada34b18ab8ea66080ce4af058bacfdacd95a26f9e8ae604e6894bf3fc7"
+  }
+}

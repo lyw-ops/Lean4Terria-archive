@@ -1,0 +1,494 @@
+{
+ "mutants": [
+  {
+   "name": "unspawn-ignores-sight",
+   "kind": "branch",
+   "why": "legacy control unspawn-ignores-sight (controls.py)",
+   "old": "if playerSees players (screenRect tx ty) then return {}\n  return { removed := some index }",
+   "new": "return { removed := some index }"
+  },
+  {
+   "name": "unspawn-clear-needs-all-three",
+   "kind": "compare",
+   "why": "legacy control unspawn-clear-needs-all-three (controls.py)",
+   "old": "if !(n.homeless && n.active && n.townNPC) then return { cleared := some index }",
+   "new": "if !(n.homeless || n.active || n.townNPC) then return { cleared := some index }"
+  },
+  {
+   "name": "unspawn-never-clears",
+   "kind": "branch",
+   "why": "legacy control unspawn-never-clears (controls.py)",
+   "old": "if !(n.homeless && n.active && n.townNPC) then return { cleared := some index }",
+   "new": "if false then return { cleared := some index }"
+  },
+  {
+   "name": "unspawn-ignores-townnpc",
+   "kind": "flag",
+   "why": "legacy control unspawn-ignores-townnpc (controls.py)",
+   "old": "if !(n.homeless && n.active && n.townNPC) then return { cleared := some index }",
+   "new": "if !(n.homeless && n.active) then return { cleared := some index }"
+  },
+  {
+   "name": "unspawn-center-off",
+   "kind": "arith",
+   "why": "legacy control unspawn-center-off (controls.py)",
+   "old": "let tx := (n.cx / 16).toInt32.toInt\n  let ty := (n.cy / 16).toInt32.toInt\n  if playerSees",
+   "new": "let tx := (n.cx / 16).toInt32.toInt + 1\n  let ty := (n.cy / 16).toInt32.toInt\n  if playerSees"
+  },
+  {
+   "name": "screen-safe-range-y",
+   "kind": "constant",
+   "why": "legacy control screen-safe-range-y (controls.py)",
+   "old": "private def safeRangeY : Int := 39",
+   "new": "private def safeRangeY : Int := 38"
+  },
+  {
+   "name": "screen-width",
+   "kind": "constant",
+   "why": "legacy control screen-width (controls.py)",
+   "old": "private def sWidth : Int := 1920",
+   "new": "private def sWidth : Int := 1918"
+  },
+  {
+   "name": "spawn-night-allowed",
+   "kind": "branch",
+   "why": "legacy control spawn-night-allowed (controls.py)",
+   "old": "if w.eclipse || !w.dayTime then return unchanged",
+   "new": "if w.eclipse then return unchanged"
+  },
+  {
+   "name": "spawn-invasion-ignored",
+   "kind": "branch",
+   "why": "legacy control spawn-invasion-ignored (controls.py)",
+   "old": "if w.invasionType > 0 && w.invasionDelay == 0 && w.invasionSize > 0 then return unchanged",
+   "new": "if false then return unchanged"
+  },
+  {
+   "name": "spawn-no-priority-check",
+   "kind": "branch",
+   "why": "legacy control spawn-no-priority-check (controls.py)",
+   "old": "if w.prioritizedTownNPCType == 0 then return unchanged",
+   "new": "if false then return unchanged"
+  },
+  {
+   "name": "spawn-timeout-ignored",
+   "kind": "branch",
+   "why": "legacy control spawn-timeout-ignored (controls.py)",
+   "old": "if w.homelessSpawnTimeout > 0 then return unchanged",
+   "new": "if false then return unchanged"
+  },
+  {
+   "name": "spawn-needs-no-homed",
+   "kind": "branch",
+   "why": "legacy control spawn-needs-no-homed (controls.py)",
+   "old": "if !(npcs.any isHomedTown) then return unchanged",
+   "new": "if false then return unchanged"
+  },
+  {
+   "name": "homed-includes-old-man",
+   "kind": "flag",
+   "why": "legacy control homed-includes-old-man (controls.py)",
+   "old": "n.active && n.townNPC && !n.homeless && n.type != 37 && n.type != 453 && n.type != 368",
+   "new": "n.active && n.townNPC && !n.homeless && n.type != 453 && n.type != 368"
+  },
+  {
+   "name": "homed-includes-merchant368",
+   "kind": "flag",
+   "why": "legacy control homed-includes-merchant368 (controls.py)",
+   "old": "n.active && n.townNPC && !n.homeless && n.type != 37 && n.type != 453 && n.type != 368",
+   "new": "n.active && n.townNPC && !n.homeless && n.type != 37 && n.type != 453"
+  },
+  {
+   "name": "any-homeless-skip-guide",
+   "kind": "flag",
+   "why": "legacy control any-homeless-skip-guide (controls.py)",
+   "old": "n.homeless && n.type != 37 && n.type != 453 && n.type != 368 && n.type != 160",
+   "new": "n.homeless && n.type != 37 && n.type != 453 && n.type != 368 && n.type != 160 && n.type != 22"
+  },
+  {
+   "name": "any-homeless-counts-truffle",
+   "kind": "flag",
+   "why": "legacy control any-homeless-counts-truffle (controls.py)",
+   "old": "n.type != 368 && n.type != 160",
+   "new": "n.type != 368"
+  },
+  {
+   "name": "any-homeless-ignored",
+   "kind": "branch",
+   "why": "legacy control any-homeless-ignored (controls.py)",
+   "old": "if anyHomeless npcs then return unchanged",
+   "new": "if false then return unchanged"
+  },
+  {
+   "name": "prioritized-present-ignored",
+   "kind": "branch",
+   "why": "legacy control prioritized-present-ignored (controls.py)",
+   "old": "if npcs.any fun n => n.active && n.type == w.prioritizedTownNPCType then return unchanged",
+   "new": "if false then return unchanged"
+  },
+  {
+   "name": "prioritized-inactive-counts",
+   "kind": "flag",
+   "why": "legacy control prioritized-inactive-counts (controls.py)",
+   "old": "if npcs.any fun n => n.active && n.type == w.prioritizedTownNPCType then return unchanged",
+   "new": "if npcs.any fun n => n.type == w.prioritizedTownNPCType then return unchanged"
+  },
+  {
+   "name": "candidate-old-man",
+   "kind": "flag",
+   "why": "legacy control candidate-old-man (controls.py)",
+   "old": "if n.active && n.townNPC && n.type != 37 && !n.homeless then cands := cands.push (n.homeX, n.homeY)",
+   "new": "if n.active && n.townNPC && !n.homeless then cands := cands.push (n.homeX, n.homeY)"
+  },
+  {
+   "name": "no-pick-draw",
+   "kind": "state",
+   "why": "legacy control no-pick-draw (controls.py)",
+   "old": "let (pick, r) := rng.next 0 cands.size",
+   "new": "let (pick, r) := ((0 : Int), rng)"
+  },
+  {
+   "name": "scan-no-platform-ground",
+   "kind": "branch",
+   "why": "legacy control scan-no-platform-ground (controls.py)",
+   "old": "(solidTile tiles x bestY || (match tiles.get? x bestY with | some t => TileTables.solidTopTypes.contains t.type | none => false)) &&",
+   "new": "solidTile tiles x bestY &&"
+  },
+  {
+   "name": "scan-two-rows-above",
+   "kind": "boundary",
+   "why": "legacy control scan-two-rows-above (controls.py)",
+   "old": "[1, 2, 3].all fun k => match tiles.get? x (bestY - k) with",
+   "new": "[1, 2].all fun k => match tiles.get? x (bestY - k) with"
+  },
+  {
+   "name": "scan-left-nine",
+   "kind": "boundary",
+   "why": "legacy control scan-left-nine (controls.py)",
+   "old": "while x > hx - 10 do",
+   "new": "while x > hx - 9 do"
+  },
+  {
+   "name": "scan-right-nine",
+   "kind": "boundary",
+   "why": "legacy control scan-right-nine (controls.py)",
+   "old": "while x < hx + 10 do",
+   "new": "while x < hx + 9 do"
+  },
+  {
+   "name": "attempt-threshold-19",
+   "kind": "boundary",
+   "why": "legacy control attempt-threshold-19 (controls.py)",
+   "old": "    if attempt < 20 then",
+   "new": "    if attempt < 19 then"
+  },
+  {
+   "name": "attempt-margin-zero",
+   "kind": "boundary",
+   "why": "legacy control attempt-margin-zero (controls.py)",
+   "old": "if n < bestX - 1 || n > bestX + 1 then",
+   "new": "if n < bestX || n > bestX then"
+  },
+  {
+   "name": "attempts-29",
+   "kind": "constant",
+   "why": "legacy control attempts-29 (controls.py)",
+   "old": "for attempt in [:30] do",
+   "new": "for attempt in [:29] do"
+  },
+  {
+   "name": "search-ring-from-21",
+   "kind": "boundary",
+   "why": "legacy control search-ring-from-21 (controls.py)",
+   "old": "for ring in [20:500] do",
+   "new": "for ring in [21:500] do"
+  },
+  {
+   "name": "search-sides-swapped",
+   "kind": "order",
+   "why": "legacy control search-sides-swapped (controls.py)",
+   "old": "spawnX := if side == 0 then bestX + (ring : Int) * 2 else bestX - (ring : Int) * 2",
+   "new": "spawnX := if side == 0 then bestX - (ring : Int) * 2 else bestX + (ring : Int) * 2"
+  },
+  {
+   "name": "search-top-clamp",
+   "kind": "boundary",
+   "why": "legacy control search-top-clamp (controls.py)",
+   "old": "if top < 10 then top := 10",
+   "new": "if top < 9 then top := 9"
+  },
+  {
+   "name": "search-bottom-clamp-missing",
+   "kind": "float boundary",
+   "why": "legacy control search-bottom-clamp-missing (controls.py)",
+   "old": "if bottom > w.worldSurface then bottom := w.worldSurface",
+   "new": "pure ()"
+  },
+  {
+   "name": "search-liquid-two-rows",
+   "kind": "boundary",
+   "why": "legacy control search-liquid-two-rows (controls.py)",
+   "old": "let liquidAbove := [3, 2, 1].any fun k",
+   "new": "let liquidAbove := [3, 2].any fun k"
+  },
+  {
+   "name": "search-solid-rect-two-rows",
+   "kind": "boundary",
+   "why": "legacy control search-solid-rect-two-rows (controls.py)",
+   "old": "(spawnX - 1) (spawnX + 1) (y - 3) (y - 1)",
+   "new": "(spawnX - 1) (spawnX + 1) (y - 2) (y - 1)"
+  },
+  {
+   "name": "search-ignores-players",
+   "kind": "branch",
+   "why": "legacy control search-ignores-players (controls.py)",
+   "old": "found := !playerSees players (screenRect spawnX y)",
+   "new": "found := true"
+  },
+  {
+   "name": "search-bounds-eleven",
+   "kind": "boundary",
+   "why": "legacy control search-bounds-eleven (controls.py)",
+   "old": "if spawnX > 10 && spawnX < w.maxTilesX - 10 then",
+   "new": "if spawnX > 11 && spawnX < w.maxTilesX - 10 then"
+  },
+  {
+   "name": "newnpc-worthy-draw-missing",
+   "kind": "arith",
+   "why": "legacy control newnpc-worthy-draw-missing (controls.py)",
+   "old": "(newNpcDraws w.prioritizedTownNPCType + (if w.getGoodWorld then 1 else 0))",
+   "new": "(newNpcDraws w.prioritizedTownNPCType)"
+  },
+  {
+   "name": "newnpc-one-draw",
+   "kind": "arith",
+   "why": "legacy control newnpc-one-draw (controls.py)",
+   "old": "(newNpcDraws w.prioritizedTownNPCType + (if w.getGoodWorld then 1 else 0))",
+   "new": "((newNpcDraws w.prioritizedTownNPCType - 1) + (if w.getGoodWorld then 1 else 0))"
+  },
+  {
+   "name": "newnpc-pet-draws-two",
+   "kind": "constant",
+   "why": "legacy control newnpc-pet-draws-two (controls.py)",
+   "old": "if type == 637 || type == 638 || type == 656 then 3 else 2",
+   "new": "2"
+  },
+  {
+   "name": "announcement-draw-missing",
+   "kind": "state",
+   "why": "legacy control announcement-draw-missing (controls.py)",
+   "old": "let (variant, rng) := p.rng.next 0 6\n  { rng, timeout",
+   "new": "let variant : Int := 0\n  let rng := p.rng\n  { rng, timeout"
+  },
+  {
+   "name": "announcement-range",
+   "kind": "constant",
+   "why": "Next(6) vs Next(5): same single sample, but a different HomelessArrived_<variant> key for many samples (the probe records the broadcast key)",
+   "old": "let (variant, rng) := p.rng.next 0 6",
+   "new": "let (variant, rng) := p.rng.next 0 5"
+  },
+  {
+   "name": "birth-direction-swapped",
+   "kind": "order",
+   "why": "legacy control birth-direction-swapped (controls.py)",
+   "old": "if spawnX < bestX then 1 else if spawnX > bestX then -1 else 0",
+   "new": "if spawnX < bestX then -1 else if spawnX > bestX then 1 else 0"
+  },
+  {
+   "name": "birth-type-merchant",
+   "kind": "constant",
+   "why": "legacy control birth-type-merchant (controls.py)",
+   "old": "type := w.prioritizedTownNPCType, x := spawnX * 16",
+   "new": "type := 17, x := spawnX * 16"
+  },
+  {
+   "name": "boundary-town-spawn-timeout",
+   "kind": "constant",
+   "why": "legacy control boundary-town-spawn-timeout (controls.py)",
+   "old": "| .spawned after => return .done { rng := after, timeout := 54000 }",
+   "new": "| .spawned after => return .done { rng := after, timeout := 5400 }"
+  },
+  {
+   "name": "boundary-spawned-keeps-before-stream",
+   "kind": "state",
+   "why": "legacy control boundary-spawned-keeps-before-stream (controls.py)",
+   "old": "| .spawned after => return .done { rng := after, timeout := 54000 }",
+   "new": "| .spawned _ => return .done { rng, timeout := 54000 }"
+  },
+  {
+   "name": "boundary-spawned-ignores-timeout",
+   "kind": "state",
+   "why": "legacy control boundary-spawned-ignores-timeout (controls.py)",
+   "old": "| .spawned after => return .done { rng := after, timeout := 54000 }",
+   "new": "| .spawned after => return .done { rng := after, timeout := w.homelessSpawnTimeout }"
+  },
+  {
+   "name": "boundary-spawned-continues",
+   "kind": "branch",
+   "why": "legacy control boundary-spawned-continues (controls.py)",
+   "old": "| .spawned after => return .done { rng := after, timeout := 54000 }",
+   "new": "| .spawned after => rng := after"
+  },
+  {
+   "name": "gates-open-night",
+   "kind": "branch",
+   "why": "legacy control gates-open-night (controls.py)",
+   "old": "!(w.eclipse || !w.dayTime) &&",
+   "new": "!(w.eclipse) &&"
+  },
+  {
+   "name": "gates-open-timeout",
+   "kind": "branch",
+   "why": "legacy control gates-open-timeout (controls.py)",
+   "old": "!(w.homelessSpawnTimeout > 0) &&",
+   "new": "true &&"
+  },
+  {
+   "name": "gates-open-priority",
+   "kind": "branch",
+   "why": "legacy control gates-open-priority (controls.py)",
+   "old": "w.prioritizedTownNPCType != 0 && !(w.homelessSpawnTimeout > 0)",
+   "new": "!(w.homelessSpawnTimeout > 0)"
+  },
+  {
+   "name": "gates-open-any-homeless",
+   "kind": "branch",
+   "why": "legacy control gates-open-any-homeless (controls.py)",
+   "old": "npcs.any isHomedTown && !(anyHomeless npcs) &&",
+   "new": "npcs.any isHomedTown &&"
+  },
+  {
+   "name": "gates-open-present",
+   "kind": "branch",
+   "why": "legacy control gates-open-present (controls.py)",
+   "old": "!(npcs.any fun n => n.active && n.type == w.prioritizedTownNPCType)\n",
+   "new": "true\n"
+  },
+  {
+   "name": "housed-quickfind-homeless-kept",
+   "kind": "state",
+   "why": "legacy control housed-quickfind-homeless-kept (controls.py)",
+   "old": "homeless := r.npc.homeless,",
+   "new": "homeless := true,"
+  },
+  {
+   "name": "housed-quickfind-despawn-kept",
+   "kind": "state",
+   "why": "legacy control housed-quickfind-despawn-kept (controls.py)",
+   "old": "homelessDespawn := r.npc.homelessDespawn, progressionEvent",
+   "new": "homelessDespawn := true, progressionEvent"
+  },
+  {
+   "name": "housed-quickfind-home-x-kept",
+   "kind": "state",
+   "why": "legacy control housed-quickfind-home-x-kept (controls.py)",
+   "old": "let q : Quick := { homeTileX := r.npc.homeTileX,",
+   "new": "let q : Quick := { homeTileX := p.homeTileX,"
+  },
+  {
+   "name": "housed-quickfind-home-y-kept",
+   "kind": "state",
+   "why": "legacy control housed-quickfind-home-y-kept (controls.py)",
+   "old": "homeTileY := r.npc.homeTileY, homeless",
+   "new": "homeTileY := p.homeTileY, homeless"
+  },
+  {
+   "name": "housed-room-state-dropped",
+   "kind": "state",
+   "why": "legacy control housed-room-state-dropped (controls.py)",
+   "old": ".ok (spawnHomelessNPCFinish p q (some slot), r.state)",
+   "new": ".ok (spawnHomelessNPCFinish p q (some slot), room)"
+  },
+  {
+   "name": "housed-bestxy-not-staged",
+   "kind": "state",
+   "why": "legacy control housed-bestxy-not-staged (controls.py)",
+   "old": "{ room with bestX := p.homeTileX, bestY := p.homeTileY }",
+   "new": "room"
+  },
+  {
+   "name": "housed-slot-from-zero",
+   "kind": "arith",
+   "why": "legacy control housed-slot-from-zero (controls.py)",
+   "old": "let slot ← slotFor p.type",
+   "new": "let slot ← slotFor p.type\n    let slot := if slot == 0 then 0 else slot - 1"
+  },
+  {
+   "name": "housed-new-npc-category-zero",
+   "kind": "state",
+   "why": "the new NPC's own housing category (1 for a pet) is read only when another NPC's home equals the best spot",
+   "old": "homeTileX := p.homeTileX, homeTileY := p.homeTileY, housingCategory := (OriginalHousingTables.housingCategory p.type).getD 0 }",
+   "new": "homeTileX := p.homeTileX, homeTileY := p.homeTileY, housingCategory := 0 }"
+  },
+  {
+   "name": "housed-donor-category-zero",
+   "kind": "state",
+   "why": "legacy control housed-donor-category-zero (controls.py)",
+   "old": "homeTileX := n.homeX, homeTileY := n.homeY, housingCategory := (OriginalHousingTables.housingCategory n.type).getD 0 }",
+   "new": "homeTileX := n.homeX, homeTileY := n.homeY, housingCategory := 0 }"
+  },
+  {
+   "name": "housed-donors-townnpc-false",
+   "kind": "flag",
+   "why": "legacy control housed-donors-townnpc-false (controls.py)",
+   "old": "{ active := n.active, type := n.type, townNPC := n.townNPC, homeless := n.homeless,",
+   "new": "{ active := n.active, type := n.type, townNPC := false, homeless := n.homeless,"
+  },
+  {
+   "name": "housed-donors-homeless-false",
+   "kind": "flag",
+   "why": "legacy control housed-donors-homeless-false (controls.py)",
+   "old": "homeless := n.homeless, homelessDespawn := n.homelessDespawn,\n        homeTileX := n.homeX",
+   "new": "homeless := false, homelessDespawn := n.homelessDespawn,\n        homeTileX := n.homeX"
+  },
+  {
+   "name": "housed-new-npc-not-homeless",
+   "kind": "flag",
+   "why": "QuickFindHome writes `homeless` of the new NPC on every path, so its input value is never read",
+   "old": "{ active := true, type := p.type, townNPC := true, homeless := true, homelessDespawn := true,",
+   "new": "{ active := true, type := p.type, townNPC := true, homeless := false, homelessDespawn := true,"
+  },
+  {
+   "name": "housed-event-ignored",
+   "kind": "flag",
+   "why": "QuickFindHome's NotifyProgressionEvent(8) (the probe records every progression event)",
+   "old": "progressionEvent := r.events.any fun e => e == .notifyProgressionEvent 8 }",
+   "new": "progressionEvent := false }"
+  },
+  {
+   "name": "birth-slot-zero",
+   "kind": "state",
+   "why": "legacy control birth-slot-zero (controls.py)",
+   "old": "slot, type := p.type, x := p.x",
+   "new": "slot := some 0, type := p.type, x := p.x"
+  },
+  {
+   "name": "float-surface-strict",
+   "kind": "float compare",
+   "why": "the spawn search needs spawnY <= worldSurface (a Float compare); strict < drops the equal case",
+   "old": "if (Float.ofInt spawnY) ≤ w.worldSurface then",
+   "new": "if (Float.ofInt spawnY) < w.worldSurface then"
+  },
+  {
+   "name": "float-bottom-le",
+   "kind": "float boundary",
+   "why": "the scan runs while y < bottom (Float); <= scans one more row",
+   "old": "while Float.ofInt y < bottom do",
+   "new": "while Float.ofInt y ≤ bottom do"
+  },
+  {
+   "name": "announce-key-homeless-ignored",
+   "kind": "branch",
+   "why": "the arrival key depends on `homeless` after QuickFindHome (HasArrived when it found a room)",
+   "old": "if b.homeless then \"Announcement.HomelessArrived_\" ++ toString b.announcement else \"Announcement.HasArrived\"",
+   "new": "\"Announcement.HomelessArrived_\" ++ toString b.announcement"
+  },
+  {
+   "name": "unspawn-key-misc34",
+   "kind": "constant",
+   "why": "UnspawnHomelessNPC broadcasts Lang.misc[35]; misc[34] is another line",
+   "old": "def unspawnAnnouncementKey : String := \"LegacyMisc.35\"",
+   "new": "def unspawnAnnouncementKey : String := \"LegacyMisc.34\""
+  }
+ ]
+}

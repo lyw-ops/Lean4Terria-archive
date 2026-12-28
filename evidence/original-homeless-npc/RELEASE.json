@@ -1,0 +1,169 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-homeless-npc",
+ "module": "Lean4Terria.OriginalHomelessNpc",
+ "time": "2026-11-21T00:08:39",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.WorldGen::SpawnHomelessNPC",
+  "Terraria.WorldGen::UnspawnHomelessNPC",
+  "Terraria.WorldGen::QuickFindHome",
+  "Terraria.WorldGen::SpawnTownNPC"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalHomelessNpc",
+   "path": "Lean4Terria/OriginalHomelessNpc.lean",
+   "sha256": "63e592aed43e8f6e283a70c615fac777e833958b7aa1321a8c61398b6b0dedca",
+   "oleanSha256": "285154c2681e96d3c43c37e7397f29ea5c84bc9d2a75218c7c988e8c1afa85f0",
+   "cSha256": "f2a94fe2ad6a393fd6545f5c128b0ffedd0e301efb0c9b29e0fffd72655fe23f",
+   "objectSha256": "c944f1534b9603aba1cb4b0c91f0997f2b69ed5bcb366452daed9d1113000d88"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-homeless-npc/builds/b1",
+  "receiptSha256": "b0029d9b6a0250d69254f5d01c169ad6bdaf67a3b06a3964bbb21edc95a0ffee",
+  "executableSha256": "7d3ecca95230d117aeb458ffb23c18bd0b10a3577709262a9b613d5f52d93fcf",
+  "linkRspSha256": "61eb0aa7afa41b6eff06b6eb7139969f5b0e43310823a7469fb187ba6e778ef9",
+  "units": 19,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 1887088,
+  "linkcheck": {
+   "path": ".lake/original-homeless-npc/builds/b1/linkcheck.json",
+   "sha256": "5212954c2586f4edf429a889d8ec9037ac070fab52f5910176d4cffd4d510146"
+  }
+ },
+ "captures": {
+  ".lake/original-homeless-npc/captures/main-arm64-20261120-232103": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "6cb4c1f1a82f3d6a63df1b406aa5bd2865192411b22f70c2e7a3c775e9c0dfc6",
+   "records": 3843,
+   "probeSourceSha256": "cf0ef4b52d19e47f3d059cc3ec7ab7f29974f23bab5fa5131f43b712a02fa43b",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "8d169811ba969a2a43e3446821c24250fe7d48562628b0b42695b5bbdcb83ead",
+   "integrityUnchanged": true
+  },
+  ".lake/original-homeless-npc/captures/main-x86_64-20261120-232106": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "6cb4c1f1a82f3d6a63df1b406aa5bd2865192411b22f70c2e7a3c775e9c0dfc6",
+   "records": 3843,
+   "probeSourceSha256": "cf0ef4b52d19e47f3d059cc3ec7ab7f29974f23bab5fa5131f43b712a02fa43b",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "8d169811ba969a2a43e3446821c24250fe7d48562628b0b42695b5bbdcb83ead",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": true
+ },
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-homeless-npc/builds/b1/replay",
+   "args": [
+    ".lake/original-homeless-npc/captures/main-arm64-20261120-232103/corpus.ndjson.gz",
+    ".lake/original-homeless-npc/town-survey.json"
+   ],
+   "expect": "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277",
+   "stdoutLines": [
+    "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-homeless-npc/builds/b1/replay",
+   "args": [
+    ".lake/original-homeless-npc/captures/main-x86_64-20261120-232106/corpus.ndjson.gz",
+    ".lake/original-homeless-npc/town-survey.json"
+   ],
+   "expect": "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277",
+   "stdoutLines": [
+    "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-homeless-npc/negatives/n1",
+  "resultsSha256": "a71294af57c0349d9bca7fce9d53e3a53b9ff66fe3ff0c160d112ae539c4b7b1",
+  "total": 70,
+  "DETECTED": 68,
+  "SURVIVED": 0,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 2,
+  "equivalent": {},
+  "holes": {
+   "housed-new-npc-category-zero": "UNCOVERED: the newcomer's own housing category is read only by IsRoomConsideredOccupiedForNPCIndex when another housed NPC's home equals bestX/bestY; ScoreRoom gives every spot within 3 columns of a shared occupant score 1, so that spot wins only in a room whose every valid spot lies within 3 columns of the occupant. No capture builds such a room (spawn5: 46 pet newcomers, 18 homed elsewhere).",
+   "housed-new-npc-not-homeless": "UNCOVERED path: SpawnHomelessNPC always hands QuickFindHome a homeless newcomer, and QuickFindHome overwrites `homeless` on every path past its entry guard (IL_01f1 / IL_0219 / IL_0228); the input value is read back only when the guard fails (home tile <= 10 from the left/top edge, >= maxTilesX-10 or >= maxTilesY: IL_0026..0068 -> IL_022d). No capture puts the home tile there."
+  }
+ },
+ "scanNotes": {
+  "Float64": {
+   "count": 2,
+   "first": [
+    "Lean4Terria/OriginalHomelessNpc.lean:230: let mut bottom : Float := Float.ofInt (bestY + (ring : Int))",
+    "Lean4Terria/OriginalHomelessNpc.lean:234: while Float.ofInt y < bottom do"
+   ]
+  },
+  "comment-marker": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalHomelessNpc.lean:279: - `SpawnHomelessNPC` with `QuickFindHome` assumed to leave the new NPC's home as it is (valid only where no room check can"
+   ]
+  }
+ },
+ "scope": "WorldGen.SpawnHomelessNPC (gates, spot search, NewNPC draw counts, QuickFindHome through OriginalHousing, announcement key, progression event 8, SpawnTownNPC result 0/1 boundary) and WorldGen.UnspawnHomelessNPC (clear/remove, broadcast key); 3843 declared worlds in 6 families",
+ "limits": [
+  "prioritizedTownNPCType 160 (Truffle) crashes QuickFindHome in the headless host (mushroom-biome scans) and is excluded; prioritized types 37 and 142 are not exercised",
+  "the announcement is compared by its NetworkText key (Announcement.HomelessArrived_<n> / HasArrived / LegacyMisc.35), not by the localized text",
+  "a native NullReferenceException in the room check (a flood reaching a tile with no Tile object) is replayed as a Lean refusal (bothRefuse counts), and both sides must have broadcast nothing",
+  "Patch.cs replaces drawing-only side effects: Main.Assets.Request<Texture2D> in the 3 town-NPC profile constructors returns null (6 calls), RemadeChatMonitor.NewTextMultiline is skipped; two entry hooks only record ChatHelper.BroadcastChatMessage keys and AchievementsHelper.NotifyProgressionEvent ids"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "arm64",
+    "exe": ".lake/original-homeless-npc/builds/b1/replay",
+    "args": [
+     ".lake/original-homeless-npc/captures/main-arm64-20261120-232103/corpus.ndjson.gz",
+     ".lake/original-homeless-npc/town-survey.json"
+    ],
+    "expect": "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277"
+   },
+   {
+    "name": "x86_64",
+    "exe": ".lake/original-homeless-npc/builds/b1/replay",
+    "args": [
+     ".lake/original-homeless-npc/captures/main-x86_64-20261120-232106/corpus.ndjson.gz",
+     ".lake/original-homeless-npc/town-survey.json"
+    ],
+    "expect": "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-homeless-npc/negatives/n1/results.json"
+  }
+ }
+}

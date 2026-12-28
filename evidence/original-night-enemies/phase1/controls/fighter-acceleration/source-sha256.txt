@@ -1,0 +1,4 @@
+430ad83978d23d8a65387129b165a69a81326bdff435f999f3c2768da6087d8c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/fighter-acceleration/OriginalNightEnemies.lean
+d3a1b65c0f50ec0189d9ac5f71c8c0837b67d00f9478853d0a796eeb690ad108  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/Replay.lean
+58bb65cf3de320b2d9aadc12350f463af4ca30159cbf73332b8cb3e7b2f1fc7f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/fighter-acceleration/OriginalNightEnemies.olean
+dafffd6bd88da1f670e3818550bc02d8be22150d656d9a04c6634c2b9ff37c8b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/fighter-acceleration/replay

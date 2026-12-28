@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 02:03:47
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-clocks/first-ess-0.99/src.lean	2026-11-18 02:06:13
+@@ -52,7 +52,7 @@
+   gFader : Float32 := 0
+   gFadeDir : Nat := 1
+   /-- `Main.essScale`, `Main.essDir` -/
+-  essScale : Float32 := 1
++  essScale : Float32 := 0.99
+   essDir : Int := -1
+   /-- `LocalPlayer.miscCounter` -/
+   miscCounter : Int := 0

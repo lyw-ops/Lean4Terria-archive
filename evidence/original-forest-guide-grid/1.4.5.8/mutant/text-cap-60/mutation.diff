@@ -1,0 +1,4 @@
+664c664
+<   let text := if text.length > 50 then String.ofList (text.toList.take 50) else text
+---
+>   let text := if text.length > 60 then String.ofList (text.toList.take 60) else text

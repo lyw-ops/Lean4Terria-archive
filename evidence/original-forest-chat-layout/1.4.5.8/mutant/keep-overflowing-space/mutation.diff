@@ -1,0 +1,4 @@
+325c325
+<   if white then return b
+---
+>   if white && false then return b

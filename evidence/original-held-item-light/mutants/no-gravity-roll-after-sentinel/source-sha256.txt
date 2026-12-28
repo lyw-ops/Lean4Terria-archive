@@ -1,0 +1,4 @@
+c9e759b17cecc0c6184c6093e9e24667090d99300611e7d2cd34bf32fe7bbf4e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/no-gravity-roll-after-sentinel/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+30b85d94b13142882d6d318b6d6a8a3f295ca4b6f8c207aa7aa679c8da30181b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/no-gravity-roll-after-sentinel/OriginalHeldItemLight.olean
+5f8266ae9c831862cf5b78faccbff87e957816e284a3b00536770ca6c0acc3ab  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/no-gravity-roll-after-sentinel/replay

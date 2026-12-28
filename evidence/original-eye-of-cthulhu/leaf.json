@@ -1,0 +1,115 @@
+{
+ "leaf": "Eye of Cthulhu (M1): Suspicious Looking Eye, natural night spawn callee, aiStyle 4 + Servant AI, dawn retreat, FindFrame/trails/CheckActive, checkDead/NPCLoot/DoDeathEvents (Classic)",
+ "formal": [
+  "Lean4Terria.OriginalEyeOfCthulhu"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "args": [],
+   "timeout": 3600
+  },
+  {
+   "name": "terrain",
+   "cases": "cases-terrain.ndjson",
+   "args": [],
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  },
+  {
+   "name": "terrain-arm64",
+   "args": [
+    "{corpus:terrain-arm64}"
+   ]
+  },
+  {
+   "name": "terrain-x86_64",
+   "args": [
+    "{corpus:terrain-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {
+  "rotation-wrap-float32": "no float32 lies in (6.2829999923706055, 6.283]: the double test against 6.283 and the float32 test against 6.283f agree for every float32 angle",
+  "netspam-no-limit": "single player never raises netSpam above 0 (only multiplayer sends increment it), so netSpam > 5 and netSpam > 15 are both false whenever netUpdate is already set"
+ },
+ "originalMethods": [
+  "Terraria.Player::SummonItemCheck",
+  "Terraria.Player::ItemCheck_UseBossSpawners",
+  "Terraria.NPC::SpawnOnPlayer",
+  "Terraria.NPC::SpawnBoss",
+  "Terraria.NPC::NewNPC",
+  "Terraria.NPC::GetAvailableNPCSlot",
+  "Terraria.NPC/Spawner::GetSpawnArea",
+  "Terraria.NPC/Spawner::HasTileSpawnSpace",
+  "Terraria.NPC/Spawner::CheckNotSpawningOnScreen",
+  "Terraria.Main::UpdateTime (IL0758..end slice)",
+  "Terraria.Main::UpdateWorld_NPCs",
+  "Terraria.NPC::UpdateProtectedSpawnSlots",
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::AI (aiStyle 4)",
+  "Terraria.NPC::AI_005_EaterOfSouls (type 5)",
+  "Terraria.NPC::TargetClosest",
+  "Terraria.NPC::FindFrame",
+  "Terraria.NPC::UpdateNPC_UpdateTrails",
+  "Terraria.NPC::CheckActive",
+  "Terraria.Dust::NewDust",
+  "Terraria.Gore::NewGore",
+  "Terraria.NPC::checkDead",
+  "Terraria.NPC::NPCLoot",
+  "Terraria.NPC::NPCLoot_DropItems (ItemDropDatabase EoC rules)",
+  "Terraria.NPC::DoDeathEvents",
+  "Terraria.NPC::DoDeathEvents_DropBossPotionsAndHearts",
+  "Terraria.NPC::DoDeathEvents_CelebrateBossDeath",
+  "Terraria.NPC::NPCLoot_DropMoney",
+  "Terraria.NPC::NPCLoot_DropHeals",
+  "Terraria.Item::NewItem"
+ ],
+ "scope": "Classic single player, desktop client: summon accept/deny, natural spawn through the real UpdateTime slice, both Eye phases with transformation, servants, dashes, dawn and dead-target retreat, despawn, frames, trails, active checks, death sound/loot/downedBoss1/announcements; every tick compares NPC fields, slot births, Main.rand, dust, gore, items and chat",
+ "limits": [
+  "Expert/Master/FTW/remix branches are not transcribed (Except.error / unreachable in Classic)",
+  "audio device off: sound requests are typed outputs, not natively recorded; an audible NPCHit/roar pitch draw is the caller's playSound hook",
+  "HitEffect/StrikeNPC belong to combat; kills here set life 0 and call checkDead as StrikeNPC does",
+  "global drop rules are only modelled quiet (pre-hardmode, no seasons); other states throw",
+  "boss health bar and music are typed requests derived from the actor (INTERFACE.md), not natively compared"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "cases.ndjson",
+  "texture-metadata.json",
+  "Patch.cs",
+  "il/ai4-pruned.il",
+  "il/ai5-pruned.il",
+  "il/Terraria.NPC.SpawnOnPlayer.il",
+  "il/Terraria.Player.ItemCheck_UseBossSpawners.il",
+  "il/Terraria.GameContent.ItemDropRules.ItemDropDatabase.RegisterBoss_EOC.il",
+  "il/cd4.il",
+  "il/nl4.il",
+  "il/dd4.il",
+  "il/upd4.il",
+  "il/ff4.il",
+  "il/ff5.il",
+  "il/ca4.il",
+  "cases-terrain.ndjson"
+ ]
+}

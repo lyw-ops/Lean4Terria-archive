@@ -1,0 +1,74 @@
+{
+ "leaf": "OriginalHomelessNpc: WorldGen.SpawnHomelessNPC (incl. QuickFindHome through OriginalHousing, SpawnTownNPC arrival boundary) and WorldGen.UnspawnHomelessNPC",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalHomelessNpc"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "args": [],
+   "timeout": 10800
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:main-arm64}",
+    "{leaf}/town-survey.json"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:main-x86_64}",
+    "{leaf}/town-survey.json"
+   ]
+  }
+ ],
+ "pins": {
+  "main-arm64": "captures/main-arm64-20261120-232103",
+  "main-x86_64": "captures/main-x86_64-20261120-232106"
+ },
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "originalMethods": [
+  "Terraria.WorldGen::SpawnHomelessNPC",
+  "Terraria.WorldGen::UnspawnHomelessNPC",
+  "Terraria.WorldGen::QuickFindHome",
+  "Terraria.WorldGen::SpawnTownNPC"
+ ],
+ "scope": "WorldGen.SpawnHomelessNPC (gates, spot search, NewNPC draw counts, QuickFindHome through OriginalHousing, announcement key, progression event 8, SpawnTownNPC result 0/1 boundary) and WorldGen.UnspawnHomelessNPC (clear/remove, broadcast key); 3843 declared worlds in 6 families",
+ "limits": [
+  "prioritizedTownNPCType 160 (Truffle) crashes QuickFindHome in the headless host (mushroom-biome scans) and is excluded; prioritized types 37 and 142 are not exercised",
+  "the announcement is compared by its NetworkText key (Announcement.HomelessArrived_<n> / HasArrived / LegacyMisc.35), not by the localized text",
+  "a native NullReferenceException in the room check (a flood reaching a tile with no Tile object) is replayed as a Lean refusal (bothRefuse counts), and both sides must have broadcast nothing",
+  "Patch.cs replaces drawing-only side effects: Main.Assets.Request<Texture2D> in the 3 town-NPC profile constructors returns null (6 calls), RemadeChatMonitor.NewTextMultiline is skipped; two entry hooks only record ChatHelper.BroadcastChatMessage keys and AchievementsHelper.NotifyProgressionEvent ids"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "cases.ndjson",
+  "town-survey.json",
+  "compare_legacy.py",
+  "make_negatives.py",
+  "il-Terraria.WorldGen.SpawnHomelessNPC.txt",
+  "il-Terraria.WorldGen.UnspawnHomelessNPC.txt",
+  "il-Terraria.WorldGen.QuickFindHome.txt",
+  "il-Terraria.WorldGen.SpawnTownNPC.txt",
+  "il-Terraria.WorldGen.FindAnyHomelessTownNPC.txt",
+  "il-Terraria.WorldGen.IsThereASpawnablePrioritizedTownNPC.txt",
+  "il-Terraria.GameContent.Profiles+LegacyNPCProfile..ctor.txt",
+  "il-Terraria.GameContent.Profiles+TransformableNPCProfile..ctor.txt",
+  "il-Terraria.GameContent.Profiles+VariantNPCProfile..ctor.txt"
+ ],
+ "holes": {
+  "housed-new-npc-category-zero": "UNCOVERED: the newcomer's own housing category is read only by IsRoomConsideredOccupiedForNPCIndex when another housed NPC's home equals bestX/bestY; ScoreRoom gives every spot within 3 columns of a shared occupant score 1, so that spot wins only in a room whose every valid spot lies within 3 columns of the occupant. No capture builds such a room (spawn5: 46 pet newcomers, 18 homed elsewhere).",
+  "housed-new-npc-not-homeless": "UNCOVERED path: SpawnHomelessNPC always hands QuickFindHome a homeless newcomer, and QuickFindHome overwrites `homeless` on every path past its entry guard (IL_01f1 / IL_0219 / IL_0228); the input value is read back only when the guard fails (home tile <= 10 from the left/top edge, >= maxTilesX-10 or >= maxTilesY: IL_0026..0068 -> IL_022d). No capture puts the home tile there."
+ }
+}

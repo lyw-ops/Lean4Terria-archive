@@ -1,0 +1,4 @@
+714c714
+<         else (10, single (26 + cat.itemStack.lineSpacing), scale)
+---
+>         else (10, single (27 + cat.itemStack.lineSpacing), scale)

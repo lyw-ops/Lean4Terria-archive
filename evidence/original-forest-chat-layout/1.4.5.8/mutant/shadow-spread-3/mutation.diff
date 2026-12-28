@@ -1,0 +1,4 @@
+389c389
+<     (spread : Float32 := 2) : Except String (Array Sprite) := do
+---
+>     (spread : Float32 := 3) : Except String (Array Sprite) := do

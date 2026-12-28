@@ -1,0 +1,84 @@
+{
+ "leaf": "OriginalGnome: NPC 624 spawn selection (stage 1) and AI_003 actor (stage 2)",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalGnome",
+  "Lean4Terria.OriginalGnome.Ai"
+ ],
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "spawn",
+   "cases": "cases.ndjson",
+   "timeout": 1800
+  },
+  {
+   "name": "ai",
+   "cases": "cases-ai.ndjson",
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "spawn-arm64",
+   "args": [
+    "{corpus:spawn-arm64}"
+   ]
+  },
+  {
+   "name": "spawn-x86_64",
+   "args": [
+    "{corpus:spawn-x86_64}"
+   ]
+  },
+  {
+   "name": "ai-arm64",
+   "args": [
+    "{corpus:ai-arm64}"
+   ]
+  },
+  {
+   "name": "ai-x86_64",
+   "args": [
+    "{corpus:ai-x86_64}"
+   ]
+  }
+ ],
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "originalMethods": [
+  "Terraria.NPC+Spawner::SpawnAnNPC IL_74f1..IL_75e3",
+  "Terraria.NPC+Spawner::CheckToSpawnUndergroundGnomes",
+  "Terraria.NPC::SetDefaults(624)",
+  "Terraria.NPC::UpdateNPC (624)",
+  "Terraria.NPC::AI_003_Fighters (type 624 path)",
+  "Terraria.NPC::AI_003_Gnomes_ShouldTurnToStone",
+  "Terraria.WorldGen::InAPlaceWithWind",
+  "Terraria.NPC::FindFrame (624)"
+ ],
+ "scope": "stage 1: the two gnome decisions of SpawnAnNPC (living tree, underground) by day and night, birth Bottom and NewNPC(624) defaults Classic/Expert; stage 2: one NPC.UpdateNPC of an active gnome (AI_003 type-624 path incl. turning to stone, FindFrame), Classic single player, declared worlds",
+ "limits": [
+  "Patch.cs adds recording-only hooks at SpawnAnNPC IL_74f1 (tag 1) and IL_75e4 (tag 2, returns: the rest of SpawnAnNPC after a no-gnome outcome is outside this leaf)",
+  "stage 2: TileObject.CanPlace / WorldGen.PlaceTile of the 567 statue are Callees; the replay instantiates them with a 1x2 model of the declared world and checks the native statue tiles and kill credit",
+  "stage 2: Expert/Master blocks, contact damage, hits, death and loot are not part of this leaf",
+  "stage 2 coverage: OriginalGnome.Ai.uncoverable (stone:placeFail, seek:dir0) are unreachable in the declared worlds; reasons in Ai.lean"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "COORDINATION.md",
+  "legacy/RELEASE-stage1-legacy.json",
+  "gen_cases_ai.py",
+  "stage2/AI-CORPUS.md",
+  "stage2/PROBE-NOTES.md",
+  "stage2/ilreach.py",
+  "stage2/xnb/npc-624.json"
+ ],
+ "pins": {
+  "spawn-arm64": "captures/spawn-arm64-20261120-221539",
+  "spawn-x86_64": "captures/spawn-x86_64-20261120-221608",
+  "ai-arm64": "captures/ai-arm64-20261120-233615",
+  "ai-x86_64": "captures/ai-x86_64-20261120-234144"
+ }
+}

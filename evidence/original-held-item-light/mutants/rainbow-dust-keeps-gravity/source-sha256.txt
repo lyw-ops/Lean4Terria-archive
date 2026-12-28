@@ -1,0 +1,4 @@
+e7d40c298a218fdf4d10c5b483152c8b8649088e0d1f9af61688f776d7ce666f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/rainbow-dust-keeps-gravity/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+68ec936fb19e00e12019d902d64da77e6620e7f8bf3c0c76d1f7058aba151084  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/rainbow-dust-keeps-gravity/OriginalHeldItemLight.olean
+246f728eaa9dea3f5e76662aa8767989f0533f72f3eec0b4338015c4407911a7  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/rainbow-dust-keeps-gravity/replay

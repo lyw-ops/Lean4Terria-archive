@@ -1,0 +1,39 @@
+{
+ "module": "OriginalMerchantShop",
+ "date": "2026-11-20",
+ "native": "Terraria 1.4.5.8 desktop, unmodified physical private copy (APFS clone), hashes unchanged before/after (input-integrity.json per capture)",
+ "replay": "replay-14.log",
+ "comparisons": {
+  "items": 6187,
+  "stock": 4005,
+  "addItemToShop": 1783,
+  "price": 30504,
+  "buy": 6000,
+  "sell": 6000,
+  "mood": 5600,
+  "coins": 3000,
+  "sort": 2541
+ },
+ "negativeControls": {
+  "total": 45,
+  "detected": 45,
+  "buildFailures": 0,
+  "equivalent": [],
+  "note": "all mutants rebuilt from the source after the heap-sort fix; the earlier set (43/43) is kept in controls-previous-source/. mood-far-home-100 and mood-categories-ignored once survived and were closed by extra mood cases."
+ },
+ "sourceHashes": {
+  "Lean4Terria/OriginalMerchantShop.lean": "4cd9a5c26605ac62afc11b63fcf76687dcb4c67c4cf218c9b10845242e674e95",
+  "Lean4Terria/OriginalMerchantShop/Tables.lean": "81ccef5cdc6b4790ac86f4df337ab6d2dbb66bf0c7aa9016d663487f802933e9"
+ },
+ "limits": [
+  "Merchant only (type 1 shop, NPC 17 mood); other shops and NPCs are not modelled",
+  "ShopHelper happiness report text is not modelled, only PriceAdjustment",
+  "sell-back helper modelled as type+prefix memos (IsConsideredSameItemAsType taken as type equality; checked on type-equal items only)",
+  "special-currency items (shopSpecialCurrency != -1) not modelled; shopCustomPrice supported",
+  "8 item ids cannot be built in the headless host (SetDefaults throws): 269,270,271,5104,5105,5106,5136,5305",
+  "host fixtures: ContentSamples.NpcsByNetId filled with sample NPCs; Lang initialised with en-US (the headless host does not run them)",
+  "List.Sort: introsort with insertion sort <= 16, median-of-three partition and the heap-sort fallback are emulated and checked natively on 2541 lists, 40 of which reach the fallback (heap-found.json)"
+ ],
+ "controls": "controls/results.json",
+ "status": "RELEASED"
+}

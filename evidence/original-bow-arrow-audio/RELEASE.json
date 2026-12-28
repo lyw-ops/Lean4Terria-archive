@@ -1,0 +1,892 @@
+{
+  "module": "Lean4Terria.OriginalPlayerArrows",
+  "version": 2,
+  "revision": 2,
+  "game": "Terraria desktop 1.4.5.8 Classic",
+  "time": "2026-11-20T23:26:56",
+  "change": "Context.onSound (HitSound after HitEffect, DeathSound before NPCLoot) and Context.onKillSound (Kill Dig, before the ten dust), digSound, Hit.sounds / styleCalls, Step.sounds; defaults reproduce v1",
+  "revisionChange": "same source and evidence as v2.0, republished in the evidence directory original-bow-arrow-audio: unambiguous .lake/ paths for every bound file, replay executables listed with the claims, the 31 controls bound through an index (see REPUBLISH-arrows-v2.md)",
+  "requestedBy": "Root for main session A (S03 projectile pool, audible window sound)",
+  "previousRelease": {
+    "file": ".lake/original-player-arrows/RELEASE.json",
+    "sha256": "559fd5b744d7bd231ad810ef747c67adb5798eb52295527b69f3214a99b8ad00",
+    "v1": {
+      "file": ".lake/original-player-arrows/RELEASE.v1.json",
+      "sha256": "80efb7d1770a1d505cf2c6e3dd91a1cf657e028730f314e6886f090b9f304ad9",
+      "formalSourceSha256": "81105bb4658c866c915c8914d8783f6c69b4d9e91e3db93c7e3a97140c0e8fa9"
+    },
+    "note": "v2.0 stays where it was written; it is not rewritten by this revision"
+  },
+  "formalSource": {
+    "path": "Lean4Terria/OriginalPlayerArrows.lean",
+    "sha256": "9b5e869c208e9c2c395af3a0417c1a197b81c4c51bfb230216a30f58db8333e4",
+    "oleanSha256": "baf5953d863c257e7a4454f798d1ca933bf8b0a6ce17b48b43fd776d92bf97d5",
+    "cSha256": "5c94e57f72b948368a9740f6c37db55396dbca83e514df234ba8f59cda8c6ad8",
+    "objectSha256": "0e41aa6edf737056e70b90fc966a623c659d807099c79f6edd16af83c0fc3152"
+  },
+  "boundBuilds": {
+    "rel-arrows": {
+      "receipt": ".lake/original-bow-arrow-audio/builds/rel-arrows/receipt.json",
+      "receiptSha256": "06891ac9c47af423d1ed7e98e287d7e6f5898bf45889195b118dd59f4343ba8f",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+      "executableSha256": "595fb4072d70c829ab519ff5fdb787d2b5c54bb765745a617d7f734659102393",
+      "linkResponse": ".lake/original-bow-arrow-audio/builds/rel-arrows/link.rsp",
+      "linkResponseSha256": "6460b239fee62f3f01434c33e9858fd1ed99271e04321a8e974a9ff77b91bb97",
+      "units": [
+        {
+          "module": "Lean4Terria.OriginalWorld",
+          "sourceSha256": "eddd402b8da01762672564fdcdecb9bfab6fa54548d7e80ea84b39eb20043b10",
+          "oleanSha256": "298acd39603d13ef3aec3a3d22ccc0c4de9b70e82820174694f6b72c216f9b7a",
+          "cSha256": "ee68a6e58cb7b39ba7c6f025c37a1d5eb746ccf91ca45c5e22f79d745f6a5460",
+          "objectSha256": "f5e58935ec66aa61cbd1fe8aa10e04d754c17246e909802e31bd720d33f06f5c"
+        },
+        {
+          "module": "Lean4Terria.OriginalCollision",
+          "sourceSha256": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+          "oleanSha256": "17cfe5cf9947213edf72af460976e0db56269363cb20d11b90107d0ca7c4669e",
+          "cSha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab",
+          "objectSha256": "18f1b941d628ce401f63f22ec7070ef24307d8a85c006e87e9fb40da36c3236d"
+        },
+        {
+          "module": "Lean4Terria.OriginalGreenSlime",
+          "sourceSha256": "c5eba33825512aa1c05fbca67181a91b5fe7b50d46d44f7e6443861e177af4f1",
+          "oleanSha256": "7e1dd5b5c03a3e2742a4b2d12af9092cb55719c637ef8b663d3fb23505897071",
+          "cSha256": "108f355606dfc6098a1c9f103fc51bdfa3198a52c11ff7d6ef223f54fb6d67b1",
+          "objectSha256": "7b7f276575f1c0ce30fb64a60491179cdea3ab752b461ba5e14dec80ded1add9"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestCritter",
+          "sourceSha256": "34a6af4f1ffb1d67bbbba027c457de7e2425607687c68d7d4cf559e9294a2279",
+          "oleanSha256": "eaa521355e00e775a78661573cd6bf3a7f2744d7a0b91ac879a1a2870806fc9c",
+          "cSha256": "af353aabe5b379ec99c2210a20e45cbe602373f1dc08b9198bd6f8bd2569a767",
+          "objectSha256": "00bc0a938358b93bbad49249a99f899b733069d49310d8637f6db8aaae1e261a"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestGuide.Resident",
+          "sourceSha256": "46e1445a5dac42b7a8c8c47a4c299c2cad17de503338e0276c4bdae8e7d9e61a",
+          "oleanSha256": "858e2d298051eda3653f938fad09e5dd5a018a5f18e9951c08cd2cf546bf2038",
+          "cSha256": "a48921bea3a92fd67c3a78f3c319ce685cf2a3af53956478dec58778fd473181",
+          "objectSha256": "88d46a55465eae0cdb2d859b32ff1eeee595ae467e911d8cc3c97352cf76ca6c"
+        },
+        {
+          "module": "Lean4Terria.OriginalStarterMelee.LineOfSight",
+          "sourceSha256": "ce6da4e1e5801c5794e5fb1d157e125d1ddcc801be4eecf652f84f07c96021cb",
+          "oleanSha256": "d3af0f87720c07f432c08019aa24fc3c2d77ab4343d877aa691b54265e091a8a",
+          "cSha256": "a86cfe424a5e0be4849aad459f95e7589cd90fc6492ec8606ad11e394f2e540b",
+          "objectSha256": "5b830e307148c7e6893fcdd8cc8f959636515b5c81de36febd34fd8292d3cbac"
+        },
+        {
+          "module": "Lean4Terria.UnifiedRandom",
+          "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+          "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+          "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c",
+          "objectSha256": "7770cf50458c6bdabf2d3261213f1715523bdf00808b650e2e0ef3e48531cb3a"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestGuideBow",
+          "sourceSha256": "b291ed12fca9f48c26928b707dd87f1c25b02120654577d2927b5e6dcb153ea1",
+          "oleanSha256": "ad5545f20e548d61219a402badaca058bebcf1d7a03e5f73987351f20ed92927",
+          "cSha256": "e6fcae0bb452336c3d11cc6d9f671765b4a59158b79f13be698cb28f29017705",
+          "objectSha256": "785ed1dd4de7ca3299850cd61693a86a5e2a41d237dd605e75b8ecf8cd605d71"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombat.Dust",
+          "sourceSha256": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+          "oleanSha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+          "cSha256": "10cf5fe313f980a7908143487af31048f3bb0c5bf98fe601bb3d8071740e7c51",
+          "objectSha256": "dc73d37cf85be0d9f0fdf9921c2bbf9af0ed06d60e51e30bd5ee431cb4957d69"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestChatLayout",
+          "sourceSha256": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+          "oleanSha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+          "cSha256": "0506ba3e115d321220a649a32430cd5f799ad155bca1ad57f9379a2554a9d075",
+          "objectSha256": "4f9efdda77951203b3e85592a768a4bc85b6effd473662336c9e01586f5e6faf"
+        },
+        {
+          "module": "Lean4Terria.OriginalGore",
+          "sourceSha256": "83f13e64ba95c8906016a612a79307a962b998722939f37464ec82b71f30a1df",
+          "oleanSha256": "22ec3fca3edca35865d7630149df286e7b14ecfdc0ed3c55efc13b857c3ad6c7",
+          "cSha256": "b7d3bb22c886d82ae12d5563b42d4d62bfff65002f5c7879f41bb1387369a548",
+          "objectSha256": "c0658f2100e37a7e2a8ace7b20f685217881035e9c1f12f9b884fb2f80668497"
+        },
+        {
+          "module": "Lean4Terria.OriginalItemStats",
+          "sourceSha256": "3bb9620d38eeb346e3aebe071c68b561042f5ba3abe5866b930d0ed397e4efd0",
+          "oleanSha256": "56b797a594499b972ac2e499572452129ebf2214e3847d3ffa6621c4cf8ce912",
+          "cSha256": "ca5a3b22550c52cc5454e29c37810fb8a059108a8533a7e285ced6f22683f3bd",
+          "objectSha256": "d28ce02e6b4229072e2bac979952a0cfefa44c237344fbb69ca533920c62b1e9"
+        },
+        {
+          "module": "Lean4Terria.OriginalItemUse",
+          "sourceSha256": "f81942c094053d5e53f3f560fcfe5acf05560076093ad2677d03e1762a4d9623",
+          "oleanSha256": "f39b7d02025a2096524eedfb6881f370a4189c780e7b0a0ccbc39a6f0ecc51ce",
+          "cSha256": "d7a9c9a6cf0f9b2303ca38c0b1f154d5ef5ef38fed4f1cce391e95e6a9c66340",
+          "objectSha256": "949454600b6ea3f789000656b72440403126f4d896464c662cd4ab2bba84d201"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerCollision",
+          "sourceSha256": "8a649d0a8d117e1f110676f2d9b9444efb6cd05889a5b17326369a91fd223834",
+          "oleanSha256": "d4e03e758f8068c914d66ffde1e82cf57bbacfddfdd4367a1ea7181893af6a87",
+          "cSha256": "30d9d48b42d39dd7afa79321a299fca383882fa9327a3e9943909c09427a5468",
+          "objectSha256": "9e7c2cd4358af0bf33fa51d73806c548160192d9fcaeabd9fffd339f8367f209"
+        },
+        {
+          "module": "Lean4Terria.OriginalTileRules",
+          "sourceSha256": "5275ee20302daad1c80ef328ffa741c5c558df731c360ec7612c15e9644906a5",
+          "oleanSha256": "10f50d9fb6385eca8c88a96639acd712b7aef94ed8fc2708296ba78902dc5c0f",
+          "cSha256": "934875914209591bfe33facd7fac7a34081429c11aaafa0bea1fc20b23b195d7",
+          "objectSha256": "9b2d16fd10e6c64c96d55db64b2f89072b5ce526790af4499e96961062931e50"
+        },
+        {
+          "module": "Lean4Terria.OriginalMining",
+          "sourceSha256": "5eea75326ebe37f2fdec0151f71af1bf22e3fe2534d5bdefcd5759b389adb656",
+          "oleanSha256": "49292d87ba0dccdb14be2040efc4d2c323ad96c79c3fddd625a7d8e30a646554",
+          "cSha256": "02dde840374c1666916ac93e249037d2ad549c8056d7e73799676e107a05f394",
+          "objectSha256": "21b31f926ce518158e8d36e7ab8b3581bc6d90126f24fe4f2233f0e7eed34e49"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerMovement",
+          "sourceSha256": "75bb008cd650e2ef60f72e23ba7daae5c53f900a0f17f7875671e999a6614595",
+          "oleanSha256": "9bde6f309dead7399a8133d68a9007a41309366eedd0d0032d11048b70bfcb0c",
+          "cSha256": "5c420bea6b5bf14333215ce58414b04f26f40306d0f2f6e5dda221c707bba65a",
+          "objectSha256": "40c612f05a0dbe197f15ae8aaa6bf0153291128b3ed3b64997d9b216ed4da0eb"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerWet",
+          "sourceSha256": "d64e85b8d7e5475d00270bed4595cd6f7be80033ada2fb20852341df2bba86a7",
+          "oleanSha256": "b6ea7e26409eee014fad2bc522f1a04e667a776dee8328b9729ca756213bfbef",
+          "cSha256": "471c9e90078ae4720c88227a27ccca5e14ca59e3f04129a8b74acd9127e9f1b0",
+          "objectSha256": "dccba5085fcab1ee2ddd16ee3f7d0fc10febe421fd91343562375142028379cc"
+        },
+        {
+          "module": "Lean4Terria.OriginalItems",
+          "sourceSha256": "94dfd7edaf2c4646f9f203c83462c2baa2d0a936d86b4fe7459ce551ca6c787d",
+          "oleanSha256": "2d3459e61c27abbef74d88b37c05ec4db5560a74674e7c3b26d04469a3375a46",
+          "cSha256": "0c4def9d61aa6d817f62b82f8dc038228b111632c06e02fae57ed7c7e763b017",
+          "objectSha256": "4bc474212cf0268cddfa59dc864a6e15dcfe029f3571dc41c67244bbfd4df068"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombatText",
+          "sourceSha256": "4394727de94e100779357ed22cc93ef20d040be94bf4df6932397ccc35ef157d",
+          "oleanSha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+          "cSha256": "773561a5385136b3b4787ee42d9a05b1e1db0158bd8780151e9e27250048a7a0",
+          "objectSha256": "57363e625e279008135d0a1611ce675f3d5471a8a99afc095ea1cffa12aba71f"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombatTextChannel",
+          "sourceSha256": "311120a84ca637146498b7dc6a60461d3732feb4e6dd7f5f3e5f16e6c120bf4f",
+          "oleanSha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+          "cSha256": "1a64d12dcaa5dc5fa42b4f76e85a5c0f5b1e86583184840560a0426542edbe02",
+          "objectSha256": "d2db716f692afb0b27c0811666ae33170fc6c7d8004b205acd26b5db45c28995"
+        },
+        {
+          "module": "Lean4Terria.OriginalNpcCombatText",
+          "sourceSha256": "d8d833461f6386b0abe758c21af56765ff214cc7ae52581a62c05d9058da5ffa",
+          "oleanSha256": "eece9ee570c4c86f5170a67c15fae4403429bf40df82456035814d04d15d9a67",
+          "cSha256": "2873333f6ecdddcd565b464ca85f3ced0018757572e0e7024f6747b7b8dc2a31",
+          "objectSha256": "f06c8f686c9eded3136bcd2818d8ad406ef2ab51ec6cc22ae2c35a5917713608"
+        },
+        {
+          "module": "Lean4Terria.OriginalStarterMelee",
+          "sourceSha256": "1b05d7aa9b60ee1079626db97232a6b6e4ab967409df3eb9fcdf33b76a358831",
+          "oleanSha256": "259190a8154b5bb0df23d17d07bd0898297e344f476a693786e6585c5e571fd7",
+          "cSha256": "071e9a3a8b1de8f180e9da9205638bc6d0d5bc9f0cd6102e541965543c6c2b0f",
+          "objectSha256": "45f2832ad189b4d94f67abd6510691b4f0e9673aa45a31128d159eb1249cfb5d"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestGuideArrow",
+          "sourceSha256": "f4ed54aa6c8217431d9510af886a4417060a1237a22309e52a6f08b5513227a9",
+          "oleanSha256": "9622d0118e6f1c66acddf6c2d2a0db30da597dbc77f8e3ba81a1e001fe9340fc",
+          "cSha256": "6baf07efa84d9c13eadd4dc80afd012c75cc7e3e41eb60e77494f8ffe42ddc5c",
+          "objectSha256": "f8bf8d398cc625549f7b5b2ab8e5b212ceef07e508cf138e73351d3060b10dd1"
+        },
+        {
+          "module": "Lean4Terria.OriginalLuck",
+          "sourceSha256": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f",
+          "oleanSha256": "b6336b1f6efb71510fc62b2e9670afe60ce1ee418b3ddb99147df20a694336a2",
+          "cSha256": "e0bfae8feb2c188bcc5964e47af6b7f3131048101742343ed1f8e406a911e30f",
+          "objectSha256": "b37c9fa1e52af1e271fc0336976d8d907839d155a8541fa359410887c4e63ed7"
+        },
+        {
+          "module": "Lean4Terria.OriginalHeldItemLight",
+          "sourceSha256": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+          "oleanSha256": "0d64e03954baddd36d0fd0dab5c577bbc85104c4d4ac30b492834c91ff72d687",
+          "cSha256": "89c9af053d9439ef5984fdae60ef6f27a4417dabc392aae1c1e3163b1f06e349",
+          "objectSha256": "e85aa33690b385ac7161e3a269bbb0d8cd12f1006edc275c42fb2122b7aa92a1"
+        },
+        {
+          "module": "Lean4Terria.OriginalTileHitEffects",
+          "sourceSha256": "362208869e3d7cef302df15f2484cd197cf5eac9f962db43d52b74019be4ef8e",
+          "oleanSha256": "69c6ecd17707768ee30841770206f9a193a2fedf6ed7914d53ec3c5952153be8",
+          "cSha256": "a4d85517f01669b4f7552a69f6843b2e13382443b792b832411f435851c520de",
+          "objectSha256": "02b0e5d44209b5c660bd806e0d531e2537a6c00f009685c806b48899960e454b"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerArrows",
+          "sourceSha256": "9b5e869c208e9c2c395af3a0417c1a197b81c4c51bfb230216a30f58db8333e4",
+          "oleanSha256": "baf5953d863c257e7a4454f798d1ca933bf8b0a6ce17b48b43fd776d92bf97d5",
+          "cSha256": "5c94e57f72b948368a9740f6c37db55396dbca83e514df234ba8f59cda8c6ad8",
+          "objectSha256": "0e41aa6edf737056e70b90fc966a623c659d807099c79f6edd16af83c0fc3152"
+        },
+        {
+          "module": "Lean4Terria.OriginalBanks",
+          "sourceSha256": "d5b3ddf1a3199d151389d52aac1c89e5fc128952b1ebfebb763bda4a5995ec29",
+          "oleanSha256": "77bf85fccc977f0aaa8589caa4558cffa365457ce63789d71d98e0e5f134804d",
+          "cSha256": "5518c3633d09c699189b337a7ed2ff6b1a6fca08778a1912fa3975248403ab4a",
+          "objectSha256": "a54638296ef37c6b341a828233f4e9f7b48683c65a5724f0ebb87c45b5b818d7"
+        },
+        {
+          "module": "Lean4Terria.OriginalCrafting",
+          "sourceSha256": "3fe611fde41653638267c0a3abe4840177728908305044478a54db04ae7b1be9",
+          "oleanSha256": "dbba18e75559de340ecd014691d82f72097391733efee1a24ecafd005867301c",
+          "cSha256": "5b93a37fb01bc6a0af4e3ec5b2ac4e68e012547eef3b4a57b1b5265306f09d9f",
+          "objectSha256": "2de62b8bd48323b556b28ecc6b27f2bd4f8707473a9f0b6be6a280fc8ff425a2"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCatalog.Data",
+          "sourceSha256": "d4d4ee48a34d3e56fb9e7de7b208079f04a377fabad4013519540139bf65b7c0",
+          "oleanSha256": "be1f0fe28ad931c64e59b2066dc66b1a897bfc0c10c6abdd315f5d516b1e7599",
+          "cSha256": "993851fe1a4c11d27bb3c554a58266c1eee87b3a2b060b47ce7a1a72d0301d38",
+          "objectSha256": "d7dddbccc17acbf517f2f2aa8d0393cb45825d2de52ddc05d67faf46ab4aebe8"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCatalog",
+          "sourceSha256": "f086d6f996560d53197e4d58868eefc66475f4d8ece1ff24c04a6200b9d1752d",
+          "oleanSha256": "1c838b59df28d36bcac365ac1b1eaf674ca736ecca49d99bf589bc55f6a31229",
+          "cSha256": "c7cd52da262bbf5f2fec289b3c5b26788328f50a52ac84b7766b24205306a6cd",
+          "objectSha256": "17f4b328706e3e1ecfff7a503af95bc6287fa2b9e2bc464ecdaee9d2ac04f968"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCatalog.CraftData",
+          "sourceSha256": "75fa4845a9e2c7122f8be1d3d7c664ac8049496dd00ee81c29c68e3fadcd9bdc",
+          "oleanSha256": "b936e3ca4af871c03942432cb944d89cb70251feed651fa00f7d82f5d580a6ff",
+          "cSha256": "e67bd086c22be7f56b7786d714386cde1dfb689a6fb2bbfe63ff589a69369746",
+          "objectSha256": "3e677eb0f47904213708cf1337a6c85626e68079b183ecafdac2739c8db2184b"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCraft",
+          "sourceSha256": "52a774b8c6891ef95cc80966f15544557b3c4c5475fe3a078d8a271e26b8b9a2",
+          "oleanSha256": "5c8728dfc5b601619bffa0347bc2ae1b0286e1cf60ae38421ea97176060392c3",
+          "cSha256": "6143875ea524a58d9d4c3315f725a009db6b0e842a27bc98483feeec99f6a6c7",
+          "objectSha256": "84f6a3372eacd05b301524c5964d4e8d13c915feb5c8670789f6bc509c4794e4"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombat.Loot",
+          "sourceSha256": "792a91e8efb1428d0b279797cee12cee05aa5a0f91bfddf653095ba9a4008736",
+          "oleanSha256": "673755d2de980e99ea82c4e1cfc779382089ce0873c209ce0a31e3266c107755",
+          "cSha256": "624de2c8f72938204f9d486bf01a0bcf148a50c3a611fc445a7087877252c47b",
+          "objectSha256": "207bbfce5e2f6b1c78bd44f538759a955348a5fd358ed1dccb4e4a4d4337dbde"
+        },
+        {
+          "module": "ReplayPlayerArrows",
+          "sourceSha256": "9fce7b70986878efd2f16ef1027a7b579d8382b9a39c0ff336b6c54f67e2dc99",
+          "oleanSha256": "d2ff77fd1ce8692e5b3f7a87a8e2651cc4af5febf9fcb2881734368f289afd69",
+          "cSha256": "da5c3ae7da25abad3932b035ccbea6a24db385f80deda1f0efb97d13e099c65c",
+          "objectSha256": "a4bcc2eba508b36b6d0455244dd836957ea6c6198502c949c3a26b172dc68b74"
+        }
+      ],
+      "toolchain": {
+        "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+        "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+      }
+    },
+    "rel-audio": {
+      "receipt": ".lake/original-bow-arrow-audio/builds/rel-audio/receipt.json",
+      "receiptSha256": "59786722a12fbf7a1df97847bd7fa96a312a2f69d26605d7e9c8695cee3f7638",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+      "executableSha256": "289521508927707c13e881f760f6e15be10928e318e123e1352690a72e711e90",
+      "linkResponse": ".lake/original-bow-arrow-audio/builds/rel-audio/link.rsp",
+      "linkResponseSha256": "370999ac2a84922e7d262af7d6f50f4f529f1fb70f758adf4010af19f6f8b5ea",
+      "units": [
+        {
+          "module": "Lean4Terria.OriginalSelectedItemState",
+          "sourceSha256": "8bb56ad1606755bf74ed033207bacecd000f3b755114d3b93d89e66c3d2a48d8",
+          "oleanSha256": "11cd51bc6dbd649c92228678dd899e95ba1ca422690ae1ea9ade5cc7cd88658d",
+          "cSha256": "76acde391825a3ec019566e4c7934895600d97b5bb1980782f8a029afca9d0c8",
+          "objectSha256": "0243b1731cf087aab92e0d8813bebe660eb0b23f148eb334f779191542bceb1b"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerEquipment.Model",
+          "sourceSha256": "f12712ba02baf4a5cdd4072536f5c3f9146892d0e13c2cf763722b734583dac9",
+          "oleanSha256": "d29455ed87d6a3dbb82b4d51151392a76ddfa6004990210b1853509be822c987",
+          "cSha256": "1896427110705395a79fd468bd9d84371b8abee1b234a22d398c112271d3bf61",
+          "objectSha256": "0755d64377b3949b3967893a864a2e937422720046e896df219e76ae1f0be7c2"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerEquipment.Tables",
+          "sourceSha256": "484225e70261d949427ad1f53f14beeb86bc3b6a34fe75f4fcd5ada67a723cc6",
+          "oleanSha256": "c6dede7c77fae937be643843b5d27fff4012bb0614112f4a0606f09f4efe8ae1",
+          "cSha256": "e70ef3977c6405809c841ef69ade7217b5c47b87b3905e744e9fdfd8b5a47db3",
+          "objectSha256": "69a3dccc4422127409e69ad096515dff92861e628b5f0b26e357c9dc2cc2d12a"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerEquipment",
+          "sourceSha256": "87c5de856606f590e0e549a8027f3bf14f7d4478d10bac18fa6030340261662d",
+          "oleanSha256": "f8a04552e91125a8ff3575d35932b06e70543527adae0848f5135b515735a882",
+          "cSha256": "85f1b1e67e3fc40b138c9c6c2bc7f8243626d04b0d605a07db691d52180177a4",
+          "objectSha256": "72a5cfdc477ebd36d1a333e389090088219629ad97c94106693404f566a1a5e3"
+        },
+        {
+          "module": "Lean4Terria.OriginalWeaponStats.Model",
+          "sourceSha256": "fc8340cc950ea45f568b0385aa836c91dc60bd6ed5229d7531f719d5213f76d5",
+          "oleanSha256": "95eb0126127ed95e9d73f1adf8472345070523b18eaa3f5be04d88177ebc3a1e",
+          "cSha256": "fdd79119a2cbe50bccdc13af70bf7c52f75e0b4dd700ecb20ba857814cad3c17",
+          "objectSha256": "76519394544a0b3045e47b6de96e17fbc56aa8cb98dd8297ffc206430fb8cbe4"
+        },
+        {
+          "module": "Lean4Terria.OriginalWeaponStats.Tables",
+          "sourceSha256": "cfe579c1bbc8ecf1d983e55b4eddd9cea7f0a69f5d54868dd408b52aefb0d989",
+          "oleanSha256": "b757a3a70d5639f0bd9da7bb42871604e155a8f606df2725a9beab0b2b00ae0c",
+          "cSha256": "a3d64670f6bd79fc40de6a896c30d5ce1ed7f100c0e6e4b12bf478b8774e7225",
+          "objectSha256": "3c45a708298eb48d016b009c6797039213d519080142c53587c53708f958d87b"
+        },
+        {
+          "module": "Lean4Terria.UnifiedRandom",
+          "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+          "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+          "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c",
+          "objectSha256": "7770cf50458c6bdabf2d3261213f1715523bdf00808b650e2e0ef3e48531cb3a"
+        },
+        {
+          "module": "Lean4Terria.OriginalWeaponStats",
+          "sourceSha256": "e4b06cfec0f6688de205c0896cccfa014fe2d9226b11b9d6e15e513ce9d55308",
+          "oleanSha256": "7ae94d967430eeaf7786977bb42a5285e5cf65638c9c22fafadc3c24fe2dbe8e",
+          "cSha256": "f7a7c4ab96ed3175cc6119a6795722fc04b9df9d65a1eed51720869163bf309c",
+          "objectSha256": "3e1c8931f0b5775f8dd2b06de89fd99e17450c6037884cb5151cdc2372ba29b2"
+        },
+        {
+          "module": "Lean4Terria.OriginalWorld",
+          "sourceSha256": "eddd402b8da01762672564fdcdecb9bfab6fa54548d7e80ea84b39eb20043b10",
+          "oleanSha256": "298acd39603d13ef3aec3a3d22ccc0c4de9b70e82820174694f6b72c216f9b7a",
+          "cSha256": "ee68a6e58cb7b39ba7c6f025c37a1d5eb746ccf91ca45c5e22f79d745f6a5460",
+          "objectSha256": "f5e58935ec66aa61cbd1fe8aa10e04d754c17246e909802e31bd720d33f06f5c"
+        },
+        {
+          "module": "Lean4Terria.OriginalCollision",
+          "sourceSha256": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+          "oleanSha256": "17cfe5cf9947213edf72af460976e0db56269363cb20d11b90107d0ca7c4669e",
+          "cSha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab",
+          "objectSha256": "18f1b941d628ce401f63f22ec7070ef24307d8a85c006e87e9fb40da36c3236d"
+        },
+        {
+          "module": "Lean4Terria.OriginalGreenSlime",
+          "sourceSha256": "c5eba33825512aa1c05fbca67181a91b5fe7b50d46d44f7e6443861e177af4f1",
+          "oleanSha256": "7e1dd5b5c03a3e2742a4b2d12af9092cb55719c637ef8b663d3fb23505897071",
+          "cSha256": "108f355606dfc6098a1c9f103fc51bdfa3198a52c11ff7d6ef223f54fb6d67b1",
+          "objectSha256": "7b7f276575f1c0ce30fb64a60491179cdea3ab752b461ba5e14dec80ded1add9"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestCritter",
+          "sourceSha256": "34a6af4f1ffb1d67bbbba027c457de7e2425607687c68d7d4cf559e9294a2279",
+          "oleanSha256": "eaa521355e00e775a78661573cd6bf3a7f2744d7a0b91ac879a1a2870806fc9c",
+          "cSha256": "af353aabe5b379ec99c2210a20e45cbe602373f1dc08b9198bd6f8bd2569a767",
+          "objectSha256": "00bc0a938358b93bbad49249a99f899b733069d49310d8637f6db8aaae1e261a"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestGuide.Resident",
+          "sourceSha256": "46e1445a5dac42b7a8c8c47a4c299c2cad17de503338e0276c4bdae8e7d9e61a",
+          "oleanSha256": "858e2d298051eda3653f938fad09e5dd5a018a5f18e9951c08cd2cf546bf2038",
+          "cSha256": "a48921bea3a92fd67c3a78f3c319ce685cf2a3af53956478dec58778fd473181",
+          "objectSha256": "88d46a55465eae0cdb2d859b32ff1eeee595ae467e911d8cc3c97352cf76ca6c"
+        },
+        {
+          "module": "Lean4Terria.OriginalStarterMelee.LineOfSight",
+          "sourceSha256": "ce6da4e1e5801c5794e5fb1d157e125d1ddcc801be4eecf652f84f07c96021cb",
+          "oleanSha256": "d3af0f87720c07f432c08019aa24fc3c2d77ab4343d877aa691b54265e091a8a",
+          "cSha256": "a86cfe424a5e0be4849aad459f95e7589cd90fc6492ec8606ad11e394f2e540b",
+          "objectSha256": "5b830e307148c7e6893fcdd8cc8f959636515b5c81de36febd34fd8292d3cbac"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestGuideBow",
+          "sourceSha256": "b291ed12fca9f48c26928b707dd87f1c25b02120654577d2927b5e6dcb153ea1",
+          "oleanSha256": "ad5545f20e548d61219a402badaca058bebcf1d7a03e5f73987351f20ed92927",
+          "cSha256": "e6fcae0bb452336c3d11cc6d9f671765b4a59158b79f13be698cb28f29017705",
+          "objectSha256": "785ed1dd4de7ca3299850cd61693a86a5e2a41d237dd605e75b8ecf8cd605d71"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombat.Dust",
+          "sourceSha256": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+          "oleanSha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+          "cSha256": "10cf5fe313f980a7908143487af31048f3bb0c5bf98fe601bb3d8071740e7c51",
+          "objectSha256": "dc73d37cf85be0d9f0fdf9921c2bbf9af0ed06d60e51e30bd5ee431cb4957d69"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestChatLayout",
+          "sourceSha256": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+          "oleanSha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+          "cSha256": "0506ba3e115d321220a649a32430cd5f799ad155bca1ad57f9379a2554a9d075",
+          "objectSha256": "4f9efdda77951203b3e85592a768a4bc85b6effd473662336c9e01586f5e6faf"
+        },
+        {
+          "module": "Lean4Terria.OriginalGore",
+          "sourceSha256": "83f13e64ba95c8906016a612a79307a962b998722939f37464ec82b71f30a1df",
+          "oleanSha256": "22ec3fca3edca35865d7630149df286e7b14ecfdc0ed3c55efc13b857c3ad6c7",
+          "cSha256": "b7d3bb22c886d82ae12d5563b42d4d62bfff65002f5c7879f41bb1387369a548",
+          "objectSha256": "c0658f2100e37a7e2a8ace7b20f685217881035e9c1f12f9b884fb2f80668497"
+        },
+        {
+          "module": "Lean4Terria.OriginalItemStats",
+          "sourceSha256": "3bb9620d38eeb346e3aebe071c68b561042f5ba3abe5866b930d0ed397e4efd0",
+          "oleanSha256": "56b797a594499b972ac2e499572452129ebf2214e3847d3ffa6621c4cf8ce912",
+          "cSha256": "ca5a3b22550c52cc5454e29c37810fb8a059108a8533a7e285ced6f22683f3bd",
+          "objectSha256": "d28ce02e6b4229072e2bac979952a0cfefa44c237344fbb69ca533920c62b1e9"
+        },
+        {
+          "module": "Lean4Terria.OriginalItemUse",
+          "sourceSha256": "f81942c094053d5e53f3f560fcfe5acf05560076093ad2677d03e1762a4d9623",
+          "oleanSha256": "f39b7d02025a2096524eedfb6881f370a4189c780e7b0a0ccbc39a6f0ecc51ce",
+          "cSha256": "d7a9c9a6cf0f9b2303ca38c0b1f154d5ef5ef38fed4f1cce391e95e6a9c66340",
+          "objectSha256": "949454600b6ea3f789000656b72440403126f4d896464c662cd4ab2bba84d201"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerCollision",
+          "sourceSha256": "8a649d0a8d117e1f110676f2d9b9444efb6cd05889a5b17326369a91fd223834",
+          "oleanSha256": "d4e03e758f8068c914d66ffde1e82cf57bbacfddfdd4367a1ea7181893af6a87",
+          "cSha256": "30d9d48b42d39dd7afa79321a299fca383882fa9327a3e9943909c09427a5468",
+          "objectSha256": "9e7c2cd4358af0bf33fa51d73806c548160192d9fcaeabd9fffd339f8367f209"
+        },
+        {
+          "module": "Lean4Terria.OriginalTileRules",
+          "sourceSha256": "5275ee20302daad1c80ef328ffa741c5c558df731c360ec7612c15e9644906a5",
+          "oleanSha256": "10f50d9fb6385eca8c88a96639acd712b7aef94ed8fc2708296ba78902dc5c0f",
+          "cSha256": "934875914209591bfe33facd7fac7a34081429c11aaafa0bea1fc20b23b195d7",
+          "objectSha256": "9b2d16fd10e6c64c96d55db64b2f89072b5ce526790af4499e96961062931e50"
+        },
+        {
+          "module": "Lean4Terria.OriginalMining",
+          "sourceSha256": "5eea75326ebe37f2fdec0151f71af1bf22e3fe2534d5bdefcd5759b389adb656",
+          "oleanSha256": "49292d87ba0dccdb14be2040efc4d2c323ad96c79c3fddd625a7d8e30a646554",
+          "cSha256": "02dde840374c1666916ac93e249037d2ad549c8056d7e73799676e107a05f394",
+          "objectSha256": "21b31f926ce518158e8d36e7ab8b3581bc6d90126f24fe4f2233f0e7eed34e49"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerMovement",
+          "sourceSha256": "75bb008cd650e2ef60f72e23ba7daae5c53f900a0f17f7875671e999a6614595",
+          "oleanSha256": "9bde6f309dead7399a8133d68a9007a41309366eedd0d0032d11048b70bfcb0c",
+          "cSha256": "5c420bea6b5bf14333215ce58414b04f26f40306d0f2f6e5dda221c707bba65a",
+          "objectSha256": "40c612f05a0dbe197f15ae8aaa6bf0153291128b3ed3b64997d9b216ed4da0eb"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerWet",
+          "sourceSha256": "d64e85b8d7e5475d00270bed4595cd6f7be80033ada2fb20852341df2bba86a7",
+          "oleanSha256": "b6ea7e26409eee014fad2bc522f1a04e667a776dee8328b9729ca756213bfbef",
+          "cSha256": "471c9e90078ae4720c88227a27ccca5e14ca59e3f04129a8b74acd9127e9f1b0",
+          "objectSha256": "dccba5085fcab1ee2ddd16ee3f7d0fc10febe421fd91343562375142028379cc"
+        },
+        {
+          "module": "Lean4Terria.OriginalItems",
+          "sourceSha256": "94dfd7edaf2c4646f9f203c83462c2baa2d0a936d86b4fe7459ce551ca6c787d",
+          "oleanSha256": "2d3459e61c27abbef74d88b37c05ec4db5560a74674e7c3b26d04469a3375a46",
+          "cSha256": "0c4def9d61aa6d817f62b82f8dc038228b111632c06e02fae57ed7c7e763b017",
+          "objectSha256": "4bc474212cf0268cddfa59dc864a6e15dcfe029f3571dc41c67244bbfd4df068"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombatText",
+          "sourceSha256": "4394727de94e100779357ed22cc93ef20d040be94bf4df6932397ccc35ef157d",
+          "oleanSha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+          "cSha256": "773561a5385136b3b4787ee42d9a05b1e1db0158bd8780151e9e27250048a7a0",
+          "objectSha256": "57363e625e279008135d0a1611ce675f3d5471a8a99afc095ea1cffa12aba71f"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombatTextChannel",
+          "sourceSha256": "311120a84ca637146498b7dc6a60461d3732feb4e6dd7f5f3e5f16e6c120bf4f",
+          "oleanSha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+          "cSha256": "1a64d12dcaa5dc5fa42b4f76e85a5c0f5b1e86583184840560a0426542edbe02",
+          "objectSha256": "d2db716f692afb0b27c0811666ae33170fc6c7d8004b205acd26b5db45c28995"
+        },
+        {
+          "module": "Lean4Terria.OriginalNpcCombatText",
+          "sourceSha256": "d8d833461f6386b0abe758c21af56765ff214cc7ae52581a62c05d9058da5ffa",
+          "oleanSha256": "eece9ee570c4c86f5170a67c15fae4403429bf40df82456035814d04d15d9a67",
+          "cSha256": "2873333f6ecdddcd565b464ca85f3ced0018757572e0e7024f6747b7b8dc2a31",
+          "objectSha256": "f06c8f686c9eded3136bcd2818d8ad406ef2ab51ec6cc22ae2c35a5917713608"
+        },
+        {
+          "module": "Lean4Terria.OriginalStarterMelee",
+          "sourceSha256": "1b05d7aa9b60ee1079626db97232a6b6e4ab967409df3eb9fcdf33b76a358831",
+          "oleanSha256": "259190a8154b5bb0df23d17d07bd0898297e344f476a693786e6585c5e571fd7",
+          "cSha256": "071e9a3a8b1de8f180e9da9205638bc6d0d5bc9f0cd6102e541965543c6c2b0f",
+          "objectSha256": "45f2832ad189b4d94f67abd6510691b4f0e9673aa45a31128d159eb1249cfb5d"
+        },
+        {
+          "module": "Lean4Terria.OriginalForestGuideArrow",
+          "sourceSha256": "f4ed54aa6c8217431d9510af886a4417060a1237a22309e52a6f08b5513227a9",
+          "oleanSha256": "9622d0118e6f1c66acddf6c2d2a0db30da597dbc77f8e3ba81a1e001fe9340fc",
+          "cSha256": "6baf07efa84d9c13eadd4dc80afd012c75cc7e3e41eb60e77494f8ffe42ddc5c",
+          "objectSha256": "f8bf8d398cc625549f7b5b2ab8e5b212ceef07e508cf138e73351d3060b10dd1"
+        },
+        {
+          "module": "Lean4Terria.OriginalLuck",
+          "sourceSha256": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f",
+          "oleanSha256": "b6336b1f6efb71510fc62b2e9670afe60ce1ee418b3ddb99147df20a694336a2",
+          "cSha256": "e0bfae8feb2c188bcc5964e47af6b7f3131048101742343ed1f8e406a911e30f",
+          "objectSha256": "b37c9fa1e52af1e271fc0336976d8d907839d155a8541fa359410887c4e63ed7"
+        },
+        {
+          "module": "Lean4Terria.OriginalHeldItemLight",
+          "sourceSha256": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+          "oleanSha256": "0d64e03954baddd36d0fd0dab5c577bbc85104c4d4ac30b492834c91ff72d687",
+          "cSha256": "89c9af053d9439ef5984fdae60ef6f27a4417dabc392aae1c1e3163b1f06e349",
+          "objectSha256": "e85aa33690b385ac7161e3a269bbb0d8cd12f1006edc275c42fb2122b7aa92a1"
+        },
+        {
+          "module": "Lean4Terria.OriginalTileHitEffects",
+          "sourceSha256": "362208869e3d7cef302df15f2484cd197cf5eac9f962db43d52b74019be4ef8e",
+          "oleanSha256": "69c6ecd17707768ee30841770206f9a193a2fedf6ed7914d53ec3c5952153be8",
+          "cSha256": "a4d85517f01669b4f7552a69f6843b2e13382443b792b832411f435851c520de",
+          "objectSha256": "02b0e5d44209b5c660bd806e0d531e2537a6c00f009685c806b48899960e454b"
+        },
+        {
+          "module": "Lean4Terria.OriginalPlayerArrows",
+          "sourceSha256": "9b5e869c208e9c2c395af3a0417c1a197b81c4c51bfb230216a30f58db8333e4",
+          "oleanSha256": "baf5953d863c257e7a4454f798d1ca933bf8b0a6ce17b48b43fd776d92bf97d5",
+          "cSha256": "5c94e57f72b948368a9740f6c37db55396dbca83e514df234ba8f59cda8c6ad8",
+          "objectSha256": "0e41aa6edf737056e70b90fc966a623c659d807099c79f6edd16af83c0fc3152"
+        },
+        {
+          "module": "Lean4Terria.OriginalBowUse",
+          "sourceSha256": "9df165227fef216119286db185254ba2ed3d65e68ba274e3be265ab92c33d489",
+          "oleanSha256": "85a037d57a9c827a084f66c0a6adcdf567741ac9664cecd4dfe8cf7f051b26bf",
+          "cSha256": "4bd1865cea087b2247f42b1a2f9e9f6bbedef8c86ada6c579a12a9fa890d8d24",
+          "objectSha256": "803206bd788ae77f249a3560b58dfbc362e69b512a8700ca95183988842f1e07"
+        },
+        {
+          "module": "Lean4Terria.OriginalNpcSoundTable",
+          "sourceSha256": "2efc22f2898f73da57b95544769f154b1c61d4ad3b94584f93eb38718327067f",
+          "oleanSha256": "5eda64391ca81fcde8172bee10cce9a97c41e213c24814751b893edf326e8a56",
+          "cSha256": "d801f463cf542eeda949a0e6034791a0ea7c2db786f0d9f8516b22eb35a84328",
+          "objectSha256": "681ea42edb3d49fc16a3b32a981832ca9f8fc8b7419e291d473ebb77e90d1d41"
+        },
+        {
+          "module": "Lean4Terria.OriginalNpcSound",
+          "sourceSha256": "e29cc0d72d4f63b49a8bdded3c1d7db078a970a28af587b48fe855f6e548debf",
+          "oleanSha256": "1038c51d9e8f3a10b97b4df818ef6e96e5bed7518a9e36e864766b417f37836b",
+          "cSha256": "1466eda79af7301534887373cb05a8fe127d8f2fa40d09da8a658cbf55e19bf9",
+          "objectSha256": "5a6949f1e85937adbcacefc5ce6b81477b5eff6f22f6ed83e675d761b44050a9"
+        },
+        {
+          "module": "Lean4Terria.OriginalBanks",
+          "sourceSha256": "d5b3ddf1a3199d151389d52aac1c89e5fc128952b1ebfebb763bda4a5995ec29",
+          "oleanSha256": "77bf85fccc977f0aaa8589caa4558cffa365457ce63789d71d98e0e5f134804d",
+          "cSha256": "5518c3633d09c699189b337a7ed2ff6b1a6fca08778a1912fa3975248403ab4a",
+          "objectSha256": "a54638296ef37c6b341a828233f4e9f7b48683c65a5724f0ebb87c45b5b818d7"
+        },
+        {
+          "module": "Lean4Terria.OriginalCrafting",
+          "sourceSha256": "3fe611fde41653638267c0a3abe4840177728908305044478a54db04ae7b1be9",
+          "oleanSha256": "dbba18e75559de340ecd014691d82f72097391733efee1a24ecafd005867301c",
+          "cSha256": "5b93a37fb01bc6a0af4e3ec5b2ac4e68e012547eef3b4a57b1b5265306f09d9f",
+          "objectSha256": "2de62b8bd48323b556b28ecc6b27f2bd4f8707473a9f0b6be6a280fc8ff425a2"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCatalog.Data",
+          "sourceSha256": "d4d4ee48a34d3e56fb9e7de7b208079f04a377fabad4013519540139bf65b7c0",
+          "oleanSha256": "be1f0fe28ad931c64e59b2066dc66b1a897bfc0c10c6abdd315f5d516b1e7599",
+          "cSha256": "993851fe1a4c11d27bb3c554a58266c1eee87b3a2b060b47ce7a1a72d0301d38",
+          "objectSha256": "d7dddbccc17acbf517f2f2aa8d0393cb45825d2de52ddc05d67faf46ab4aebe8"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCatalog",
+          "sourceSha256": "f086d6f996560d53197e4d58868eefc66475f4d8ece1ff24c04a6200b9d1752d",
+          "oleanSha256": "1c838b59df28d36bcac365ac1b1eaf674ca736ecca49d99bf589bc55f6a31229",
+          "cSha256": "c7cd52da262bbf5f2fec289b3c5b26788328f50a52ac84b7766b24205306a6cd",
+          "objectSha256": "17f4b328706e3e1ecfff7a503af95bc6287fa2b9e2bc464ecdaee9d2ac04f968"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCatalog.CraftData",
+          "sourceSha256": "75fa4845a9e2c7122f8be1d3d7c664ac8049496dd00ee81c29c68e3fadcd9bdc",
+          "oleanSha256": "b936e3ca4af871c03942432cb944d89cb70251feed651fa00f7d82f5d580a6ff",
+          "cSha256": "e67bd086c22be7f56b7786d714386cde1dfb689a6fb2bbfe63ff589a69369746",
+          "objectSha256": "3e677eb0f47904213708cf1337a6c85626e68079b183ecafdac2739c8db2184b"
+        },
+        {
+          "module": "Lean4Terria.OriginalRecipeCraft",
+          "sourceSha256": "52a774b8c6891ef95cc80966f15544557b3c4c5475fe3a078d8a271e26b8b9a2",
+          "oleanSha256": "5c8728dfc5b601619bffa0347bc2ae1b0286e1cf60ae38421ea97176060392c3",
+          "cSha256": "6143875ea524a58d9d4c3315f725a009db6b0e842a27bc98483feeec99f6a6c7",
+          "objectSha256": "84f6a3372eacd05b301524c5964d4e8d13c915feb5c8670789f6bc509c4794e4"
+        },
+        {
+          "module": "Lean4Terria.OriginalCombat.Loot",
+          "sourceSha256": "792a91e8efb1428d0b279797cee12cee05aa5a0f91bfddf653095ba9a4008736",
+          "oleanSha256": "673755d2de980e99ea82c4e1cfc779382089ce0873c209ce0a31e3266c107755",
+          "cSha256": "624de2c8f72938204f9d486bf01a0bcf148a50c3a611fc445a7087877252c47b",
+          "objectSha256": "207bbfce5e2f6b1c78bd44f538759a955348a5fd358ed1dccb4e4a4d4337dbde"
+        },
+        {
+          "module": "ReplayAudio",
+          "sourceSha256": "88465bddbb0e4d35a957f03ea98100c18d249824f1fe98d3eb4bd3fe10a21a34",
+          "oleanSha256": "3c3681e85e74afbbb544f6d6a5008375bfc90584ae53d92c8a0eaa187e79ace7",
+          "cSha256": "7fa8593f16ff4981c72229de6c451c057d6f1fcd48f98c94f1988fe1a64ab496",
+          "objectSha256": "5d4b678b68f79f3f0c2ca7872ecf85281aaf8f4785f612576eead35c268a606a"
+        }
+      ],
+      "toolchain": {
+        "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+        "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+      }
+    }
+  },
+  "sharedBuilds": {
+    "note": "rel-bow is the released replay build of OriginalBowUse v2 (bound by .lake/original-bow-use/RELEASE.json); it lives in this directory and its replay executable must survive lk gc here",
+    "rel-bow": {
+      "receipt": ".lake/original-bow-arrow-audio/builds/rel-bow/receipt.json",
+      "receiptSha256": "d4f34867f03e638ed6b3e5612c966e2bc291042dff147f1041db693c818cfcf1",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-bow/replay",
+      "executableSha256": "d42d94b7bd76a6b47bbc8e4d9daf641db2902439cbc09379a7492e7054fbeddc"
+    }
+  },
+  "nativeHost": "shipped macOS Mono 6.13 (APFS clone of Terraria.bin.osx) + unmodified clone of Terraria.exe, reflection only, sandboxed; audio corpora: the private FNA.dll clone carries recording hooks (AudioPatch.cs, as in the released OriginalNightEnemies evidence), loaded sound assets without audio data",
+  "runs": {
+    "silent-arm64": {
+      "capture": ".lake/original-player-arrows/mono-arm64-6y__ycee",
+      "native": ".lake/original-player-arrows/mono-arm64-6y__ycee/native.json",
+      "nativeSha256": "d1500d90104c23310fda53c2a665b05b387c758969ca4beb6c316dde8a1fc56f",
+      "arch": "arm64",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "probeSourceSha256": "35dfafe2d78ca62849930c37003c9d2145311d44d41f2d3b9bb73a1d072b3611",
+      "inputIntegrityUnchanged": true,
+      "build": "rel-arrows",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+      "summary": {
+        "cases": 39,
+        "checks": 115006,
+        "dust": 1183,
+        "ends": {
+          "crit-boundary-equal": "enemy",
+          "expiry-forced": "expired",
+          "expiry-natural": "expired",
+          "expiry-on-hit-tick": "expired",
+          "fast-clamped-into-floor": "tile",
+          "floor-arc": "tile",
+          "floor-steep": "tile",
+          "hit-arc-gravity": "enemy",
+          "hit-blue-crit": "enemy",
+          "hit-blue-luck-positive": "enemy",
+          "hit-green-luck-full": "enemy",
+          "hit-green-luck-negative": "enemy",
+          "hit-green-nocrit0": "enemy",
+          "hit-green-right": "enemy",
+          "hit-left-knockback": "enemy",
+          "hit-lethal-blue-crit": "enemy",
+          "hit-lethal-green": "enemy",
+          "immune-ignored-single-penetrate": "enemy",
+          "outside-left": "outsideWorld",
+          "outside-top": "outsideWorld",
+          "two-targets-lower-slot-first": "enemy",
+          "wall-offscreen-dust": "tile",
+          "wall-seed-1": "tile",
+          "wall-seed-2": "tile",
+          "wall-seed-3": "tile",
+          "wall-seed-4": "tile",
+          "wall-seed-5": "tile",
+          "wall-seed-6": "tile"
+        },
+        "hits": 14,
+        "launches": 39,
+        "loot": 7,
+        "samples": 7265,
+        "ticks": 1648
+      },
+      "stdoutTail": "PASS 39 cases, 39 launches, 1648 projectile ticks, 14 NPC hits, 7 loot items, 1183 dust, 7265 raw samples, 115006 field checks"
+    },
+    "silent-x86_64": {
+      "capture": ".lake/original-player-arrows/mono-x86_64-c9n8x8sf",
+      "native": ".lake/original-player-arrows/mono-x86_64-c9n8x8sf/native.json",
+      "nativeSha256": "d1500d90104c23310fda53c2a665b05b387c758969ca4beb6c316dde8a1fc56f",
+      "arch": "x86_64",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "probeSourceSha256": "35dfafe2d78ca62849930c37003c9d2145311d44d41f2d3b9bb73a1d072b3611",
+      "inputIntegrityUnchanged": true,
+      "build": "rel-arrows",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+      "summary": {
+        "cases": 39,
+        "checks": 115006,
+        "dust": 1183,
+        "ends": {
+          "crit-boundary-equal": "enemy",
+          "expiry-forced": "expired",
+          "expiry-natural": "expired",
+          "expiry-on-hit-tick": "expired",
+          "fast-clamped-into-floor": "tile",
+          "floor-arc": "tile",
+          "floor-steep": "tile",
+          "hit-arc-gravity": "enemy",
+          "hit-blue-crit": "enemy",
+          "hit-blue-luck-positive": "enemy",
+          "hit-green-luck-full": "enemy",
+          "hit-green-luck-negative": "enemy",
+          "hit-green-nocrit0": "enemy",
+          "hit-green-right": "enemy",
+          "hit-left-knockback": "enemy",
+          "hit-lethal-blue-crit": "enemy",
+          "hit-lethal-green": "enemy",
+          "immune-ignored-single-penetrate": "enemy",
+          "outside-left": "outsideWorld",
+          "outside-top": "outsideWorld",
+          "two-targets-lower-slot-first": "enemy",
+          "wall-offscreen-dust": "tile",
+          "wall-seed-1": "tile",
+          "wall-seed-2": "tile",
+          "wall-seed-3": "tile",
+          "wall-seed-4": "tile",
+          "wall-seed-5": "tile",
+          "wall-seed-6": "tile"
+        },
+        "hits": 14,
+        "launches": 39,
+        "loot": 7,
+        "samples": 7265,
+        "ticks": 1648
+      },
+      "stdoutTail": "PASS 39 cases, 39 launches, 1648 projectile ticks, 14 NPC hits, 7 loot items, 1183 dust, 7265 raw samples, 115006 field checks"
+    },
+    "audio-arm64": {
+      "capture": ".lake/original-bow-arrow-audio/mono-arm64-scuukt3i",
+      "native": ".lake/original-bow-arrow-audio/mono-arm64-scuukt3i/native.json",
+      "nativeSha256": "446d14f6f89d1a2556f2e70c39df945f6c208a90a65f2973b459b008b9f8ff17",
+      "arch": "arm64",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "probeSourceSha256": "50ba129a553c29c2511985946c56b043ca18702b99efa8a6fcaa6ff185306e6d",
+      "inputIntegrityUnchanged": true,
+      "build": "rel-audio",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+      "summary": {
+        "blocked": 0,
+        "cases": 14,
+        "checks": 26329,
+        "frames": 999,
+        "projectileTicks": 285,
+        "projectileVoices": 13,
+        "samples": 1036,
+        "shots": 18,
+        "silentUses": 3,
+        "useSounds": 15
+      },
+      "stdoutTail": "PASS 14 cases, 999 ItemCheck frames, 18 shots, 15 audible use sounds, 3 silent use sounds, 13 projectile-phase voices, 1036 raw samples, 285 end-to-end projectile ticks, 26329 field checks",
+      "terrariaExeUnmodified": true,
+      "fnaCloneSha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "fnaRecordingSha256": "d6d31d5cda6b69e88770b62365914f7823130221a93bf9de25016f11b796b58f",
+      "audioPatchSourceSha256": "a2bbbfaa211f6b4bbafd417467a30f4c9556e08f82e2cc70656fab86c70b62cd"
+    },
+    "audio-x86_64": {
+      "capture": ".lake/original-bow-arrow-audio/mono-x86_64-uhaapfv9",
+      "native": ".lake/original-bow-arrow-audio/mono-x86_64-uhaapfv9/native.json",
+      "nativeSha256": "446d14f6f89d1a2556f2e70c39df945f6c208a90a65f2973b459b008b9f8ff17",
+      "arch": "x86_64",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "installedTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "probeSourceSha256": "50ba129a553c29c2511985946c56b043ca18702b99efa8a6fcaa6ff185306e6d",
+      "inputIntegrityUnchanged": true,
+      "build": "rel-audio",
+      "executable": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+      "summary": {
+        "blocked": 0,
+        "cases": 14,
+        "checks": 26329,
+        "frames": 999,
+        "projectileTicks": 285,
+        "projectileVoices": 13,
+        "samples": 1036,
+        "shots": 18,
+        "silentUses": 3,
+        "useSounds": 15
+      },
+      "stdoutTail": "PASS 14 cases, 999 ItemCheck frames, 18 shots, 15 audible use sounds, 3 silent use sounds, 13 projectile-phase voices, 1036 raw samples, 285 end-to-end projectile ticks, 26329 field checks",
+      "terrariaExeUnmodified": true,
+      "fnaCloneSha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "fnaRecordingSha256": "d6d31d5cda6b69e88770b62365914f7823130221a93bf9de25016f11b796b58f",
+      "audioPatchSourceSha256": "a2bbbfaa211f6b4bbafd417467a30f4c9556e08f82e2cc70656fab86c70b62cd"
+    }
+  },
+  "corporaIdentical": {
+    "silent": true,
+    "audio": true
+  },
+  "negativeControls": {
+    "index": ".lake/original-bow-arrow-audio/controls/arrows/results.json",
+    "indexSha256": "fe618bef5cc16eaf77d185b74e12333240dead26790cdad260e68321bc204466",
+    "count": 31,
+    "detected": 31,
+    "survived": 0,
+    "buildFailed": 0,
+    "runs": {
+      "sound points (r1)": ".lake/original-bow-arrow-audio/controls/r1/results.json",
+      "v1 controls on v2 source (g1)": ".lake/original-bow-arrow-audio/controls/g1/results.json"
+    },
+    "v1ControlsOnV1Source": {
+      "results": ".lake/original-player-arrows/controls/r2/results.json",
+      "detected": 23,
+      "of": 23,
+      "note": "evidence of RELEASE.v1.json; the same 23 mutations are re-run on the v2 source in g1"
+    },
+    "names": [
+      "hit-sound-missing",
+      "death-sound-missing",
+      "death-sound-after-loot",
+      "kill-sound-missing",
+      "kill-sound-after-dust",
+      "dig-variation-not-drawn",
+      "dig-pitch-range-6",
+      "dig-position-not-truncated",
+      "no-hit-particle-draws",
+      "crit-strict-less",
+      "luck-ignored",
+      "crit-roll-shifted",
+      "immune-respected",
+      "features-not-marked",
+      "npcProj-sentinel-owner",
+      "penetrate-not-spent",
+      "targets-high-slot-first",
+      "allocate-last-free",
+      "oldest-takes-last-tie",
+      "oldest-ignores-netImportant",
+      "oldest-none-999",
+      "generation-not-incremented",
+      "clamp-vy-symmetric",
+      "clamp-none",
+      "gravity-from-14",
+      "tile-roll-missing",
+      "kill-dust-9",
+      "recovery-wooden-arrow",
+      "expiry-before-hit",
+      "slime-dust-floor",
+      "world-edge-inclusive"
+    ]
+  },
+  "documents": {
+    ".lake/original-player-arrows/INTERFACE.md": "1950860c0e2de8f94d9412fdf65ec52b8c6089e1517c5f53331425469aa85926",
+    ".lake/original-player-arrows/INTERFACE.v1.md": "cacc48d35587c3a1a7a07d47bc6579bbf71a6faa796289c5a09680b1d4dadc54",
+    ".lake/original-player-arrows/REPORT.md": "490b9378b7a0a176ce62b29d02b056ac7b5b7439700dc9cfea86afe603144cbb",
+    ".lake/original-player-arrows/FAILURES.md": "dacd7419ffab38707c84ca9b338417f99b6c6812e82e247618cfa284c55600df"
+  },
+  "leafDocuments": {
+    ".lake/original-bow-arrow-audio/REPORT.md": "fd8f4e5e7ad9b7d560545f5bd135c877c25979c156740d28fefebd744fab5841",
+    ".lake/original-bow-arrow-audio/FAILURES.md": "1ea9b452b5876e8dacf910b444d5df4aa4f457e1fa41624f50949f1cef3d9e58",
+    ".lake/original-bow-arrow-audio/COORDINATION.md": "c62e0e3d06dd171e848c03601c592ecabc9cca1330da6f348bbef504f0e8a668",
+    ".lake/original-bow-arrow-audio/REPUBLISH-arrows-v2.md": "1bf115bdef1939a378248a08897f84d24258ef270cde923b4cddb38fcfd149ac"
+  },
+  "evidenceFiles": {
+    ".lake/original-bow-arrow-audio/AudioProbe.cs": "50ba129a553c29c2511985946c56b043ca18702b99efa8a6fcaa6ff185306e6d",
+    ".lake/original-bow-arrow-audio/AudioPatch.cs": "a2bbbfaa211f6b4bbafd417467a30f4c9556e08f82e2cc70656fab86c70b62cd",
+    ".lake/original-bow-arrow-audio/capture_audio.py": "7b67d41bf3be567dff86ad2e56ef695b18b1612bcb753a91d47e82440bd75196",
+    ".lake/original-bow-arrow-audio/safeio.py": "ec36aa6e41d485af0c163488d62aaf99da44a49171a8e6c222ecb3b32904bff5",
+    ".lake/original-bow-arrow-audio/ReplayAudio.lean": "88465bddbb0e4d35a957f03ea98100c18d249824f1fe98d3eb4bd3fe10a21a34",
+    ".lake/original-bow-arrow-audio/ReplayBowUse.lean": "c2b7cb5ca01496866edf10f5a5e6832f9bd433536cece482c259e21aa5b691d3",
+    ".lake/original-bow-arrow-audio/ReplayPlayerArrows.lean": "9fce7b70986878efd2f16ef1027a7b579d8382b9a39c0ff336b6c54f67e2dc99",
+    ".lake/original-bow-arrow-audio/private_build.py": "d880d5cc1dd3ec73493424808743534dd3dbc331f3dc29c7dffb2e18ddbaf6b5",
+    ".lake/original-bow-arrow-audio/controls.py": "f910002b4618dc1c416bb4326ae00f295628b977795805ed6615f9004916b1ec",
+    ".lake/original-bow-arrow-audio/controls_regress.py": "ff20693b9e4daa1e8c809e9eb864d932eab71ab086a117d37d0500442f1a1417",
+    ".lake/original-bow-arrow-audio/release_v2.py": "83615f0e595c923d532e49e74fe5038a01d9cb0f2328157435297ded085298e5",
+    ".lake/original-bow-arrow-audio/release_arrows_v2_rev2.py": "9a5af41e230d3244fdaca2a777d8a3caa949601c889717956181a6d8794a738b",
+    ".lake/original-player-arrows/controls.py": "d940fe1a13a383f5d4215e90df104b5070665ae62b6bec28a88a91f6c522e2fe",
+    ".lake/original-player-arrows/RELEASE.v1.json": "80efb7d1770a1d505cf2c6e3dd91a1cf657e028730f314e6886f090b9f304ad9"
+  }
+}

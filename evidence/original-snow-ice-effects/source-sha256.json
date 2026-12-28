@@ -1,0 +1,49 @@
+{
+ "formal": {
+  "Lean4Terria/OriginalSnowIceEffects.lean": "c9f42dd8916b516c661fd27d59753d541c6337bd122a72722f6e4b259484355a",
+  "Lean4Terria/OriginalSnowIceDust.lean": "cb41e5e7344d442689b94f8bc4d6d43ebcf10dc177145cbd12d559b01c8464d6"
+ },
+ "importClosureAtBuild": {
+  "Lean4Terria.OriginalWorld": "3b277f3c95955a950197d9f424f4306395e71bef108c904a55b0d59073d8dcba",
+  "Lean4Terria.OriginalCollision": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+  "Lean4Terria.UnifiedRandom": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+  "Lean4Terria.OriginalCombat.Dust": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+  "Lean4Terria.OriginalForestChatLayout": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+  "Lean4Terria.OriginalBasicDustDraw": "f67db65f02b53c07a8aa10a4ecbcaccdfdc1eee2ed585eb753b29e225027ad66",
+  "Lean4Terria.OriginalSnowIceDust": "cb41e5e7344d442689b94f8bc4d6d43ebcf10dc177145cbd12d559b01c8464d6",
+  "Lean4Terria.OriginalHeldItemLight": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+  "Lean4Terria.OriginalTileHitEffects": "362208869e3d7cef302df15f2484cd197cf5eac9f962db43d52b74019be4ef8e",
+  "Lean4Terria.OriginalSnowIceEffects": "c9f42dd8916b516c661fd27d59753d541c6337bd122a72722f6e4b259484355a"
+ },
+ "evidence": {
+  "PrefixReplay.lean": "1ac1a28ac9939bf5475eea85132818b7f9e3de39586ea6aa3dbdcc198b4cbca4",
+  "DustReplay.lean": "5066763ed8d340e6fa004b247171dd5f082566c375e26a4f8499a61274eeb1d4",
+  "build_replay.py": "e696df50211e442fff14df8ab44165f0f20597b11307c35e6a3fc11342658859",
+  "controls.py": "9afc898ca956de68b8c0edb11d4d24bc9d68603fed8a2b02dc4e2aac02d79b11",
+  "manifest.py": "f7616b2b1093666bae93df238961b1f3e90ec38a59ad7ed197104898d482e30c",
+  "safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+  "prefix_capture.py": "db0d6908258106bccaaf95f841def231ed8b1646c14d50dbf6f1be927aa6b88b",
+  "dust_capture.py": "b45e0acb31de9dd13a5891d992bd52539fc02e8c0bc0dd37a037c1fff432c045",
+  "SnowIcePrefixProbe.cs": "2614d494cf729ee92cdb3ce3786b0e1ede939621d36c66562a2969ede2bd3fcc",
+  "SnowIcePrefixPatch.cs": "8187b33e2455a40cc2888aa1f90124f1ff2d9d63ea70b397962fccb61b52c5a1",
+  "SnowIceDustProbe.cs": "35859c27b22e6ff7ee2ad5374cc21de6e94071584e5b801d2f1ecdf1e5d195ec",
+  "SnowIceDustPatch.cs": "87116a6af12faf4bf3121678804e375cd0cd83be8886adfdaa5d32e281e85310",
+  "prefix-wl5psa3y/native.json": "b84369bf946213fb3f141930d20aac086aba16d68a4bb3a65856acb330204325",
+  "prefix-wl5psa3y/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "dust-bnvv9i44/native.json": "3065cd299d9f19d7b2ad823cca37a2b8d4a6d40d646b4251e7226f16ac3055f7",
+  "dust-bnvv9i44/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "prefix-replay.log": "ed2f2756bc970d1d2f3438729bb92ac3ad0f28f0cc30c817c83200704efbaff1",
+  "dust-replay.log": "315520fd80082a0bd0dfba54247014ebd4d434107874ba2db438d10de9df1c64",
+  "prefix-replay-first.log": "d1d5cfc4e79a7aeee84973249ed81e3f7e76b8f60f3906e0db0fb3d163989d91",
+  "prefix-replay-audited-ground.log": "617fc43ddeed6b6739ffe89c3cb68d14d9879c20fdbcd8ac92312210deafd81a",
+  "build/prefix/build-receipt.json": "25cf580f3b6f57cabf918a67e50e49c2eff1c6364ac12edd56b101f477a505a3",
+  "build/dust/build-receipt.json": "a409193816535f29b1974df2d9114e69b8672edd2799a0fc64c03f3cdf224db8",
+  "build/prefix/prefixreplay": "adfa01c9ad91cede9d5e2425eb9ef3543a72f67fed45f71f9267ba9a92703699",
+  "build/dust/dustreplay": "0c803db7e3db837080b1d791ea3d5d82c73c372c173508b9e2785e8e16fa82f3",
+  "controls/results.json": "d51b33a0b5ec23168c50d148bd5368d10150f02d528dc5b493575bea52c04442",
+  "controls.log": "778bd5d7a41b5b31410589b0c45964f1f706fb634e898c788b47c3fc532deaab",
+  "INTERFACE.md": "e5bce281caed2b2737fc3c5bf09a84d5177a78934871a2441f69e40e21bf617f",
+  "REPORT.md": "03909aed6e6b14b7d41272582de68647ee86b708057aacaad11f6adfd6dca927"
+ },
+ "missing": []
+}

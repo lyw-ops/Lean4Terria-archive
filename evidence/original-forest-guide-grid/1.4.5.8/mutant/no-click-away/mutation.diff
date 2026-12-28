@@ -1,0 +1,4 @@
+805c805
+<   if st.writing && inp.mouseLeft && !(st.hovering .searchButton || st.hovering .searchPanel) then
+---
+>   if false && st.writing && inp.mouseLeft && !(st.hovering .searchButton || st.hovering .searchPanel) then

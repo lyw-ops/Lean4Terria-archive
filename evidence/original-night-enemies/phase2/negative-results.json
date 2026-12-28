@@ -1,0 +1,288 @@
+[
+  {
+    "name": "groan-bound-audio",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "rng.next 1000",
+      "new": "rng.next 999"
+    },
+    "sourceSha256": "2f2d4151c7a25399f368c36877ca21cbb0c0b98d0fa416d7523185487a433638",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/groan-bound-audio/replay",
+    "detected": true,
+    "binarySha256": "d90fd42e70a408c703f4a63954bb43bae089fd4c1ed46658148628d0ebd0cf08",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-bz3ju3xv/native.json",
+    "nativeSha256": "ee8d3dabdce7f20a43697d0a93dde8819a34c2229d666a3f42dafec419faf48d",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/groan-bound-audio/replay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-bz3ju3xv/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: 3/flat/0: played sounds: Lean 1; original 0\n",
+    "runtimeLogSha256": "6ca92819a01bd36b968b4c601db7c1d0b5685b77f65582fa09a044edfe00b664"
+  },
+  {
+    "name": "eye-steering",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "4 * scaleAdjustment) 0.1 0.1",
+      "new": "4 * scaleAdjustment) 0.11 0.1"
+    },
+    "sourceSha256": "0908c21341293f5066e1960d45d30a09df1f66ada5e8c03e93faa9c8c0886657",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/eye-steering/replay",
+    "detected": true,
+    "binarySha256": "77b83c1abcd7b8f159b6bbbd34d0c434665c5e79b75178da86876eb3723cec74",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-l7d3qdcl/native.json",
+    "nativeSha256": "6fe532406f0cb42a75739bfbae9a6e42f326f43c3ef96aec8d16e76f4b8fbe56",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/eye-steering/replay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-l7d3qdcl/native.json"
+    ],
+    "exitCode": 1,
+    "output": "PASS 3/scaled-small: 400 continuous updates\nPASS 3/scaled-large: 400 continuous updates\nPASS 3/immune: 400 continuous updates\nPASS 3/life-zero: 400 continuous updates\nPASS 3/target-switch: 400 continuous updates\nuncaught exception: 2/scaled-small/0: position: Lean ((3905.110107, 1165234627), 2367.959961, 1158938460); original ((3905.100098, 1165234586), 2367.959961, 1158938460)\n",
+    "runtimeLogSha256": "eb5f18053a9caa0d8ee81f96cb6ab2c7a55730229a4a8ed9f78ef455617f4d37"
+  },
+  {
+    "name": "door-wait",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "if n.ai2 < 60 then",
+      "new": "if n.ai2 < 61 then"
+    },
+    "sourceSha256": "d77a2e6873c5ab80d014fe0e9d04029e95bf9dca31d29d317f5ccaf04f7803f2",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/door-wait/replay",
+    "detected": true,
+    "binarySha256": "3cf1fa83260f9f5e31e508d10dce7c24c9e18c7c66cdaf32d5e7b64e73fd37cb",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-2gswm4a2/native.json",
+    "nativeSha256": "ebcfcdbb9631ee4225c613ebdad3e077443a85ac33db5a32b1c5b7ff365481f2",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/door-wait/replay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-2gswm4a2/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: 3/door/99: played sounds: Lean 0; original 1\n",
+    "runtimeLogSha256": "bbf73b4a3f4644c6073b83e4f96a440d5bfb9e14cfee58025ba109fe2a3bbcb8"
+  },
+  {
+    "name": "blood-count",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "let count := if dead then 50 else",
+      "new": "let count := if dead then 49 else"
+    },
+    "sourceSha256": "06934f47d2621589fb86c66acfd894ac6fcb71a2cef83e2d64899c91923c4687",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/blood-count/combatreplay",
+    "detected": true,
+    "binarySha256": "32b375e9378449209a086a20b0cd16af3b51a6123090383efd6245005fffa547",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-0i6trumj/native.json",
+    "nativeSha256": "e5dedc9c60eeb73b4f87103740ee8ce68d52ce2d647b5263827560a765465a0e",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/blood-count/combatreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-0i6trumj/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: effects/3/seed1: dust count: Lean 49; original 50\n",
+    "runtimeLogSha256": "03c23c7345b1bdc3cefd080aa077c02d93ff78b56135697e5c280b308e0788a9"
+  },
+  {
+    "name": "zombie-fragment",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": " #[(3,n.position,1)",
+      "new": " #[(4,n.position,1)"
+    },
+    "sourceSha256": "deadda83c5f621d7c625fbe903d5bda09338f3f95096e78eefddd83e67eea5c3",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/zombie-fragment/combatreplay",
+    "detected": true,
+    "binarySha256": "af093eb1f73b3ab48095f1dad37390ccf0ac026113a08808f70f6f8041525d0b",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-0i6trumj/native.json",
+    "nativeSha256": "e5dedc9c60eeb73b4f87103740ee8ce68d52ce2d647b5263827560a765465a0e",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/zombie-fragment/combatreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-0i6trumj/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: effects/3/seed1: gore type: Lean 4; original 3\n",
+    "runtimeLogSha256": "b4ed6b0771795d96f3925ea6c55400a3e121203d0c17e0f5b9a3156d3c66e151"
+  },
+  {
+    "name": "rare-loot",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "(5332,1500)",
+      "new": "(5332,1)"
+    },
+    "sourceSha256": "891cf10de305c2c8d188d4e5cf6a4d2367545809d93a721bf9fd9c74a87185b0",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/rare-loot/combatreplay",
+    "detected": true,
+    "binarySha256": "fb72945f7c454b99f5fe7b5970a91720bef0268a6cedc5d5a99b358395bd991b",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-gn5v8081/native.json",
+    "nativeSha256": "bacb2eff29199a7208180b59504cec7caeec50a791bfc745e62013bd5096b610",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/rare-loot/combatreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-gn5v8081/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: loot/3/seed0: drop count: Lean 3; original 1\n",
+    "runtimeLogSha256": "d8b3b16b442439fb7426f01359f4779df19cc86080232ade20610bca1d4247f2"
+  },
+  {
+    "name": "shackle-prefix",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "random.next 62 81",
+      "new": "random.next 63 81"
+    },
+    "sourceSha256": "4ba21d378e8786ff6b472b53cd7c9a478da9f1ffe395dfaa375f9f73ac466c44",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/shackle-prefix/combatreplay",
+    "detected": true,
+    "binarySha256": "b1ceb7db91ec6a28687aefff20d592b0205bd3e186666c3768a052a7834b647c",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-gn5v8081/native.json",
+    "nativeSha256": "bacb2eff29199a7208180b59504cec7caeec50a791bfc745e62013bd5096b610",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/shackle-prefix/combatreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-gn5v8081/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: loot/3/seed169: drop stack: Lean (216, 1, 74); original (216, 1, 73)\n",
+    "runtimeLogSha256": "5d1614087a457586c1df3605876abac808ed0f3a8c7c95341b726917e5b4c82a"
+  },
+  {
+    "name": "strike-credit",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "lastInteraction := if credited then playerSlot else enemy.lastInteraction",
+      "new": "lastInteraction := if credited then 255 else enemy.lastInteraction"
+    },
+    "sourceSha256": "975239199a2e6787e800f82a728ac84bcdd5fb9f87c6a9799c64d44051d2c237",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/strike-credit/combatreplay",
+    "detected": true,
+    "binarySha256": "8197d26f9c70dcf0c3dc2c170922a8a4d54f13f2d788426de8012c741c2520b9",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-refspbyc/native.json",
+    "nativeSha256": "7763310929edcb41518ca318340ef223921627db0507196b22a0059e8d61b246",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/strike-credit/combatreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-refspbyc/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: strike-audio/3/seed0: body metadata: Lean (18, 40, 14, 0, { r := 0, g := 0, b := 0, a := 0 }, 255, true, false); original (18, 40, 14, 0, { r := 0, g := 0, b := 0, a := 0 }, 0, true, false)\n",
+    "runtimeLogSha256": "caa4dd2618d5936ec481739bc21c3f83de308703a44b49cd8861a533890ef392"
+  },
+  {
+    "name": "npc-sprite-flip",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "if n.spriteDirection == 1 then 1 else 0",
+      "new": "if n.spriteDirection == -1 then 1 else 0"
+    },
+    "sourceSha256": "79be09bcc6ea5c030a299dbe5abfa2198ddbfcf67adb85715efe3cffd60a38e0",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/npc-sprite-flip/drawreplay",
+    "detected": true,
+    "binarySha256": "884759e40faa7ab949edba7b76244e35387a7fb552eefbac6fd0de1dab25a9d5",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-f145ayfl/native.json",
+    "nativeSha256": "e8118b8db42261c03a979b9ecb29e7e6484f4a3a5e8e41edc92e7abe59c9c99b",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/npc-sprite-flip/drawreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-f145ayfl/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: draw 3 frame0 alpha0 scale0.750000: color/effects: Lean (4278190080, 1); original (4278190080, 0)\n",
+    "runtimeLogSha256": "e797ad76508193891e7a0537dbfc58979cbe4330669222d156f0d7dd4d7c79f4"
+  },
+  {
+    "name": "gore-gravity",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "y:=velocity.y+0.2",
+      "new": "y:=velocity.y+0.21"
+    },
+    "sourceSha256": "eaca9bfa99d08fd011d8eb1781179e9abb5df864b24bf65f2d6578d9261c6908",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/gore-gravity/gorereplay",
+    "detected": true,
+    "binarySha256": "cbb424d88abff67938ee176c4d81d22aaf945bd1516d861ead9f8cbcefee6ee3",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-f54iho1h/native.json",
+    "nativeSha256": "73f6a558969a0e5e40f3fbddcbbeea18a1b071ba2ad123abd8c56df5c91f007e",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/gore-gravity/gorereplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-f54iho1h/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: Gore1/scale0.750000/tick0: gore position: Lean (1165264282, 1158724239); original (1165264282, 1158724198)\n",
+    "runtimeLogSha256": "ec6f87080fcb2002d489b9118a697fe98a9f3dd51733ac6d083316adcff27fca"
+  },
+  {
+    "name": "gore-pool-limit",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "if slot \u2265 600 then",
+      "new": "if slot \u2265 601 then"
+    },
+    "sourceSha256": "5ffe0d4ce639f2e845e83ca7926bc55392cb0ffe40a283f0035a835c5b9bcde2",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/gore-pool-limit/goreboundaryreplay",
+    "detected": true,
+    "binarySha256": "2c16a2de690f45c2b46e655d5d3698eabff1ca032a80541922c90fd41cabb652",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-85xjdi2i/native.json",
+    "nativeSha256": "90bd114690267d5b278dd9f694cb0348758b68832507a98f1fea74f933cdfcd1",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/gore-pool-limit/goreboundaryreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-85xjdi2i/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: gore1/full: occupied slots: Lean #[true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true,\n  true, tru",
+    "runtimeLogSha256": "6bbd4a0e873d32bb02fe2cfa167849b7914fcfcd37bc40b8f220996a1a4d3bda"
+  },
+  {
+    "name": "splash-busy",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "request.typeId == 19 && state.splashBusy",
+      "new": "request.typeId == 19 && false"
+    },
+    "sourceSha256": "0e881a52f8dc81e4c981757a8ed4d82348d157a251f2397cad309f59f165fcf6",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/splash-busy/soundreplay",
+    "detected": true,
+    "binarySha256": "1f344a28a8c6185a389bdc3679ef54e7691c4222bb815dbf61b0eaba6dad1896",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-dbzw8g56/native.json",
+    "nativeSha256": "604a3db35cfb901373619edc0fdb1f0dd18e96475676bac8109609d62575bde2",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/splash-busy/soundreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-dbzw8g56/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: context seed741, request19/0: returned voice: Lean true; native false\n",
+    "runtimeLogSha256": "eda61f80c9da27172b578fe09444a040fd1a67a285faa1b04ebbec99a6fd6012"
+  },
+  {
+    "name": "death-sound",
+    "baseSha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+    "mutation": {
+      "old": "\u27e84,if enemy.npcType == 3 then 2 else 1",
+      "new": "\u27e84,if enemy.npcType == 3 then 1 else 1"
+    },
+    "sourceSha256": "de7f1cb4560badad6b3607cec7e3fb8c4cdcc3889e99ed685e7a902852364487",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/death-sound/combatreplay",
+    "detected": true,
+    "binarySha256": "555c2a685f3225ebbd0d7743bea533e2b86229158249667e85b034d34939b88c",
+    "native": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-refspbyc/native.json",
+    "nativeSha256": "7763310929edcb41518ca318340ef223921627db0507196b22a0059e8d61b246",
+    "command": [
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/death-sound/combatreplay",
+      "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/night-refspbyc/native.json"
+    ],
+    "exitCode": 1,
+    "output": "uncaught exception: strike-audio/3/seed7: strike/death sound: Lean \"Sounds/NPC_Killed_1\"; original \"Sounds/NPC_Killed_2\"\n",
+    "runtimeLogSha256": "2fc0361ce53d36b7ae5d1b1dce282d0ea4f32248a1305607d57ace93b5ede59c"
+  }
+]

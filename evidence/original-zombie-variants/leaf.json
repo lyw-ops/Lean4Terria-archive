@@ -1,0 +1,85 @@
+{
+ "leaf": "Zombie family (net 189 first; 3, 186-189 with small/big net IDs, 190, 430-436): SetDefaults/FromNetId, aiStyle 3 AI, FindFrame, natural birth, StrikeNPC/HitEffect, NPCLoot",
+ "formal": [
+  "Lean4Terria.OriginalZombieVariants",
+  "Lean4Terria.OriginalZombieVariants.Tables"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [
+  {
+   "name": "scan",
+   "cases": "scan.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "timeout": 7200
+  },
+  {
+   "name": "extra",
+   "cases": "cases-extra.ndjson",
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:main-arm64}",
+    "{corpus:extra-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:main-x86_64}",
+    "{corpus:extra-x86_64}"
+   ]
+  }
+ ],
+ "pins": {
+  "main-arm64": "captures/main-arm64-20261120-234949",
+  "main-x86_64": "captures/main-x86_64-20261120-235732",
+  "extra-arm64": "captures/extra-arm64-20261121-000947",
+  "extra-x86_64": "captures/extra-x86_64-20261121-001015",
+  "scan-arm64": "captures/scan-arm64-20261120-224719"
+ },
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "originalMethods": [
+  "Terraria.NPC+Spawner::SpawnAnNPC",
+  "Terraria.NPC::AI_003_Fighters",
+  "Terraria.NPC::FindFrame",
+  "Terraria.NPC::HitEffect",
+  "Terraria.NPC::NPCLoot",
+  "Terraria.NPC::SetDefaults",
+  "Terraria.NPC::SetDefaultsFromNetId",
+  "Terraria.NPC::StrikeNPC_Inner",
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::checkDead"
+ ],
+ "scope": "Stage A: SetDefaults/FromNetId for 23 nets, NewNPC births, UpdateNPC frames (aiStyle 3: 3, 186-189, 430-436, door knocking, armed lunge), FindFrame, one natural birth (net 189 through Spawner.SpawnAnNPC) with 900 continuous frames. Stage B (every family net, 190 included): HitEffect dust/gore (alive and dead, 12 hit/dir/dealt combinations each), StrikeNPC_Inner+HitEffect+NPCLoot (8 strikes each), NPCLoot (384 seeds per walker net, 16 for FromNetId variants, plus native-scanned seeds for the 1/1500 and 1/10000 drops), BannerID/BannerToItem table. Both architectures, 20+ mutation controls.",
+ "limits": [
+  "190 (Cataract Eye, aiStyle 2) has SetDefaults, HitEffect and loot but no update (refused).",
+  "Contact damage (Player.Update_NPCCollision) has no native probe for the variants; it is type independent and owned by the caller (OriginalNightEnemies.contact).",
+  "HitSound/DeathSound styles and banner items are table reads; sound playback and kill-count/banner claim state belong to the audio and BannerSystem owners.",
+  "Classic difficulty, non-remix world, no Blood Moon, no statues, zero luck, no seasonal events, pre-Hardmode, single player.",
+  "Gore.NewGore with child safety disabled; gore physics (Gore.Update) for the new gore types 191-193, 241-246, 249, 262-264 is not ported (texture sizes not in the corpus).",
+  "The dust/gore pools are the probe's (empty; viewport 3400,1900 1120x704); full pools and viewport culling rely on OriginalCombat.Dust."
+ ],
+ "evidence": [
+  "INTERFACE.md",
+  "gen_cases.py",
+  "gen_tables.py",
+  "lootseeds.json",
+  "npc-textures.json",
+  "scan.ndjson",
+  "tools/XnbSize.cs",
+  "cases-extra.ndjson"
+ ],
+ "tier": "float"
+}

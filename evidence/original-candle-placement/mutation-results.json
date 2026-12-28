@@ -1,0 +1,699 @@
+{
+ "control": [
+  {
+   "driver": "sweep",
+   "exit": 0,
+   "line": "PASS sweep: 5295 table/default checks, 3264 CanPlace previews, 1905 PlaceThing_Tiles calls (625 placed, 1184 rejected, 48 cut-tile boundary, 48 removed-at-once boundary)"
+  },
+  {
+   "driver": "shadow_surfaces",
+   "exit": 0,
+   "line": "PASS shadow_surfaces: 276 production ticks (startArchive/enterClient/stepClient), 276 draws = 278 LightTiles (drawLighting), 70 draws that moved LastScanTime, 1 Select calls, 1 native selection changes, 1 Select sounds, 703 occupied NPC slot checks, 4 RNG streams (table + cursor) every tick, 57893 region tile comparisons, 6 candle tiles appeared in the original"
+  },
+  {
+   "driver": "water_hold",
+   "exit": 0,
+   "line": "PASS water_hold: 97 production ticks (startArchive/enterClient/stepClient), 97 draws = 99 LightTiles (drawLighting), 25 draws that moved LastScanTime, 1 Select calls, 1 native selection changes, 1 Select sounds, 166 occupied NPC slot checks, 4 RNG streams (table + cursor) every tick, 20482 region tile comparisons, 5 candle tiles appeared in the original"
+  },
+  {
+   "driver": "peace_last_scan",
+   "exit": 0,
+   "line": "PASS peace_last_scan: 143 production ticks (startArchive/enterClient/stepClient), 143 draws = 145 LightTiles (drawLighting), 36 draws that moved LastScanTime, 3 Select calls, 3 native selection changes, 3 Select sounds, 304 occupied NPC slot checks, 4 RNG streams (table + cursor) every tick, 30096 region tile comparisons, 2 candle tiles appeared in the original"
+  },
+  {
+   "driver": "switch_while_held",
+   "exit": 0,
+   "line": "PASS switch_while_held: 127 production ticks (startArchive/enterClient/stepClient), 127 draws = 129 LightTiles (drawLighting), 32 draws that moved LastScanTime, 3 Select calls, 3 native selection changes, 3 Select sounds, 256 occupied NPC slot checks, 4 RNG streams (table + cursor) every tick, 26752 region tile comparisons, 4 candle tiles appeared in the original"
+  },
+  {
+   "driver": "tap_then_move",
+   "exit": 0,
+   "line": "PASS tap_then_move: 49 production ticks (startArchive/enterClient/stepClient), 49 draws = 51 LightTiles (drawLighting), 13 draws that moved LastScanTime, 1 Select calls, 1 native selection changes, 1 Select sounds, 56 occupied NPC slot checks, 4 RNG streams (table + cursor) every tick, 10450 region tile comparisons, 2 candle tiles appeared in the original"
+  },
+  {
+   "driver": "x_candle_use",
+   "exit": 0,
+   "line": "PASS x_candle_use: 29 production ticks (startArchive/enterClient/stepClient), 29 draws = 31 LightTiles (drawLighting), 8 draws that moved LastScanTime, 0 Select calls, 1 native selection changes, 0 Select sounds, 29 occupied NPC slot checks, 4 RNG streams (table + cursor) every tick, 6270 region tile comparisons, 0 candle tiles appeared in the original"
+  }
+ ],
+ "mutants": [
+  {
+   "name": "reach-range-y-4",
+   "mistake": "tileRangeY 4 instead of 3",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3291 [reach] placement: Lean (1, 0), original (0, 0)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3291 [reach] placement: Lean (1, 0), original (0, 0)"
+    }
+   ]
+  },
+  {
+   "name": "reach-not-tested",
+   "mistake": "PlaceThing_Tiles places at any distance",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "shadow_surfaces"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3264 [reach] placement: Lean (1, 0), original (0, 0)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3264 [reach] placement: Lean (1, 0), original (0, 0)"
+    },
+    {
+     "driver": "shadow_surfaces",
+     "first": "uncaught exception: MISMATCH tick 124 itemTime/itemTimeMax: Lean (10, 10), original (0, 10)"
+    }
+   ]
+  },
+  {
+   "name": "anchor-any-solid-tile",
+   "mistake": "a plain solid tile counts as a table top",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "shadow_surfaces",
+    "water_hold"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 0 [support] bottom anchor valid: Lean true, original false"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 0 [support] bottom anchor valid: Lean true, original false"
+    },
+    {
+     "driver": "shadow_surfaces",
+     "first": "uncaught exception: MISMATCH tick 64 boundary (NPC update at slot 0: candle placement: placed candle removed at once by WorldGen.CheckOnTable1x1candle placement: placed candle removed at once by WorldGen.CheckOnTable1x1): PlaceThing_Tiles_PlaceIt and KillTile ran this update: Lean (false, false), original (true, true)"
+    },
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 38 boundary (NPC update at slot 0: candle placement: placed candle removed at once by WorldGen.CheckOnTable1x1candle placement: placed candle removed at once by WorldGen.CheckOnTable1x1): PlaceThing_Tiles_PlaceIt and KillTile ran this update: Lean (false, false), original (true, true)"
+    }
+   ]
+  },
+  {
+   "name": "anchor-table-only",
+   "mistake": "only Main.tileTable anchors (tileSolid && tileSolidTop tiles such as metal bars do not)",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 239 [support] bottom anchor valid: Lean false, original true"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 239 [support] bottom anchor valid: Lean false, original true"
+    }
+   ]
+  },
+  {
+   "name": "anchor-platform-any-frame",
+   "mistake": "a platform anchors with any frame (stair frames included)",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 2060 [platform-frame] bottom anchor valid: Lean true, original false"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 2060 [platform-frame] bottom anchor valid: Lean true, original false"
+    }
+   ]
+  },
+  {
+   "name": "anchor-half-platform",
+   "mistake": "a half-brick platform anchors",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 1544 [support-shape] bottom anchor valid: Lean true, original false"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 1544 [support-shape] bottom anchor valid: Lean true, original false"
+    }
+   ]
+  },
+  {
+   "name": "anchor-actuated-support",
+   "mistake": "an actuated support still anchors (active() instead of nactive())",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 1531 [support-shape] bottom anchor valid: Lean true, original false"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 1531 [support-shape] bottom anchor valid: Lean true, original false"
+    }
+   ]
+  },
+  {
+   "name": "platform-frame-top-set",
+   "mistake": "PlatformProperTopFrame without the 12..16 range",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 2112 [platform-frame] bottom anchor valid: Lean false, original true"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 2112 [platform-frame] bottom anchor valid: Lean false, original true"
+    }
+   ]
+  },
+  {
+   "name": "liquid-water-forbidden",
+   "mistake": "water blocks the placement and lava does not",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3133 [liquid] object cell valid: Lean false, original true"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3133 [liquid] object cell valid: Lean false, original true"
+    }
+   ]
+  },
+  {
+   "name": "liquid-lava-allowed",
+   "mistake": "lava in the target cell is ignored",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3137 [liquid] object cell valid: Lean true, original false"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3137 [liquid] object cell valid: Lean true, original false"
+    }
+   ]
+  },
+  {
+   "name": "replaceable-uses-canplace-exclusion",
+   "mistake": "PlaceThing_IsReplaceableBlock excludes 654 instead of 711",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH Player.PlaceThing_IsReplaceableBlock from tileCut and BreakableWhenPlacing: Lean #[3, 24, 28, 32, 51, 52, 61, 62, 69, 71, 73, 74, 81, 82, 83, 84, 110, 113, 115, 165, 184, 185, 186, 187, 201, 205, 227,"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH Player.PlaceThing_IsReplaceableBlock from tileCut and BreakableWhenPlacing: Lean #[3, 24, 28, 32, 51, 52, 61, 62, 69, 71, 73, 74, 81, 82, 83, 84, 110, 113, 115, 165, 184, 185, 186, 187, 201, 205, 227,"
+    }
+   ]
+  },
+  {
+   "name": "occupied-cell-ignored",
+   "mistake": "an occupied target cell is not tested by PlaceThing_Tiles",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 4850 [occupant] boundary (candle placement over a tile that TileObject.Place cuts first): PlaceIt ran and KillTile ran: Lean (0, false), original (1, true)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 4850 [occupant] boundary (candle placement over a tile that TileObject.Place cuts first): PlaceIt ran and KillTile ran: Lean (0, false), original (1, true)"
+    }
+   ]
+  },
+  {
+   "name": "use-animation-20",
+   "mistake": "useAnimation 20 instead of 15",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "shadow_surfaces",
+    "water_hold",
+    "peace_last_scan",
+    "switch_while_held",
+    "tap_then_move",
+    "x_candle_use"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH item 148 useAnimation/useTime: Lean (20, 10), original (15, 10)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH item 148 useAnimation/useTime: Lean (20, 10), original (15, 10)"
+    },
+    {
+     "driver": "shadow_surfaces",
+     "first": "uncaught exception: MISMATCH tick 8 itemAnimation/itemAnimationMax: Lean (19, 20), original (14, 15)"
+    },
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 8 itemAnimation/itemAnimationMax: Lean (19, 20), original (14, 15)"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 12 itemAnimation/itemAnimationMax: Lean (19, 20), original (14, 15)"
+    },
+    {
+     "driver": "switch_while_held",
+     "first": "uncaught exception: MISMATCH tick 7 itemAnimation/itemAnimationMax: Lean (19, 20), original (14, 15)"
+    },
+    {
+     "driver": "tap_then_move",
+     "first": "uncaught exception: MISMATCH tick 7 itemAnimation/itemAnimationMax: Lean (19, 20), original (14, 15)"
+    },
+    {
+     "driver": "x_candle_use",
+     "first": "uncaught exception: MISMATCH tick 4 itemAnimation/itemAnimationMax: Lean (19, 20), original (14, 15)"
+    }
+   ]
+  },
+  {
+   "name": "use-time-15",
+   "mistake": "useTime 15 instead of 10",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "shadow_surfaces",
+    "water_hold",
+    "peace_last_scan",
+    "switch_while_held",
+    "tap_then_move"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH item 148 useAnimation/useTime: Lean (15, 15), original (15, 10)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH item 148 useAnimation/useTime: Lean (15, 15), original (15, 10)"
+    },
+    {
+     "driver": "shadow_surfaces",
+     "first": "uncaught exception: MISMATCH tick 8 itemTime/itemTimeMax: Lean (15, 15), original (10, 10)"
+    },
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 8 itemTime/itemTimeMax: Lean (15, 15), original (10, 10)"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 12 itemTime/itemTimeMax: Lean (15, 15), original (10, 10)"
+    },
+    {
+     "driver": "switch_while_held",
+     "first": "uncaught exception: MISMATCH tick 7 itemTime/itemTimeMax: Lean (15, 15), original (10, 10)"
+    },
+    {
+     "driver": "tap_then_move",
+     "first": "uncaught exception: MISMATCH tick 7 itemTime/itemTimeMax: Lean (15, 15), original (10, 10)"
+    }
+   ]
+  },
+  {
+   "name": "candle-not-consumed",
+   "mistake": "the placed candle is not taken from the stack",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "shadow_surfaces",
+    "water_hold",
+    "peace_last_scan",
+    "switch_while_held",
+    "tap_then_move"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3292 [reach] stack: Lean some 5, original some 4"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3292 [reach] stack: Lean some 5, original some 4"
+    },
+    {
+     "driver": "shadow_surfaces",
+     "first": "uncaught exception: MISMATCH tick 8 inventory[3] (type, stack): Lean (5322, 12), original (5322, 11)"
+    },
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 8 inventory[5] (type, stack): Lean (148, 5), original (148, 4)"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 12 inventory[4] (type, stack): Lean (3117, 2), original (3117, 1)"
+    },
+    {
+     "driver": "switch_while_held",
+     "first": "uncaught exception: MISMATCH tick 7 inventory[5] (type, stack): Lean (148, 9), original (148, 8)"
+    },
+    {
+     "driver": "tap_then_move",
+     "first": "uncaught exception: MISMATCH tick 7 inventory[4] (type, stack): Lean (3117, 4), original (3117, 3)"
+    }
+   ]
+  },
+  {
+   "name": "last-candle-keeps-item-time",
+   "mistake": "the last candle keeps itemTime = useTime instead of itemAnimation",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "water_hold",
+    "peace_last_scan"
+   ],
+   "firstDifference": {
+    "driver": "water_hold",
+    "first": "uncaught exception: MISMATCH tick 51 itemTime/itemTimeMax: Lean (10, 10), original (13, 10)"
+   },
+   "all": [
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 51 itemTime/itemTimeMax: Lean (10, 10), original (13, 10)"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 56 itemTime/itemTimeMax: Lean (10, 10), original (14, 10)"
+    }
+   ]
+  },
+  {
+   "name": "emptied-stack-removed-at-once",
+   "mistake": "the emptied stack turns to air in the placing update instead of at animation end",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "water_hold",
+    "peace_last_scan"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 4930 [surface:workbench-left] stack: Lean none, original some 0"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 4930 [surface:workbench-left] stack: Lean none, original some 0"
+    },
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 51 inventory[5] (type, stack): Lean (0, 0), original (148, 0)"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 56 inventory[4] (type, stack): Lean (0, 0), original (3117, 0)"
+    }
+   ]
+  },
+  {
+   "name": "emptied-stack-never-removed",
+   "mistake": "the emptied stack is never turned to air",
+   "compiledAndLinked": true,
+   "detected": false,
+   "rejectedBy": [],
+   "firstDifference": null,
+   "all": []
+  },
+  {
+   "name": "placed-frame-18",
+   "mistake": "the candle is written with frameX 18 (the unlit frame)",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "shadow_surfaces",
+    "water_hold",
+    "peace_last_scan",
+    "switch_while_held",
+    "tap_then_move"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3292 [reach] cell (3240, 560) frame: Lean some (18, 0), original some (0, 0)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3292 [reach] cell (3240, 560) frame: Lean some (18, 0), original some (0, 0)"
+    },
+    {
+     "driver": "shadow_surfaces",
+     "first": "uncaught exception: MISMATCH tick 8 tile (3243, 564) frame: Lean (18, 0), original (0, 0)"
+    },
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 8 tile (3243, 564) frame: Lean (18, 0), original (0, 0)"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 12 tile (3249, 563) frame: Lean (18, 0), original (0, 0)"
+    },
+    {
+     "driver": "switch_while_held",
+     "first": "uncaught exception: MISMATCH tick 7 tile (3243, 564) frame: Lean (18, 0), original (0, 0)"
+    },
+    {
+     "driver": "tap_then_move",
+     "first": "uncaught exception: MISMATCH tick 7 tile (3243, 564) frame: Lean (18, 0), original (0, 0)"
+    }
+   ]
+  },
+  {
+   "name": "peace-candle-places-water-candle",
+   "mistake": "item 3117 creates tile 49",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep",
+    "peace_last_scan",
+    "switch_while_held",
+    "tap_then_move"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH item 3117 createTile: Lean some 49, original some 372"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH item 3117 createTile: Lean some 49, original some 372"
+    },
+    {
+     "driver": "peace_last_scan",
+     "first": "uncaught exception: MISMATCH tick 12 tile (3249, 563) type: Lean 49, original 372"
+    },
+    {
+     "driver": "switch_while_held",
+     "first": "uncaught exception: MISMATCH tick 43 tile (3241, 563) type: Lean 49, original 372"
+    },
+    {
+     "driver": "tap_then_move",
+     "first": "uncaught exception: MISMATCH tick 7 tile (3243, 564) type: Lean 49, original 372"
+    }
+   ]
+  },
+  {
+   "name": "places-with-button-up",
+   "mistake": "PlaceThing_Tiles does not require controlUseItem",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "tap_then_move"
+   ],
+   "firstDifference": {
+    "driver": "tap_then_move",
+    "first": "uncaught exception: MISMATCH tick 17 itemTime/itemTimeMax: Lean (10, 10), original (0, 10)"
+   },
+   "all": [
+    {
+     "driver": "tap_then_move",
+     "first": "uncaught exception: MISMATCH tick 17 itemTime/itemTimeMax: Lean (10, 10), original (0, 10)"
+    }
+   ]
+  },
+  {
+   "name": "places-during-item-time",
+   "mistake": "PlaceThing_Tiles does not wait for itemTime to reach zero",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "water_hold",
+    "switch_while_held"
+   ],
+   "firstDifference": {
+    "driver": "water_hold",
+    "first": "uncaught exception: MISMATCH tick 15 itemTime/itemTimeMax: Lean (10, 10), original (3, 10)"
+   },
+   "all": [
+    {
+     "driver": "water_hold",
+     "first": "uncaught exception: MISMATCH tick 15 itemTime/itemTimeMax: Lean (10, 10), original (3, 10)"
+    },
+    {
+     "driver": "switch_while_held",
+     "first": "uncaught exception: MISMATCH tick 12 itemTime/itemTimeMax: Lean (10, 10), original (5, 10)"
+    }
+   ]
+  },
+  {
+   "name": "sloped-platform-check-skipped",
+   "mistake": "CheckOnTable1x1 never removes the placed candle",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 4949 [surface:platform-slope1-alone] placement: Lean (1, 0), original (1, 1)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 4949 [surface:platform-slope1-alone] placement: Lean (1, 0), original (1, 1)"
+    }
+   ]
+  },
+  {
+   "name": "sloped-platform-sides-swapped",
+   "mistake": "CheckOnTable1x1 looks at the wrong neighbour of a sloped platform",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 4953 [surface:platform-slope1-flat-right] boundary (placed candle removed at once by WorldGen.CheckOnTable1x1): PlaceIt ran and KillTile ran: Lean (1, false), original (1, true)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 4953 [surface:platform-slope1-flat-right] boundary (placed candle removed at once by WorldGen.CheckOnTable1x1): PlaceIt ran and KillTile ran: Lean (1, false), original (1, true)"
+    }
+   ]
+  },
+  {
+   "name": "no-platform-reframe",
+   "mistake": "SquareTileFrame's platform reframing is left out",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 4943 [surface:platform-stale-frame] cell (3243, 561) frame: Lean some (0, 0), original some (90, 0)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 4943 [surface:platform-stale-frame] cell (3243, 561) frame: Lean some (0, 0), original some (90, 0)"
+    }
+   ]
+  },
+  {
+   "name": "sound-wrong-cell",
+   "mistake": "the placement sound is requested at the tile index instead of the pixel position",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 3292 [reach] sound request: Lean some (0, 3240, 560, 1), original some (0, 51840, 8960, 1)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 3292 [reach] sound request: Lean some (0, 3240, 560, 1), original some (0, 51840, 8960, 1)"
+    }
+   ]
+  },
+  {
+   "name": "cut-tile-placed-silently",
+   "mistake": "a cut tile in the target cell is overwritten without the KillTile branch",
+   "compiledAndLinked": true,
+   "detected": true,
+   "rejectedBy": [
+    "sweep"
+   ],
+   "firstDifference": {
+    "driver": "sweep",
+    "first": "uncaught exception: MISMATCH case 4142 [occupant] placement: Lean (1, 0), original (1, 1)"
+   },
+   "all": [
+    {
+     "driver": "sweep",
+     "first": "uncaught exception: MISMATCH case 4142 [occupant] placement: Lean (1, 0), original (1, 1)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+  "module": "Lean4Terria/OriginalHealingPotions.lean",
+  "moduleSha256": "165e5dbd101cd469815786a24bc213b58daa76e7f5c4974a7981a51bb7a91b28",
+  "replaySha256": "74f774a85320d63df6cf9e5e8b3a448d26701b41c97e960d1f946748fef95b88",
+  "probeSha256": "5e561bab8053c5d83410f290b635d314ba5518c8c8543d833228b18745d0feb1",
+  "patchSha256": "fabbb8ef4c41634d8be71e6cb832287d3679b39d17637c9b2efab19a440cfc7b",
+  "scenariosSha256": "1f9b45ec9b4622ba983c3adaaefa21e002e8990316bd5c07e04f67133b662f5b",
+  "nativeCapture": "~/Documents/ChatGPT/Lean4Terria/.lake/original-healing-potions/potion-4drevte5/native.json",
+  "nativeSha256": "c50adddf43d640705d1d8cf8f6964762cfc2290282eb2cc5c572690ebadd9846",
+  "integrity": {
+    "before": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    },
+    "after": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    }
+  },
+  "replay": [
+    "PASS item table (17 items), Main.debuff (76 types) and static delays",
+    "PASS 467 scenarios: 2308 full state comparisons, 1879 ordered effect requests, 484 checked tick snapshots"
+  ],
+  "controls": {
+    "total": 26,
+    "detected": 25,
+    "survivedEquivalent": [
+      "addbuff-search-from-zero"
+    ],
+    "results": "controls/results.json",
+    "round1": "controls-round1-results.json (24/26; mana-delay-gate-dropped survived until a scenario with manaPotionDelay>0 was added)"
+  },
+  "runsWithUnchangedInstalledHashes": 26,
+  "runsChanged": 0,
+  "scope": "Classic single player, local player, no mount, audio unsupported (requests only), potion buff types 21/48/94/396; tick fixtures use buffs verified inert (safe-buffs.json)",
+  "closure": [
+    {
+      "module": "Lean4Terria.UnifiedRandom",
+      "source": "Lean4Terria/UnifiedRandom.lean",
+      "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+      "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "objectSha256": "0ff44a1431baba943dba8439324990e2f0fb02dd521cb8de9e2b527557870b38",
+      "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c"
+    },
+    {
+      "module": "Lean4Terria.OriginalWorld",
+      "source": "Lean4Terria/OriginalWorld.lean",
+      "sourceSha256": "eddd402b8da01762672564fdcdecb9bfab6fa54548d7e80ea84b39eb20043b10",
+      "oleanSha256": "298acd39603d13ef3aec3a3d22ccc0c4de9b70e82820174694f6b72c216f9b7a",
+      "objectSha256": "c314e926f3bfbe2b297e8209b611e74afb5bad0d2658dbcd053a283b628815ce",
+      "cSha256": "ee68a6e58cb7b39ba7c6f025c37a1d5eb746ccf91ca45c5e22f79d745f6a5460"
+    },
+    {
+      "module": "Lean4Terria.OriginalCollision",
+      "source": "Lean4Terria/OriginalCollision.lean",
+      "sourceSha256": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+      "oleanSha256": "17cfe5cf9947213edf72af460976e0db56269363cb20d11b90107d0ca7c4669e",
+      "objectSha256": "5a6c5b75afbea9432aca6445f7ebd516b62a682ae85c10e98995edf5960a06d4",
+      "cSha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerCollision",
+      "source": "Lean4Terria/OriginalPlayerCollision.lean",
+      "sourceSha256": "8a649d0a8d117e1f110676f2d9b9444efb6cd05889a5b17326369a91fd223834",
+      "oleanSha256": "d4e03e758f8068c914d66ffde1e82cf57bbacfddfdd4367a1ea7181893af6a87",
+      "objectSha256": "fc8f8a70296d534dc7d573e9f97b1f20ae40c4311edbb09d58b28a97d3c039e9",
+      "cSha256": "30d9d48b42d39dd7afa79321a299fca383882fa9327a3e9943909c09427a5468"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerMovement",
+      "source": "Lean4Terria/OriginalPlayerMovement.lean",
+      "sourceSha256": "75bb008cd650e2ef60f72e23ba7daae5c53f900a0f17f7875671e999a6614595",
+      "oleanSha256": "9bde6f309dead7399a8133d68a9007a41309366eedd0d0032d11048b70bfcb0c",
+      "objectSha256": "afa0629391db20c7263dfb696176f9463a14d893f112e87f7a75798685b0f722",
+      "cSha256": "5c420bea6b5bf14333215ce58414b04f26f40306d0f2f6e5dda221c707bba65a"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerWet",
+      "source": "Lean4Terria/OriginalPlayerWet.lean",
+      "sourceSha256": "d64e85b8d7e5475d00270bed4595cd6f7be80033ada2fb20852341df2bba86a7",
+      "oleanSha256": "b6ea7e26409eee014fad2bc522f1a04e667a776dee8328b9729ca756213bfbef",
+      "objectSha256": "fdc742c891ea0e1ae08e1aeb850a613fc4030aa2b34ea9d131627fef691d70b7",
+      "cSha256": "471c9e90078ae4720c88227a27ccca5e14ca59e3f04129a8b74acd9127e9f1b0"
+    },
+    {
+      "module": "Lean4Terria.OriginalTileRules",
+      "source": "Lean4Terria/OriginalTileRules.lean",
+      "sourceSha256": "5275ee20302daad1c80ef328ffa741c5c558df731c360ec7612c15e9644906a5",
+      "oleanSha256": "10f50d9fb6385eca8c88a96639acd712b7aef94ed8fc2708296ba78902dc5c0f",
+      "objectSha256": "c548bca748ac06b160a58811c28d0ec8648269358fc906b513a8bb75e9c023c9",
+      "cSha256": "934875914209591bfe33facd7fac7a34081429c11aaafa0bea1fc20b23b195d7"
+    },
+    {
+      "module": "Lean4Terria.OriginalForestChatLayout",
+      "source": "Lean4Terria/OriginalForestChatLayout.lean",
+      "sourceSha256": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+      "oleanSha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "objectSha256": "ec9fe967badd6f0d6aa4ef8ec58fcf10119dadefd795d659efc88e63a3c55372",
+      "cSha256": "0506ba3e115d321220a649a32430cd5f799ad155bca1ad57f9379a2554a9d075"
+    },
+    {
+      "module": "Lean4Terria.OriginalCombatText",
+      "source": "Lean4Terria/OriginalCombatText.lean",
+      "sourceSha256": "4394727de94e100779357ed22cc93ef20d040be94bf4df6932397ccc35ef157d",
+      "oleanSha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "objectSha256": "49663c762b2dc2460d3a00371a73277d3dc808da1cf56164e3962b0054ac1ec9",
+      "cSha256": "773561a5385136b3b4787ee42d9a05b1e1db0158bd8780151e9e27250048a7a0"
+    },
+    {
+      "module": "Lean4Terria.OriginalCombatTextChannel",
+      "source": "Lean4Terria/OriginalCombatTextChannel.lean",
+      "sourceSha256": "311120a84ca637146498b7dc6a60461d3732feb4e6dd7f5f3e5f16e6c120bf4f",
+      "oleanSha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "objectSha256": "0a8fa9ad1da0dd0ac77f0433b2fe64fbabcf7977043fd400be4014cf998590df",
+      "cSha256": "1a64d12dcaa5dc5fa42b4f76e85a5c0f5b1e86583184840560a0426542edbe02"
+    },
+    {
+      "module": "Lean4Terria.OriginalCombat.Dust",
+      "source": "Lean4Terria/OriginalCombat/Dust.lean",
+      "sourceSha256": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+      "oleanSha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "objectSha256": "a6520f625925c684d0e5ff14e84df45602b797ab364c45a06a3c7c1b9fcbb641",
+      "cSha256": "10cf5fe313f980a7908143487af31048f3bb0c5bf98fe601bb3d8071740e7c51"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerHurtText",
+      "source": "Lean4Terria/OriginalPlayerHurtText.lean",
+      "sourceSha256": "6b7fe450fe750501c912a39edf4f3586198add6dab71eacf35ca2d5c58de61e1",
+      "oleanSha256": "710e392d820e10a5dd32f77a2334ecf2dd9f0b2a604d48327d3b68a04da4e67b",
+      "objectSha256": "3041ebb1c975b0b29342ddfb11a8980231f51e922527ccddc177a5a193dbb451",
+      "cSha256": "ca95dff7b87242dcb9ac87932ddee11b15f1eb6f06fa8bb9670724ba208eaffe"
+    },
+    {
+      "module": "Lean4Terria.OriginalHeldItemLight",
+      "source": "Lean4Terria/OriginalHeldItemLight.lean",
+      "sourceSha256": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+      "oleanSha256": "0d64e03954baddd36d0fd0dab5c577bbc85104c4d4ac30b492834c91ff72d687",
+      "objectSha256": "5d9c003abba166ccd72f5481dbae6315ff633309020cb91d00b971957f9624eb",
+      "cSha256": "89c9af053d9439ef5984fdae60ef6f27a4417dabc392aae1c1e3163b1f06e349"
+    },
+    {
+      "module": "Lean4Terria.OriginalTileHitEffects",
+      "source": "Lean4Terria/OriginalTileHitEffects.lean",
+      "sourceSha256": "362208869e3d7cef302df15f2484cd197cf5eac9f962db43d52b74019be4ef8e",
+      "oleanSha256": "69c6ecd17707768ee30841770206f9a193a2fedf6ed7914d53ec3c5952153be8",
+      "objectSha256": "a71fc6d4818e788f3aaeb44850f38603df3c968d25a33aaf514f10a7c91c0f64",
+      "cSha256": "a4d85517f01669b4f7552a69f6843b2e13382443b792b832411f435851c520de"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerHurtEffects",
+      "source": "Lean4Terria/OriginalPlayerHurtEffects.lean",
+      "sourceSha256": "dafd3cd1e19bb1d7ef7bd7d5d5914046811303c2910ff7bae0fc75672a6f2d7f",
+      "oleanSha256": "f9136936129f7dad1a2f9c77126c61ff0038caade19a3c533e3bde49a1ee2210",
+      "objectSha256": "476f837efa6b1ffc5bdbd724fd87204330871ce82c53c013114be04a4d3eea08",
+      "cSha256": "dc3492b0bf8138c1662a81279ef4961fea12f14997eebc4e7e826bc0aaf669e3"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerHurt",
+      "source": "Lean4Terria/OriginalPlayerHurt.lean",
+      "sourceSha256": "7256e1276f15b42c815427b78ce65a2db4b38a11000f6fb97c4e1644f4f773d9",
+      "oleanSha256": "1664187d41806d7a2838297df09469bb4d9f8691deabbcf1d1b7cf20a1e16c0a",
+      "objectSha256": "97dcee29c453fbc693a8d21735b7ea3c448e80e374f69ebc61436d7e81bcaf2e",
+      "cSha256": "742dee5f364fcabd434b449f9962715af4f1f74900d55812d28e03842d041e2d"
+    },
+    {
+      "module": "Lean4Terria.OriginalPlayerLiquidHealth",
+      "source": "Lean4Terria/OriginalPlayerLiquidHealth.lean",
+      "sourceSha256": "98defee43b09ddb40d01ec70b0bd80b3f40b58dd9c4e1aa9e0a307a1eea8b1e6",
+      "oleanSha256": "3209ccd61f3b0e27831c5092a66c0fb9d9971e1aba8bd1a2e5ac10dab41d9699",
+      "objectSha256": "8d0444839a8ed5997b6b08a7a1d74197f2c46b1fef3d9fd2ba8c94d4cd8c4179",
+      "cSha256": "e064ed7b03e46d932f8b18ca85242d4966b07cf10503c890535a61134767bfa3"
+    },
+    {
+      "module": "Lean4Terria.OriginalManaHeat",
+      "source": "Lean4Terria/OriginalManaHeat.lean",
+      "sourceSha256": "4a3ecdaaad50591c0e929134c1c24ffb1052f0b072d545d8c27777fce8190dcf",
+      "oleanSha256": "d0044d9ec439220e21238fdb0ee7ed71378926b7b01493533831ec3ff54e3ef9",
+      "objectSha256": "51bc5269c3d80bd1fdbf831f0fd447724e3cc54e9d13a703f54545e792c6945a",
+      "cSha256": "73bbc384d3f1fdf6b70c49afb3df61619bfe6a594d4ca9950557e9963ee9af98"
+    },
+    {
+      "module": "Lean4Terria.OriginalHealingPotions",
+      "source": "Lean4Terria/OriginalHealingPotions.lean",
+      "sourceSha256": "165e5dbd101cd469815786a24bc213b58daa76e7f5c4974a7981a51bb7a91b28",
+      "oleanSha256": "167c783efe43513573f059f442313d1e9960ff03c6cf48952a40fd46531555e8",
+      "objectSha256": "60fbf6d49e1472c768a518e03adc7f52214fd63eeb3f67b96e0006a6fe3f21d4",
+      "cSha256": "a6485de4ffadc973e4deccc0e5849cfeadcd5cd347aa98740e4e0becd718eb72"
+    }
+  ],
+  "replayBinary": {
+    "path": "build/bin/healing-potions-replay",
+    "sha256": "ab1fbf07353121f141d49583d500f3cab6bdb349a8076290f2b95872bd7906ff",
+    "replayC": "20bc95dbc64a05b49059eae85605b87b965808e1bbc4e7895a201809311d1086",
+    "replayOlean": "f1ef1d4774d330b578d8ee919ac6b4057f96a62e53a7745b89b1d3cfbaf31086"
+  },
+  "hostExecutables": {
+    "Terraria.exe": "fb7ab8bcc266977d2f6e0330e030bf211ac3742805a861634778429102a64436",
+    "vanilla-Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+    "PotionProbe.dll": "5d45ab8db697c99fac40482a24a4a6a23e4a34e8367c5152dc8abafc0f3394d2",
+    "PotionPatch.dll": "61557d8b89a576ea8eb60c7acfe939c97f4acc1716b96a415eaf721b1ece9fb6"
+  }
+}

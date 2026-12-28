@@ -1,0 +1,200 @@
+{
+ "mutants": [
+  {
+   "name": "rain-limit-149",
+   "kind": "boundary",
+   "why": "slime-rain King Slime after 150 kills",
+   "old": "let limit : Int := if downedSlimeKing then 75 else 150",
+   "new": "let limit : Int := if downedSlimeKing then 75 else 149"
+  },
+  {
+   "name": "rain-reset-trunc",
+   "kind": "rounding",
+   "why": "the kill count resets to -limit / 2 truncated",
+   "old": "((-limit).tdiv 2, true)",
+   "new": "((-limit) / 2, true)"
+  },
+  {
+   "name": "spawn-wall-uses-x",
+   "kind": "quirk",
+   "why": "the early wall test reads Main.tile[y, y]",
+   "old": "let wall := (tileAt grid y y).map (·.wall) |>.getD 0",
+   "new": "let wall := (tileAt grid x y).map (·.wall) |>.getD 0"
+  },
+  {
+   "name": "spawn-sky-19",
+   "kind": "constant",
+   "why": "the spot must see 20 tiles up",
+   "old": "single ((by_ - 1 - 20) * 16)⟩",
+   "new": "single ((by_ - 1 - 19) * 16)⟩"
+  },
+  {
+   "name": "despawn-distance-2500",
+   "kind": "constant",
+   "why": "the far test is 3000 px",
+   "old": "tp.dead || distance (center a.body) (pcenter tp) > 3000",
+   "new": "tp.dead || distance (center a.body) (pcenter tp) > 2500"
+  },
+  {
+   "name": "teleport-timer-299",
+   "kind": "boundary",
+   "why": "out of reach for 300 ticks before teleporting",
+   "old": "a.body.ai2 >= 300 && a.body.ai1 < 5",
+   "new": "a.body.ai2 >= 299 && a.body.ai1 < 5"
+  },
+  {
+   "name": "reach-height-150",
+   "kind": "constant",
+   "why": "vertical reach limit 160 px",
+   "old": "(top - tpBottom).abs > 160",
+   "new": "(top - tpBottom).abs > 150"
+  },
+  {
+   "name": "teleport-fade-50",
+   "kind": "constant",
+   "why": "the vanish phase lasts 60 ticks",
+   "old": "num := clamp01 ((60 - a.body.ai0) / 60)",
+   "new": "num := clamp01 ((50 - a.body.ai0) / 50)"
+  },
+  {
+   "name": "crown-gore-735",
+   "kind": "constant",
+   "why": "crown gore type 734",
+   "old": "fx := newGore fx env.worldWidth env.worldHeight 734",
+   "new": "fx := newGore fx env.worldWidth env.worldHeight 735"
+  },
+  {
+   "name": "cache-inner-6",
+   "kind": "constant",
+   "why": "first teleport ring is 10 / 7",
+   "old": "for (outer, inner) in #[((10 : Int), (7 : Int)), (6, 2)] do",
+   "new": "for (outer, inner) in #[((10 : Int), (6 : Int)), (6, 2)] do"
+  },
+  {
+   "name": "ground-friction-085",
+   "kind": "constant",
+   "why": "ground friction 0.8",
+   "old": "let vx := a.body.velocity.x * f0_8",
+   "new": "let vx := a.body.velocity.x * 0.85"
+  },
+  {
+   "name": "jump-big-12",
+   "kind": "constant",
+   "why": "the third jump is -13",
+   "old": "a := { a with body.velocity := ⟨a.body.velocity.x + 3.5 * dir, -13⟩, body.ai0 := -200, body.ai1 := 0 }",
+   "new": "a := { a with body.velocity := ⟨a.body.velocity.x + 3.5 * dir, -12⟩, body.ai0 := -200, body.ai1 := 0 }"
+  },
+  {
+   "name": "rage-no-40",
+   "kind": "flag",
+   "why": "below 40 % life the timer gains 2 more",
+   "old": "if life < lifeMax * f0_4 then a := { a with body.ai0 := a.body.ai0 + 2 }",
+   "new": "if life < lifeMax * f0_4 then a := { a with body.ai0 := a.body.ai0 + 1 }"
+  },
+  {
+   "name": "air-steer-02",
+   "kind": "constant",
+   "why": "air steering 0.2",
+   "old": "a := { a with body.velocity.x := vx + f0_2 * single dir }",
+   "new": "a := { a with body.velocity.x := vx + 0.25 * single dir }"
+  },
+  {
+   "name": "scale-base-07",
+   "kind": "constant",
+   "why": "scale = life ratio * 0.5 + 0.75",
+   "old": "s := s * 0.5 + 0.75",
+   "new": "s := s * 0.5 + 0.7"
+  },
+  {
+   "name": "size-92-to-98",
+   "kind": "constant",
+   "why": "height base 92",
+   "old": "let h := (92 * s).toInt32.toInt.toNat",
+   "new": "let h := (98 * s).toInt32.toInt.toNat"
+  },
+  {
+   "name": "minion-step-004",
+   "kind": "constant",
+   "why": "a slime wave every 5 % of life",
+   "old": "let step := (single a.body.lifeMax * f0_05).toInt32.toInt",
+   "new": "let step := (single a.body.lifeMax * 0.04).toInt32.toInt"
+  },
+  {
+   "name": "minion-count-1-3",
+   "kind": "boundary",
+   "why": "1 to 3 slimes per wave",
+   "old": "let (count, fx2) := next fx 1 4",
+   "new": "let (count, fx2) := next fx 1 3"
+  },
+  {
+   "name": "minion-timeleft-937",
+   "kind": "flag",
+   "why": "second SetDefaults resets timeLeft",
+   "old": "timeLeft := OriginalEyeOfCthulhu.activeTime, velocity",
+   "new": "timeLeft := born.timeLeft, velocity"
+  },
+  {
+   "name": "fall-ignored",
+   "kind": "flag",
+   "why": "King Slime falls through platforms toward a lower target",
+   "old": "let fall := a.body.target ≥ 0 && tp.position.y > a.body.position.y + single (a.body.height : Int)",
+   "new": "let fall := false"
+  },
+  {
+   "name": "center-int-division",
+   "kind": "rounding",
+   "why": "Entity.Center divides in float",
+   "old": "⟨n.position.x + single (n.width : Int) / 2, n.position.y + single (n.height : Int) / 2⟩",
+   "new": "⟨n.position.x + single ((n.width : Int) / 2), n.position.y + single ((n.height : Int) / 2)⟩"
+  },
+  {
+   "name": "frame-airborne-5",
+   "kind": "constant",
+   "why": "airborne frame after 4 ticks",
+   "old": "if n.frameCounter >= 4 then n := { n with frameY := frameHeight * 5 }",
+   "new": "if n.frameCounter >= 5 then n := { n with frameY := frameHeight * 5 }"
+  },
+  {
+   "name": "trophy-9",
+   "kind": "constant",
+   "why": "trophy 1/10",
+   "old": "for (item, d) in #[(2489, 10), (2430, 4), (2493, 7)] do",
+   "new": "for (item, d) in #[(2489, 9), (2430, 4), (2493, 7)] do"
+  },
+  {
+   "name": "ninja-order",
+   "kind": "order",
+   "why": "ninja options 256, 257, 258",
+   "old": "(#[256, 257, 258][k3.toNat]!)",
+   "new": "(#[257, 256, 258][k3.toNat]!)"
+  },
+  {
+   "name": "hook-with-luck",
+   "kind": "flag",
+   "why": "the hook roll does not scale with luck",
+   "old": "let (hook, i2, r2) := common none c 2585 3 1 1 items random",
+   "new": "let (hook, i2, r2) := common (some luck) c 2585 3 1 1 items random"
+  },
+  {
+   "name": "gun-always",
+   "kind": "flag",
+   "why": "the slime gun only when the hook roll failed",
+   "old": "  if !hook then\n    let (_, i3, r3)",
+   "new": "  if true then\n    let (_, i3, r3)"
+  },
+  {
+   "name": "nerdy-not-unlocked",
+   "kind": "flag",
+   "why": "the first kill unlocks and spawns the town slime",
+   "old": "  if !unlocked then\n    unlocked := true",
+   "new": "  if false then\n    unlocked := true"
+  },
+  {
+   "name": "rain-stop-skipped",
+   "kind": "flag",
+   "why": "killing King Slime stops slime rain (one Next(3024, 6048))",
+   "old": "  if env.slimeRain then\n    let (t, r) := random.next 3024 6048",
+   "new": "  if false then\n    let (t, r) := random.next 3024 6048"
+  }
+ ]
+}

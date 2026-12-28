@@ -1,0 +1,4 @@
+604c604
+<         st := { st with viewPosition := clampF (st.viewPosition - single inp.wheel) 0 (st.maxViewSize - st.viewSize) }
+---
+>         st := { st with viewPosition := clampF (st.viewPosition + single inp.wheel) 0 (st.maxViewSize - st.viewSize) }

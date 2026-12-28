@@ -1,0 +1,287 @@
+{
+  "status": "RELEASE",
+  "scope": "Dust.NewDust birth, Rain.Update splash post-block, Dust.UpdateDust lifecycle, GetAlpha/GetColor and Main.DrawDust contribution of the eleven dustWater() types 33, 98..105, 123, 288, on the shared 6000-slot table with the Main.dust[6000] sentinel. Not whole-game, not GPU, not Root integration.",
+  "sourceOriginalDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "formalSource": {
+    "Lean4Terria/OriginalWaterDust.lean": "9d90efc17f69c5603016a69d9f7223b765da74c76ade159b81df01b188fb31d9"
+  },
+  "privateBuilds": {
+    "build-release-capture": {
+      "receipt": "build-release-capture/receipt.json",
+      "receiptSha256": "6a1ac03d7352808953829657d2b6869500c7468fb82d7c13e3f87558d89e6c37",
+      "executableSha256": "27a190c1d399b46cf59c74c54e113341fbfe6ac119bba776436f85df51d4e101",
+      "responseFileSha256": "c5e5feea5ff6c0d2b19781c9064a001e8fea8dba5ebe19290b572444112a543e",
+      "closure": {
+        "Lean4Terria.OriginalWorld": {
+          "sourceSha256": "3b277f3c95955a950197d9f424f4306395e71bef108c904a55b0d59073d8dcba",
+          "oleanSha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+          "cSha256": "0a624c856b7e27fd3a802b0c951766bf9422469489f199a9a64941028b2f0e30",
+          "objectSha256": "3a0e1ea0a10270dfe55eaefe231881b7c1f2989c4940851ecb3bf3bd9c83049d"
+        },
+        "Lean4Terria.OriginalCollision": {
+          "sourceSha256": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+          "oleanSha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+          "cSha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab",
+          "objectSha256": "18f1b941d628ce401f63f22ec7070ef24307d8a85c006e87e9fb40da36c3236d"
+        },
+        "Lean4Terria.UnifiedRandom": {
+          "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+          "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+          "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c",
+          "objectSha256": "7770cf50458c6bdabf2d3261213f1715523bdf00808b650e2e0ef3e48531cb3a"
+        },
+        "Lean4Terria.OriginalCombat.Dust": {
+          "sourceSha256": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+          "oleanSha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+          "cSha256": "10cf5fe313f980a7908143487af31048f3bb0c5bf98fe601bb3d8071740e7c51",
+          "objectSha256": "dc73d37cf85be0d9f0fdf9921c2bbf9af0ed06d60e51e30bd5ee431cb4957d69"
+        },
+        "Lean4Terria.OriginalSlimeRain": {
+          "sourceSha256": "32057b6f9732e3253730f19ec6ef7ffc07db60c70a7631c7248104defc4f8c50",
+          "oleanSha256": "dec63de30843769dd790af48f269f2f38db9a8293d18ec12a7b3b059ae0ee2df",
+          "cSha256": "a57e03c53b3c1e2ef2995ca15d853c4128f907984a93e0e35e1173484132e5f2",
+          "objectSha256": "f267000d42e595bd705a5ad9cc46d61b40909700558dd371a6895692ea34c7c1"
+        },
+        "Lean4Terria.OriginalWorldWeather": {
+          "sourceSha256": "19377fc67cbffcde3e1fba0aa2fe9a2922a5fb4f8b6919c7133a647d7586f896",
+          "oleanSha256": "e432d3ed44db7651d9b13d9260094b2adf77ea8db54388584349701626babe65",
+          "cSha256": "c986fc91481f407d5baf2d7291764dfccb021ce93c336755a93061eda0cb0a31",
+          "objectSha256": "cd388001bffb7a22917386692a2b0421ffebf79b2d8e40a1e075fb910bade604"
+        },
+        "Lean4Terria.OriginalForestClock": {
+          "sourceSha256": "b82bef5cd51b081b7e71728194aa9611e82b2dc00304f2e3d86e9dad00969e98",
+          "oleanSha256": "1a012fbe4fb5c11b86242b815ed59b4dac1408c38aee2e8027710c89fe62d362",
+          "cSha256": "89acc5daea8818aa516ee316a1e9949711bc70ac4e3c5969489ecc58f0687fe6",
+          "objectSha256": "b726d8bf75be1185d84db4312663b2a41154a5fee8f584c1fd302f8a7c807d94"
+        },
+        "Lean4Terria.OriginalOuterWeather": {
+          "sourceSha256": "2fcea4c4f7671b33511c9b446847231ef56e8d53ccf4965eac89689577609dd0",
+          "oleanSha256": "87f27a51785c182319ca5e4476d071668eae876213f8546160b195afe71ca541",
+          "cSha256": "22b44178b5bfe2e2c21b4851b12f7c470a38bb1daa0bbc5e62cfb783defbb2de",
+          "objectSha256": "e42ff0edc893b4b1236f9d776f5d95fb77ad29a4ee9bb37cbcb19fed10d8b407"
+        },
+        "Lean4Terria.OriginalRainAtmosphere": {
+          "sourceSha256": "db5a004475c35b9420a8b28ec21b0d870ded26f89ae10b9dceb9f78455ed9235",
+          "oleanSha256": "29b4d6476b71598a8ca9166641ce70134df13ebc9e746a1b39775eadf9c1fb77",
+          "cSha256": "7bbdc69dc596ba5cb0b34a41fa5072e866b29a960e3b869ca28a39d27a42a487",
+          "objectSha256": "a857e4e1853430eea37b69db311d90f437afad1ae08dd39d75f5383c06ab1dcf"
+        },
+        "Lean4Terria.OriginalForestChatLayout": {
+          "sourceSha256": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+          "oleanSha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+          "cSha256": "0506ba3e115d321220a649a32430cd5f799ad155bca1ad57f9379a2554a9d075",
+          "objectSha256": "4f9efdda77951203b3e85592a768a4bc85b6effd473662336c9e01586f5e6faf"
+        },
+        "Lean4Terria.OriginalWaterDust": {
+          "sourceSha256": "9d90efc17f69c5603016a69d9f7223b765da74c76ade159b81df01b188fb31d9",
+          "oleanSha256": "8c0de574401206dd29c3442f4f33274af6999882d8f2b202a2f91b624559e5c7",
+          "cSha256": "9774772d63681346bd6a6c3561a52d8462f14377cede46ac9f629b3d9feab026",
+          "objectSha256": "ba4ff14b1a6af3e4b5f81ad15e3b05756737dee8ce5ebb97e562a071d164985c"
+        },
+        "Lean4Terria.OriginalBasicDustDraw": {
+          "sourceSha256": "f67db65f02b53c07a8aa10a4ecbcaccdfdc1eee2ed585eb753b29e225027ad66",
+          "oleanSha256": "d087e21900f1dc5f541ab06ac2e17c7ddc86fdcc1055680bb5af8cb5852e3afc",
+          "cSha256": "324fe274e78c874b825a8be43c5e425cb7ab8042ec3b8c70c077d4c3e4fe3702",
+          "objectSha256": "8829e5d7d037f93ff4552d7a232b70a507f32fde7bcece37ccaee8c2c23195ce"
+        },
+        "ReplayCapture": {
+          "sourceSha256": "daf529aaa5a7af9c2db23e053ef9501f787289e3f51f8ba871fe7d69eb2b5482",
+          "oleanSha256": "1a2621f3ff80e61a83f60807ef3628287afadbda9abac7fd91c6986d4b616822",
+          "cSha256": "2e0d6f76f6f19558c901c30b29f4efbbc3d9d984cc4cdbb40253403087b22976",
+          "objectSha256": "18d095c1c406ca3efabf90a9dee05a36e4b5ac8720b91e04533e890a02bbf141"
+        }
+      }
+    },
+    "build-release-rain": {
+      "receipt": "build-release-rain/receipt.json",
+      "receiptSha256": "928e95ce69ec5cf9782673f5ffaa9240dc2675ce8a426272c6ada532c1e895dc",
+      "executableSha256": "4235f077309e598ffc94439164602a7d732c8ca8d6b1bb57c189ead771ef8b99",
+      "responseFileSha256": "57e8b04e9f91a13f2d90baa249e6181a7da1a3e0a974ebc2a414002e5ce4bb3b",
+      "closure": {
+        "Lean4Terria.OriginalWorld": {
+          "sourceSha256": "3b277f3c95955a950197d9f424f4306395e71bef108c904a55b0d59073d8dcba",
+          "oleanSha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+          "cSha256": "0a624c856b7e27fd3a802b0c951766bf9422469489f199a9a64941028b2f0e30",
+          "objectSha256": "3a0e1ea0a10270dfe55eaefe231881b7c1f2989c4940851ecb3bf3bd9c83049d"
+        },
+        "Lean4Terria.OriginalCollision": {
+          "sourceSha256": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+          "oleanSha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+          "cSha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab",
+          "objectSha256": "18f1b941d628ce401f63f22ec7070ef24307d8a85c006e87e9fb40da36c3236d"
+        },
+        "Lean4Terria.UnifiedRandom": {
+          "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+          "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+          "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c",
+          "objectSha256": "7770cf50458c6bdabf2d3261213f1715523bdf00808b650e2e0ef3e48531cb3a"
+        },
+        "Lean4Terria.OriginalCombat.Dust": {
+          "sourceSha256": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+          "oleanSha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+          "cSha256": "10cf5fe313f980a7908143487af31048f3bb0c5bf98fe601bb3d8071740e7c51",
+          "objectSha256": "dc73d37cf85be0d9f0fdf9921c2bbf9af0ed06d60e51e30bd5ee431cb4957d69"
+        },
+        "Lean4Terria.OriginalSlimeRain": {
+          "sourceSha256": "32057b6f9732e3253730f19ec6ef7ffc07db60c70a7631c7248104defc4f8c50",
+          "oleanSha256": "dec63de30843769dd790af48f269f2f38db9a8293d18ec12a7b3b059ae0ee2df",
+          "cSha256": "a57e03c53b3c1e2ef2995ca15d853c4128f907984a93e0e35e1173484132e5f2",
+          "objectSha256": "f267000d42e595bd705a5ad9cc46d61b40909700558dd371a6895692ea34c7c1"
+        },
+        "Lean4Terria.OriginalWorldWeather": {
+          "sourceSha256": "19377fc67cbffcde3e1fba0aa2fe9a2922a5fb4f8b6919c7133a647d7586f896",
+          "oleanSha256": "e432d3ed44db7651d9b13d9260094b2adf77ea8db54388584349701626babe65",
+          "cSha256": "c986fc91481f407d5baf2d7291764dfccb021ce93c336755a93061eda0cb0a31",
+          "objectSha256": "cd388001bffb7a22917386692a2b0421ffebf79b2d8e40a1e075fb910bade604"
+        },
+        "Lean4Terria.OriginalForestClock": {
+          "sourceSha256": "b82bef5cd51b081b7e71728194aa9611e82b2dc00304f2e3d86e9dad00969e98",
+          "oleanSha256": "1a012fbe4fb5c11b86242b815ed59b4dac1408c38aee2e8027710c89fe62d362",
+          "cSha256": "89acc5daea8818aa516ee316a1e9949711bc70ac4e3c5969489ecc58f0687fe6",
+          "objectSha256": "b726d8bf75be1185d84db4312663b2a41154a5fee8f584c1fd302f8a7c807d94"
+        },
+        "Lean4Terria.OriginalOuterWeather": {
+          "sourceSha256": "2fcea4c4f7671b33511c9b446847231ef56e8d53ccf4965eac89689577609dd0",
+          "oleanSha256": "87f27a51785c182319ca5e4476d071668eae876213f8546160b195afe71ca541",
+          "cSha256": "22b44178b5bfe2e2c21b4851b12f7c470a38bb1daa0bbc5e62cfb783defbb2de",
+          "objectSha256": "e42ff0edc893b4b1236f9d776f5d95fb77ad29a4ee9bb37cbcb19fed10d8b407"
+        },
+        "Lean4Terria.OriginalRainAtmosphere": {
+          "sourceSha256": "db5a004475c35b9420a8b28ec21b0d870ded26f89ae10b9dceb9f78455ed9235",
+          "oleanSha256": "29b4d6476b71598a8ca9166641ce70134df13ebc9e746a1b39775eadf9c1fb77",
+          "cSha256": "7bbdc69dc596ba5cb0b34a41fa5072e866b29a960e3b869ca28a39d27a42a487",
+          "objectSha256": "a857e4e1853430eea37b69db311d90f437afad1ae08dd39d75f5383c06ab1dcf"
+        },
+        "Lean4Terria.OriginalForestChatLayout": {
+          "sourceSha256": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+          "oleanSha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+          "cSha256": "0506ba3e115d321220a649a32430cd5f799ad155bca1ad57f9379a2554a9d075",
+          "objectSha256": "4f9efdda77951203b3e85592a768a4bc85b6effd473662336c9e01586f5e6faf"
+        },
+        "Lean4Terria.OriginalWaterDust": {
+          "sourceSha256": "9d90efc17f69c5603016a69d9f7223b765da74c76ade159b81df01b188fb31d9",
+          "oleanSha256": "8c0de574401206dd29c3442f4f33274af6999882d8f2b202a2f91b624559e5c7",
+          "cSha256": "9774772d63681346bd6a6c3561a52d8462f14377cede46ac9f629b3d9feab026",
+          "objectSha256": "ba4ff14b1a6af3e4b5f81ad15e3b05756737dee8ce5ebb97e562a071d164985c"
+        },
+        "ReplayRainCorpora": {
+          "sourceSha256": "58e0e2828b32229cf18b39abf506e805d590c1966018138c3bae1b37b26dbc88",
+          "oleanSha256": "83ea7858ceb9ce6d83dfc999881f0d6c84180ddb896e86b21ea5c6ed079cc70d",
+          "cSha256": "e08e08af4392d02fea46411f70dbd8229b3297c0ec6d65e6b8ae49422c8b8a4b",
+          "objectSha256": "651f15199c8deff80f3fad8869300dba6570e63b09da1f1c091fad2ace3f7222"
+        }
+      }
+    }
+  },
+  "positive": {
+    "corpus": ".lake/original-water-dust/capture-q9_ay6hy/native.json",
+    "corpusSha256": "f71998ad5002d988cf43122d5f17de642304dea087654298675c58c0527d8f97",
+    "result": "TOTAL: 6795 ops, 35696 sprites, 2376 colour-matrix rows, 641183 checks (0 foreign active-only), 0 mismatches",
+    "rainCorpora": {
+      ".lake/original-rain-atmosphere/capture-ll9kw5ee/native.json": "39340c67bb94c06d0c2084f7671342d794f9d95c661b09e62a81088fc6db87b0",
+      ".lake/original-rain-atmosphere/capture-i7pg6o8u/native.json": "2e89d39bad7c86038ce1cc0d367b2075d2d824f74ca1373e1acb2f60e159eb14",
+      ".lake/original-rain-atmosphere/capture-rc20dzov/native.json": "607c371077d80193d450f64fedcbd481d8cad961529e78d98a20c0033cd9e1a7"
+    },
+    "rainResult": "rain corpora: 159 NewDust calls (45 sentinel returns), 5088 checks, 0 mismatches",
+    "coverage": {
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.born": 841,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.full": 12,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.generating": 4,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.menu": 4,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.offscreen": 11,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.paused": 4,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.pressure": 354,
+      "birth.Lean4Terria.OriginalWaterDust.Outcome.server": 5,
+      "birth.atOrAboveBudget": 61,
+      "birth.keptUnderPressure": 233,
+      "birth.type100": 12,
+      "birth.type101": 72,
+      "birth.type102": 32,
+      "birth.type103": 12,
+      "birth.type104": 21,
+      "birth.type105": 13,
+      "birth.type123": 163,
+      "birth.type288": 162,
+      "birth.type33": 194,
+      "birth.type98": 148,
+      "birth.type99": 12,
+      "draw.blackRemoved": 12,
+      "draw.drawn": 27007,
+      "draw.fullBright": 60,
+      "draw.offscreenRemoved": 37,
+      "draw.overlay": 3523,
+      "draw.skippedAboveBudget": 32,
+      "splash.Lean4Terria.OriginalWaterDust.Outcome.born": 1204,
+      "splash.Lean4Terria.OriginalWaterDust.Outcome.full": 9,
+      "splash.Lean4Terria.OriginalWaterDust.Outcome.generating": 5,
+      "splash.Lean4Terria.OriginalWaterDust.Outcome.offscreen": 60,
+      "splash.Lean4Terria.OriginalWaterDust.Outcome.pressure": 237,
+      "splash.Lean4Terria.OriginalWaterDust.Outcome.server": 5,
+      "splash.type100": 58,
+      "splash.type101": 173,
+      "splash.type102": 53,
+      "splash.type103": 57,
+      "splash.type104": 53,
+      "splash.type105": 56,
+      "splash.type123": 52,
+      "splash.type288": 53,
+      "splash.type33": 842,
+      "splash.type98": 59,
+      "splash.type99": 64,
+      "update.active": 24004,
+      "update.alphaOver255": 128,
+      "update.belowScreen": 72,
+      "update.budgetClear": 121,
+      "update.dCount0.5": 96,
+      "update.fadeIn.grow": 6,
+      "update.fadeIn.shrink": 23998,
+      "update.gravity": 9904,
+      "update.noGravity.fadeInNonzero": 61,
+      "update.noGravity.vxNeg": 7105,
+      "update.noGravity.vxNonNeg": 6995,
+      "update.scaleOver10": 22,
+      "update.server": 3,
+      "update.type100": 1041,
+      "update.type101": 1996,
+      "update.type102": 1961,
+      "update.type103": 1040,
+      "update.type104": 1226,
+      "update.type105": 1095,
+      "update.type123": 1770,
+      "update.type288": 1931,
+      "update.type33": 8715,
+      "update.type98": 1918,
+      "update.type99": 1311,
+      "update.vx0": 301,
+      "update.vx0.solid": 16,
+      "update.vyCap": 1492,
+      "update.wet": 2522,
+      "update.wet.honey": 540,
+      "update.wet.shimmer": 512
+    }
+  },
+  "negatives": {
+    "final": {
+      "run": "final",
+      "summary": {
+        "detected": 81,
+        "equivalent": 1
+      },
+      "corpusSha256": "f71998ad5002d988cf43122d5f17de642304dea087654298675c58c0527d8f97"
+    },
+    "first": {
+      "run": "first",
+      "summary": {
+        "SURVIVED": 8,
+        "detected": 73
+      },
+      "corpusSha256": "833d1fbfe64b3eaebd6fedc008db4e501e067e072a6dc49c798b211427cfebc4"
+    },
+    "allAttempts": "negative-attempts.ndjson"
+  },
+  "artifacts": {
+    "INTERFACE.md": "925441197c417aa58697cda0a9bcdb008d3f9ceee8cf81efaa4352a39383dd62",
+    "REPORT.md": "03d2a612cd76eadd4981438561a1326ef5a55b8cc1e9f6003955bae71f64f970",
+    "source-sha256.json": "b6b7a72e329119f3684fecc8516e6a4b673c7dc7e9ada87fafaf69ea79e7d4f9"
+  }
+}

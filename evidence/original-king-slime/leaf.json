@@ -1,0 +1,67 @@
+{
+ "leaf": "King Slime (M1): Slime Crown, slime-rain and surface spawn callee, aiStyle 15 jumps/teleport/shrink, Blue Slime births, FindFrame, CheckActive, checkDead/NPCLoot/DoDeathEvents (Classic)",
+ "formal": [
+  "Lean4Terria.OriginalKingSlime"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "args": [],
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "originalMethods": [
+  "Terraria.Player::SummonItemCheck",
+  "Terraria.Player::ItemCheck_UseBossSpawners",
+  "Terraria.NPC::DoDeathEvents_AdvanceSlimeRain",
+  "Terraria.NPC::SpawnOnPlayer",
+  "Terraria.NPC::SpawnBoss",
+  "Terraria.NPC::NewNPC",
+  "Terraria.Main::UpdateWorld_NPCs",
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::AI_015_KingSlime",
+  "Terraria.NPC::AI_015_KingSlime_FindTeleportSpot",
+  "Terraria.NPC::BuildKingSlimeTeleportCache",
+  "Terraria.NPC::FindFrame",
+  "Terraria.NPC::CheckActive",
+  "Terraria.NPC::checkDead",
+  "Terraria.NPC::NPCLoot",
+  "Terraria.NPC::DoDeathEvents",
+  "Terraria.NPC::ViolentlySpawnNerdySlime"
+ ],
+ "scope": "Classic single player desktop: summon, slime-rain and surface spawn callee, full fights with jumps, teleports (out of reach and despawn), shrinking, Blue Slime births and updates, death/loot/downedSlimeKing/town slime unlock; per tick NPC fields, Main.rand, dust, gore, items, chat",
+ "limits": [
+  "Expert/Master/FTW branches not transcribed",
+  "audio off: sounds are typed requests",
+  "HitEffect/StrikeNPC belong to combat",
+  "global drop rules only modelled quiet",
+  "boss bar / music are typed requests, not natively compared"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "cases.ndjson",
+  "texture-metadata.json"
+ ]
+}

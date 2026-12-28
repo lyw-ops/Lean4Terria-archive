@@ -1,0 +1,173 @@
+{
+ "_plan": "tier float: >= 15 controls over >= 5 categories {'float': 2}; categories: branch compare boundary constant order state flag arith float callee (kit/tier.py). Check with `leafkit tier`.",
+ "mutants": [
+  {
+   "name": "ai0-ge-5",
+   "kind": "boundary compare",
+   "why": "`ai[0] > 5` weakened to `>= 5`: differs when the incremented counter is exactly 5 (first frame of the physics)",
+   "old": "if gt s.ai0 kFive then",
+   "new": "if Float32.le kFive s.ai0 then"
+  },
+  {
+   "name": "ai0-nan-order",
+   "kind": "float NaN order",
+   "why": "`ble.un` skips for NaN: negating `<=` instead of using `>` takes the block for NaN ai[0]",
+   "old": "if gt s.ai0 kFive then",
+   "new": "if !(Float32.le s.ai0 kFive) then"
+  },
+  {
+   "name": "ai0-reset-6",
+   "kind": "constant",
+   "why": "counter clamp 5 -> 6",
+   "old": "{ s with ai0 := kFive }",
+   "new": "{ s with ai0 := kFive + kOne }"
+  },
+  {
+   "name": "ai0-reset-dropped",
+   "kind": "state",
+   "why": "counter not clamped to 5 inside the block",
+   "old": "    let s := { s with ai0 := kFive }\n",
+   "new": ""
+  },
+  {
+   "name": "rolling-vy-ne",
+   "kind": "compare",
+   "why": "rolling friction when velocity.Y != 0 instead of == 0",
+   "old": "s.velY == kZero && s.velX != kZero",
+   "new": "s.velY != kZero && s.velX != kZero"
+  },
+  {
+   "name": "rolling-vx-guard-dropped",
+   "kind": "branch",
+   "why": "friction branch without the velocity.X != 0 test (netUpdate fires for a resting stick)",
+   "old": "s.velY == kZero && s.velX != kZero",
+   "new": "s.velY == kZero"
+  },
+  {
+   "name": "friction-ulp",
+   "kind": "constant float",
+   "why": "friction 0.97f one ulp up",
+   "old": "def kFriction : Float32 := Float32.ofBits 0x3F7851EC",
+   "new": "def kFriction : Float32 := Float32.ofBits 0x3F7851ED"
+  },
+  {
+   "name": "friction-div",
+   "kind": "arith",
+   "why": "friction by division instead of multiplication",
+   "old": "{ s with velX := s.velX * kFriction }",
+   "new": "{ s with velX := s.velX / kFriction }"
+  },
+  {
+   "name": "stop-hi-float32",
+   "kind": "float constant",
+   "why": "+0.01 double literal replaced by its float32 widening (0x3C23D70A as double): differs at velocity.X = float32(0.01)",
+   "old": "def kStopHi : Float := Float.ofBits 0x3F847AE147AE147B",
+   "new": "def kStopHi : Float := Float.ofBits 0x3F847AE140000000"
+  },
+  {
+   "name": "stop-lo-float32",
+   "kind": "float constant",
+   "why": "-0.01 double literal replaced by its float32 widening",
+   "old": "def kStopLo : Float := Float.ofBits 0xBF847AE147AE147B",
+   "new": "def kStopLo : Float := Float.ofBits 0xBF847AE140000000"
+  },
+  {
+   "name": "stop-or",
+   "kind": "branch",
+   "why": "both sides of the seam joined with || instead of &&: zeroes every velocity.X",
+   "old": "Float.lt kStopLo s.velX.toFloat && Float.lt s.velX.toFloat kStopHi",
+   "new": "Float.lt kStopLo s.velX.toFloat || Float.lt s.velX.toFloat kStopHi"
+  },
+  {
+   "name": "stop-flag-not-set",
+   "kind": "flag",
+   "why": "stopping the stick does not raise netUpdate",
+   "old": "{ s with velX := kZero, netUpdate := true }",
+   "new": "{ s with velX := kZero }"
+  },
+  {
+   "name": "gravity-ulp",
+   "kind": "constant float",
+   "why": "gravity 0.2f one ulp up",
+   "old": "def kGravity : Float32 := Float32.ofBits 0x3E4CCCCD",
+   "new": "def kGravity : Float32 := Float32.ofBits 0x3E4CCCCE"
+  },
+  {
+   "name": "gravity-sign",
+   "kind": "arith",
+   "why": "gravity subtracted",
+   "old": "{ s with velY := s.velY + kGravity }",
+   "new": "{ s with velY := s.velY - kGravity }"
+  },
+  {
+   "name": "gravity-outside-block",
+   "kind": "branch",
+   "why": "gravity applied every frame, also while the counter is still <= 5",
+   "old": "    { s with velY := s.velY + kGravity }\n  else s",
+   "new": "    { s with velY := s.velY + kGravity }\n  else { s with velY := s.velY + kGravity }"
+  },
+  {
+   "name": "spin-ulp",
+   "kind": "constant float",
+   "why": "spin factor 0.1f one ulp up",
+   "old": "def kSpin : Float32 := Float32.ofBits 0x3DCCCCCD",
+   "new": "def kSpin : Float32 := Float32.ofBits 0x3DCCCCCE"
+  },
+  {
+   "name": "spin-sign",
+   "kind": "arith",
+   "why": "rotation decreased instead of increased",
+   "old": "rotation := s.rotation + s.velX * kSpin",
+   "new": "rotation := s.rotation - s.velX * kSpin"
+  },
+  {
+   "name": "spin-before-physics",
+   "kind": "order",
+   "why": "rotation uses velocity.X before the friction/stop code ran",
+   "old": "    let s := thrownPhysics s\n    -- IL_69b8: rotation += velocity.X * 0.1\n    let s := { s with rotation := s.rotation + s.velX * kSpin }\n",
+   "new": "    let s := { s with rotation := s.rotation + s.velX * kSpin }\n    let s := thrownPhysics s\n"
+  },
+  {
+   "name": "cap-ulp",
+   "kind": "constant float",
+   "why": "fall-speed cap 16f one ulp up",
+   "old": "def kFallCap : Float32 := Float32.ofBits 0x41800000",
+   "new": "def kFallCap : Float32 := Float32.ofBits 0x41800001"
+  },
+  {
+   "name": "cap-nan-order",
+   "kind": "float NaN order",
+   "why": "`ble.un` skips for NaN: `!(<=)` clamps NaN velocity.Y to 16",
+   "old": "if gt s.velY kFallCap then",
+   "new": "if !(Float32.le s.velY kFallCap) then"
+  },
+  {
+   "name": "guard-type-dropped",
+   "kind": "callee",
+   "why": "type guard removed: step claims every aiStyle-14 type (the refusal records catch it)",
+   "old": "s.aiStyle == aiStyleThrown && s.type == glowstickType",
+   "new": "s.aiStyle == aiStyleThrown"
+  },
+  {
+   "name": "guard-aistyle-dropped",
+   "kind": "branch",
+   "why": "aiStyle guard removed: step claims every aiStyle",
+   "old": "s.aiStyle == aiStyleThrown && s.type == glowstickType",
+   "new": "s.type == glowstickType"
+  },
+  {
+   "name": "rolling-vy-signed-zero",
+   "kind": "float compare",
+   "why": "`velocity.Y == 0` replaced by a bit test (`toBits == 0`): -0.0 no longer counts as zero",
+   "old": "s.velY == kZero && s.velX != kZero",
+   "new": "s.velY.toBits == 0 && s.velX != kZero"
+  },
+  {
+   "name": "cap-moved-before-gravity",
+   "kind": "order",
+   "why": "fall cap applied before the rolling/gravity block instead of after it (the +0.2 can then push velocity.Y past 16)",
+   "old": "    let s := thrownPhysics s\n    -- IL_69b8: rotation += velocity.X * 0.1\n    let s := { s with rotation := s.rotation + s.velX * kSpin }\n    -- IL_7424: fall-speed cap\n    let s := if gt s.velY kFallCap then { s with velY := kFallCap } else s\n",
+   "new": "    let s := if gt s.velY kFallCap then { s with velY := kFallCap } else s\n    let s := thrownPhysics s\n    let s := { s with rotation := s.rotation + s.velX * kSpin }\n"
+  }
+ ]
+}

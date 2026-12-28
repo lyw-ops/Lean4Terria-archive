@@ -1,0 +1,4 @@
+984c984
+<   let stop := min st.contents.size (visible + start.toNat + per.toNat)
+---
+>   let stop := st.contents.size

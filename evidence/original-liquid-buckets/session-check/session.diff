@@ -1,0 +1,34 @@
+11a12
+> import Lean4Terria.OriginalLiquidBuckets
+345a347,374
+> /-- `Player.ItemCheck_UseBuckets` for a held bucket or sponge (`OriginalLiquidBuckets.advance`). The
+> liquid edit runs during the player update on `itemRandom` (vanilla `SwapRandom("UpdatePlayers")`), then
+> `commitLiquids` writes it back; `step` still runs `tickFrame` afterwards on the liquid stream. -/
+> private def State.useBucket (state : State) (selected : Nat) (held : Bool) (target : Option Cell) : State :=
+>   match state.liquids with
+>   | none => { state with itemUse := state.itemUse.advance false 0 false }
+>   | some runtime =>
+>     let carry : OriginalLiquidBuckets.Carry :=
+>       { inventory := state.carriedItems, mouse := state.mouseItem
+>         selected := if state.mouseItem.isSome then 58 else selected }
+>     let r := OriginalLiquidBuckets.advance runtime state.itemRandom state.itemUse carry
+>       { held, target, body := state.player.body }
+>     let state := { state.setCarriedItems (r.carry.inventory.map (·.filter (·.count > 0))) with
+>       mouseItem := r.carry.mouse.filter (·.count > 0)
+>       itemUse := r.timing
+>       itemRandom := r.playerRandom }
+>     -- GetOrDropItem: Item.RequestNewItem at the player's Center (item box centred there; drops here are 16 x 16)
+>     let state := match r.overflow with
+>       | some o =>
+>         let body := state.player.body
+>         let position : OriginalCollision.Vector :=
+>           ⟨body.position.x + single (((body.width / 2 : Nat) : Int) - 8),
+>            body.position.y + single (((body.height / 2 : Nat) : Int) - 8)⟩
+>         let velocity : OriginalCollision.Vector := ⟨single o.drawX * 0.1, single o.drawY * 0.1⟩
+>         { state with worldItems := OriginalItems.spawnStackWithVelocity state.worldItems position velocity o.stack }
+>       | none => state
+>     if r.used then state.commitLiquids r.liquids else { state with liquids := some r.liquids }
+> 
+349a379,380
+>   if OriginalLiquidBuckets.isBucket stack.item then
+>     return state.useBucket selected held target

@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridLayout.lean	2026-11-18 01:26:38
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/unsafe-inset-3/src.lean	2026-11-18 01:34:02
+@@ -957,7 +957,7 @@
+   -- ItemID.Sets.DrawUnsafeIndicator: Extra_258 at the top-right corner, 4 px further in
+   if it.unsafeIndicator then
+     let (ew, eh) ← cat.tex "Images/Extra_258"
+-    let dx := (single frame.w * 0.45 + -4) * 1 * s * 1
++    let dx := (single frame.w * 0.45 + -3) * 1 * s * 1
+     let dy := (single frame.h * 0.45 + -4) * -1 * s * 1
+     out := out.push (drawScaled "Images/Extra_258" ew eh (cx + dx) (cy + dy) (some ⟨0, 0, ew, eh⟩) (scaleColor c 1)
+       (natF ew / 2) (natF eh / 2) s s)

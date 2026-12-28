@@ -1,0 +1,4 @@
+1380600c0e4f468706843901a6b1121a7e5db55d7a57d3a3e8cf514e7ad831c2  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-candle-emits-when-wet/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+6dcd733d300f1db8d8b3fe6eca97440a0aed72df58bbaeb0c587731336635ed8  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-candle-emits-when-wet/OriginalHeldItemLight.olean
+82d5582f101a8d596de9e2f34c622d8c76a3b86026d67c93bf21f70d7e899ba1  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-candle-emits-when-wet/replay

@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 02:03:47
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-clocks/no-wrap/src.lean	2026-11-18 02:05:53
+@@ -117,7 +117,7 @@
+   let x := Float.ofNat totalGameTimeTicks * secondsPerTick
+   -- fmod(x, 3600) for x ≥ 0: x − n·3600 with n = ⌊x / 3600⌋ is exact (Sterbenz), corrected if the quotient rounded
+   let n := (x / 3600).floor
+-  let r := x - n * 3600
++  let r := x - n * 0
+   let r := if r < 0 then r + 3600 else if r ≥ 3600 then r - 3600 else r
+   r.toFloat32
+ 

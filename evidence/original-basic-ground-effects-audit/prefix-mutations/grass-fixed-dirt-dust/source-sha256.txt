@@ -1,0 +1,4 @@
+500352fb65f594e2a8656756c08b211776963e698f0d49af0fa007981bfad848  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/grass-fixed-dirt-dust/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+71000cced07b15f84a00656f9a0dddea07634658a08563decb7a1c7b2a54b77d  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/grass-fixed-dirt-dust/OriginalTileHitEffects.olean
+49ec9505c98bc7aa58daaeb849e356ae74c11cd6c83a49968c1115bfd9ddbce1  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/grass-fixed-dirt-dust/prefixreplay

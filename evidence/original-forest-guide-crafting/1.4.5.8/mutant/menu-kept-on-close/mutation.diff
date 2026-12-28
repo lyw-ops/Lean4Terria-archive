@@ -1,0 +1,4 @@
+393c393
+<   let st := { st with chest := -1, inGuideCraftMenu := false, inReforgeMenu := false }
+---
+>   let st := { st with chest := -1, inReforgeMenu := false }

@@ -1,0 +1,367 @@
+{
+ "leaf": ".lake/original-rain-npcs",
+ "time": "2026-11-21T00:34:42",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan catch-all-constant: 2 (e.g. Lean4Terria/OriginalRainNpcs.lean:64: | _ => none)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 399,
+  "unbound": 60,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-rain-npcs/builds/b1/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 46,
+   "evidence/ok": 347,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "739b728322a659ab3dd80bf4f69fcccd87eb4f363ed05e1b36fb10b2ba1f85e3"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "44f10640d806b19d971621d2c7950d5026aff66946b44cbb0b84a46b54dc8867"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "c71532d48ed9200108edfb404e5d20abc1b76fd006107b20423e274d44271424"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "953729ea6647833d184d1020807ab1f37407666ff4de67bbff26c017c217e439"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "4c546f04736de805ede80b0866331ffb67c5b1fe7fc00700cb569f209d49918a"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "721cd9dcc2cfc12d0d52e0c4b189d9efd676e496f88fa4859ab89757e0d8254f"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-rain-npcs/captures/main-arm64-20261120-221841.corpusSha256",
+    "sha256": "48a52ae5d2487284a2c0dcd5ab66c9124905edea59bc3f030c0927e6dbfab26a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-rain-npcs/captures/main-arm64-20261120-221841.probeSourceSha256",
+    "sha256": "d9d2137651f78f952b7c2789d7937847cb43137dd84641943b4d687fc6972fe3"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-rain-npcs/captures/main-arm64-20261120-221841.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-rain-npcs/captures/main-x86_64-20261120-230313.corpusSha256",
+    "sha256": "48a52ae5d2487284a2c0dcd5ab66c9124905edea59bc3f030c0927e6dbfab26a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-rain-npcs/captures/main-x86_64-20261120-230313.probeSourceSha256",
+    "sha256": "d9d2137651f78f952b7c2789d7937847cb43137dd84641943b4d687fc6972fe3"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-rain-npcs/captures/main-x86_64-20261120-230313.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.negatives.resultsSha256",
+    "sha256": "4c8d7b5348680d562ed8808119e08d19d26b4d4c70057bb6c1458a8814040568"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[0].cache",
+    "sha256": "d74780ff4aa71cd7cd0a42bf02b44214c55f71a03d842d2016b44bd61f0be25e"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[1].cache",
+    "sha256": "6b644d23cebf0726a4d8f597a39df272309f02b2716092e21afd32aac81fc525"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[2].cache",
+    "sha256": "ef9ca47285388ecf73cdd20432d1702f259783d52deecc689fc9a1e4450be5e3"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[3].cache",
+    "sha256": "111ff38d299068152f319bd4831113ea3f0c49c14711fc48db2a80f0524219ed"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[4].cache",
+    "sha256": "d2413b07db6de1beeea50c1601f8406474804ad9371fbbd6eb169cad07ef4292"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[5].cache",
+    "sha256": "bec08e85c148d1a90e1dc585a08020ddd517ed480a32ec4a655935f3ece9e4f3"
+   },
+   {
+    "json": ".lake/original-rain-npcs/builds/b1/receipt.json.units[6].cache",
+    "sha256": "b540ccb9d5af1cc08a664289f2c9113ac86c8d4d1823299fe06f1ed5be15c7f7"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-rain-npcs/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS all: {\"runs\": 14, \"frames\": 2705, \"updateSamples\": 1124, \"fieldChecks\": 121840, \"runStrikes\": 13, \"strikes\": 213, \"deaths\": 203, \"dust\": 8768, \"gore\": 728, \"drops\": 630, \"contacts\": 6, \"combatSamples\": 59809, \"killFieldChecks\": 16000, \"spawnFrames\": 9019, \"rainyNightsResumed\": 15, \"tileSearches\": 25, \"births\": 24, \"followedBirths\": 12, \"followUpdates\": 2880, \"spawnSamples\": 10814, \"naturalFieldChecks\": 115680, \"failures\": 0}",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-rain-npcs/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS all: {\"runs\": 14, \"frames\": 2705, \"updateSamples\": 1124, \"fieldChecks\": 121840, \"runStrikes\": 13, \"strikes\": 213, \"deaths\": 203, \"dust\": 8768, \"gore\": 728, \"drops\": 630, \"contacts\": 6, \"combatSamples\": 59809, \"killFieldChecks\": 16000, \"spawnFrames\": 9019, \"rainyNightsResumed\": 15, \"tileSearches\": 25, \"births\": 24, \"followedBirths\": 12, \"followUpdates\": 2880, \"spawnSamples\": 10814, \"naturalFieldChecks\": 115680, \"failures\": 0}",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-rain-npcs/negatives/n1/results.json",
+  "total": 26,
+  "counts": {
+   "DETECTED": 26
+  },
+  "reruns": [
+   {
+    "name": "net-scale-small-0.95",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-rain-npcs/negatives/n1/net-scale-small-0.95/build/replay",
+    "rebuilt": true,
+    "rebuiltSameHash": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL zombie-small-night birth: position: Lean (1159034880, 1158914048); original (1159036928, 1158922240)",
+    "status": "SAME"
+   },
+   {
+    "name": "umbrella-frame-height-48",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-rain-npcs/negatives/n1/umbrella-frame-height-48/build/replay",
+    "rebuilt": true,
+    "rebuiltSameHash": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL umbrella-hop f8 225: frame: Lean (48, 0); original (60, 0)",
+    "status": "SAME"
+   },
+   {
+    "name": "contact-damage-plus-one",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-rain-npcs/negatives/n1/contact-damage-plus-one/build/replay",
+    "rebuilt": true,
+    "rebuiltSameHash": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL contact 223 dx 0 player life/immune: Lean (83, true, 40, false); original (84, true, 40, false)",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "net-scale-small-0.95",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "knockback-resist-unscaled",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "time-left-no-1.25",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "birth-anchor-off-by-one",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "rain-zombie-speed-1.0",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "zombie-groan-roll-missing",
+    "branch rng",
+    "DETECTED"
+   ],
+   [
+    "fish-reset-inverted",
+    "branch flag",
+    "DETECTED"
+   ],
+   [
+    "fish-acceleration-0.06",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "fish-max-speed-2.5",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "fish-frame-5-ticks",
+    "boundary state",
+    "DETECTED"
+   ],
+   [
+    "fish-rotation-0.25",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "fish-gravity-applied",
+    "order state",
+    "DETECTED"
+   ],
+   [
+    "umbrella-hop-5.5",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "umbrella-frame-height-48",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "zombie-death-dust-40",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "zombie-gore-offset-32",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "fish-hit-dust-factor-100",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "umbrella-dust-type-5",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "live-dust-floor",
+    "float rounding",
+    "DETECTED"
+   ],
+   [
+    "gore-scale-ignored",
+    "branch float",
+    "DETECTED"
+   ],
+   [
+    "gore-up-range-30",
+    "boundary rng",
+    "DETECTED"
+   ],
+   [
+    "rain-armor-1-in-25",
+    "constant rng",
+    "DETECTED"
+   ],
+   [
+    "glowstick-max-3",
+    "boundary constant",
+    "DETECTED"
+   ],
+   [
+    "fish-4021-missing",
+    "branch table",
+    "DETECTED"
+   ],
+   [
+    "gel-even-with-umbrella",
+    "branch flag",
+    "DETECTED"
+   ],
+   [
+    "contact-damage-plus-one",
+    "arith",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalRainNpcs.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "catch-all-constant": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalRainNpcs.lean:64: | _ => none",
+     "Lean4Terria/OriginalRainNpcs.lean:73: | _ => none"
+    ]
+   }
+  },
+  "allowed": 4
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 26,
+  "categories": {
+   "arith": 2,
+   "boundary": 4,
+   "branch": 5,
+   "callee": 3,
+   "constant": 15,
+   "flag": 2,
+   "float": 10,
+   "order": 1,
+   "state": 2
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 13
+}

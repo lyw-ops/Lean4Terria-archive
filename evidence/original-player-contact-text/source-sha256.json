@@ -1,0 +1,3806 @@
+{
+  "schema": "player-contact-text-manifest-v1",
+  "root": "~/Documents/ChatGPT/Lean4Terria/.lake/original-player-contact-text",
+  "files": {
+    "CilAudit.cs": {
+      "sha256": "a9e82a7fd624f148e0597fb9403f493c53e1e4873a3d27c76f3ff871249bc1c5",
+      "size": 2724
+    },
+    "Combat_Crit.font": {
+      "sha256": "13e395a00188f2f1a650d0e56ad3fc8e1fb8b5921640ae3e27be6d0dccc4dcb6",
+      "size": 2476185
+    },
+    "Combat_Text.font": {
+      "sha256": "2d9d368d10a08989c2a261ce56474b43fa2d5bc50208f1d3e4160808171950ba",
+      "size": 2446488
+    },
+    "Dump.cs": {
+      "sha256": "de346e50c2dc4de3aac6d32f140414d5cfe11856c4eed8513f02cb6d1c2440c4",
+      "size": 1554
+    },
+    "HealthProbe.cs": {
+      "sha256": "565cb0bcf59a606d58304c0fc89d0a7e9c41176523ab04bb75db42222fddb030",
+      "size": 15518
+    },
+    "INTERFACE.md": {
+      "sha256": "0ef30b0e528dbbd6f814dea699aa083851a6969a37ebbd76422a62f7a9d25205",
+      "size": 7071
+    },
+    "Lean4Terria.OriginalCollision.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCollision.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCombat.Dust.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCombat.Dust.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCombatText.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCombatText.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCombatTextChannel.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalCombatTextChannel.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalForestChatLayout.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalForestChatLayout.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalPlayerHurtText.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalPlayerHurtText.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalWorld.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.OriginalWorld.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.UnifiedRandom.c-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Lean4Terria.UnifiedRandom.lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "Observe.cs": {
+      "sha256": "442655cbc9aba3496983cb8a35f8e830e30eeee6e02647e8ebf3c92fb7da8beb",
+      "size": 2002
+    },
+    "REPORT.md": {
+      "sha256": "1f179d1fcf0744d0f4d463b3e44de409f9ab4d7bf6a139ce600a314787f8d1b7",
+      "size": 9991
+    },
+    "Replay.lean": {
+      "sha256": "354bebe019559dd2781dff631553decbd458fe5bdadeb1a4a798d5b01508771a",
+      "size": 13094
+    },
+    "audit-results.json": {
+      "sha256": "dd1852c06b1680b05805738d3805051e67c57d924f2082243f9562f1fb9f0a9e",
+      "size": 1202
+    },
+    "build/bin/player-contact-text-replay": {
+      "sha256": "98533cee50b9070be5bcbb6a1a8834aa2a6e51a0efd9e3b9353517caa950728a",
+      "size": 101848768
+    },
+    "build/ir/Lean4Terria/OriginalCollision.c": {
+      "sha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab",
+      "size": 574472
+    },
+    "build/ir/Lean4Terria/OriginalCollision.o": {
+      "sha256": "5a6c5b75afbea9432aca6445f7ebd516b62a682ae85c10e98995edf5960a06d4",
+      "size": 532040
+    },
+    "build/ir/Lean4Terria/OriginalCombat/Dust.c": {
+      "sha256": "10cf5fe313f980a7908143487af31048f3bb0c5bf98fe601bb3d8071740e7c51",
+      "size": 175505
+    },
+    "build/ir/Lean4Terria/OriginalCombat/Dust.o": {
+      "sha256": "a6520f625925c684d0e5ff14e84df45602b797ab364c45a06a3c7c1b9fcbb641",
+      "size": 120192
+    },
+    "build/ir/Lean4Terria/OriginalCombatText.c": {
+      "sha256": "773561a5385136b3b4787ee42d9a05b1e1db0158bd8780151e9e27250048a7a0",
+      "size": 372693
+    },
+    "build/ir/Lean4Terria/OriginalCombatText.o": {
+      "sha256": "49663c762b2dc2460d3a00371a73277d3dc808da1cf56164e3962b0054ac1ec9",
+      "size": 311384
+    },
+    "build/ir/Lean4Terria/OriginalCombatTextChannel.c": {
+      "sha256": "1a64d12dcaa5dc5fa42b4f76e85a5c0f5b1e86583184840560a0426542edbe02",
+      "size": 8852
+    },
+    "build/ir/Lean4Terria/OriginalCombatTextChannel.o": {
+      "sha256": "0a8fa9ad1da0dd0ac77f0433b2fe64fbabcf7977043fd400be4014cf998590df",
+      "size": 10304
+    },
+    "build/ir/Lean4Terria/OriginalForestChatLayout.c": {
+      "sha256": "0506ba3e115d321220a649a32430cd5f799ad155bca1ad57f9379a2554a9d075",
+      "size": 1000880
+    },
+    "build/ir/Lean4Terria/OriginalForestChatLayout.o": {
+      "sha256": "ec9fe967badd6f0d6aa4ef8ec58fcf10119dadefd795d659efc88e63a3c55372",
+      "size": 773384
+    },
+    "build/ir/Lean4Terria/OriginalPlayerHurtText.c": {
+      "sha256": "56c8484339efe43e2d26eb5b3f41a8771a786ea7e31f0a9bea4df5e3714a6bae",
+      "size": 68462
+    },
+    "build/ir/Lean4Terria/OriginalPlayerHurtText.o": {
+      "sha256": "f9f786460703032d4ad15d2807bf3aa0f12a4c40687628e1da137f41150d7bbe",
+      "size": 50344
+    },
+    "build/ir/Lean4Terria/OriginalWorld.c": {
+      "sha256": "0a624c856b7e27fd3a802b0c951766bf9422469489f199a9a64941028b2f0e30",
+      "size": 1477653
+    },
+    "build/ir/Lean4Terria/OriginalWorld.o": {
+      "sha256": "e8c187cceab1cff60dbbc4bdd522e1ddf0a0a724fe6a014e54f1dacadd9f0dc1",
+      "size": 1006408
+    },
+    "build/ir/Lean4Terria/UnifiedRandom.c": {
+      "sha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c",
+      "size": 47644
+    },
+    "build/ir/Lean4Terria/UnifiedRandom.o": {
+      "sha256": "0ff44a1431baba943dba8439324990e2f0fb02dd521cb8de9e2b527557870b38",
+      "size": 36048
+    },
+    "build/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "build/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "build/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "build/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "build/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "build/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "build/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "c932de4a4d0efa11ea939dbc46728a6d487e54ab4c003aea3aa5cc7f52df2611",
+      "size": 479192
+    },
+    "build/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "build/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "build/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "build-receipt.json": {
+      "sha256": "ed71a7b185bdc78ea0430821f1cea177677ad8d55563ed4fa678843149703ddc",
+      "size": 9184
+    },
+    "build_replay.py": {
+      "sha256": "e2521be690e0dbbb53779fb33faf6549086a396aa5d62e33f118e1d8807ae87f",
+      "size": 2890
+    },
+    "caller-first.log": {
+      "sha256": "ae3e591dc69e4813f88c6a31cec2c2dd14a7714a471b3d0596b21a37fa02a0fd",
+      "size": 260
+    },
+    "caller-replay.log": {
+      "sha256": "f1b25091549e2a47992352992f088ead2815029ef727f39eeb97df86b6c42760",
+      "size": 606
+    },
+    "capture.py": {
+      "sha256": "b8bcce33feacd65de15d8b274c1e1323226857ec2267a721f17b7edc693a6dbe",
+      "size": 2862
+    },
+    "controls/Mutant00/failed-first-dyld.log": {
+      "sha256": "25f9ec446929778a0f7a59f6d1d82aa171fb9b81ac1a04fb139478deb75cf91a",
+      "size": 309
+    },
+    "controls/Mutant00/failed-first-search-path.log": {
+      "sha256": "f21212f981cab346f67d34e36bb91cf1995e4cd0f80c43c9aeee1f306c7f714b",
+      "size": 379
+    },
+    "controls/Mutant00/ir/Hurt.c": {
+      "sha256": "f34613160f4af2f0b8fbd25c0a1384d5f3272fc2625ac6b387a37067d55febc4",
+      "size": 68448
+    },
+    "controls/Mutant00/ir/Hurt.o": {
+      "sha256": "080df948b279f57d6581c11724e6b7b798a90fe1b9e66b040e8d81d910884360",
+      "size": 50336
+    },
+    "controls/Mutant00/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "b899809e99fbca0825c261422719e79254a6da314f4fcd3191dbd3ef424b9fb3",
+      "size": 479192
+    },
+    "controls/Mutant00/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant00/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant00/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant00/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant00/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant00/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant00/receipt.json": {
+      "sha256": "1473b0e974ff7327ae82ece872c17ebde184dcd1f4b298dd5316201e01f7a7ea",
+      "size": 3368
+    },
+    "controls/Mutant00/replay": {
+      "sha256": "f948b4cf2f51088879c601ad8d4abb3199224b1a1f6222dfc52ffed7a9bd833f",
+      "size": 458448
+    },
+    "controls/Mutant00/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant00/runtime0.log": {
+      "sha256": "d6db0536e052c1c1d1dc6b7335785f7372dda4e9670b3ea26fde9d6cf80955ee",
+      "size": 97
+    },
+    "controls/Mutant00/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "b5ed60ddd12422984b1185e33a4bad854ea0245dc62b0c748e53babbd37043d2",
+      "size": 6598
+    },
+    "controls/Mutant01/ir/Hurt.c": {
+      "sha256": "b6c0b7b90caa4423a4ca12555917803ebe6dcc2dd2191c9a9006b371c1c538ab",
+      "size": 68440
+    },
+    "controls/Mutant01/ir/Hurt.o": {
+      "sha256": "3884ce2a4084bb52d05f4b9c8bb7c2715423fb3349b4af7ca0b4ddfb811aec65",
+      "size": 50336
+    },
+    "controls/Mutant01/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "29bee30db21e93302a71e3b0b1e220a98aca314620e2b7364c4d56e1d40c88a2",
+      "size": 479184
+    },
+    "controls/Mutant01/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant01/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant01/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant01/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant01/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant01/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant01/receipt.json": {
+      "sha256": "d6fed0abf810ae7b7342ebb94c1fa1536a0a38c72fa3087befbe5a2b32a512b1",
+      "size": 3372
+    },
+    "controls/Mutant01/replay": {
+      "sha256": "d5036cf4201736ebf7e23dc95cfc714859ffff071e8d9957cdf4a6beaadbfab5",
+      "size": 458432
+    },
+    "controls/Mutant01/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant01/runtime0.log": {
+      "sha256": "b8a35c0e31b56a8d71e0ca488a4c17df34fc18f255301a7d2518ffa3ec73daa9",
+      "size": 100
+    },
+    "controls/Mutant01/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "f1cd7e05b98aa9fa9c7b2390cad9b4f910d5d4e37b7ae20349d30400c5642289",
+      "size": 6594
+    },
+    "controls/Mutant02/ir/Hurt.c": {
+      "sha256": "d7deb1078c2b9d5acc0017d7c18bdfc8f2d24799cba4e579ab304277331a849b",
+      "size": 68462
+    },
+    "controls/Mutant02/ir/Hurt.o": {
+      "sha256": "51c9235c3c0b3bb82d02f5b29f8b4aa9c59ca6d268c0eb365daaf34e9709b4cc",
+      "size": 50344
+    },
+    "controls/Mutant02/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "2b7d5bcc8401074d79dd9d9166030e06acaf35a2117998ecf4f6ee89510ba3da",
+      "size": 479192
+    },
+    "controls/Mutant02/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant02/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant02/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant02/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant02/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant02/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant02/receipt.json": {
+      "sha256": "ab0748a5716f0fbbb9f29661e4db61bd69ffa528ca55c5fc7e697318ed28f174",
+      "size": 3368
+    },
+    "controls/Mutant02/replay": {
+      "sha256": "fa46f6713ccef44f17512ff21f22452f6adfe32f51003fbaae8b9e8f8969a930",
+      "size": 458464
+    },
+    "controls/Mutant02/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant02/runtime0.log": {
+      "sha256": "5b856b4530584945c6420d580db0f4603613da7a7fbccb35a192deff43ff0abe",
+      "size": 107
+    },
+    "controls/Mutant02/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "4dcfc0339f0333b04508e69cb9cefa5cecd792dc8491a533673628f31db0cb65",
+      "size": 6604
+    },
+    "controls/Mutant03/ir/Hurt.c": {
+      "sha256": "b080812c5f73cc09c214b8787b180515a4afa6cea7dcb760f2e8398ae5efb6d0",
+      "size": 68461
+    },
+    "controls/Mutant03/ir/Hurt.o": {
+      "sha256": "c42835d16fd45e8b7ab5ce7180ff161fe412ed0c70be54e8f9629c717d9db8c5",
+      "size": 50344
+    },
+    "controls/Mutant03/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "f7677890fff18c5255226c6e5b354c4a1d05a5a378d16c11531c4c4adfc01298",
+      "size": 479192
+    },
+    "controls/Mutant03/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant03/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant03/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant03/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant03/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant03/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant03/receipt.json": {
+      "sha256": "370d4764808e38d3d30a3b3e32d59889ce9782746801de55069df7244387c807",
+      "size": 3396
+    },
+    "controls/Mutant03/replay": {
+      "sha256": "dfe1d8f1a2031bf646d205bf68099d24a400cbead75caf617f23bf1e7ded5fc0",
+      "size": 458464
+    },
+    "controls/Mutant03/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant03/runtime0.log": {
+      "sha256": "0552dd1569362e2c69dbe80eeb7369b732df81a4f6d4b7cbbc13d620f6d2a1ce",
+      "size": 108
+    },
+    "controls/Mutant03/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "bf73ac724bba7ec7a6232ce4c9f596fbd079d01c2e46c8aed88067b2bad28de8",
+      "size": 6606
+    },
+    "controls/Mutant04/ir/Hurt.c": {
+      "sha256": "e4d9bbb5ee8d5a73e75155390ce88e904f1830fd443bc7a47b08173ca538383a",
+      "size": 68903
+    },
+    "controls/Mutant04/ir/Hurt.o": {
+      "sha256": "e0c03309a78b51bd509a00f68e1989074858571424b534a46542e5d62e47c86d",
+      "size": 50760
+    },
+    "controls/Mutant04/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "480fd0e8efc6f5fa9d0dacb1f3f0aca684a2e07f06a5e209a35d477fbc56551c",
+      "size": 480496
+    },
+    "controls/Mutant04/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant04/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant04/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant04/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant04/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant04/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant04/receipt.json": {
+      "sha256": "1e1c786b831162d93162e3b5743af509f09f447488749fbe45a4e83df4b49761",
+      "size": 3360
+    },
+    "controls/Mutant04/replay": {
+      "sha256": "6b85afbb448d1051195db50aabb07a1a5d0c06ed1b78c093386c7aa66152c19b",
+      "size": 458464
+    },
+    "controls/Mutant04/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant04/runtime0.log": {
+      "sha256": "b079595ae705d43ce719d0ecfcab83e9187788b707271c5db29b7c46d492e680",
+      "size": 86
+    },
+    "controls/Mutant04/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "253b6bfd5769ece27d838864eeb1ef4dab9205a299a8a22dfeebbfc9fd07973a",
+      "size": 6609
+    },
+    "controls/Mutant05/ir/Hurt.c": {
+      "sha256": "8db72ea9f1e58cf5217fc0c3ecdda04d64f28a6824dd6a68ab143c88397aa11b",
+      "size": 63890
+    },
+    "controls/Mutant05/ir/Hurt.o": {
+      "sha256": "534acdc92477c4684fb7576f673ab03476d9e0f3ce8d750da12e92c51910c4b5",
+      "size": 45528
+    },
+    "controls/Mutant05/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "901c63274a354644ed692ce169eac0118f19737f945fdd204ebe376d7a409e2e",
+      "size": 469568
+    },
+    "controls/Mutant05/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant05/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant05/lib/Replay.olean": {
+      "sha256": "c45041ae7a3f95bf6b60545ba0d119ba042d024bf7b3a6818a9538f053920d9c",
+      "size": 1226376
+    },
+    "controls/Mutant05/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant05/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant05/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant05/receipt.json": {
+      "sha256": "17ce57a6fb4e0a74d947e0c3c7a776d240ec7a9b418a7f400d530bb92b5edc15",
+      "size": 3365
+    },
+    "controls/Mutant05/replay": {
+      "sha256": "8d30da84809a0f67fc6ee3baf5f595d66b3853626907a15cb619791a50b22b18",
+      "size": 437216
+    },
+    "controls/Mutant05/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant05/runtime0.log": {
+      "sha256": "ac2e80f84ce61f1b379a3fde7aa54553c342bc6466a04655af41c3fbe1696356",
+      "size": 85
+    },
+    "controls/Mutant05/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "1a5f309aec19ffc3ac6dc62442b6fef35a0cc6c10636030c8240df27b147da8a",
+      "size": 6624
+    },
+    "controls/Mutant06/ir/Hurt.c": {
+      "sha256": "b03d95489a458f220041a4cb33ee64d886f5883d714f7e192286c3e0b7c9cda2",
+      "size": 67482
+    },
+    "controls/Mutant06/ir/Hurt.o": {
+      "sha256": "2d17c6ca165dd101551ee36e901b518d748745e9442b5f0d38e72ffe0ad308b9",
+      "size": 48992
+    },
+    "controls/Mutant06/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "88e71b9d891702f06a29ba69bd7720da45c527da05193c3b434753690032c237",
+      "size": 477400
+    },
+    "controls/Mutant06/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant06/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant06/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant06/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant06/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant06/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant06/receipt.json": {
+      "sha256": "6b3b9bd1a507c12618ee6e6be9d1f74633cf86133febdba972659d049968640c",
+      "size": 3371
+    },
+    "controls/Mutant06/replay": {
+      "sha256": "e0e38c0a5e698c3418564fb23a97a362d71d3e8031305f28d5bb49b3898d53ee",
+      "size": 458464
+    },
+    "controls/Mutant06/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant06/runtime0.log": {
+      "sha256": "ac2e80f84ce61f1b379a3fde7aa54553c342bc6466a04655af41c3fbe1696356",
+      "size": 85
+    },
+    "controls/Mutant06/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "0bf3a211dd9c1c9612470e85dbe506fb5e063c1d6b0606af97699776f8c76ffa",
+      "size": 6593
+    },
+    "controls/Mutant07/ir/Hurt.c": {
+      "sha256": "6fd3dc3e4793790e5c3c3353fd95616d198c07b3a3e0d2cf2b4117537764572d",
+      "size": 68766
+    },
+    "controls/Mutant07/ir/Hurt.o": {
+      "sha256": "4bc191724c0ffa1c3882efdc1881419bfa314b861175c2f41711b55f6b8f8644",
+      "size": 52880
+    },
+    "controls/Mutant07/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "d2b6a640eb39c27e1824f88fe1636aff5f54edcc648fba0a70bcd7f09ff807ff",
+      "size": 480152
+    },
+    "controls/Mutant07/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant07/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant07/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant07/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant07/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant07/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant07/receipt.json": {
+      "sha256": "1a7aa01ef3fe4122d93fb1b11957f1140c823aaf1eddab000fadd6d883b95c3f",
+      "size": 3330
+    },
+    "controls/Mutant07/replay": {
+      "sha256": "5bcc756a56fad439db5825d4dd31328d9ed01e13d1be6f39fbe4008153263a4e",
+      "size": 458608
+    },
+    "controls/Mutant07/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant07/runtime0.log": {
+      "sha256": "a10ec226e8e9cbf3c83b4fafa5053f36cf79585247a88845d29d89c218f5bc62",
+      "size": 55
+    },
+    "controls/Mutant07/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "abdb661199bfa3119cf50e26d912df71c3b697607445f2391c69ae769cb40cf7",
+      "size": 6619
+    },
+    "controls/Mutant08/ir/Hurt.c": {
+      "sha256": "7fece3896ff1e540dbe1f8684dc8fead46f7c18e88d08890569998c09f90b396",
+      "size": 68060
+    },
+    "controls/Mutant08/ir/Hurt.o": {
+      "sha256": "abfdd13064c67613b9d3f40ac245d5e33221bd1953eb31f18b1b1eed6a01def6",
+      "size": 49832
+    },
+    "controls/Mutant08/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "a41875c7d9681ba11cecc6a4b5299b0e941960a950b5b1180d94d9c737512ee0",
+      "size": 478272
+    },
+    "controls/Mutant08/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant08/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant08/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant08/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant08/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant08/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant08/receipt.json": {
+      "sha256": "899fa714e7a0af4679de30c513943cf4a6a56278efc77c69931fcd14cb3fdaea",
+      "size": 3328
+    },
+    "controls/Mutant08/replay": {
+      "sha256": "e41cb854f52646bc08339c7be7f76bb9334ae449f37e6e2bd4d7c2b7afd9a05c",
+      "size": 458464
+    },
+    "controls/Mutant08/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant08/runtime0.log": {
+      "sha256": "0a1d884fdc56ecf7adac1203c39a99fcb51af58691ea02a575e7764df994e963",
+      "size": 55
+    },
+    "controls/Mutant08/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "cfe373350479ff23f27f0a8ab675fc43ab4d3eca72750f550f6b414889680c51",
+      "size": 6589
+    },
+    "controls/Mutant09/ir/Hurt.c": {
+      "sha256": "967845edd52c4107c4747820536630af6e5649437035b548330aab1c748e6f76",
+      "size": 67565
+    },
+    "controls/Mutant09/ir/Hurt.o": {
+      "sha256": "077fa732a812eaf1fda32492d402debe4a62ad6a514619278950c356a0607ddf",
+      "size": 49920
+    },
+    "controls/Mutant09/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "9eb515f43e2e2311d4dc5caed3aa97fa5b2b89feb177ec2d15236cae425eb39f",
+      "size": 477320
+    },
+    "controls/Mutant09/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant09/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant09/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant09/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant09/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant09/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant09/receipt.json": {
+      "sha256": "ed75955c915c5c7d04c622e2869e059ed83d16bcf9efeb6641c73c2364e81afe",
+      "size": 3328
+    },
+    "controls/Mutant09/replay": {
+      "sha256": "707a8013aef1c1339ba703425a24883d1782fad5024ae30f9ba27d15861f2cc6",
+      "size": 458176
+    },
+    "controls/Mutant09/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant09/runtime0.log": {
+      "sha256": "16b78ad0147e13994240e9133081c7f3ee44e2d7c9490e1cac22405824686e63",
+      "size": 55
+    },
+    "controls/Mutant09/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "de81b7f0b4ff9790b67d73c1e90299996ede5937b4eb6cd8a46ac013f8a90543",
+      "size": 6603
+    },
+    "controls/Mutant10/ir/Hurt.c": {
+      "sha256": "9cfe33eb4ed205c013ddd37f94cb9ac4ebe4baf6cfd2b05773881e44bce47db7",
+      "size": 69979
+    },
+    "controls/Mutant10/ir/Hurt.o": {
+      "sha256": "e503db28b84eb4ef679376c17afd6b7075fb5e7bc4aa5b06836e4512d57c675e",
+      "size": 50872
+    },
+    "controls/Mutant10/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "06d92f137d7935ae048b3c4648c08ee405656131f5fec9a90c1abc76967094d2",
+      "size": 484768
+    },
+    "controls/Mutant10/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant10/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant10/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant10/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant10/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant10/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant10/receipt.json": {
+      "sha256": "7c00e7a50005f036562601582e8b37cc4bcc8e852c1e67a4f4c10a6a9b717649",
+      "size": 3338
+    },
+    "controls/Mutant10/replay": {
+      "sha256": "a70471242cf73b631d824df40c856d9afc962eb66b25275ebcd9e0cd0c644310",
+      "size": 458464
+    },
+    "controls/Mutant10/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant10/runtime0.log": {
+      "sha256": "e3a92b4ce8cc0e379cef2f2d76d0c30fe4fc3ae1d01b9efbec66bbc11527d2dc",
+      "size": 56
+    },
+    "controls/Mutant10/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "d64845bc958effc017414ec60dae2414616da0c398930c72ec5cbbb13e5e2b9d",
+      "size": 6637
+    },
+    "controls/Mutant11/ir/Hurt.c": {
+      "sha256": "15b5141691d274b34003940ba9ddfe3e60a070f357c4d4632d5cd5de5339baf3",
+      "size": 68260
+    },
+    "controls/Mutant11/ir/Hurt.o": {
+      "sha256": "b6a1059d4fad168339c948b91a31a55fb266b7d2e0b6456ff52b0a06bd1354d0",
+      "size": 49968
+    },
+    "controls/Mutant11/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "5d2c9950d5a2b599c3d3027326f0d149b11fa8ecd77b0a403714a5c3b7f42e4e",
+      "size": 478128
+    },
+    "controls/Mutant11/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant11/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant11/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant11/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant11/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant11/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant11/receipt.json": {
+      "sha256": "c67712dd4e44d75225701c482eea3be39f294080f204c5e7630ef856c329cd57",
+      "size": 3349
+    },
+    "controls/Mutant11/replay": {
+      "sha256": "17b9a2790a710b02a2560a3cde1fae7fe82841259861aceedcb6488e661321c5",
+      "size": 458464
+    },
+    "controls/Mutant11/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant11/runtime0.log": {
+      "sha256": "5d8689509d5fadc477e142acd06d13dedd98d938f2c55ce6a210d8a2606e40c4",
+      "size": 70
+    },
+    "controls/Mutant11/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "092dad3b3929d2e49e5866d8729e4ebe9155026d6625c58a53de02fc4edc4538",
+      "size": 6596
+    },
+    "controls/Mutant12/ir/Hurt.c": {
+      "sha256": "eabe4f04812bb19b797c42caddabbae7b06f862ae73f6763486f04818dae222c",
+      "size": 67307
+    },
+    "controls/Mutant12/ir/Hurt.o": {
+      "sha256": "1dc3656dc771e2f356e02baffa48d6353717ab64857efa606290bf823ab9242b",
+      "size": 47776
+    },
+    "controls/Mutant12/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "d0d843d66db0b0c86639956600a823935a0c9ca11dd5e7f488445d16c9cc2696",
+      "size": 473352
+    },
+    "controls/Mutant12/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant12/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant12/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant12/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant12/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant12/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant12/receipt.json": {
+      "sha256": "e204f380fd0cd5ac2ae1953f6cb27a4fbe56af5bc9c91115bcd2bd00ab195a3d",
+      "size": 3341
+    },
+    "controls/Mutant12/replay": {
+      "sha256": "3ace3ec5e0bea40c80c0fe4691a16c6ba0cba8a5ba2de58bff71e2d33b928609",
+      "size": 437664
+    },
+    "controls/Mutant12/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant12/runtime0.log": {
+      "sha256": "5dc7259cb7afb2574faa0dda199527f9a9bc5dfd481b1c207a4a7e887aea4822",
+      "size": 69
+    },
+    "controls/Mutant12/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "5e845d33d383f46c4afe8f2effda0786c5e0e931c7864382c407358b77ca751e",
+      "size": 6621
+    },
+    "controls/Mutant13/ir/Hurt.c": {
+      "sha256": "e4d4e91609966e13ddb6000b69dee8d87af9d94d89aa02694e686086a59c14db",
+      "size": 68461
+    },
+    "controls/Mutant13/ir/Hurt.o": {
+      "sha256": "a6c42725c1a710a7fa4686cb82532a3a40accfb1928a15310255bd82ab4c8f75",
+      "size": 50344
+    },
+    "controls/Mutant13/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "fd4c362bdf2f072da30216a33be02d06b3a987f1e83aec9ecf2b841bd673ad01",
+      "size": 479176
+    },
+    "controls/Mutant13/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant13/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant13/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant13/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant13/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant13/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant13/receipt.json": {
+      "sha256": "b89b9dac6def935e37762c052a90248182415c3056eb08aef8ae93461d2f6177",
+      "size": 3344
+    },
+    "controls/Mutant13/replay": {
+      "sha256": "f75fdbc6d441a461c860ae0018408f3f268339a8316df0e886881f6a542b7b14",
+      "size": 458464
+    },
+    "controls/Mutant13/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant13/runtime0.log": {
+      "sha256": "dd3222a4aef52448932ff64c4007f93760c0f16f07c997e31899efb2999554d4",
+      "size": 70
+    },
+    "controls/Mutant13/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "a5dc3c262c7357ddbf3b49af29c2adb49d0d470018bfa54fda2c88e33c5994ca",
+      "size": 6604
+    },
+    "controls/Mutant14/ir/Hurt.c": {
+      "sha256": "0851b08b4babf8f131aede26ef29686040a3bcb8c8463ca70e63e80a6d67fa70",
+      "size": 68851
+    },
+    "controls/Mutant14/ir/Hurt.o": {
+      "sha256": "da054c3a802c2b9204194e9c2c8643b5d4044687a525ee064d5bea4bc1c38aec",
+      "size": 50560
+    },
+    "controls/Mutant14/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "d3f9d0102c3e11bf8aff694c59e22c104817621376817a8ccb86925511313eaa",
+      "size": 480312
+    },
+    "controls/Mutant14/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant14/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant14/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant14/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant14/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant14/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant14/receipt.json": {
+      "sha256": "b3762ab49997da51c60365c9ea4290c3def02a20fcf6cd4850d2aeab0176b719",
+      "size": 3380
+    },
+    "controls/Mutant14/replay": {
+      "sha256": "b550f71aa7b7e63c4d267b74a1151655da0a46155188a1f0b425b06ebe82f210",
+      "size": 458688
+    },
+    "controls/Mutant14/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant14/runtime0.log": {
+      "sha256": "0479eefb410fe84089fc43b1a24ad30253b929e4e8ec499b21c6d6b18a88426a",
+      "size": 111
+    },
+    "controls/Mutant14/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "20bddbc0e2c2d8428e4f970ed35705c23e22fe2ce6b62f62159bf5b862a78304",
+      "size": 6605
+    },
+    "controls/Mutant15/ir/Hurt.c": {
+      "sha256": "2b932a9208ebf061cf297898e344971a532a04b75a183ad51236730a18edf794",
+      "size": 68139
+    },
+    "controls/Mutant15/ir/Hurt.o": {
+      "sha256": "c5b569ef7270ff8a443b02e96fc3c4387dfcb3df1d203fea443fbdd5541e1274",
+      "size": 49912
+    },
+    "controls/Mutant15/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "0f4448e2519d81e5eda78de920f7cd823f11640895c91462732576896417ae65",
+      "size": 477296
+    },
+    "controls/Mutant15/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant15/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant15/lib/Replay.olean": {
+      "sha256": "00ea40d3d267a9a0914be128f018b7b56518a82ca89f10b9be57c8d91e940566",
+      "size": 1226376
+    },
+    "controls/Mutant15/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant15/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant15/module-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant15/receipt.json": {
+      "sha256": "30d92ece0eb5c94a81675ea33636aeed84e67e80feec7f322b18760db5d87ee1",
+      "size": 3626
+    },
+    "controls/Mutant15/replay": {
+      "sha256": "b79deb36afc039cd86ceac81b3d4871b9e1cc23177193d461d4894958350fe05",
+      "size": 458464
+    },
+    "controls/Mutant15/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant15/runtime0.log": {
+      "sha256": "58504ba52a6194606e4abdafac382f67fccb750cae11cd2fd7a337ccd69683f8",
+      "size": 378
+    },
+    "controls/Mutant15/runtime1.log": {
+      "sha256": "82ade53f8f1bc838e019b10cb95f65e39eccc24cef505f00469aabfaae9db310",
+      "size": 77
+    },
+    "controls/Mutant15/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "19d77b8a47e080084cb8fea594d6dbf268fe7177eb686961bbbfbafd6485a2da",
+      "size": 6605
+    },
+    "controls/Mutant16/ir/Hurt.c": {
+      "sha256": "805fdd5293beb042be8f1cb2f009825b87f1c194cd3773aa885c9b51e695636e",
+      "size": 66261
+    },
+    "controls/Mutant16/ir/Hurt.o": {
+      "sha256": "ad7aa3b2762646a6ae5d7b499a177e6b5a8a4be8e6bdb01e912dfade79a08e52",
+      "size": 48912
+    },
+    "controls/Mutant16/ir/Replay.c": {
+      "sha256": "686999bab2a140eafcd262ab22383f584e88e64ec39577ffb1fd0bd250e4cbf3",
+      "size": 537026
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalCollision.olean": {
+      "sha256": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+      "size": 1548272
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalCombat/Dust.olean": {
+      "sha256": "4abf0083b91769659c8c8a20b495540b37fff286fdec583219fdcef3676df85f",
+      "size": 683776
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalCombatText.olean": {
+      "sha256": "6ef2b63cb85094454ac2fae9fe50633acd08569094d669b8880d43c5ea0af80e",
+      "size": 1248320
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalCombatTextChannel.olean": {
+      "sha256": "8f72e32378b17b66c424d4bbd43a9c3ec3c3d8d75a6f4f9ac68346c7da7f16ed",
+      "size": 96296
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalForestChatLayout.olean": {
+      "sha256": "efb6559a8445652dc2c8aa5f9feec09dcc5ababd76704b877c296fcaf7148b56",
+      "size": 2813840
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalPlayerHurtText.olean": {
+      "sha256": "0556e6a46571cc9ea0f085e6564f468e623219cbc0df0be0a454c9e2c43b7fc1",
+      "size": 477000
+    },
+    "controls/Mutant16/lib/Lean4Terria/OriginalWorld.olean": {
+      "sha256": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+      "size": 4932408
+    },
+    "controls/Mutant16/lib/Lean4Terria/UnifiedRandom.olean": {
+      "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "size": 181464
+    },
+    "controls/Mutant16/lib/Replay.olean": {
+      "sha256": "d780237556fe80ee3daacabe20f868aa047547d0419a4002e899ef8c0f419ee0",
+      "size": 1226376
+    },
+    "controls/Mutant16/link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant16/module-c.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant16/module-lean.log": {
+      "sha256": "ad090866279d513c7633766e551965e27b5d080328fd5d8d603a2010d77bf459",
+      "size": 452
+    },
+    "controls/Mutant16/receipt.json": {
+      "sha256": "3ec1ab033fe81bf5e5c3397082ddefadf97e67cd3f6eb0f00dd1711a33b1fb32",
+      "size": 3611
+    },
+    "controls/Mutant16/replay": {
+      "sha256": "fe86cb33e688b1e8f1be1d3f6c444f6e86297b0fbd2cb15b53a4e175fee7c24e",
+      "size": 458384
+    },
+    "controls/Mutant16/replay-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "controls/Mutant16/runtime0.log": {
+      "sha256": "58504ba52a6194606e4abdafac382f67fccb750cae11cd2fd7a337ccd69683f8",
+      "size": 378
+    },
+    "controls/Mutant16/runtime1.log": {
+      "sha256": "9de1f1daf301d8dc040e1514d994cabb6facdbbc1ab57950bb0cdbf34482e67b",
+      "size": 54
+    },
+    "controls/Mutant16/src/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "f5a8d54c618850885af36285926e2623b520b7509ada8bd06a60325cf69404e0",
+      "size": 6563
+    },
+    "controls/results.json": {
+      "sha256": "450abed3f371f7eded2673904ba8d33c5ee8ccc35963dbd0b83daaec2f9b7d54",
+      "size": 59689
+    },
+    "controls.log": {
+      "sha256": "e8dcce18eb261b161db6462e02ab9d70e8cce0e0d6be07aa0c597d2bdf230259",
+      "size": 735
+    },
+    "extra-replay.log": {
+      "sha256": "14374d332e994ae7ccf775beb8c5adeae8c1a1bc04d0dfb9be00b23d1cae549a",
+      "size": 183
+    },
+    "extra.log": {
+      "sha256": "76f7a6efff3bb342f56078a1086324cad8d70fe625bd1a902605e1f87b10f71c",
+      "size": 267
+    },
+    "final-caller-replay.log": {
+      "sha256": "f1b25091549e2a47992352992f088ead2815029ef727f39eeb97df86b6c42760",
+      "size": 606
+    },
+    "final-caller.log": {
+      "sha256": "d15fc9f12d48c50a795b48768db431acac0c81ae7f8efa6f58510d5b60954ad8",
+      "size": 260
+    },
+    "final-extra-replay.log": {
+      "sha256": "14374d332e994ae7ccf775beb8c5adeae8c1a1bc04d0dfb9be00b23d1cae549a",
+      "size": 183
+    },
+    "final-extra.log": {
+      "sha256": "bb9d1c5ab085611f86085276cad9b58af50b54d79edb436ed5f88d39ea2c782c",
+      "size": 267
+    },
+    "final-hurt-replay.log": {
+      "sha256": "58504ba52a6194606e4abdafac382f67fccb750cae11cd2fd7a337ccd69683f8",
+      "size": 378
+    },
+    "final-meta.log": {
+      "sha256": "5e81cf1f1ba348ed51cfbf122fb8237382063f3e2f98acca0aa77b367fb3219a",
+      "size": 136
+    },
+    "final-native.log": {
+      "sha256": "7cadb9c937aa4f755f49a8a0903580631f535d570ecae14d79b37a93fc483e9e",
+      "size": 278
+    },
+    "font-provenance.original.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "formal-replay.log": {
+      "sha256": "58504ba52a6194606e4abdafac382f67fccb750cae11cd2fd7a337ccd69683f8",
+      "size": 378
+    },
+    "health-ai9md687/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-ai9md687/Dump.dll": {
+      "sha256": "f6b5875fc11b8f34f069939c149d993d796b7730a92d3562b502411ff7791e87",
+      "size": 8192
+    },
+    "health-ai9md687/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-ai9md687/Dust.NewDust-100666267.il": {
+      "sha256": "f2bd90ea81990ff5e14b7e462869e70706eec18f1039c63232ee546d1092b69e",
+      "size": 23509
+    },
+    "health-ai9md687/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-ai9md687/HealthProbe.dll": {
+      "sha256": "6865d11aa387f50235b16bd08c2d9c17856ca987968cfd613e38ad3cf73ba197",
+      "size": 66048
+    },
+    "health-ai9md687/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-ai9md687/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-ai9md687/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-ai9md687/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-ai9md687/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-ai9md687/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-ai9md687/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-ai9md687/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-ai9md687/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-ai9md687/Observe.dll": {
+      "sha256": "b322dfc9ca4a851c86b4114c11507b53ec74e6b43ba5be9baddc9a3e2f1d8c59",
+      "size": 9216
+    },
+    "health-ai9md687/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-ai9md687/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-ai9md687/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-ai9md687/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-ai9md687/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-ai9md687/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-ai9md687/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-ai9md687/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-ai9md687/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-ai9md687/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-ai9md687/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-ai9md687/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-ai9md687/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-ai9md687/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-ai9md687/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-ai9md687/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-ai9md687/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-ai9md687/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-ai9md687/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-ai9md687/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-ai9md687/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-ai9md687/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-ai9md687/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-ai9md687/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-ai9md687/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-ai9md687/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-ai9md687/native.json": {
+      "sha256": "7d26f4387b9092f258eeb5c9dbc300782306b66f95e77583ba922bd83691314f",
+      "size": 38090422
+    },
+    "health-ai9md687/private.sb": {
+      "sha256": "b4f24504b002cbc8e75a2d56856996e6815e37ebc06adc7b52267af84af208f2",
+      "size": 371
+    },
+    "health-ai9md687/source/Dump.cs": {
+      "sha256": "866869ad809fcb1df56f894c986a5d3627b8519774dd03191a5f533a4423e692",
+      "size": 1464
+    },
+    "health-ai9md687/source/HealthProbe.cs": {
+      "sha256": "565cb0bcf59a606d58304c0fc89d0a7e9c41176523ab04bb75db42222fddb030",
+      "size": 15518
+    },
+    "health-ai9md687/source/Observe.cs": {
+      "sha256": "442655cbc9aba3496983cb8a35f8e830e30eeee6e02647e8ebf3c92fb7da8beb",
+      "size": 2002
+    },
+    "health-ai9md687/source/build_replay.py": {
+      "sha256": "e2521be690e0dbbb53779fb33faf6549086a396aa5d62e33f118e1d8807ae87f",
+      "size": 2890
+    },
+    "health-ai9md687/source/capture.py": {
+      "sha256": "b8bcce33feacd65de15d8b274c1e1323226857ec2267a721f17b7edc693a6dbe",
+      "size": 2862
+    },
+    "health-ai9md687/source/replay_only.py": {
+      "sha256": "67ceae13b2911470ee5948bcef65f46fc3be262bf2014aa81af5bd43a7ad38a0",
+      "size": 1122
+    },
+    "health-ai9md687/source/safeio.py": {
+      "sha256": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+      "size": 1951
+    },
+    "health-ai9md687/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-b_melyhv/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-b_melyhv/Dump.dll": {
+      "sha256": "e69b0e84489633889950b844e9db23b7bb0e78e281179387aa92a02dd5565f87",
+      "size": 8192
+    },
+    "health-b_melyhv/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-b_melyhv/Dust.NewDust-100666267.il": {
+      "sha256": "f2bd90ea81990ff5e14b7e462869e70706eec18f1039c63232ee546d1092b69e",
+      "size": 23509
+    },
+    "health-b_melyhv/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-b_melyhv/HealthProbe.dll": {
+      "sha256": "28e570fe1df50a6551285901fd13083a2bd6de69302d74a6a7c317f90ce423fe",
+      "size": 66048
+    },
+    "health-b_melyhv/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-b_melyhv/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-b_melyhv/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-b_melyhv/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-b_melyhv/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-b_melyhv/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-b_melyhv/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-b_melyhv/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-b_melyhv/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-b_melyhv/Observe.dll": {
+      "sha256": "62980c0ff8ada0618b57dc166488494adc63ce6f7aa173ca6c617ea968f644c3",
+      "size": 9216
+    },
+    "health-b_melyhv/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-b_melyhv/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-b_melyhv/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-b_melyhv/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-b_melyhv/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-b_melyhv/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-b_melyhv/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-b_melyhv/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-b_melyhv/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-b_melyhv/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-b_melyhv/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-b_melyhv/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-b_melyhv/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-b_melyhv/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-b_melyhv/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-b_melyhv/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-b_melyhv/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-b_melyhv/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-b_melyhv/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-b_melyhv/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-b_melyhv/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-b_melyhv/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-b_melyhv/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-b_melyhv/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-b_melyhv/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-b_melyhv/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-b_melyhv/native.json": {
+      "sha256": "32bbdb924791f34acadd4dfe2d051cc5f84e268b2e42a102ab6ce147fb1c50de",
+      "size": 728053
+    },
+    "health-b_melyhv/private.sb": {
+      "sha256": "e531436709525c606f114423861b1d753d94a69f3bf421274cbd9d3065abe83c",
+      "size": 371
+    },
+    "health-b_melyhv/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-d6trt0mz/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-d6trt0mz/Dump.dll": {
+      "sha256": "f5e755aedb29752ddd329ffd336833c7fc4a7768ca0247c16fd0491210ad9991",
+      "size": 7680
+    },
+    "health-d6trt0mz/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-d6trt0mz/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-d6trt0mz/HealthProbe.dll": {
+      "sha256": "723f59599f3557344dea10475e307b1e738dae2e5533073eec0be8c6256efe05",
+      "size": 57856
+    },
+    "health-d6trt0mz/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-d6trt0mz/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-d6trt0mz/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-d6trt0mz/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-d6trt0mz/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-d6trt0mz/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-d6trt0mz/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-d6trt0mz/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-d6trt0mz/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-d6trt0mz/Observe.dll": {
+      "sha256": "20e858cd8c7374cf4397147c0947991c0fcc80de8187bf4b2979572ea3f7547b",
+      "size": 9216
+    },
+    "health-d6trt0mz/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-d6trt0mz/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-d6trt0mz/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-d6trt0mz/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-d6trt0mz/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-d6trt0mz/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-d6trt0mz/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-d6trt0mz/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-d6trt0mz/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-d6trt0mz/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-d6trt0mz/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-d6trt0mz/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-d6trt0mz/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-d6trt0mz/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-d6trt0mz/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-d6trt0mz/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-d6trt0mz/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-d6trt0mz/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-d6trt0mz/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-d6trt0mz/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-d6trt0mz/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-d6trt0mz/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-d6trt0mz/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-d6trt0mz/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-d6trt0mz/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-d6trt0mz/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-d6trt0mz/native.json": {
+      "sha256": "7d26f4387b9092f258eeb5c9dbc300782306b66f95e77583ba922bd83691314f",
+      "size": 38090422
+    },
+    "health-d6trt0mz/private.sb": {
+      "sha256": "2e6c49585783620365b496e7978eca2fc5ece58a20983884108630ed264ae189",
+      "size": 371
+    },
+    "health-d6trt0mz/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-fmfm_4ne/CilAudit.dll": {
+      "sha256": "56d620c13f47b65ede1a898d18a5f22dcd3227452e185014dacdef4242f5216e",
+      "size": 13312
+    },
+    "health-fmfm_4ne/CilAudit.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-fmfm_4ne/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-fmfm_4ne/Dump.dll": {
+      "sha256": "105d68529ffc8b9c684d70cbb6ca65015ca37a44db61d62582c28f2cecdda9d2",
+      "size": 8192
+    },
+    "health-fmfm_4ne/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-fmfm_4ne/Dust.NewDust-100666267.il": {
+      "sha256": "f2bd90ea81990ff5e14b7e462869e70706eec18f1039c63232ee546d1092b69e",
+      "size": 23509
+    },
+    "health-fmfm_4ne/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-fmfm_4ne/HealthProbe.dll": {
+      "sha256": "b4f593ef73202917d553124ae5ed9ef7f19da71a275c97911e3ecf45eab1b566",
+      "size": 66048
+    },
+    "health-fmfm_4ne/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-fmfm_4ne/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-fmfm_4ne/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-fmfm_4ne/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-fmfm_4ne/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-fmfm_4ne/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-fmfm_4ne/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-fmfm_4ne/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-fmfm_4ne/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-fmfm_4ne/Observe.dll": {
+      "sha256": "755259e9f011a4115e9d4bb9054337ca9c1bc3142eba6ab8ec7b00fc6cff439c",
+      "size": 9216
+    },
+    "health-fmfm_4ne/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-fmfm_4ne/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-fmfm_4ne/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-fmfm_4ne/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-fmfm_4ne/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-fmfm_4ne/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-fmfm_4ne/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-fmfm_4ne/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-fmfm_4ne/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-fmfm_4ne/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-fmfm_4ne/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-fmfm_4ne/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-fmfm_4ne/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-fmfm_4ne/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-fmfm_4ne/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-fmfm_4ne/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-fmfm_4ne/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-fmfm_4ne/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-fmfm_4ne/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-fmfm_4ne/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-fmfm_4ne/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-fmfm_4ne/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-fmfm_4ne/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-fmfm_4ne/cil-parity-caller.json": {
+      "sha256": "35c096851586a0aa4a6ce9c24c71c67dc3dcd00b0ad718ad73aca09543e7cb0a",
+      "size": 567
+    },
+    "health-fmfm_4ne/cil-parity-extra.json": {
+      "sha256": "35c096851586a0aa4a6ce9c24c71c67dc3dcd00b0ad718ad73aca09543e7cb0a",
+      "size": 567
+    },
+    "health-fmfm_4ne/cil-parity-native.json": {
+      "sha256": "35c096851586a0aa4a6ce9c24c71c67dc3dcd00b0ad718ad73aca09543e7cb0a",
+      "size": 567
+    },
+    "health-fmfm_4ne/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-fmfm_4ne/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-fmfm_4ne/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-fmfm_4ne/native.json": {
+      "sha256": "cd8d397ccc38bdb45bbd57346cdeb9ee461e2c740f120abf2c89d322a8c7ff01",
+      "size": 32672807
+    },
+    "health-fmfm_4ne/private.sb": {
+      "sha256": "38ed78fb5b803561f713de4cf93ec290d0a89507a5015871864d7119ba36a9de",
+      "size": 371
+    },
+    "health-fmfm_4ne/source/Dump.cs": {
+      "sha256": "866869ad809fcb1df56f894c986a5d3627b8519774dd03191a5f533a4423e692",
+      "size": 1464
+    },
+    "health-fmfm_4ne/source/HealthProbe.cs": {
+      "sha256": "565cb0bcf59a606d58304c0fc89d0a7e9c41176523ab04bb75db42222fddb030",
+      "size": 15518
+    },
+    "health-fmfm_4ne/source/Observe.cs": {
+      "sha256": "442655cbc9aba3496983cb8a35f8e830e30eeee6e02647e8ebf3c92fb7da8beb",
+      "size": 2002
+    },
+    "health-fmfm_4ne/source/build_replay.py": {
+      "sha256": "e2521be690e0dbbb53779fb33faf6549086a396aa5d62e33f118e1d8807ae87f",
+      "size": 2890
+    },
+    "health-fmfm_4ne/source/capture.py": {
+      "sha256": "b8bcce33feacd65de15d8b274c1e1323226857ec2267a721f17b7edc693a6dbe",
+      "size": 2862
+    },
+    "health-fmfm_4ne/source/replay_only.py": {
+      "sha256": "67ceae13b2911470ee5948bcef65f46fc3be262bf2014aa81af5bd43a7ad38a0",
+      "size": 1122
+    },
+    "health-fmfm_4ne/source/safeio.py": {
+      "sha256": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+      "size": 1951
+    },
+    "health-fmfm_4ne/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-fr76l7rz/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-fr76l7rz/Dump.dll": {
+      "sha256": "ab6cde81a53c5a02745cdd062f1ff67968d6fbbb74dbf424d26f4689495a0e81",
+      "size": 7680
+    },
+    "health-fr76l7rz/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-fr76l7rz/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-fr76l7rz/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-fr76l7rz/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-fr76l7rz/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-fr76l7rz/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-fr76l7rz/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-fr76l7rz/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-fr76l7rz/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-fr76l7rz/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-fr76l7rz/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-fr76l7rz/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-fr76l7rz/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-fr76l7rz/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-fr76l7rz/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-fr76l7rz/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-fr76l7rz/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-fr76l7rz/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-fr76l7rz/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-fr76l7rz/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-fr76l7rz/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-fr76l7rz/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-fr76l7rz/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-fr76l7rz/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-fr76l7rz/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-fr76l7rz/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-fr76l7rz/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-fr76l7rz/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-fr76l7rz/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-fr76l7rz/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-fr76l7rz/Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-fr76l7rz/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-fr76l7rz/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-fr76l7rz/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-fr76l7rz/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-fr76l7rz/private.sb": {
+      "sha256": "3cbd2e6f92e152caccfbef70333f85a86e7f8b92d23ca10026d1f127d4ad7263",
+      "size": 371
+    },
+    "health-kb16h96y/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-kb16h96y/Dump.dll": {
+      "sha256": "09518f4cf9669fe43d720f824b4a6e8f429f0170c4c4788a83c6472689f280e7",
+      "size": 7680
+    },
+    "health-kb16h96y/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-kb16h96y/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-kb16h96y/HealthProbe.dll": {
+      "sha256": "e6b81593e9d547fc90ddb5b8c64a73fe7a5c4eb60baf2312f2385e9a2342d021",
+      "size": 48640
+    },
+    "health-kb16h96y/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-kb16h96y/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-kb16h96y/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-kb16h96y/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-kb16h96y/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-kb16h96y/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-kb16h96y/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-kb16h96y/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-kb16h96y/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-kb16h96y/Observe.dll": {
+      "sha256": "dd7632b6fb99b175d0ff272fe57d4cb90a69a5831804fe9947ba6ab8c1c511fe",
+      "size": 7168
+    },
+    "health-kb16h96y/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-kb16h96y/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-kb16h96y/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-kb16h96y/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-kb16h96y/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-kb16h96y/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-kb16h96y/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-kb16h96y/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-kb16h96y/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-kb16h96y/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-kb16h96y/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-kb16h96y/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-kb16h96y/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-kb16h96y/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-kb16h96y/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-kb16h96y/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-kb16h96y/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-kb16h96y/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-kb16h96y/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-kb16h96y/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-kb16h96y/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-kb16h96y/Terraria.exe": {
+      "sha256": "a4b1e7bebae4feb1a33cc47cb3f2ac246e60ccd00ebb6ff26a709971655556bd",
+      "size": 26592768
+    },
+    "health-kb16h96y/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-kb16h96y/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-kb16h96y/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-kb16h96y/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-kb16h96y/private.sb": {
+      "sha256": "1c3277d4072edaa5641f0687c68a400c989d5f9ca3f249198f2e603ce47eb22e",
+      "size": 371
+    },
+    "health-kb16h96y/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-l56jkuhu/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-l56jkuhu/Dump.dll": {
+      "sha256": "eabbe5eb84b112b98e891a9001426ba7aac1d18219827a832cbb0c761a2772cc",
+      "size": 7680
+    },
+    "health-l56jkuhu/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-l56jkuhu/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-l56jkuhu/HealthProbe.dll": {
+      "sha256": "950c6941d5f97fb6d175c09b0c2537c4028e445b5c9befe7b1ab4083d8e18296",
+      "size": 48640
+    },
+    "health-l56jkuhu/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-l56jkuhu/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-l56jkuhu/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-l56jkuhu/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-l56jkuhu/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-l56jkuhu/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-l56jkuhu/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-l56jkuhu/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-l56jkuhu/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-l56jkuhu/Observe.dll": {
+      "sha256": "d253f5e171fef9edeaf8e0441037389426020066388d528ee231a6863dbe8f51",
+      "size": 9216
+    },
+    "health-l56jkuhu/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-l56jkuhu/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-l56jkuhu/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-l56jkuhu/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-l56jkuhu/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-l56jkuhu/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-l56jkuhu/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-l56jkuhu/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-l56jkuhu/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-l56jkuhu/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-l56jkuhu/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-l56jkuhu/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-l56jkuhu/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-l56jkuhu/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-l56jkuhu/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-l56jkuhu/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-l56jkuhu/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-l56jkuhu/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-l56jkuhu/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-l56jkuhu/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-l56jkuhu/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-l56jkuhu/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-l56jkuhu/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-l56jkuhu/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-l56jkuhu/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-l56jkuhu/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-l56jkuhu/private.sb": {
+      "sha256": "f927b75e4d69fcf21551e8fe20c8213603705138e370876b1ad551f4b1d74a6e",
+      "size": 371
+    },
+    "health-l56jkuhu/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-lt0fi5mr/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-lt0fi5mr/Dump.dll": {
+      "sha256": "1d9675777423ba35c593c1535ee480b7ab5f54993812370b1bdb55ad13da6f2b",
+      "size": 8192
+    },
+    "health-lt0fi5mr/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-lt0fi5mr/Dust.NewDust-100666267.il": {
+      "sha256": "f2bd90ea81990ff5e14b7e462869e70706eec18f1039c63232ee546d1092b69e",
+      "size": 23509
+    },
+    "health-lt0fi5mr/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-lt0fi5mr/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-lt0fi5mr/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-lt0fi5mr/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-lt0fi5mr/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-lt0fi5mr/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-lt0fi5mr/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-lt0fi5mr/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-lt0fi5mr/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-lt0fi5mr/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-lt0fi5mr/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-lt0fi5mr/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-lt0fi5mr/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-lt0fi5mr/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-lt0fi5mr/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-lt0fi5mr/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-lt0fi5mr/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-lt0fi5mr/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-lt0fi5mr/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-lt0fi5mr/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-lt0fi5mr/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-lt0fi5mr/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-lt0fi5mr/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-lt0fi5mr/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-lt0fi5mr/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-lt0fi5mr/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-lt0fi5mr/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-lt0fi5mr/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-lt0fi5mr/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-lt0fi5mr/Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-lt0fi5mr/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-lt0fi5mr/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-lt0fi5mr/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-lt0fi5mr/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-lt0fi5mr/private.sb": {
+      "sha256": "a342b8976e853fc127af17a5b7c778711192d20a8016cbe37ed3cdeecbc64deb",
+      "size": 371
+    },
+    "health-rvs29iyr/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-rvs29iyr/Dump.dll": {
+      "sha256": "e4acf5743b0b1b4bb1626229a263c64c5f5c5e71a12a22e53db53c4212ecd104",
+      "size": 8192
+    },
+    "health-rvs29iyr/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-rvs29iyr/Dust.NewDust-100666267.il": {
+      "sha256": "f2bd90ea81990ff5e14b7e462869e70706eec18f1039c63232ee546d1092b69e",
+      "size": 23509
+    },
+    "health-rvs29iyr/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-rvs29iyr/HealthProbe.dll": {
+      "sha256": "d0d55932eaa9fb70e34dcaba77605adea2cdd84a38f47641cfe7c882c62f9d45",
+      "size": 66048
+    },
+    "health-rvs29iyr/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-rvs29iyr/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-rvs29iyr/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-rvs29iyr/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-rvs29iyr/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-rvs29iyr/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-rvs29iyr/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-rvs29iyr/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-rvs29iyr/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-rvs29iyr/Observe.dll": {
+      "sha256": "27fb8818165f3b0e72fc37433ac5e2a59e20764ce11c8d5afd8ef2b3234e5e3f",
+      "size": 9216
+    },
+    "health-rvs29iyr/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-rvs29iyr/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-rvs29iyr/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-rvs29iyr/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-rvs29iyr/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-rvs29iyr/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-rvs29iyr/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-rvs29iyr/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-rvs29iyr/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-rvs29iyr/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-rvs29iyr/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-rvs29iyr/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-rvs29iyr/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-rvs29iyr/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-rvs29iyr/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-rvs29iyr/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-rvs29iyr/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-rvs29iyr/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-rvs29iyr/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-rvs29iyr/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-rvs29iyr/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-rvs29iyr/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-rvs29iyr/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-rvs29iyr/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-rvs29iyr/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-rvs29iyr/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-rvs29iyr/native.json": {
+      "sha256": "32bbdb924791f34acadd4dfe2d051cc5f84e268b2e42a102ab6ce147fb1c50de",
+      "size": 728053
+    },
+    "health-rvs29iyr/private.sb": {
+      "sha256": "24624dffecc0cca7a4814aad715993c9495861d8b805ff6298940fa366f2f522",
+      "size": 371
+    },
+    "health-rvs29iyr/source/Dump.cs": {
+      "sha256": "866869ad809fcb1df56f894c986a5d3627b8519774dd03191a5f533a4423e692",
+      "size": 1464
+    },
+    "health-rvs29iyr/source/HealthProbe.cs": {
+      "sha256": "565cb0bcf59a606d58304c0fc89d0a7e9c41176523ab04bb75db42222fddb030",
+      "size": 15518
+    },
+    "health-rvs29iyr/source/Observe.cs": {
+      "sha256": "442655cbc9aba3496983cb8a35f8e830e30eeee6e02647e8ebf3c92fb7da8beb",
+      "size": 2002
+    },
+    "health-rvs29iyr/source/build_replay.py": {
+      "sha256": "e2521be690e0dbbb53779fb33faf6549086a396aa5d62e33f118e1d8807ae87f",
+      "size": 2890
+    },
+    "health-rvs29iyr/source/capture.py": {
+      "sha256": "b8bcce33feacd65de15d8b274c1e1323226857ec2267a721f17b7edc693a6dbe",
+      "size": 2862
+    },
+    "health-rvs29iyr/source/replay_only.py": {
+      "sha256": "67ceae13b2911470ee5948bcef65f46fc3be262bf2014aa81af5bd43a7ad38a0",
+      "size": 1122
+    },
+    "health-rvs29iyr/source/safeio.py": {
+      "sha256": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+      "size": 1951
+    },
+    "health-rvs29iyr/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-uhur243c/CombatText.NewText-100664087.il": {
+      "sha256": "df4e3fb2479b81eca367dc3f61b58598efaf8d0967dcced3653ae4f4b5deb858",
+      "size": 650
+    },
+    "health-uhur243c/CombatText.NewText-100664088.il": {
+      "sha256": "86d45f9ee874e1c7eba967aa6f06deb109179511572ba997ca08a108b825487a",
+      "size": 10596
+    },
+    "health-uhur243c/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-uhur243c/Dump.dll": {
+      "sha256": "30ad05f5acc4c0951187cade3fd52a0ac2fd7cce14d832de868c944f13cfb951",
+      "size": 8192
+    },
+    "health-uhur243c/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-uhur243c/Dust.NewDust-100666267.il": {
+      "sha256": "f2bd90ea81990ff5e14b7e462869e70706eec18f1039c63232ee546d1092b69e",
+      "size": 23509
+    },
+    "health-uhur243c/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-uhur243c/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-uhur243c/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-uhur243c/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-uhur243c/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-uhur243c/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-uhur243c/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-uhur243c/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-uhur243c/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-uhur243c/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-uhur243c/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-uhur243c/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-uhur243c/Player.KillMe-100665905.il": {
+      "sha256": "c13a50d5e08fba4813a5624738eca8fc99c5cad8af0ebef669f15d160c6bb5a8",
+      "size": 25210
+    },
+    "health-uhur243c/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-uhur243c/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-uhur243c/Player.StatusFromNPC-100665702.il": {
+      "sha256": "0b8ca4498d2274bd55c98f14eac155bb59409f2eb48f6168053bc06b850153f6",
+      "size": 33482
+    },
+    "health-uhur243c/Player.Update-100665742.il": {
+      "sha256": "351d690545aaaa957ed7403d7b21062800d146c2a3d97fe4d5d984368f3ac200",
+      "size": 451878
+    },
+    "health-uhur243c/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-uhur243c/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-uhur243c/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-uhur243c/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-uhur243c/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-uhur243c/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-uhur243c/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-uhur243c/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-uhur243c/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-uhur243c/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-uhur243c/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-uhur243c/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-uhur243c/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-uhur243c/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-uhur243c/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-uhur243c/Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "health-uhur243c/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-uhur243c/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-uhur243c/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-uhur243c/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-uhur243c/private.sb": {
+      "sha256": "0e76644cb7f54bd8c3a23f04f574e358f6b56188f168df44b7badd54410e06c4",
+      "size": 371
+    },
+    "health-uhur243c/source/Dump.cs": {
+      "sha256": "de346e50c2dc4de3aac6d32f140414d5cfe11856c4eed8513f02cb6d1c2440c4",
+      "size": 1554
+    },
+    "health-uhur243c/source/HealthProbe.cs": {
+      "sha256": "565cb0bcf59a606d58304c0fc89d0a7e9c41176523ab04bb75db42222fddb030",
+      "size": 15518
+    },
+    "health-uhur243c/source/Observe.cs": {
+      "sha256": "442655cbc9aba3496983cb8a35f8e830e30eeee6e02647e8ebf3c92fb7da8beb",
+      "size": 2002
+    },
+    "health-uhur243c/source/build_replay.py": {
+      "sha256": "e2521be690e0dbbb53779fb33faf6549086a396aa5d62e33f118e1d8807ae87f",
+      "size": 2890
+    },
+    "health-uhur243c/source/capture.py": {
+      "sha256": "b8bcce33feacd65de15d8b274c1e1323226857ec2267a721f17b7edc693a6dbe",
+      "size": 2862
+    },
+    "health-uhur243c/source/replay_only.py": {
+      "sha256": "67ceae13b2911470ee5948bcef65f46fc3be262bf2014aa81af5bd43a7ad38a0",
+      "size": 1122
+    },
+    "health-uhur243c/source/run_controls.py": {
+      "sha256": "aff6f47e5e39e3e360ecfd3e08f4583e2fa2e80ace6c37eec3bb1e94b68f7c48",
+      "size": 4904
+    },
+    "health-uhur243c/source/safeio.py": {
+      "sha256": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+      "size": 1951
+    },
+    "health-xnci9ald/CsvHelper.dll": {
+      "sha256": "3d1a08960b8d55c74b088a64d47966fcf77a54a65bc2171f0275ee27bb330f6d",
+      "size": 78848
+    },
+    "health-xnci9ald/Dump.dll": {
+      "sha256": "48613a21a0b62eda1f242435fa9533d812ad97b33deb9b1097d79997d2f2354f",
+      "size": 7680
+    },
+    "health-xnci9ald/Dump.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-xnci9ald/FNA.dll": {
+      "sha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "size": 1090560
+    },
+    "health-xnci9ald/HealthProbe.dll": {
+      "sha256": "b5cc9bb30b0d695330784743951e47525c4cc6329565c7719abe601544bd9eb6",
+      "size": 48640
+    },
+    "health-xnci9ald/HealthProbe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-xnci9ald/Ionic.Zip.CF.dll": {
+      "sha256": "725f244d65ff6d323adc53066cfa02dba3faaf01b6e6c597fe6aea608fd68c0d",
+      "size": 206336
+    },
+    "health-xnci9ald/MP3Sharp.dll": {
+      "sha256": "35172af5900041198f46571d1863e59bdd006c11c888e1fe9313c461e3655808",
+      "size": 156672
+    },
+    "health-xnci9ald/Main.CalculateDamagePlayersTake-100667273.il": {
+      "sha256": "c1e3c6c405bc3654d9d81ab6c77bfac2580ace22e7eaa385fbc1aa0f8809c3b5",
+      "size": 826
+    },
+    "health-xnci9ald/Main.CalculateDamagePlayersTakeInPVP-100667272.il": {
+      "sha256": "3f77132582a0dac79696112a167acf4e3febad782ddd915eaab010ef2e242fba",
+      "size": 420
+    },
+    "health-xnci9ald/Main.DamageVar-100667270.il": {
+      "sha256": "bb89cc69306cddb24d58e57037c9534b2c151a7288f062f2af2bea83e2e28106",
+      "size": 2215
+    },
+    "health-xnci9ald/Mono.Cecil.dll": {
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "size": 361472
+    },
+    "health-xnci9ald/NVorbis.dll": {
+      "sha256": "0eb2650e22cda877f4f4c54240e7515f0fd54a3f9f24b22b86d9231a37319b2c",
+      "size": 82432
+    },
+    "health-xnci9ald/Newtonsoft.Json.dll": {
+      "sha256": "588155340ef9b7aa609b71724679b5356ba2ecdaa31ce1de010ae6bb3436fd07",
+      "size": 522240
+    },
+    "health-xnci9ald/Observe.dll": {
+      "sha256": "f0b1e43d55308fde904a49e1dae027c7e9db5d8e1ea2183af24de4a7579adc90",
+      "size": 9216
+    },
+    "health-xnci9ald/Observe.runtimeconfig.json": {
+      "sha256": "e901732d7fe3233b12b977db2c99839339624e6260b1908df9b4afbfcefb5e19",
+      "size": 99
+    },
+    "health-xnci9ald/Player.AddBuff-100665465.il": {
+      "sha256": "177bbbe85aeeb0ca7f9fe4fd1ee26f387a6f01f4221bd948e1d0f48b08edb23e",
+      "size": 2874
+    },
+    "health-xnci9ald/Player.Hurt-100665899.il": {
+      "sha256": "8634cd3c7b99d9f129053ac0142d2bcb5cfc492af129f53a610da708e7a26068",
+      "size": 51449
+    },
+    "health-xnci9ald/Player.HurtLifeRegen-100665669.il": {
+      "sha256": "df4b5afa0db6e7b948e0f230a7edb6662fadc9d307358f7cd95e64aea6556ac4",
+      "size": 1653
+    },
+    "health-xnci9ald/Player.PlayHurtSound-100665900.il": {
+      "sha256": "2e36fb3d831f845236d51aa9fc0d1ed573100ec3a88188f15f6885b4637ca0cc",
+      "size": 14149
+    },
+    "health-xnci9ald/Player.SetOrRequestSpectating-100665625.il": {
+      "sha256": "7433d18a3bad095d6bae226f523bf2d5a1e8d89a7531f6f4e905425ee86d397b",
+      "size": 3031
+    },
+    "health-xnci9ald/Player.UpdateLifeRegen-100665668.il": {
+      "sha256": "fed24b776c98403b65df8423125a9b4a02ad38631e5ed91bdbc5f571b39afa4f",
+      "size": 40304
+    },
+    "health-xnci9ald/Player.Update_NPCCollision-100665799.il": {
+      "sha256": "80f15648ff549fe0c85db0651bd5e797f06bee6ae186bd0424466dda46f61cd4",
+      "size": 15205
+    },
+    "health-xnci9ald/Player.fields": {
+      "sha256": "1a026e70b2429f1164cb559df90c037950888a6ad42cbaf7ef47495cbf040dda",
+      "size": 58664
+    },
+    "health-xnci9ald/RailSDK.Net.dll": {
+      "sha256": "67a8c47c3366be8d661470e1bf2fe9db9329f7a383c240320a786fece876de95",
+      "size": 566784
+    },
+    "health-xnci9ald/ReLogic.dll": {
+      "sha256": "06495da4a47931ee6ddd4b817c12f16c2b28802edd1875846f678a508daa1a68",
+      "size": 176640
+    },
+    "health-xnci9ald/SoundEngine.PlaySound-100678987.il": {
+      "sha256": "9d9fd4380b030dd7c5d0eff7df995cb6e49e68c17cad6ebd2edd678f0abb0af7",
+      "size": 725
+    },
+    "health-xnci9ald/SoundEngine.PlaySound-100678988.il": {
+      "sha256": "b95663897f539be6af825d152bbaab0b126ebdccfbb4b897e8e35e9da444e481",
+      "size": 784
+    },
+    "health-xnci9ald/SoundEngine.PlaySound-100678989.il": {
+      "sha256": "fcb11e693d1b86e937a739a746b3d2915ab25cff92af62ab969e7ff33863f1d1",
+      "size": 1059
+    },
+    "health-xnci9ald/SoundEngine.PlaySound-100678990.il": {
+      "sha256": "f8e342c5557f50c70336b981b46181ca2d32a8158d1f83bad41df10b73b974dc",
+      "size": 966
+    },
+    "health-xnci9ald/SoundEngine.fields": {
+      "sha256": "a3f8c0b2bb37389625517172767445f8a8e79f7b603222cb4641eb77daa1a6dc",
+      "size": 282
+    },
+    "health-xnci9ald/SoundEngine.get_IsAudioSupported-100678981.il": {
+      "sha256": "8caa448b9ff98fdb32ebaaaf839c7b5996d895bd1e34fe14a3dde7a63462c0c9",
+      "size": 172
+    },
+    "health-xnci9ald/SoundEngine.set_IsAudioSupported-100678982.il": {
+      "sha256": "04f4325d183df61360da652099b5b46e3ae4b40179ca8c6c91040b76232ac84f",
+      "size": 227
+    },
+    "health-xnci9ald/Steamworks.NET.dll": {
+      "sha256": "7ea3fb92edce2b606f9f8695483e1c20270470a63af3aed1b30a20a1be9fcbfc",
+      "size": 387584
+    },
+    "health-xnci9ald/SteelSeriesEngineWrapper.dll": {
+      "sha256": "4ce15bef7981b85915d6366468524998047d8a2175495854a9bf8845a113db8a",
+      "size": 104960
+    },
+    "health-xnci9ald/System.Security.Permissions.dll": {
+      "sha256": "ec27c1eea2ddd18929b07fc6094dd374ce38bc25d110a21dcc77b6373346f4ea",
+      "size": 114448
+    },
+    "health-xnci9ald/Terraria.exe": {
+      "sha256": "2aded7bc49bc3badbff85c680d0571d02b5311060b71d3c6409add3afec9ed8e",
+      "size": 27000832
+    },
+    "health-xnci9ald/ValueTuple.dll": {
+      "sha256": "a2152aa98f7ff2a7c934a192f6c46016ef4400c2035f0cfa177fedb219b7b9e2",
+      "size": 79496
+    },
+    "health-xnci9ald/font-provenance.json": {
+      "sha256": "0a580c78ad0678a85fca689a86a91da49e98ed832639cc2f37c69b4e429448a0",
+      "size": 774
+    },
+    "health-xnci9ald/fonts.json": {
+      "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4",
+      "size": 5241922
+    },
+    "health-xnci9ald/input-integrity.json": {
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "size": 1216
+    },
+    "health-xnci9ald/native.json": {
+      "sha256": "cd8d397ccc38bdb45bbd57346cdeb9ee461e2c740f120abf2c89d322a8c7ff01",
+      "size": 32672807
+    },
+    "health-xnci9ald/private.sb": {
+      "sha256": "f3530e3e3c34efad124b9b002aa0bba5648a756a3d728e1e30547062f7725937",
+      "size": 371
+    },
+    "health-xnci9ald/vanilla-Terraria.exe": {
+      "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "size": 26597376
+    },
+    "meta-with-dust.log": {
+      "sha256": "325f7ba41cef5040481f77e63a15260476a77d120c757a473cfa05294a452cfa",
+      "size": 136
+    },
+    "meta.log": {
+      "sha256": "67a2cf81c099ca9341c43b5605a776d4cf476346c86ed3410bac65d1785b13ab",
+      "size": 136
+    },
+    "module-build.log": {
+      "sha256": "2d24836a5756381580535c087303b4be6d2cc34926d2bff0af1b30b7d9ef72e8",
+      "size": 332
+    },
+    "module-final-lean.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "native-first.log": {
+      "sha256": "162c5795816250ea572745d6f1cdc5ae0c3cfb407b1f97f1241841c6ca514c60",
+      "size": 108
+    },
+    "native-second.log": {
+      "sha256": "162c5795816250ea572745d6f1cdc5ae0c3cfb407b1f97f1241841c6ca514c60",
+      "size": 108
+    },
+    "native-third.log": {
+      "sha256": "c6bd661640e72becacecedd6a02834cc2a2a947497c7e532dedaeef16773b7f2",
+      "size": 278
+    },
+    "replay-build-receipt.json": {
+      "sha256": "f3b161a85fa47f477e2f57db95471546f04d4e2d5f71c4c99ff4b0e547260f30",
+      "size": 4838
+    },
+    "replay-build.log": {
+      "sha256": "ce4a7fc2349dd388def1dbb63375d2274ed4b4de8e0aaa5c61457c89344dfad8",
+      "size": 383
+    },
+    "replay-lean-build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "replay-link.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "replay-only.log": {
+      "sha256": "58504ba52a6194606e4abdafac382f67fccb750cae11cd2fd7a337ccd69683f8",
+      "size": 378
+    },
+    "replay_only.py": {
+      "sha256": "67ceae13b2911470ee5948bcef65f46fc3be262bf2014aa81af5bd43a7ad38a0",
+      "size": 1122
+    },
+    "run_controls.py": {
+      "sha256": "630f47d61534d2cc7af674131cbcf239ee32a368096ba2cec63d969607f33c8f",
+      "size": 5025
+    },
+    "safeio.py": {
+      "sha256": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+      "size": 1951
+    },
+    "tested-source/Lean4Terria/OriginalCollision.lean": {
+      "sha256": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+      "size": 13890
+    },
+    "tested-source/Lean4Terria/OriginalCombat/Dust.lean": {
+      "sha256": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+      "size": 6867
+    },
+    "tested-source/Lean4Terria/OriginalCombatText.lean": {
+      "sha256": "4394727de94e100779357ed22cc93ef20d040be94bf4df6932397ccc35ef157d",
+      "size": 13322
+    },
+    "tested-source/Lean4Terria/OriginalCombatTextChannel.lean": {
+      "sha256": "311120a84ca637146498b7dc6a60461d3732feb4e6dd7f5f3e5f16e6c120bf4f",
+      "size": 1395
+    },
+    "tested-source/Lean4Terria/OriginalForestChatLayout.lean": {
+      "sha256": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+      "size": 30524
+    },
+    "tested-source/Lean4Terria/OriginalPlayerHurtText.lean": {
+      "sha256": "61958dc51a1eb1e241de6c60224c2a19df410a7a3135853ebe43a549aa1e793d",
+      "size": 6605
+    },
+    "tested-source/Lean4Terria/OriginalWorld.lean": {
+      "sha256": "3b277f3c95955a950197d9f424f4306395e71bef108c904a55b0d59073d8dcba",
+      "size": 42869
+    },
+    "tested-source/Lean4Terria/UnifiedRandom.lean": {
+      "sha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+      "size": 2486
+    },
+    "validate.py": {
+      "sha256": "3d23d1fc8331f57c8c49e996926089a021240f14c48097ef50f8dfdefcb68f7d",
+      "size": 3388
+    },
+    "validation.log": {
+      "sha256": "dd1852c06b1680b05805738d3805051e67c57d924f2082243f9562f1fb9f0a9e",
+      "size": 1202
+    }
+  }
+}

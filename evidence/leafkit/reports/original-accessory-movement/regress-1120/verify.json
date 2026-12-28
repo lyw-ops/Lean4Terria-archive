@@ -1,0 +1,306 @@
+{
+ "leaf": ".lake/original-accessory-movement",
+ "time": "2026-11-20T15:53:02",
+ "format": "legacy+adapter",
+ "defects": [
+  "evidence hash mismatch: .lake/original-accessory-movement/ReplayTraj.lean (.lake/original-accessory-movement/build-r10/receipt.json.units[9].sourceSha256)",
+  "negatives claim total=38 but results have 42",
+  "negatives claim DETECTED=33 but results have 37",
+  "mutant refresh-autojump-dropped not re-run: mutant source 114c90a91fa9 != recorded ee1090dabb08 (formal source moved since the run?)",
+  "mutant wallslide-epsilon not re-run: mutant source 2e3ece47b25a != recorded ccea8ead54c8 (formal source moved since the run?)",
+  "mutant gfx-offset-clamp-30 not re-run: mutant source e1e2121cc366 != recorded 3634d7daaf3c (formal source moved since the run?)",
+  "mutant ceiling-stop-0.02 not re-run: mutant source 4cc12bd21d59 != recorded 3005c60c4715 (formal source moved since the run?)"
+ ],
+ "notes": [
+  "replay traj-arm64-bi0woftv reports refusals/skips: outOfScope Lean4Terria.OriginalAccessoryMovement.OutOfScope.state \"head and feet straddle a float binade\": 50",
+  "replay traj-arm64-9q1wdh1n reports refusals/skips: outOfScope Lean4Terria.OriginalAccessoryMovement.OutOfScope.state \"head and feet straddle a float binade\": 44",
+  "replay traj-arm64-a84mwq6_ reports refusals/skips: outOfScope Lean4Terria.OriginalAccessoryMovement.OutOfScope.state \"head and feet straddle a float binade\": 24",
+  "mutant jumpBoost-speed-6.5 not re-run: mutant source 0683eeaa40de != recorded a0b0a1a7e7ad (formal source moved since the run?)",
+  "mutant eoc-dash-speed-14 not re-run: mutant source 0373283e2997 != recorded df5f74333194 (formal source moved since the run?)",
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalAccessoryMovement.lean:26: `runSoundDelay`) are not modelled; they draw `Main.rand` and do not feed )",
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalAccessoryMovement.lean:82: | _ => none)",
+  "scan Float64: 1 (e.g. Lean4Terria/OriginalAccessoryMovement.lean:218: let height (factor : Float) : Int := (Float.ofInt p.jumpHeight * factor))"
+ ],
+ "reject": [
+  "formal source Lean4Terria/OriginalAccessoryMovement.lean not bound to a matching hash in the manifests",
+  "formal source changed: Lean4Terria/OriginalAccessoryMovement.lean",
+  "undeclared surviving mutant conveyor-gfx-threshold-3",
+  "mutant refresh-assigns recorded DETECTED but now SURVIVED"
+ ],
+ "holes": {
+  "gfx-offset-clamp-30": "declared in RELEASE.json",
+  "ceiling-stop-0.02": "declared in RELEASE.json"
+ },
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 29,
+  "unbound": 66,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-accessory-movement/build-r10/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 8,
+   "evidence/MISMATCH": 1,
+   "evidence/ok": 5,
+   "formal/MISMATCH": 1,
+   "toolchain/ok": 14
+  },
+  "problems": [
+   {
+    "where": "RELEASE.json.moduleSha256",
+    "path": "Lean4Terria/OriginalAccessoryMovement.lean",
+    "expected": "e761969b425e2a07192be5c9e6f5c73a06229405d7f54e0a5d4627ad42e35489",
+    "category": "formal",
+    "guessed": false,
+    "status": "MISMATCH",
+    "actual": "ecdb1819d680128a7ac1c99668dbb849d810a3621ec5295b78fc94045ca9ed97"
+   },
+   {
+    "where": ".lake/original-accessory-movement/build-r10/receipt.json.units[9].sourceSha256",
+    "path": ".lake/original-accessory-movement/ReplayTraj.lean",
+    "expected": "d1575a615529573d78093787532d87829273d11511d9068e5b96466a7e89ccc4",
+    "category": "evidence",
+    "guessed": false,
+    "status": "MISMATCH",
+    "actual": "7eb72ec99eeec68b417fc9d1dbcda8e34ba8ec51ebc2bf033bfa274a19997e8f"
+   }
+  ],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.originalExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.evidenceBuild.receiptSha256",
+    "sha256": "6074159abd5e093fa110f6601092c5cfe36792e8be6c4ac78268b1e0f8770a9c"
+   },
+   {
+    "json": "RELEASE.json.evidenceBuild.executableSha256",
+    "sha256": "dfcdadcddb094d33b2dfcadd5bb07d3d91cf9ca7a5b6f6aaf244757bdbb48277"
+   },
+   {
+    "json": "RELEASE.json.replaySha256",
+    "sha256": "d1575a615529573d78093787532d87829273d11511d9068e5b96466a7e89ccc4"
+   },
+   {
+    "json": "RELEASE.json.probeSha256",
+    "sha256": "c19a4b4ded45adad57abb3643a6c510dec49d9d6a87a4147a33f322d1e2f1a92"
+   },
+   {
+    "json": "RELEASE.json.captureSha256",
+    "sha256": "43752ad45cddcf19af46fbbd46d555c7135aeeb296820339d8333c7d8823a013"
+   },
+   {
+    "json": "RELEASE.json.fontsTxtSha256",
+    "sha256": "1f5b6e6160760986e60ee149c90ba5689dd2962bbec12b53cf34a1a683c006ce"
+   },
+   {
+    "json": "RELEASE.json.fontsJsonSha256",
+    "sha256": "ec4512c73fe481326c8abb57602b83d13d0a3880d1e3f46df4038f0651dfa7e4"
+   },
+   {
+    "json": "RELEASE.json.buildScriptSha256",
+    "sha256": "9207147cdd63677ef292cac20707b3eb4b247e4f5596c37236f81bdf9da74287"
+   },
+   {
+    "json": "RELEASE.json.negativesScriptSha256",
+    "sha256": "8a49dd5ea806addec3197edf34f678c0394ea505d20e6abe207bc282956c96f3"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-arm64-bi0woftv.corpusSha256",
+    "sha256": "a536885a0ed5a64fff466e9e7ae12d124a51ae9b2d5fbd310873929dfe0c7e28"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-arm64-bi0woftv.probeSourceSha256",
+    "sha256": "c19a4b4ded45adad57abb3643a6c510dec49d9d6a87a4147a33f322d1e2f1a92"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-x86_64-xi6qv38l.corpusSha256",
+    "sha256": "a536885a0ed5a64fff466e9e7ae12d124a51ae9b2d5fbd310873929dfe0c7e28"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-x86_64-xi6qv38l.probeSourceSha256",
+    "sha256": "c19a4b4ded45adad57abb3643a6c510dec49d9d6a87a4147a33f322d1e2f1a92"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-arm64-9q1wdh1n.corpusSha256",
+    "sha256": "f9c288d079b60a37ee7bdb6452d0f697ce22827ac5e48db6d5ec1f0b5e515232"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-arm64-9q1wdh1n.probeSourceSha256",
+    "sha256": "285c1e245403db2f2f4e69f9c97b9e047ec53e1eca7040579a7daf18ec5ab440"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-x86_64-47rxab0r.corpusSha256",
+    "sha256": "f9c288d079b60a37ee7bdb6452d0f697ce22827ac5e48db6d5ec1f0b5e515232"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-x86_64-47rxab0r.probeSourceSha256",
+    "sha256": "285c1e245403db2f2f4e69f9c97b9e047ec53e1eca7040579a7daf18ec5ab440"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-arm64-a84mwq6_.corpusSha256",
+    "sha256": "a903f50e1aefcdacf997c22c1b2820cf8553b4d9b658223f99af821ad2a9d932"
+   },
+   {
+    "json": "RELEASE.json.corpora.traj-arm64-a84mwq6_.probeSourceSha256",
+    "sha256": "4a5e7d4d3ef1ee0852a4351606ec60296c5981a642cfbdba3580e34b20198f8b"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "traj-arm64-bi0woftv",
+   "exe": ".lake/original-accessory-movement/build-r10/ReplayTraj",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 5,
+   "missingExpected": [],
+   "refusals": [
+    "outOfScope Lean4Terria.OriginalAccessoryMovement.OutOfScope.state \"head and feet straddle a float binade\": 50"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-arm64-9q1wdh1n",
+   "exe": ".lake/original-accessory-movement/build-r10/ReplayTraj",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 5,
+   "missingExpected": [],
+   "refusals": [
+    "outOfScope Lean4Terria.OriginalAccessoryMovement.OutOfScope.state \"head and feet straddle a float binade\": 44"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "traj-arm64-a84mwq6_",
+   "exe": ".lake/original-accessory-movement/build-r10/ReplayTraj",
+   "bound": true,
+   "rc": 0,
+   "summary": "TOTAL failures 0",
+   "expected": 5,
+   "missingExpected": [],
+   "refusals": [
+    "outOfScope Lean4Terria.OriginalAccessoryMovement.OutOfScope.state \"head and feet straddle a float binade\": 24"
+   ],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-accessory-movement/negatives.ndjson",
+  "total": 42,
+  "counts": {
+   "DETECTED": 37,
+   "SURVIVED": 3,
+   "HOLE": 2
+  },
+  "reruns": [
+   {
+    "name": "refresh-autojump-dropped",
+    "recorded": "SURVIVED",
+    "exe": "negatives-run2b/refresh-autojump-dropped/build/ReplayTraj",
+    "status": "UNREBUILDABLE",
+    "why": "mutant source 114c90a91fa9 != recorded ee1090dabb08 (formal source moved since the run?)"
+   },
+   {
+    "name": "wallslide-epsilon",
+    "recorded": "SURVIVED",
+    "exe": "negatives-run2b/wallslide-epsilon/build/ReplayTraj",
+    "status": "UNREBUILDABLE",
+    "why": "mutant source 2e3ece47b25a != recorded ccea8ead54c8 (formal source moved since the run?)"
+   },
+   {
+    "name": "gfx-offset-clamp-30",
+    "recorded": "HOLE",
+    "exe": "negatives-run2b/gfx-offset-clamp-30/build/ReplayTraj",
+    "status": "UNREBUILDABLE",
+    "why": "mutant source e1e2121cc366 != recorded 3634d7daaf3c (formal source moved since the run?)"
+   },
+   {
+    "name": "ceiling-stop-0.02",
+    "recorded": "HOLE",
+    "exe": "negatives-run2b/ceiling-stop-0.02/build/ReplayTraj",
+    "status": "UNREBUILDABLE",
+    "why": "mutant source 4cc12bd21d59 != recorded 3005c60c4715 (formal source moved since the run?)"
+   },
+   {
+    "name": "conveyor-gfx-threshold-3",
+    "recorded": "SURVIVED",
+    "exe": "negatives-run2b/conveyor-gfx-threshold-3/build/ReplayTraj",
+    "rebuilt": "kit-scratch",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "jumpBoost-speed-6.5",
+    "recorded": "DETECTED",
+    "exe": "negatives-run2b/jumpBoost-speed-6.5/build/ReplayTraj",
+    "status": "UNREBUILDABLE",
+    "why": "mutant source 0683eeaa40de != recorded a0b0a1a7e7ad (formal source moved since the run?)"
+   },
+   {
+    "name": "eoc-dash-speed-14",
+    "recorded": "DETECTED",
+    "exe": "negatives-run2b/eoc-dash-speed-14/build/ReplayTraj",
+    "status": "UNREBUILDABLE",
+    "why": "mutant source 0373283e2997 != recorded df5f74333194 (formal source moved since the run?)"
+   },
+   {
+    "name": "refresh-assigns",
+    "recorded": "DETECTED",
+    "exe": "negatives-run2b/refresh-assigns/build/ReplayTraj",
+    "rebuilt": "kit-scratch",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "CHANGED"
+   }
+  ],
+  "equivalenceChecks": {
+   "wallslide-epsilon": {
+    "rc": 0,
+    "tail": "checked 33554432 float32 g in [0.0625,1): 0 differences\n"
+   }
+  },
+  "equivalent": {
+   "refresh-autojump-dropped": "declared in RELEASE.json",
+   "wallslide-epsilon": "-g + 1E-05f and -g + nextafter(1E-05f) are bit-identical for every float32 g in [0.0625, 1) (exhaustive)"
+  },
+  "rerunCount": 8
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalAccessoryMovement.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalAccessoryMovement.lean:26: `runSoundDelay`) are not modelled; they draw `Main.rand` and do not feed back into movement."
+    ]
+   },
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalAccessoryMovement.lean:82: | _ => none"
+    ]
+   },
+   "Float64": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalAccessoryMovement.lean:218: let height (factor : Float) : Int := (Float.ofInt p.jumpHeight * factor).toInt32.toInt"
+    ]
+   }
+  },
+  "allowed": 1
+ },
+ "verdict": "REJECT",
+ "seconds": 31
+}

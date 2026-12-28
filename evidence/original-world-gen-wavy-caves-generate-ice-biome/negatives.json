@@ -1,0 +1,257 @@
+{
+ "_plan": "tier float: >=15 controls over >=5 categories incl float>=2; arm64 + x86_64",
+ "mutants": [
+  {
+   "name": "wavy-dontstarve-gate",
+   "kind": "flag",
+   "why": "pass 014 only runs for the Don't Starve seed",
+   "old": "if !e.dontStarve then return rng",
+   "new": "if e.dontStarve then return rng"
+  },
+  {
+   "name": "wavy-remix-divisor",
+   "kind": "constant",
+   "why": "remixWorld divides the cave count by 3",
+   "old": "num1 := num1 / 3",
+   "new": "num1 := num1 / 4"
+  },
+  {
+   "name": "wavy-scale-const",
+   "kind": "float constant",
+   "why": "cave count scales with (maxTilesX / 4200)^2",
+   "old": "Float.ofInt e.maxTilesX.toInt / 4200.0",
+   "new": "Float.ofInt e.maxTilesX.toInt / 4201.0"
+  },
+  {
+   "name": "wavy-count-const",
+   "kind": "float constant",
+   "why": "35 caves on a small world",
+   "old": "conv e.nanToInt (35.0 * f0)",
+   "new": "conv e.nanToInt (36.0 * f0)"
+  },
+  {
+   "name": "wavy-y-bound",
+   "kind": "boundary",
+   "why": "start row drawn in [surface+100, UnderworldLayer-100)",
+   "old": "let hi : Int32 := (e.maxTilesY - 200) - 100",
+   "new": "let hi : Int32 := (e.maxTilesY - 200) - 101"
+  },
+  {
+   "name": "wavy-spacing",
+   "kind": "constant",
+   "why": "minimum distance between cave start rows is 80",
+   "old": "let num3 : Int32 := 80",
+   "new": "let num3 : Int32 := 81"
+  },
+  {
+   "name": "wavy-x-margin",
+   "kind": "constant",
+   "why": "caves start 80 tiles inside the world",
+   "old": "let n8 : Int32 := 80",
+   "new": "let n8 : Int32 := 81"
+  },
+  {
+   "name": "wavy-amp",
+   "kind": "arith",
+   "why": "amplitude is 12 + Next(3,6)",
+   "old": "Float.ofInt (12 + ra).toInt",
+   "new": "Float.ofInt (13 + ra).toInt"
+  },
+  {
+   "name": "wavy-freq",
+   "kind": "float constant",
+   "why": "frequency is 0.25 + NextDouble()",
+   "old": "let freq : Float := 0.25 + dd",
+   "new": "let freq : Float := 0.5 + dd"
+  },
+  {
+   "name": "wavy-steps-bound",
+   "kind": "boundary",
+   "why": "steps = Next(300,500)",
+   "old": "nextRange rng 300 500",
+   "new": "nextRange rng 300 501"
+  },
+  {
+   "name": "wavy-sin-rate",
+   "kind": "float constant",
+   "why": "sine phase advances 0.1 per step",
+   "old": "* 0.1 * v7 * freq",
+   "new": "* 0.11 * v7 * freq"
+  },
+  {
+   "name": "wavy-v6-floor",
+   "kind": "float constant",
+   "why": "amplitude factor clamp floor 0.5",
+   "old": "fmin 2.0 (fmax 0.5",
+   "new": "fmin 2.0 (fmax 0.6"
+  },
+  {
+   "name": "wavy-v7-step",
+   "kind": "float constant",
+   "why": "frequency factor step 0.02",
+   "old": "(-0.5 + db) * 0.02",
+   "new": "(-0.5 + db) * 0.03"
+  },
+  {
+   "name": "wavy-direction",
+   "kind": "compare",
+   "why": "caves in the right half walk left",
+   "old": "let goLeft : Bool := x0 > e.maxTilesX / 2",
+   "new": "let goLeft : Bool := x0 < e.maxTilesX / 2"
+  },
+  {
+   "name": "wavy-grow-compare",
+   "kind": "compare",
+   "why": "first n5 steps grow the width",
+   "old": "let inGrow : Bool := n11 < n5",
+   "new": "let inGrow : Bool := n11 ≤ n5"
+  },
+  {
+   "name": "wavy-shrink-compare",
+   "kind": "compare",
+   "why": "last n5 steps shrink the width",
+   "old": "let inShrink : Bool := !(n11 < steps - n5)",
+   "new": "let inShrink : Bool := !(n11 ≤ steps - n5)"
+  },
+  {
+   "name": "wavy-y-shift",
+   "kind": "arith",
+   "why": "the centre line is lowered by (old + new width) / 4",
+   "old": "posY := posY - Float.ofInt ((n15 + n9) / 4).toInt",
+   "new": "posY := posY - Float.ofInt ((n15 + n9) / 3).toInt"
+  },
+  {
+   "name": "wavy-inworld-fluff",
+   "kind": "boundary",
+   "why": "KillTile only inside InWorld(x, y, 20)",
+   "old": "if inWorld e px py 20 then",
+   "new": "if inWorld e px py 21 then"
+  },
+  {
+   "name": "wavy-kill-draws",
+   "kind": "callee",
+   "why": "genRand samples consumed inside KillTile advance the generator",
+   "old": "rng := advance rng draws",
+   "new": "rng := rng"
+  },
+  {
+   "name": "ice-lim",
+   "kind": "boundary",
+   "why": "rows run up to lavaLine - 140 inclusive",
+   "old": "let lim : Int := (num1 - 140).toInt",
+   "new": "let lim : Int := (num1 - 139).toInt"
+  },
+  {
+   "name": "ice-first-bound",
+   "kind": "boundary",
+   "why": "first Next(160,200) of the dirt/ice boundary",
+   "old": "let (r0, rngA) ← nextRange rng 160 200",
+   "new": "let (r0, rngA) ← nextRange rng 160 201"
+  },
+  {
+   "name": "ice-remix-const",
+   "kind": "constant",
+   "why": "remix worlds use maxTilesY - 250",
+   "old": "num1 := e.maxTilesY - 250",
+   "new": "num1 := e.maxTilesY - 251"
+  },
+  {
+   "name": "ice-left-drift",
+   "kind": "boundary",
+   "why": "left edge drifts by Next(-4,4)",
+   "old": "nextRange rng (-4) 4",
+   "new": "nextRange rng (-4) 5"
+  },
+  {
+   "name": "ice-order",
+   "kind": "order",
+   "why": "left edge is drawn before the right edge",
+   "old": "    let (a, rngC) ← nextRange rng (-4) 4\n    rng := rngC\n    num2 := num2 + a\n    let (b, rngD) ← nextRange rng (-3) 5\n    rng := rngD\n    num3 := num3 + b",
+   "new": "    let (b, rngD) ← nextRange rng (-3) 5\n    rng := rngD\n    num3 := num3 + b\n    let (a, rngC) ← nextRange rng (-4) 4\n    rng := rngC\n    num2 := num2 + a"
+  },
+  {
+   "name": "ice-smooth-first",
+   "kind": "branch",
+   "why": "smoothing with the previous row starts at row 1",
+   "old": "    if i > 0 then",
+   "new": "    if i > 1 then"
+  },
+  {
+   "name": "ice-smooth-div",
+   "kind": "arith",
+   "why": "smoothing averages with /2",
+   "old": "snowMinX (i - 1))) / 2",
+   "new": "snowMinX (i - 1))) / 3"
+  },
+  {
+   "name": "ice-dungeon-compare",
+   "kind": "compare",
+   "why": "dungeonSide < Right selects the left-shifting branch",
+   "old": "if e.dungeonSide < e.dungeonSideRight then",
+   "new": "if e.dungeonSide ≤ e.dungeonSideRight then"
+  },
+  {
+   "name": "ice-shift-size",
+   "kind": "constant",
+   "why": "left shift by one tile",
+   "old": "        num2 := num2 - 1\n",
+   "new": "        num2 := num2 - 2\n"
+  },
+  {
+   "name": "ice-wall",
+   "kind": "constant",
+   "why": "wall 2 becomes wall 40",
+   "old": "{ t with wall := 40 }",
+   "new": "{ t with wall := 41 }"
+  },
+  {
+   "name": "ice-stone",
+   "kind": "constant",
+   "why": "stone becomes ice 161",
+   "old": "{ t with type := 161 }",
+   "new": "{ t with type := 162 }"
+  },
+  {
+   "name": "ice-type-set",
+   "kind": "branch",
+   "why": "type 23 (corrupt grass) becomes snow",
+   "old": "ty == 2 || ty == 23 || ty == 40",
+   "new": "ty == 2 || ty == 40"
+  },
+  {
+   "name": "ice-row-branch",
+   "kind": "compare",
+   "why": "rows above num0 convert one cell, below carve a column",
+   "old": "      if i < num0 then",
+   "new": "      if i ≤ num0 then"
+  },
+  {
+   "name": "ice-num4-start",
+   "kind": "constant",
+   "why": "column depth starts at 10",
+   "old": "let mut num4 : Int32 := 10",
+   "new": "let mut num4 : Int32 := 11"
+  },
+  {
+   "name": "ice-num4-cap",
+   "kind": "boundary",
+   "why": "depth cap 50",
+   "old": "else if num4 > 50 then",
+   "new": "else if num4 > 51 then"
+  },
+  {
+   "name": "ice-snowbottom",
+   "kind": "state",
+   "why": "snowBottom is raised to the row",
+   "old": "if snowBottom < i then snowBottom := i",
+   "new": "if snowBottom < i then snowBottom := i + 1"
+  },
+  {
+   "name": "ice-snowtop-float",
+   "kind": "float",
+   "why": "snowTop = (int)worldSurface",
+   "old": "let snowTop ← conv e.nanToInt e.worldSurface",
+   "new": "let snowTop ← conv e.nanToInt (e.worldSurface + 1.0)"
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "leaf": ".lake/original-town-npc-ai",
+ "time": "2026-11-21T00:04:42",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "replay arm64 reports refusals/skips: PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 7, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 12 1, boundary Lean",
+  "replay x86_64 reports refusals/skips: PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 7, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 12 1, boundary Lean",
+  "scan comment-marker: 6 (e.g. Lean4Terria/OriginalTownNpcAI.lean:28: ## Boundaries (`Stop.boundary`; the caller must then run the original for this fr)",
+  "scan Float64: 9 (e.g. Lean4Terria/OriginalTownNpcAI.lean:208: frameCounter : Float := 0)"
+ ],
+ "reject": [],
+ "holes": {
+  "danger-range-200": "UNREACHABLE in scope. AI_007 IL_13b2..13d1: V_19 = 200f only when NPCID.Sets.DangerDetectRange[type] == -1. The formal update accepts only townNPC && aiStyle == 7 && !unsupportedType; per the native table (survey of all 4 captures) and SetDefaults of every id (leafkit NPC export), the only townNPC a"
+ },
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 519,
+  "unbound": 34,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-town-npc-ai/builds/b2/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 9,
+   "evidence/ok": 504,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "864fd2686515295262945d7ef10264b2405290540ac3da6025ec5f90041128ab"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "6ce87826b1911042d95302b4c093f13f47e83be2b94d32e6055a2e67927f9869"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "7e8cedbb2138f65ab3e0390d06b5ece0100c33f409a0aedb53b6f96bb35a581f"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "4dadd8e957169a8cce530b5ce741ba538a2ea05027f6f04aa817b24f9a53a6ad"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "1f0f9ca51fce93e42951cedd1d9d4d4aab20c972990ff0ccaa49f940d7f4e50e"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "2e10e7f91630bee280e1f73aaded771173d247df7cf882a15e209df52e712e85"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-arm64-20261120-111240.corpusSha256",
+    "sha256": "83f5bba25586fd2e7e4fbd06e2a7ff396a15e157044adca8de90c33d96e35dea"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-arm64-20261120-111240.probeSourceSha256",
+    "sha256": "e1792c0d392719978c2d58be6b0d7fe1f2c508addbfae6bc8239e7ab6ebe8c88"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-arm64-20261120-111240.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-arm64-20261120-111240.patchedTerrariaExeSha256",
+    "sha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/extra-arm64-20261120-234357.corpusSha256",
+    "sha256": "ae1d28b319e3304927947435f5d65bd678e1844fd1b8d856e9d449ee57a6b1a5"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/extra-arm64-20261120-234357.probeSourceSha256",
+    "sha256": "a11539526019ec77303aa0a5074a7ec40ec4c962769c76bc5a3755fc5f03c543"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/extra-arm64-20261120-234357.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/extra-arm64-20261120-234357.patchedTerrariaExeSha256",
+    "sha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-x86_64-20261120-111535.corpusSha256",
+    "sha256": "83f5bba25586fd2e7e4fbd06e2a7ff396a15e157044adca8de90c33d96e35dea"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-x86_64-20261120-111535.probeSourceSha256",
+    "sha256": "e1792c0d392719978c2d58be6b0d7fe1f2c508addbfae6bc8239e7ab6ebe8c88"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-x86_64-20261120-111535.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/main-x86_64-20261120-111535.patchedTerrariaExeSha256",
+    "sha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/extra-x86_64-20261120-234853.corpusSha256",
+    "sha256": "ae1d28b319e3304927947435f5d65bd678e1844fd1b8d856e9d449ee57a6b1a5"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-town-npc-ai/captures/extra-x86_64-20261120-234853.probeSourceSha256",
+    "sha256": "a11539526019ec77303aa0a5074a7ec40ec4c962769c76bc5a3755fc5f03c543"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-town-npc-ai/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 7, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 12 1, boundary Lean"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-town-npc-ai/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 7, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 12 1, boundary Lean"
+   ],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-town-npc-ai/negatives/n4/results.json",
+  "total": 67,
+  "counts": {
+   "DETECTED": 64,
+   "SURVIVED": 2,
+   "HOLE": 1
+  },
+  "reruns": [
+   {
+    "name": "walk-overspeed-x-only",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-town-npc-ai/negatives/n4/walk-overspeed-x-only/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "walk-turn-localAI3",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-town-npc-ai/negatives/n4/walk-turn-localAI3/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "danger-range-200",
+    "recorded": "HOLE",
+    "exe": ".lake/original-town-npc-ai/negatives/n4/danger-range-200/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "walk-speed-max",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-town-npc-ai/negatives/n4/walk-speed-max/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 1: day-wander-17 frame 16 npc 0: position.X Lean 1153248461 native 1153248051; input \"day-wander-17\"",
+    "status": "SAME"
+   },
+   {
+    "name": "danger-flee-wait",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-town-npc-ai/negatives/n4/danger-flee-wait/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 30: danger-17 frame 1 npc 0: ai[1] Lean 1128923136 native 1130037248; input \"danger-17\"",
+    "status": "SAME"
+   },
+   {
+    "name": "emote-talk-frame-16",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-town-npc-ai/negatives/n4/emote-talk-frame-16/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 122: random-86 frame 735 npc 2: frame.Y Lean 17 native 0; input \"random-86\"",
+    "status": "SAME"
+   }
+  ],
+  "equivalenceChecks": {
+   "walk-overspeed-x-only": {
+    "rc": 0,
+    "tail": "s `* 0.8` on y inside that statement\nPASS bits(0.0 * 0.8f) == bits(0.0) == 0x00000000\nPASS bits(-0.0 * 0.8f) == bits(-0.0) == 0x80000000\nPASS nonzero subnormal / normal / NaN patterns are not zero\nOK\n"
+   },
+   "walk-turn-localAI3": {
+    "rc": 0,
+    "tail": "t, at the level of the `if`, overwrites localAI3 := -1 unconditionally\nPASS formal: the drowning path (V_70) stops at the liquid boundary before the turn\nPASS mutant changes only the dead constant\nOK\n"
+   }
+  },
+  "equivalent": {
+   "walk-overspeed-x-only": "inside `if velocity.y == 0` the only binary32 values equal to zero are +0/-0, and ±0 * 0.8f keeps the bits, so dropping `* 0.8` on y stores the same state (IL_26bb: guard velocity.Y != 0f, then Vector",
+   "walk-turn-localAI3": "dead store: the turn at the remembered x stores localAI[3] = V_78 (180) and the next statement (IL_2a90 → IL_2ad6, not drowning) overwrites localAI[3] = -1f; the drowning path (V_70) is the liquid bou"
+  },
+  "rerunCount": 6,
+  "mutantKinds": [
+   [
+    "walk-speed-max",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "walk-accel",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "walk-overspeed-x-only",
+    "order",
+    "SURVIVED"
+   ],
+   [
+    "walk-left-clamp-sane",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "walk-timer-home-pull",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "walk-home-range",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "walk-end-draw-order",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "walk-stuck-30",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "walk-stuck-gravity",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "walk-turn-localAI3",
+    "constant",
+    "SURVIVED"
+   ],
+   [
+    "walk-localAI3-reset",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "fall-guard-solids",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "fall-guard-wait",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "jump-6",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "jump-5",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "jump-step-20",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "jump-ahead-15",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "door-roll-10",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "door-ignore-gohome",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "door-ai1-80",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "door-open-frame-left",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "door-close-distance",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "door-close-frame-roll",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "door-close-ignores-occupant",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "idle-friction",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "idle-start-walk",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "idle-turn-80",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "idle-home-25",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "gohome-ignores-night",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "gohome-direction",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "teleport-ignores-players",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "teleport-y-offset",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "sit-duration",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "rest-spot-range",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "danger-range-200",
+    "constant",
+    "HOLE"
+   ],
+   [
+    "danger-flee-wait",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "danger-flee-speed",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "talk-direction",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "talk-ai1-300",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "tail-chat-300",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "tail-pause-skipped",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "tail-talk-1200",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "tail-sit-walking-only",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "tail-attack-chance",
+    "rounding",
+    "DETECTED"
+   ],
+   [
+    "tail-chat-hoisted",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "frame-walk-speed",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "frame-walk-base",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "frame-airborne-row",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "frame-sit-row",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "frame-sprite-follows",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "gravity-floor-quarter",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "gfx-ease",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "vx-deadzone",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "breath-regain",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "platform-fall-16",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "stairfall-night",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "hit-above-001",
+    "constant float",
+    "DETECTED"
+   ],
+   [
+    "nurse-debuff-100",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "nurse-debuff-60",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "nurse-boss1-3x",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "nurse-boss3-before-boss2",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "nurse-dialog-quarter",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "nurse-keeps-potion-sickness",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "nurse-refusal-roll",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "nurse-healeffect-amount",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "stepup-ignored-table-unused",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "emote-talk-frame-16",
+    "boundary",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalTownNpcAI.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 6,
+    "first": [
+     "Lean4Terria/OriginalTownNpcAI.lean:28: ## Boundaries (`Stop.boundary`; the caller must then run the original for this frame)",
+     "Lean4Terria/OriginalTownNpcAI.lean:77: - `TileID.Sets.IgnoredByNpcStepUp` (`Collision.StepUp`, special checks mode 1).",
+     "Lean4Terria/OriginalTownNpcAI.lean:507: - `Collision.EmptyTile(x, y, ignoreTiles)`.",
+     "Lean4Terria/OriginalTownNpcAI.lean:519: kills tiles and is a boundary).",
+     "Lean4Terria/OriginalTownNpcAI.lean:623: - `NPC.AI_007_TryForcingSitting(floorX, floorY)` (types 638, 656 and town slimes are unsupported).",
+     "Lean4Terria/OriginalTownNpcAI.lean:1640: not modelled."
+    ]
+   },
+   "Float64": {
+    "count": 9,
+    "first": [
+     "Lean4Terria/OriginalTownNpcAI.lean:208: frameCounter : Float := 0",
+     "Lean4Terria/OriginalTownNpcAI.lean:448: let tt (x y : Float) : Int × Int := (x.toInt32.toInt >>> 4, y.toInt32.toInt >>> 4)",
+     "Lean4Terria/OriginalTownNpcAI.lean:1300: private def fmod (a b : Float) : Float := a - (a / b).floor * b",
+     "Lean4Terria/OriginalTownNpcAI.lean:1376: let ladder : List (Float × Int) := [(10, 0), (16, top - 5), (22, top - 4), (28, top - 5), (34, top - 4), (40, top - 5)]",
+     "Lean4Terria/OriginalTownNpcAI.lean:1377: let ladder2 : List (Float × Int) := [(70, top - 4), (76, top - 5), (82, top - 4), (88, top - 5), (94, top - 4), (100, top - 5)]",
+     "Lean4Terria/OriginalTownNpcAI.lean:1378: let ladder3 : List (Float × Int) := [(130, top - 4), (136, top - 5), (142, top - 4), (148, top - 5), (154, top - 4), (160, top - 5)]",
+     "Lean4Terria/OriginalTownNpcAI.lean:1379: let pick (l : List (Float × Int)) : Option Int := (l.find? (fun (lim, _) => fc < lim)).map (·.2)",
+     "Lean4Terria/OriginalTownNpcAI.lean:1396: let speed : Float := 6"
+    ]
+   }
+  },
+  "allowed": 1
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 67,
+  "categories": {
+   "boundary": 13,
+   "constant": 34,
+   "flag": 11,
+   "float": 5,
+   "order": 8
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 259
+}

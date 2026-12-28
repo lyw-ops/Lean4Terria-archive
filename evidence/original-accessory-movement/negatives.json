@@ -1,0 +1,298 @@
+{
+ "mutants": [
+  {
+   "name": "jumpBoost-speed-6.5",
+   "kind": "constant float",
+   "why": "family jumpheight",
+   "old": "Float32.ofBits 0x40D051EC",
+   "new": "Float32.ofBits 0x40D00000"
+  },
+  {
+   "name": "jumpBoost-height-19",
+   "kind": "constant float",
+   "why": "family jumpheight",
+   "old": "max p.jumpHeight 20",
+   "new": "max p.jumpHeight 19"
+  },
+  {
+   "name": "jumpSpeedBoost-dropped",
+   "kind": "constant float",
+   "why": "family jumpheight",
+   "old": "return { p with jumpSpeed := p.jumpSpeed + p.jumpSpeedBoost }",
+   "new": "return p"
+  },
+  {
+   "name": "blizzard-height-1.4",
+   "kind": "state flag",
+   "why": "family doublejump",
+   "old": "| 2 => ({ p.performing with blizzard := true }, height 1.5)",
+   "new": "| 2 => ({ p.performing with blizzard := true }, height 1.4)"
+  },
+  {
+   "name": "cloud-height-0.7",
+   "kind": "state flag",
+   "why": "family doublejump",
+   "old": "| _ => ({ p.performing with cloud := true }, height 0.75)",
+   "new": "| _ => ({ p.performing with cloud := true }, height 0.7)"
+  },
+  {
+   "name": "sandstorm-height-x2",
+   "kind": "state flag",
+   "why": "family doublejump",
+   "old": "| 1 => ({ p.performing with sandstorm := true }, p.jumpHeight * 3)",
+   "new": "| 1 => ({ p.performing with sandstorm := true }, p.jumpHeight * 2)"
+  },
+  {
+   "name": "fart-height-x3",
+   "kind": "state flag",
+   "why": "family doublejump",
+   "old": "| 3 => ({ p.performing with fart := true }, p.jumpHeight * 2)",
+   "new": "| 3 => ({ p.performing with fart := true }, p.jumpHeight * 3)"
+  },
+  {
+   "name": "sail-height-1.2",
+   "kind": "state flag",
+   "why": "family doublejump",
+   "old": "| 4 => ({ p.performing with sail := true }, height 1.25)",
+   "new": "| 4 => ({ p.performing with sail := true }, height 1.2)"
+  },
+  {
+   "name": "extra-jump-priority",
+   "kind": "order",
+   "why": "family doublejump",
+   "old": "if c.sandstorm then 1 else if c.blizzard then 2",
+   "new": "if c.blizzard then 2 else if c.sandstorm then 1"
+  },
+  {
+   "name": "refresh-autojump-dropped",
+   "kind": "branch flag",
+   "why": "equivalent: ResetEffects clears justJumped and the jump block sets it only under sliding || vy == 0 (leaf.json equivalent)",
+   "old": "if vy == 0 || p.sliding || (p.autoJump && p.justJumped) then p := refreshDoubleJumps p",
+   "new": "if vy == 0 || p.sliding then p := refreshDoubleJumps p"
+  },
+  {
+   "name": "air-clear-dropped",
+   "kind": "state",
+   "why": "family doublejump",
+   "old": "    p := { p with canJumpAgain := kept }",
+   "new": "    p := { p with canJumpAgain := c }"
+  },
+  {
+   "name": "cancel-visuals-dropped",
+   "kind": "branch state",
+   "why": "family doublejump",
+   "old": "if p.body.jump == 0 then p := cancelJumpVisuals p",
+   "new": "if false then p := cancelJumpVisuals p"
+  },
+  {
+   "name": "wall-jump-direction",
+   "kind": "branch",
+   "why": "family jump",
+   "old": "Float32.ofInt (3 * -p.slideDir)",
+   "new": "Float32.ofInt (3 * p.slideDir)"
+  },
+  {
+   "name": "hold-jump-speed",
+   "kind": "float arith",
+   "why": "family jump",
+   "old": "y := -p.jumpSpeed * gravDir },",
+   "new": "y := -p.jumpSpeed * gravDir * 0.9 },"
+  },
+  {
+   "name": "run-boost-sandstorm",
+   "kind": "constant arith",
+   "why": "family boost",
+   "old": "maxRunSpeed := p.maxRunSpeed * 2 }",
+   "new": "maxRunSpeed := p.maxRunSpeed * 1.5 }"
+  },
+  {
+   "name": "run-boost-blizzard",
+   "kind": "constant arith",
+   "why": "family boost",
+   "old": "p := { p with runAcceleration := p.runAcceleration * 3, maxRunSpeed := p.maxRunSpeed * 1.5 }",
+   "new": "p := { p with runAcceleration := p.runAcceleration * 2, maxRunSpeed := p.maxRunSpeed * 1.5 }"
+  },
+  {
+   "name": "sandstorm-flag-dropped",
+   "kind": "constant arith",
+   "why": "family boost",
+   "old": "then { p with sandStorm := true }",
+   "new": "then p"
+  },
+  {
+   "name": "sandstorm-turn-lock",
+   "kind": "flag",
+   "why": "family boost",
+   "old": "(canTurn := !p.sandStorm)",
+   "new": "(canTurn := true)"
+  },
+  {
+   "name": "dash-speed-16",
+   "kind": "constant",
+   "why": "family dash",
+   "old": "Float32.ofBits 0x41873333",
+   "new": "Float32.ofBits 0x41800000"
+  },
+  {
+   "name": "eoc-dash-speed-14",
+   "kind": "constant",
+   "why": "family dash",
+   "old": "Float32.ofBits 0x41680000",
+   "new": "Float32.ofBits 0x41600000"
+  },
+  {
+   "name": "dash-decay-0.99",
+   "kind": "constant",
+   "why": "family dash",
+   "old": "Float32.ofBits 0x3F7DF3B6",
+   "new": "Float32.ofBits 0x3F7D70A4"
+  },
+  {
+   "name": "dash-delay-21",
+   "kind": "constant",
+   "why": "family dash",
+   "old": "Float32.ofBits 0x3F75C28F, 20)",
+   "new": "Float32.ofBits 0x3F75C28F, 21)"
+  },
+  {
+   "name": "double-tap-window-14",
+   "kind": "constant",
+   "why": "family dash",
+   "old": "else p := { p with dashTime := 15 }",
+   "new": "else p := { p with dashTime := 14 }"
+  },
+  {
+   "name": "dash-wall-halving-dropped",
+   "kind": "branch",
+   "why": "family dash",
+   "old": "p := setVx p (p.body.velocity.x / 2)",
+   "new": "p := setVx p (p.body.velocity.x)"
+  },
+  {
+   "name": "eoc-timer-14",
+   "kind": "constant",
+   "why": "family dash",
+   "old": "if p.dash == 2 then p := { p with eocDash := 15 }",
+   "new": "if p.dash == 2 then p := { p with eocDash := 14 }"
+  },
+  {
+   "name": "wallslide-epsilon",
+   "kind": "float epsilon",
+   "why": "equivalent: -g + 1E-05f and -g + nextafter(1E-05f) are bit-identical for every float32 g in [0.0625,1) (leaf.json equivalent)",
+   "old": "Float32.ofBits 0x3727C5AC",
+   "new": "Float32.ofBits 0x3727C5AD"
+  },
+  {
+   "name": "claws-slide-speed",
+   "kind": "boundary",
+   "why": "family wall",
+   "old": "Float32.ofBits 0x3F000000 * gd",
+   "new": "Float32.ofBits 0x3ECCCCCD * gd"
+  },
+  {
+   "name": "wall-upper-tile-dropped",
+   "kind": "branch",
+   "why": "wall-slide at a short wall's top edge (scenario 7)",
+   "old": "&& w.solid x.toInt32.toInt (y.toInt32.toInt - 1)",
+   "new": ""
+  },
+  {
+   "name": "ninja-gear-additive",
+   "kind": "table constant",
+   "why": "family equip",
+   "old": "| 984 => some ({ e with spikedBoots := 2 }",
+   "new": "| 984 => some ({ e with spikedBoots := e.spikedBoots + 2 }"
+  },
+  {
+   "name": "tiger-gear-plus1",
+   "kind": "table constant",
+   "why": "family equip",
+   "old": "| 976 => some ({ e with spikedBoots := e.spikedBoots + 2 }, x)",
+   "new": "| 976 => some ({ e with spikedBoots := e.spikedBoots + 1 }, x)"
+  },
+  {
+   "name": "flurry-boots-dropped",
+   "kind": "table constant",
+   "why": "family equip",
+   "old": "| 1579 | 3200 => some",
+   "new": "| 3200 => some"
+  },
+  {
+   "name": "horseshoe-balloon-no-fall",
+   "kind": "table constant",
+   "why": "family equip",
+   "old": "let horseshoe (e : Effects) : Effects := { e with jumpBoost := true, noFallDmg := true,",
+   "new": "let horseshoe (e : Effects) : Effects := { e with jumpBoost := true, noFallDmg := false,"
+  },
+  {
+   "name": "release-flags-swapped",
+   "kind": "flag order",
+   "why": "family frame",
+   "old": "releaseRight := !input.right, releaseLeft := !input.left",
+   "new": "releaseRight := !input.left, releaseLeft := !input.right"
+  },
+  {
+   "name": "move-speed-not-on-max",
+   "kind": "flag state",
+   "why": "family frame",
+   "old": "maxRunSpeed := p.maxRunSpeed * p.moveSpeed }",
+   "new": "maxRunSpeed := p.maxRunSpeed }"
+  },
+  {
+   "name": "gfx-offset-clamp-30",
+   "kind": "boundary constant",
+   "why": "the +-32 gfxOffY clamp acts only above 32 after easing: start-9 cases inject gfxOffY beyond +-34",
+   "old": "let g := if g > 32 then 32 else if g < -32 then -32 else g",
+   "new": "let g := if g > 30 then 30 else if g < -30 then -30 else g"
+  },
+  {
+   "name": "ceiling-stop-0.02",
+   "kind": "constant",
+   "why": "unreachable in scope: the 0.01 stop needs Collision.up at Update IL_8d5d, which SlopeCollision's final TileCollision clears unless a slope tile is involved (leaf.json holes)",
+   "old": "velocity := { body.velocity with y := 0.01 * gravityDir }",
+   "new": "velocity := { body.velocity with y := 0.02 * gravityDir }"
+  },
+  {
+   "name": "fall-ignores-horseshoe",
+   "kind": "callee flag",
+   "why": "family fall",
+   "old": "noFallDmg := p.noFallDmg, gravityFactor := gf }",
+   "new": "noFallDmg := false, gravityFactor := gf }"
+  },
+  {
+   "name": "velocity-clamp-16",
+   "kind": "float arith",
+   "why": "family finish",
+   "old": "  body := { body with gfxOffY := g }",
+   "new": "  body := { body with gfxOffY := g, velocity := ⟨max (-16) (min 16 body.velocity.x), body.velocity.y⟩ }"
+  },
+  {
+   "name": "conveyor-round-trip-dropped",
+   "kind": "float rounding",
+   "why": "family finish",
+   "old": "    body := { body with position := { body.position with y := (body.position.y + 5) - 5 } }",
+   "new": "    body := body"
+  },
+  {
+   "name": "conveyor-gfx-threshold-3",
+   "kind": "boundary float compare",
+   "why": "needs 2 < |gfxOffY| <= 3 at IL_8c80 with y just below 2^10: start-9 cases (injected gfxOffY ~3.x, hitbox top 1018..1023.5)",
+   "old": "if !(body.gfxOffY.abs > 2) then",
+   "new": "if !(body.gfxOffY.abs > 3) then"
+  },
+  {
+   "name": "resize-round-trip-dropped",
+   "kind": "float rounding",
+   "why": "family frame",
+   "old": "position := { p.body.position with y := feet - 42 }",
+   "new": "position := p.body.position"
+  },
+  {
+   "name": "refresh-assigns",
+   "kind": "state",
+   "why": "family doublejump",
+   "old": "{ p with canJumpAgain := { cloud := c.cloud || h.cloud, sandstorm := c.sandstorm || h.sandstorm,",
+   "new": "{ p with canJumpAgain := { cloud := h.cloud, sandstorm := h.sandstorm,"
+  }
+ ]
+}

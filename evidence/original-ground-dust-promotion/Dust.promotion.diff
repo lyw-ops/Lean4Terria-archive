@@ -1,0 +1,79 @@
+--- .lake/original-ground-dust-promotion/Dust.before.lean	2026-11-19 10:41:58
++++ Lean4Terria/OriginalCombat/Dust.lean	2026-11-19 10:41:58
+@@ -14,7 +14,10 @@
+ 
+ structure DustPool where
+   viewport : Option Viewport := none
++  /-- Physical allocation slots; the desktop pool has 6000. -/
+   capacity : Nat := 6000
++  /-- `Main.maxDustToDraw`, independent of physical allocation capacity. -/
++  drawBudget : Nat := 6000
+   occupied : Array Bool := #[]
+   density : Float32 := 0
+   enabled : Bool := true
+@@ -54,8 +57,9 @@
+     slots.set! particle.slot true
+   { pool with occupied }
+ 
+-/-- Ordinary type 4, 5, 7 and 26 dust in `UpdateDust`, after its creation phase.
+-These particles advance freely through the dry tiles without drawing RNG. -/
++/-- The ordinary `UpdateDust` tail, after creation. Existing callers also use
++this for types 4, 5 and 26; the basic ground lifecycle audit additionally covers
++0, 1, 2, 7, 8, 9, 10 and 11. No RNG is drawn. -/
+ def DustParticle.advance (dust : DustParticle) (view : Viewport) : Option DustParticle := do
+   let position := dust.position + dust.velocity
+   let velocity : Vector :=
+@@ -71,8 +75,9 @@
+ def DustParticle.drawColors (dust : DustParticle) (light : UInt32) : UInt32 × UInt32 :=
+   let channel := fun (color shift : UInt32) => (color >>> shift) &&& 255
+   let opacity := single (255 - dust.request.alpha) / 255
+-  let rgb := fun shift => ((channel light shift).toFloat32 * opacity).toUInt32 <<< shift
+-  let alpha := ((channel light 0).toNat - dust.request.alpha.toNat).toUInt32
++  let clamp := fun (v : Int) => (max 0 (min 255 v)).toNat.toUInt32
++  let rgb := fun shift => clamp (((channel light shift).toFloat32 * opacity).toInt64.toInt) <<< shift
++  let alpha := clamp ((channel light 0).toNat - dust.request.alpha)
+   let base := rgb 24 ||| rgb 16 ||| rgb 8 ||| alpha
+   let overlay := fun shift =>
+     ((channel dust.request.color shift).toNat + (channel base shift).toNat - 255).toUInt32 <<< shift
+@@ -99,11 +104,11 @@
+   let slot := (pool.occupied.findIdx? (!·)).getD pool.occupied.size
+   if slot ≥ pool.capacity then return (pool, none, random)
+   let (bound, keepZero) :=
+-    if slot.toFloat > pool.capacity.toFloat * 0.9 then (4, true)
+-    else if slot.toFloat > pool.capacity.toFloat * 0.8 then (3, true)
+-    else if slot.toFloat > pool.capacity.toFloat * 0.7 then (2, false)
+-    else if slot.toFloat > pool.capacity.toFloat * 0.6 then (4, false)
+-    else if slot.toFloat > pool.capacity.toFloat * 0.5 then (5, false)
++    if slot.toFloat > pool.drawBudget.toFloat * 0.9 then (4, true)
++    else if slot.toFloat > pool.drawBudget.toFloat * 0.8 then (3, true)
++    else if slot.toFloat > pool.drawBudget.toFloat * 0.7 then (2, false)
++    else if slot.toFloat > pool.drawBudget.toFloat * 0.6 then (4, false)
++    else if slot.toFloat > pool.drawBudget.toFloat * 0.5 then (5, false)
+     else (0, false)
+   let mut stream := random
+   if bound != 0 then
+@@ -128,4 +133,24 @@
+   let density := if bound == 0 then 0 else pool.density
+   return ({ pool with occupied, density }, some particle, random)
+ 
++/-- Ordinary basic ground dust covered by the desktop lifecycle/DrawDust audit.
++Default fadeIn=0, fullBright=false, shader=null and customData=null are assumed. -/
++def supportsBasicGround (typeId : Nat) : Bool :=
++  #[0,1,2,7,8,9,10,11].contains typeId
++
++/-- Update the eight supported ordinary ground types once and clear their slots
++at/above `Main.maxDustToDraw`. Other types pass through unchanged so their
++existing specialized update dispatch remains the caller's responsibility. -/
++def advanceParticles (particles : Array DustParticle) (drawBudget : Nat) (view : Viewport) : Array DustParticle :=
++  particles.filterMap fun particle =>
++    if !supportsBasicGround particle.request.typeId then some particle
++    else if particle.slot < drawBudget then particle.advance view else none
++
++/-- Rebuild occupancy from ALL live particles in the shared physical pool.
++The caller supplies density: this desktop UpdateDust tail resets it to zero;
++DrawDust leaves it unchanged. Do not pass only one particle cohort here. -/
++def DustPool.withLiveParticles (pool : DustPool) (particles : Array DustParticle)
++    (density : Float32) : DustPool :=
++  ({pool with occupied := Array.replicate pool.capacity false, density}).occupy particles
++
+ end Lean4Terria.OriginalForestGuideArrow

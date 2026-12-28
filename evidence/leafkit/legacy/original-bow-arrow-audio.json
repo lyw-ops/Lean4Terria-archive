@@ -1,0 +1,78 @@
+{
+ "_comment": "leafkit verify adapter for OriginalPlayerArrows v2 revision 2 (RELEASE.json written by original-bow-arrow-audio/release_arrows_v2_rev2.py). Replays: rel-arrows on the silent corpora (original-player-arrows/), rel-audio on the audible corpora. The 31 controls come from controls/arrows/results.json (index of r1 sound mutants built with ReplayAudio.lean + g1 v1 mutants on the v2 source built with ReplayPlayerArrows.lean); the mutant executables are taken from the lk gc archive, a rebuild uses ReplayAudio.lean (g1 mutants need ReplayPlayerArrows.lean: see the index field `driver`). The earlier v2.0 RELEASE of this module stays in original-player-arrows/.",
+ "formal": [
+  "Lean4Terria/OriginalPlayerArrows.lean"
+ ],
+ "module": "Lean4Terria.OriginalPlayerArrows",
+ "driver": ".lake/original-bow-arrow-audio/ReplayAudio.lean",
+ "tier": "float",
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "manifests": [
+  "RELEASE.json"
+ ],
+ "receipts": [
+  ".lake/original-bow-arrow-audio/builds/rel-arrows/receipt.json",
+  ".lake/original-bow-arrow-audio/builds/rel-audio/receipt.json",
+  ".lake/original-bow-arrow-audio/builds/rel-bow/receipt.json"
+ ],
+ "sums": [],
+ "replay": [
+  {
+   "name": "silent-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+   "args": [
+    ".lake/original-player-arrows/mono-arm64-6y__ycee/native.json"
+   ],
+   "expectRelease": "runs.silent-arm64.stdoutTail"
+  },
+  {
+   "name": "silent-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+   "args": [
+    ".lake/original-player-arrows/mono-x86_64-c9n8x8sf/native.json"
+   ],
+   "expectRelease": "runs.silent-x86_64.stdoutTail"
+  },
+  {
+   "name": "audio-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "args": [
+    ".lake/original-bow-arrow-audio/mono-arm64-scuukt3i/native.json"
+   ],
+   "expectRelease": "runs.audio-arm64.stdoutTail"
+  },
+  {
+   "name": "audio-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "args": [
+    ".lake/original-bow-arrow-audio/mono-x86_64-uhaapfv9/native.json"
+   ],
+   "expectRelease": "runs.audio-x86_64.stdoutTail"
+  }
+ ],
+ "negatives": {
+  "results": "controls/arrows/results.json",
+  "exe": "{exe}",
+  "exeSha": "executableSha256",
+  "mutantSource": "{src}",
+  "argsList": [
+   [
+    ".lake/original-player-arrows/mono-arm64-6y__ycee/native.json"
+   ],
+   [
+    ".lake/original-bow-arrow-audio/mono-arm64-scuukt3i/native.json"
+   ]
+  ],
+  "driver": ".lake/original-bow-arrow-audio/ReplayAudio.lean",
+  "module": "Lean4Terria.OriginalPlayerArrows",
+  "timeout": 900,
+  "equivalent": {},
+  "claims": {
+   "total": 31,
+   "DETECTED": 31
+  }
+ }
+}

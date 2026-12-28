@@ -1,0 +1,22 @@
+[
+  {
+    "action": "ClearRain",
+    "activeCount": 751
+  },
+  {
+    "action": "NewRainForced",
+    "activeCount": 751
+  },
+  {
+    "action": "NewRain",
+    "activeCount": 749,
+    "alpha": 1,
+    "water": 13
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 751,
+    "selected": false,
+    "lightPattern": true
+  }
+]

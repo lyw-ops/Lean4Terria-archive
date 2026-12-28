@@ -1,0 +1,4 @@
+727c727
+<     clickDisabledMs := 200
+---
+>     clickDisabledMs := 0

@@ -1,0 +1,4 @@
+91b260f71d345f94d3fe4d0084836fcd617bba582d0ad29b6a0ee6bc95c31799  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/tile-effect-flags-block-pickup/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+db8b6926a04b4c2352f3374ea4729a35a7d748d3f54666b5d8f859785485e55b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/tile-effect-flags-block-pickup/OriginalPickupSound.olean
+d6f49c302d35e5ba1db982c46fc7653154f405a8120c779867b92f47c09a2c2c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/tile-effect-flags-block-pickup/replay

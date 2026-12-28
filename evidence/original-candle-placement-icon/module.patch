@@ -1,0 +1,33 @@
+--- OriginalCandlePlacement.before.lean
++++ Lean4Terria/OriginalCandlePlacement.lean
+@@ -47,6 +47,30 @@
+ /-- `Player.tileRangeX`, `Player.tileRangeY` (`DefaultTileRangeX/Y`) and `tileBoost + blockRange`
+ as `PlaceThing_Tiles` passes them to `IsInTileInteractionRange(…, TileReachCheckSettings.Simple, …)`. -/
+ def inReach (body : Body) (cell : Cell) : Bool := inToolRange body cell 5 3 0
++
++/-- Inputs at `PlaceThing` / `PlaceThing_Tiles`, after `ItemCheck` has turned an
++empty, finished selected item to air (IL_0783..07a3). `target` is the raw tile
++target, even when UI input filtering prevents an actual use. The ordinary
++unbuffed mouse path has tileBoost/blockRange zero, as in `advance` below. -/
++structure CursorIconInput where
++  body : Body
++  item : UInt16
++  target : Option Cell
++  /-- The actual `ItemCheck_OwnerOnlyCode` call was reached. The caller owns
++  the local-player/CCed/JustDroppedAnItem/IsAllowedToHoldItems/mount gates. -/
++  ownerCodeReached : Bool := true
++  noBuilding : Bool := false
++  /-- The actual `SmartCursorHelper.TileTargetDesired()` result. -/
++  tileTargetDesired : Bool := true
++
++/-- Whether this candle's placement caller writes `cursorItemIconEnabled = true`
++(`PlaceThing_Tiles` IL_004f). This is a write request: `false` preserves existing
++UI/hover state, and `true` only changes Enabled. ID, Text, Push and Reversed are
++not written. It precedes all placement-success, occupied-cell, liquid, item-time,
++animation and use-button checks, so none of those are gates here. -/
++def enableCursorIcon (input : CursorIconInput) : Bool :=
++  input.ownerCodeReached && !input.noBuilding && isCandleItem input.item &&
++    input.target.any (inReach input.body) && input.tileTargetDesired
+ 
+ /-- `TileID.Sets.BreakableWhenPlacing`. -/
+ private def breakableWhenPlacing (id : UInt16) : Bool :=

@@ -1,0 +1,4 @@
+54f48dd067b10c0d6c45546e5ee5ccdcc03f47470c1f8826f67b15949b37bc06  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-animation-bound-ignored/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+43a025bbeb393b7456118e3d784a4994b2602586794f0ad09b28475437d91c58  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-animation-bound-ignored/OriginalHeldItemLight.olean
+78a4daf05ad37a19095617dd82dc898d00c1b9733531a7e61cdf49b435053402  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-animation-bound-ignored/replay

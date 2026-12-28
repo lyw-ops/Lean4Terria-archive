@@ -1,0 +1,7290 @@
+[
+ {
+  "name": "copper_reach_hold_copper_ore",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 101,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 75,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 8,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copper_reach_boundary_iron_ore",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 102,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    212,
+    159,
+    6
+   ],
+   [
+    205,
+    157,
+    6
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "hold_far",
+    "frames": 30,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 3,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copper_power_meteorite_demonite_hellstone",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 103,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    37
+   ],
+   [
+    204,
+    159,
+    22
+   ],
+   [
+    205,
+    159,
+    58
+   ],
+   [
+    203,
+    158,
+    56
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copper_accumulate_decay_iron_gold",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 104,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    6
+   ],
+   [
+    204,
+    159,
+    8
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 30,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 45,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 70,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 12,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copper_blocks_stone_dirt_grass_tin",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 105,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    1
+   ],
+   [
+    204,
+    159,
+    0
+   ],
+   [
+    205,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    166
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "copper_underworld_hellstone",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 106,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   5398.0
+  ],
+  "box": [
+   198,
+   335,
+   212,
+   341
+  ],
+  "tiles": [
+   [
+    192,
+    340,
+    1
+   ],
+   [
+    193,
+    340,
+    1
+   ],
+   [
+    194,
+    340,
+    1
+   ],
+   [
+    195,
+    340,
+    1
+   ],
+   [
+    196,
+    340,
+    1
+   ],
+   [
+    197,
+    340,
+    1
+   ],
+   [
+    198,
+    340,
+    1
+   ],
+   [
+    199,
+    340,
+    1
+   ],
+   [
+    200,
+    340,
+    1
+   ],
+   [
+    201,
+    340,
+    1
+   ],
+   [
+    202,
+    340,
+    1
+   ],
+   [
+    203,
+    340,
+    1
+   ],
+   [
+    204,
+    340,
+    1
+   ],
+   [
+    205,
+    340,
+    1
+   ],
+   [
+    206,
+    340,
+    1
+   ],
+   [
+    207,
+    340,
+    1
+   ],
+   [
+    208,
+    340,
+    1
+   ],
+   [
+    209,
+    340,
+    1
+   ],
+   [
+    210,
+    340,
+    1
+   ],
+   [
+    203,
+    339,
+    58
+   ],
+   [
+    204,
+    339,
+    58
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 50,
+    "hold": true,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold2",
+    "frames": 40,
+    "hold": true,
+    "target": [
+     204,
+     339
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 5,
+    "hold": false,
+    "target": [
+     204,
+     339
+    ]
+   }
+  ]
+ },
+ {
+  "name": "iron_reach_hold_copper_ore",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 107,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 75,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 8,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "iron_reach_boundary_iron_ore",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 108,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    212,
+    159,
+    6
+   ],
+   [
+    205,
+    157,
+    6
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "hold_far",
+    "frames": 30,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 3,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "iron_power_meteorite_demonite_hellstone",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 109,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    37
+   ],
+   [
+    204,
+    159,
+    22
+   ],
+   [
+    205,
+    159,
+    58
+   ],
+   [
+    203,
+    158,
+    56
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "iron_accumulate_decay_iron_gold",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 110,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    6
+   ],
+   [
+    204,
+    159,
+    8
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 30,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 45,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 70,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 12,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "iron_blocks_stone_dirt_grass_tin",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 111,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    1
+   ],
+   [
+    204,
+    159,
+    0
+   ],
+   [
+    205,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    166
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "iron_underworld_hellstone",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 112,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   5398.0
+  ],
+  "box": [
+   198,
+   335,
+   212,
+   341
+  ],
+  "tiles": [
+   [
+    192,
+    340,
+    1
+   ],
+   [
+    193,
+    340,
+    1
+   ],
+   [
+    194,
+    340,
+    1
+   ],
+   [
+    195,
+    340,
+    1
+   ],
+   [
+    196,
+    340,
+    1
+   ],
+   [
+    197,
+    340,
+    1
+   ],
+   [
+    198,
+    340,
+    1
+   ],
+   [
+    199,
+    340,
+    1
+   ],
+   [
+    200,
+    340,
+    1
+   ],
+   [
+    201,
+    340,
+    1
+   ],
+   [
+    202,
+    340,
+    1
+   ],
+   [
+    203,
+    340,
+    1
+   ],
+   [
+    204,
+    340,
+    1
+   ],
+   [
+    205,
+    340,
+    1
+   ],
+   [
+    206,
+    340,
+    1
+   ],
+   [
+    207,
+    340,
+    1
+   ],
+   [
+    208,
+    340,
+    1
+   ],
+   [
+    209,
+    340,
+    1
+   ],
+   [
+    210,
+    340,
+    1
+   ],
+   [
+    203,
+    339,
+    58
+   ],
+   [
+    204,
+    339,
+    58
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 50,
+    "hold": true,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold2",
+    "frames": 40,
+    "hold": true,
+    "target": [
+     204,
+     339
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 5,
+    "hold": false,
+    "target": [
+     204,
+     339
+    ]
+   }
+  ]
+ },
+ {
+  "name": "gold_reach_hold_copper_ore",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 113,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 75,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 8,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "gold_reach_boundary_iron_ore",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 114,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    212,
+    159,
+    6
+   ],
+   [
+    205,
+    157,
+    6
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "hold_far",
+    "frames": 30,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 3,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "gold_power_meteorite_demonite_hellstone",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 115,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    37
+   ],
+   [
+    204,
+    159,
+    22
+   ],
+   [
+    205,
+    159,
+    58
+   ],
+   [
+    203,
+    158,
+    56
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "gold_accumulate_decay_iron_gold",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 116,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    6
+   ],
+   [
+    204,
+    159,
+    8
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 30,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 45,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 70,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 12,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "gold_blocks_stone_dirt_grass_tin",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 117,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    1
+   ],
+   [
+    204,
+    159,
+    0
+   ],
+   [
+    205,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    166
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "gold_underworld_hellstone",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 118,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   5398.0
+  ],
+  "box": [
+   198,
+   335,
+   212,
+   341
+  ],
+  "tiles": [
+   [
+    192,
+    340,
+    1
+   ],
+   [
+    193,
+    340,
+    1
+   ],
+   [
+    194,
+    340,
+    1
+   ],
+   [
+    195,
+    340,
+    1
+   ],
+   [
+    196,
+    340,
+    1
+   ],
+   [
+    197,
+    340,
+    1
+   ],
+   [
+    198,
+    340,
+    1
+   ],
+   [
+    199,
+    340,
+    1
+   ],
+   [
+    200,
+    340,
+    1
+   ],
+   [
+    201,
+    340,
+    1
+   ],
+   [
+    202,
+    340,
+    1
+   ],
+   [
+    203,
+    340,
+    1
+   ],
+   [
+    204,
+    340,
+    1
+   ],
+   [
+    205,
+    340,
+    1
+   ],
+   [
+    206,
+    340,
+    1
+   ],
+   [
+    207,
+    340,
+    1
+   ],
+   [
+    208,
+    340,
+    1
+   ],
+   [
+    209,
+    340,
+    1
+   ],
+   [
+    210,
+    340,
+    1
+   ],
+   [
+    203,
+    339,
+    58
+   ],
+   [
+    204,
+    339,
+    58
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 50,
+    "hold": true,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold2",
+    "frames": 40,
+    "hold": true,
+    "target": [
+     204,
+     339
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 5,
+    "hold": false,
+    "target": [
+     204,
+     339
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nightmare_reach_hold_copper_ore",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 119,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 75,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 8,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nightmare_reach_boundary_iron_ore",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 120,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    212,
+    159,
+    6
+   ],
+   [
+    205,
+    157,
+    6
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "hold_far",
+    "frames": 30,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 3,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     205,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     206,
+     157
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     212,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 10,
+    "hold": false,
+    "target": [
+     212,
+     159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nightmare_power_meteorite_demonite_hellstone",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 121,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    37
+   ],
+   [
+    204,
+    159,
+    22
+   ],
+   [
+    205,
+    159,
+    58
+   ],
+   [
+    203,
+    158,
+    56
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nightmare_accumulate_decay_iron_gold",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 122,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    6
+   ],
+   [
+    204,
+    159,
+    8
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 30,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 45,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 70,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 12,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 14,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 16,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nightmare_blocks_stone_dirt_grass_tin",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 123,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    1
+   ],
+   [
+    204,
+    159,
+    0
+   ],
+   [
+    205,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    166
+   ],
+   [
+    204,
+    158,
+    9
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     205,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 15,
+    "hold": false,
+    "target": [
+     204,
+     158
+    ]
+   }
+  ]
+ },
+ {
+  "name": "nightmare_underworld_hellstone",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 124,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   5398.0
+  ],
+  "box": [
+   198,
+   335,
+   212,
+   341
+  ],
+  "tiles": [
+   [
+    192,
+    340,
+    1
+   ],
+   [
+    193,
+    340,
+    1
+   ],
+   [
+    194,
+    340,
+    1
+   ],
+   [
+    195,
+    340,
+    1
+   ],
+   [
+    196,
+    340,
+    1
+   ],
+   [
+    197,
+    340,
+    1
+   ],
+   [
+    198,
+    340,
+    1
+   ],
+   [
+    199,
+    340,
+    1
+   ],
+   [
+    200,
+    340,
+    1
+   ],
+   [
+    201,
+    340,
+    1
+   ],
+   [
+    202,
+    340,
+    1
+   ],
+   [
+    203,
+    340,
+    1
+   ],
+   [
+    204,
+    340,
+    1
+   ],
+   [
+    205,
+    340,
+    1
+   ],
+   [
+    206,
+    340,
+    1
+   ],
+   [
+    207,
+    340,
+    1
+   ],
+   [
+    208,
+    340,
+    1
+   ],
+   [
+    209,
+    340,
+    1
+   ],
+   [
+    210,
+    340,
+    1
+   ],
+   [
+    203,
+    339,
+    58
+   ],
+   [
+    204,
+    339,
+    58
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold",
+    "frames": 50,
+    "hold": true,
+    "target": [
+     203,
+     339
+    ]
+   },
+   {
+    "label": "hold2",
+    "frames": 40,
+    "hold": true,
+    "target": [
+     204,
+     339
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 5,
+    "hold": false,
+    "target": [
+     204,
+     339
+    ]
+   }
+  ]
+ }
+]

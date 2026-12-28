@@ -1,0 +1,4 @@
+c0390add0d7e7c2e66894bdb774be1be7090e252b8fc566b96e77fd17c97a550  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-torches-extinguished/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+942b9d72d27314adee2fecc397b813a7130bf3f8878b7d4d9d5ccb2b9323b5aa  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-torches-extinguished/OriginalHeldItemLight.olean
+d5761af8e81af08bb82d3e893265a5e1a0f59d712af31b90fbea089f930cdd1c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-torches-extinguished/replay

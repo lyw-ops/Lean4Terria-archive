@@ -1,0 +1,4 @@
+e8c4a852c8bca1de6f2b9d3807f9034fb8f453a2bc0ff726aee58ba04d23ca11  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-dust-gravity/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+6ed9cea5f247f52d3948f9281075fd8e1c4734646a61510d97317a453ae1b068  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-dust-gravity/OriginalHeldItemLight.olean
+ef54f0f6828f3d7ef15f5ee5a3a294a6dcec1d2deaafe7066c069466876f4ae8  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-dust-gravity/replay

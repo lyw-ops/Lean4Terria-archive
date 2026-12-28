@@ -1,0 +1,18 @@
+{
+ "productionBinary": "72004e3fc7174261e014881027e943f33479af3049981182689adfafcc87511e",
+ "mutantBinary": "4c3bc8e4061ee15a5d99a2c3c21441fdff9bce41bf294e58e645eff489e759d0",
+ "rootCounterexamples": "53ca842126234260735baf7bcf118f4dfc87034d5a8724a553a31c75c32065a5",
+ "evidence": {
+  "search.py": "5d1bce6eb81811d268c36058148f893debd074487f31268f8847c6cc57827099",
+  "search-results.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "rounding-scenarios.json": "e8f79721bbfe1cc7220c319062a8371dc2d07f54d3fa427a1cca78eb72810d16",
+  "capture.py": "6085283bdee5500cbe8b0d409b73780920b905709c19e9ab7a58374ab832471c",
+  "safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+  "EquipProbe.cs": "6432e7e9bba5ab81c8017efff4cea0b5f8f3bf4fd4840a57c76ae67b803c8573",
+  "capture.log": "9c8564b406bc8900be76a716eb510a305bc766e6b596af9f041120b28a2ab8bc",
+  "effects-i4e19i39/native.json": "ea6a3c971a8840fa2cca00641352df8e924a4c9a1969dafe6cf1f03ba68194fa",
+  "effects-i4e19i39/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "production-replay.log": "527db83bc7cd959907b64acf42413303484f55a33c201e4ff919895ee37f6686",
+  "mutant-replay.log": "c5e6d2d6f9cc36b7031c9753acd81fecaac64f61dfbca829d2e97dfbcd1f6999"
+ }
+}

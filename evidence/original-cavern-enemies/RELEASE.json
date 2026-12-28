@@ -1,0 +1,1345 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-cavern-enemies",
+ "module": "Lean4Terria.OriginalCavernEnemies",
+ "time": "2026-11-21T01:16:50",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.NPC::AI (aiStyle 14, 91)",
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::FindFrame",
+  "Terraria.NPC::HitEffect",
+  "Terraria.NPC::NPCLoot",
+  "Terraria.NPC::CheckActive",
+  "Terraria.Dust::NewDust",
+  "Terraria.Gore::NewGore"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "path": "Lean4Terria/OriginalCavernEnemies.lean",
+   "sha256": "81eaa52bc91a062b9a070bfcd7b68ad3d78d60877f10bb96c15e84c5617e86b0",
+   "oleanSha256": "38e0ca4b55d903c36a3548b75e70a4cd6fa5094cbc094a040b664c12814d3035",
+   "cSha256": "cb905640788ed39e20cd54e5e9e8dbf0764cdd91557b0fd8b250938615e94d25",
+   "objectSha256": "63171e46f9f2db1cf901dd316a0284d65a9b078df9e47e41c274c3a1be99f204"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-cavern-enemies/builds/b1",
+  "receiptSha256": "f35eebf7b49e2b2cf71e95380dbdf7690692c2a9261793e40caa510fac8ad6f8",
+  "executableSha256": "1f51a2c5db7580ebc08676ecdf4c806bb0a7e568de12c01e5becd9ca72b497b8",
+  "linkRspSha256": "eb57a7aaa1bdffc1052c603d008f6ac6d362e5c169c21314b123e1922d821556",
+  "units": 25,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 3476800,
+  "linkcheck": {
+   "path": ".lake/original-cavern-enemies/builds/b1/linkcheck.json",
+   "sha256": "159dff8a57cd8934c31fa6b026ac23e6a946d228097c736e5b22abc19fe62185"
+  }
+ },
+ "captures": {
+  ".lake/original-cavern-enemies/captures/bat-mixed-arm64-20261120-234225": {
+   "capture": "bat-mixed",
+   "arch": "arm64",
+   "corpusSha256": "03773ed76e629f783feebdc4e4459820a6989bda857b1f203cb333802e9244eb",
+   "records": null,
+   "probeSourceSha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/bat-mixed-x86_64-20261120-234917": {
+   "capture": "bat-mixed",
+   "arch": "x86_64",
+   "corpusSha256": "03773ed76e629f783feebdc4e4459820a6989bda857b1f203cb333802e9244eb",
+   "records": null,
+   "probeSourceSha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/bat-flight-arm64-20261120-233314": {
+   "capture": "bat-flight",
+   "arch": "arm64",
+   "corpusSha256": "1826ca97e269b8e45d4f11f0d48fa878be066dfc29ed8d44499d13e4873ef161",
+   "records": null,
+   "probeSourceSha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/bat-flight-x86_64-20261120-233626": {
+   "capture": "bat-flight",
+   "arch": "x86_64",
+   "corpusSha256": "1826ca97e269b8e45d4f11f0d48fa878be066dfc29ed8d44499d13e4873ef161",
+   "records": null,
+   "probeSourceSha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/bat-loot-arm64-20261120-234258": {
+   "capture": "bat-loot",
+   "arch": "arm64",
+   "corpusSha256": "64367dd514f9dc300ab7ab2af02af9f7d8bb3260c92591308ea6716a924b3e32",
+   "records": null,
+   "probeSourceSha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/bat-loot-x86_64-20261120-235014": {
+   "capture": "bat-loot",
+   "arch": "x86_64",
+   "corpusSha256": "64367dd514f9dc300ab7ab2af02af9f7d8bb3260c92591308ea6716a924b3e32",
+   "records": null,
+   "probeSourceSha256": "9caacdedb27349d890ecb5438705a8fc8aaf3ef6057beb953752a32873bf58df",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541": {
+   "capture": "granite-natural",
+   "arch": "arm64",
+   "corpusSha256": "973c64ab0b8433e53ff0ddde648bd9423b855593e722ac91be30907e0eea83c0",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541": {
+   "capture": "granite-natural",
+   "arch": "x86_64",
+   "corpusSha256": "973c64ab0b8433e53ff0ddde648bd9423b855593e722ac91be30907e0eea83c0",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-mixed-arm64-20261120-232812": {
+   "capture": "granite-mixed",
+   "arch": "arm64",
+   "corpusSha256": "9f4605dc1894f24ba83c58bc8be281342d2ac37df5b78c30d748df73a51bc493",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-mixed-x86_64-20261120-232937": {
+   "capture": "granite-mixed",
+   "arch": "x86_64",
+   "corpusSha256": "f99600a95ef2f0c55e7ae1cf89661740c884759aa985bf645cc9ab95ea560f31",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-flight-arm64-20261120-233814": {
+   "capture": "granite-flight",
+   "arch": "arm64",
+   "corpusSha256": "29db003b3c9abd334c7c7094811b3bb51cc9b0539253074722cef3f0e67ee2cc",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-flight-x86_64-20261120-234309": {
+   "capture": "granite-flight",
+   "arch": "x86_64",
+   "corpusSha256": "5249ab77e020da96a22ab459f1fb26e131ce1084d044aa2c6a25fdf0f4fd9311",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-loot-arm64-20261121-001134": {
+   "capture": "granite-loot",
+   "arch": "arm64",
+   "corpusSha256": "1cddaedc12397db7bb15086780dcbe31a1522d70800b29521c50f3565e41c978",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-loot-x86_64-20261121-003018": {
+   "capture": "granite-loot",
+   "arch": "x86_64",
+   "corpusSha256": "1cddaedc12397db7bb15086780dcbe31a1522d70800b29521c50f3565e41c978",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-expert-arm64-20261120-232914": {
+   "capture": "granite-expert",
+   "arch": "arm64",
+   "corpusSha256": "44b32c3186e3665cb547f64fa86415e4aa2e8781fa700ebee3501a728115b604",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-expert-x86_64-20261120-233115": {
+   "capture": "granite-expert",
+   "arch": "x86_64",
+   "corpusSha256": "44b32c3186e3665cb547f64fa86415e4aa2e8781fa700ebee3501a728115b604",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-focus-arm64-20261120-232558": {
+   "capture": "granite-focus",
+   "arch": "arm64",
+   "corpusSha256": "98af9327a8b1add06ddc46da073ddb84f2ee46fbc630208a3e59348ba60b2bcd",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/captures/granite-focus-x86_64-20261120-232607": {
+   "capture": "granite-focus",
+   "arch": "x86_64",
+   "corpusSha256": "98af9327a8b1add06ddc46da073ddb84f2ee46fbc630208a3e59348ba60b2bcd",
+   "records": null,
+   "probeSourceSha256": "17761da69775568d447c17ee6e932f93098a966832f157aff3b53b6740e8ea1c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-2x5zce8o": {
+   "capture": "bat-mixed",
+   "arch": "x86_64",
+   "corpusSha256": "e27e243a5da1bd3f66a5c3e171b8502c7bf077ed2795c89362f88ceb17b03b4c",
+   "records": null,
+   "probeSourceSha256": "f9c8b77611c4b88f3e520536b17b4be62dc87c2e9fc7908f561e003d2fffe25c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-g0w7cfdn": {
+   "capture": "bat-flight",
+   "arch": "x86_64",
+   "corpusSha256": "1826ca97e269b8e45d4f11f0d48fa878be066dfc29ed8d44499d13e4873ef161",
+   "records": null,
+   "probeSourceSha256": "396cd01055674fb8c27473bed34baded56d6c111d46d5d95039fef6f695f6551",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-iqmethh0": {
+   "capture": "bat-loot",
+   "arch": "x86_64",
+   "corpusSha256": "64367dd514f9dc300ab7ab2af02af9f7d8bb3260c92591308ea6716a924b3e32",
+   "records": null,
+   "probeSourceSha256": "396cd01055674fb8c27473bed34baded56d6c111d46d5d95039fef6f695f6551",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-0xwqjwxz": {
+   "capture": "granite-natural",
+   "arch": "x86_64",
+   "corpusSha256": "8cba4bafae51e60357a8f6ea52c414f92b459e44cb671a153f177d30fe2f5b33",
+   "records": null,
+   "probeSourceSha256": "3cd491510c303c8087903eb824c3d4914519dc25a45f789d8237044a10b34813",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-6s24x0bx": {
+   "capture": "granite-mixed",
+   "arch": "x86_64",
+   "corpusSha256": "f99600a95ef2f0c55e7ae1cf89661740c884759aa985bf645cc9ab95ea560f31",
+   "records": null,
+   "probeSourceSha256": "3cd491510c303c8087903eb824c3d4914519dc25a45f789d8237044a10b34813",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-s1mhfl0u": {
+   "capture": "granite-flight",
+   "arch": "x86_64",
+   "corpusSha256": "5249ab77e020da96a22ab459f1fb26e131ce1084d044aa2c6a25fdf0f4fd9311",
+   "records": null,
+   "probeSourceSha256": "3cd491510c303c8087903eb824c3d4914519dc25a45f789d8237044a10b34813",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-m8idl6dd": {
+   "capture": "granite-loot",
+   "arch": "x86_64",
+   "corpusSha256": "1cddaedc12397db7bb15086780dcbe31a1522d70800b29521c50f3565e41c978",
+   "records": null,
+   "probeSourceSha256": "3cd491510c303c8087903eb824c3d4914519dc25a45f789d8237044a10b34813",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-z2_bf7sh": {
+   "capture": "granite-expert",
+   "arch": "x86_64",
+   "corpusSha256": "44b32c3186e3665cb547f64fa86415e4aa2e8781fa700ebee3501a728115b604",
+   "records": null,
+   "probeSourceSha256": "10c72f764c926cbbd1b61fe3074fa1d51c9d18e748df80d3cd2829e3dd535c99",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-cavern-enemies/capture-gtegmpz8": {
+   "capture": "granite-focus",
+   "arch": "x86_64",
+   "corpusSha256": "98af9327a8b1add06ddc46da073ddb84f2ee46fbc630208a3e59348ba60b2bcd",
+   "records": null,
+   "probeSourceSha256": "31a27ed2e782b6f96980c9bf432729242e4a3e7d811ac47fe683c065e7c55e5c",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "bat-mixed": false,
+  "bat-flight": true,
+  "bat-loot": true,
+  "granite-natural": false,
+  "granite-mixed": false,
+  "granite-flight": false,
+  "granite-loot": true,
+  "granite-expert": true,
+  "granite-focus": true
+ },
+ "replay": [
+  {
+   "name": "mono-bat-mixed-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/captures/bat-mixed-arm64-20261120-234225/native.json"
+   ],
+   "expect": "TOTAL: 60 cases, 74372 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 60",
+    "coverage drop item 18 1",
+    "coverage drop item 71 58",
+    "coverage drop item 72 36",
+    "coverage frames compared 18441",
+    "coverage frames erratic (ai1 > 200) 8",
+    "coverage frames with collideX 68",
+    "coverage frames with collideY 71",
+    "coverage hits (alive) 38",
+    "coverage hits (dead) 46",
+    "TOTAL: 60 cases, 74372 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-bat-mixed-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/captures/bat-mixed-x86_64-20261120-234917/native.json"
+   ],
+   "expect": "TOTAL: 60 cases, 74372 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 60",
+    "coverage drop item 18 1",
+    "coverage drop item 71 58",
+    "coverage drop item 72 36",
+    "coverage frames compared 18441",
+    "coverage frames erratic (ai1 > 200) 8",
+    "coverage frames with collideX 68",
+    "coverage frames with collideY 71",
+    "coverage hits (alive) 38",
+    "coverage hits (dead) 46",
+    "TOTAL: 60 cases, 74372 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-bat-flight-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/captures/bat-flight-arm64-20261120-233314/native.json"
+   ],
+   "expect": "TOTAL: 300 cases, 1218788 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 300",
+    "coverage drop item 1325 1",
+    "coverage drop item 18 1",
+    "coverage drop item 71 145",
+    "coverage drop item 72 96",
+    "coverage frames compared 304159",
+    "coverage frames erratic (ai1 > 200) 41035",
+    "coverage frames with collideX 4237",
+    "coverage frames with collideY 1598",
+    "coverage hits (alive) 139",
+    "coverage hits (dead) 116",
+    "TOTAL: 300 cases, 1218788 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-bat-flight-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/captures/bat-flight-x86_64-20261120-233626/native.json"
+   ],
+   "expect": "TOTAL: 300 cases, 1218788 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 300",
+    "coverage drop item 1325 1",
+    "coverage drop item 18 1",
+    "coverage drop item 71 145",
+    "coverage drop item 72 96",
+    "coverage frames compared 304159",
+    "coverage frames erratic (ai1 > 200) 41035",
+    "coverage frames with collideX 4237",
+    "coverage frames with collideY 1598",
+    "coverage hits (alive) 139",
+    "coverage hits (dead) 116",
+    "TOTAL: 300 cases, 1218788 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-bat-loot-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/captures/bat-loot-arm64-20261120-234258/native.json"
+   ],
+   "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 6000",
+    "coverage drop item 1325 23",
+    "coverage drop item 18 47",
+    "coverage drop item 5097 21",
+    "coverage drop item 71 7412",
+    "coverage drop item 72 4786",
+    "coverage frames compared 6000",
+    "coverage frames with collideY 33",
+    "coverage hits (dead) 6000",
+    "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-bat-loot-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/captures/bat-loot-x86_64-20261120-235014/native.json"
+   ],
+   "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 6000",
+    "coverage drop item 1325 23",
+    "coverage drop item 18 47",
+    "coverage drop item 5097 21",
+    "coverage drop item 71 7412",
+    "coverage drop item 72 4786",
+    "coverage frames compared 6000",
+    "coverage frames with collideY 33",
+    "coverage hits (dead) 6000",
+    "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-natural-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541/native.json",
+    ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541/world.wld",
+    ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541/A-native.json"
+   ],
+   "expect": "TOTAL: 3 cases, 27529 checks, 0 mismatches",
+   "stdoutLines": [
+    "natural region: 18200 cells, 0 differ from the real loader",
+    "coverage cases fully equal 3",
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 2",
+    "coverage drop item 71 2",
+    "coverage drop item 72 2",
+    "coverage frames compared 2289",
+    "coverage frames compared with Main A's natural recording 105",
+    "coverage frames in state 0.000000 20",
+    "coverage frames in state 3.000000 280",
+    "coverage frames in state 4.000000 1989",
+    "coverage frames with collideX 24",
+    "coverage frames with collideY 13",
+    "coverage hits (alive) 3",
+    "coverage hits (dead) 2",
+    "TOTAL: 3 cases, 27529 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-natural-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541/native.json",
+    ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541/world.wld",
+    ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541/A-native.json"
+   ],
+   "expect": "TOTAL: 3 cases, 27529 checks, 0 mismatches",
+   "stdoutLines": [
+    "natural region: 18200 cells, 0 differ from the real loader",
+    "coverage cases fully equal 3",
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 2",
+    "coverage drop item 71 2",
+    "coverage drop item 72 2",
+    "coverage frames compared 2289",
+    "coverage frames compared with Main A's natural recording 105",
+    "coverage frames in state 0.000000 20",
+    "coverage frames in state 3.000000 280",
+    "coverage frames in state 4.000000 1989",
+    "coverage frames with collideX 24",
+    "coverage frames with collideY 13",
+    "coverage hits (alive) 3",
+    "coverage hits (dead) 2",
+    "TOTAL: 3 cases, 27529 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-mixed-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-mixed-arm64-20261120-232812/native.json"
+   ],
+   "expect": "TOTAL: 80 cases, 101368 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 80",
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 60",
+    "coverage drop item 3109 2",
+    "coverage drop item 4036 2",
+    "coverage drop item 4400 1",
+    "coverage drop item 6167 2",
+    "coverage drop item 71 81",
+    "coverage drop item 72 66",
+    "coverage frames compared 25122",
+    "coverage frames in state 0.000000 19",
+    "coverage frames in state 1.000000 24508",
+    "coverage frames in state 3.000000 563",
+    "coverage frames in state 4.000000 32",
+    "coverage frames with a NaN position (zero-length Normalize) 1",
+    "coverage frames with collideX 1877",
+    "coverage frames with collideY 631",
+    "coverage hits (alive) 70",
+    "coverage hits (dead) 60",
+    "TOTAL: 80 cases, 101368 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-mixed-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-mixed-x86_64-20261120-232937/native.json"
+   ],
+   "expect": "TOTAL: 80 cases, 101368 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 80",
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 60",
+    "coverage drop item 3109 2",
+    "coverage drop item 4036 2",
+    "coverage drop item 4400 1",
+    "coverage drop item 6167 2",
+    "coverage drop item 71 81",
+    "coverage drop item 72 66",
+    "coverage frames compared 25122",
+    "coverage frames in state 0.000000 19",
+    "coverage frames in state 1.000000 24508",
+    "coverage frames in state 3.000000 563",
+    "coverage frames in state 4.000000 32",
+    "coverage frames with a NaN position (zero-length Normalize) 1",
+    "coverage frames with collideX 1877",
+    "coverage frames with collideY 631",
+    "coverage hits (alive) 70",
+    "coverage hits (dead) 60",
+    "TOTAL: 80 cases, 101368 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-flight-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-flight-arm64-20261120-233814/native.json"
+   ],
+   "expect": "TOTAL: 300 cases, 1143970 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 145",
+    "coverage drop item 3109 4",
+    "coverage drop item 4036 3",
+    "coverage drop item 4400 6",
+    "coverage drop item 6167 2",
+    "coverage drop item 6167 with a prefix 1",
+    "coverage drop item 71 186",
+    "coverage drop item 72 160",
+    "coverage frames compared 285332",
+    "coverage frames in state 0.000000 1345",
+    "coverage frames in state 1.000000 205892",
+    "coverage frames in state 3.000000 34115",
+    "coverage frames in state 4.000000 43980",
+    "coverage frames with a NaN position (zero-length Normalize) 1",
+    "coverage frames with collideX 13671",
+    "coverage frames with collideY 12033",
+    "coverage hits (alive) 218",
+    "coverage hits (dead) 145",
+    "TOTAL: 300 cases, 1143970 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-flight-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-flight-x86_64-20261120-234309/native.json"
+   ],
+   "expect": "TOTAL: 300 cases, 1143970 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 145",
+    "coverage drop item 3109 4",
+    "coverage drop item 4036 3",
+    "coverage drop item 4400 6",
+    "coverage drop item 6167 2",
+    "coverage drop item 6167 with a prefix 1",
+    "coverage drop item 71 186",
+    "coverage drop item 72 160",
+    "coverage frames compared 285332",
+    "coverage frames in state 0.000000 1345",
+    "coverage frames in state 1.000000 205892",
+    "coverage frames in state 3.000000 34115",
+    "coverage frames in state 4.000000 43980",
+    "coverage frames with a NaN position (zero-length Normalize) 1",
+    "coverage frames with collideX 13671",
+    "coverage frames with collideY 12033",
+    "coverage hits (alive) 218",
+    "coverage hits (dead) 145",
+    "TOTAL: 300 cases, 1143970 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-loot-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-loot-arm64-20261121-001134/native.json"
+   ],
+   "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 6000",
+    "coverage drop item 3086 6000",
+    "coverage drop item 3109 231",
+    "coverage drop item 4036 120",
+    "coverage drop item 4400 347",
+    "coverage drop item 6167 65",
+    "coverage drop item 6167 with a prefix 52",
+    "coverage drop item 71 7131",
+    "coverage drop item 72 6895",
+    "coverage frames compared 6000",
+    "coverage frames in state 1.000000 5706",
+    "coverage frames in state 3.000000 175",
+    "coverage frames in state 4.000000 119",
+    "coverage hits (dead) 6000",
+    "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-loot-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-loot-x86_64-20261121-003018/native.json"
+   ],
+   "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 6000",
+    "coverage drop item 3086 6000",
+    "coverage drop item 3109 231",
+    "coverage drop item 4036 120",
+    "coverage drop item 4400 347",
+    "coverage drop item 6167 65",
+    "coverage drop item 6167 with a prefix 52",
+    "coverage drop item 71 7131",
+    "coverage drop item 72 6895",
+    "coverage frames compared 6000",
+    "coverage frames in state 1.000000 5706",
+    "coverage frames in state 3.000000 175",
+    "coverage frames in state 4.000000 119",
+    "coverage hits (dead) 6000",
+    "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-expert-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-expert-arm64-20261120-232914/native.json"
+   ],
+   "expect": "TOTAL: 120 cases, 608898 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 120",
+    "coverage drop item 3086 15",
+    "coverage drop item 71 12",
+    "coverage drop item 72 17",
+    "coverage expert births (ScaleStats from the native record) 120",
+    "coverage frames compared 149703",
+    "coverage frames in state -1.000000 38897",
+    "coverage frames in state 0.000000 799",
+    "coverage frames in state 1.000000 78345",
+    "coverage frames in state 3.000000 14199",
+    "coverage frames in state 4.000000 17463",
+    "coverage frames with collideX 5384",
+    "coverage frames with collideY 35624",
+    "coverage hits (alive) 2409",
+    "coverage hits (dead) 15",
+    "TOTAL: 120 cases, 608898 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-expert-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-expert-x86_64-20261120-233115/native.json"
+   ],
+   "expect": "TOTAL: 120 cases, 608898 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 120",
+    "coverage drop item 3086 15",
+    "coverage drop item 71 12",
+    "coverage drop item 72 17",
+    "coverage expert births (ScaleStats from the native record) 120",
+    "coverage frames compared 149703",
+    "coverage frames in state -1.000000 38897",
+    "coverage frames in state 0.000000 799",
+    "coverage frames in state 1.000000 78345",
+    "coverage frames in state 3.000000 14199",
+    "coverage frames in state 4.000000 17463",
+    "coverage frames with collideX 5384",
+    "coverage frames with collideY 35624",
+    "coverage hits (alive) 2409",
+    "coverage hits (dead) 15",
+    "TOTAL: 120 cases, 608898 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-focus-arm64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-focus-arm64-20261120-232558/native.json"
+   ],
+   "expect": "TOTAL: 100 cases, 403256 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 100",
+    "coverage drop item 3086 42",
+    "coverage drop item 3109 2",
+    "coverage drop item 4036 1",
+    "coverage drop item 4400 1",
+    "coverage drop item 71 49",
+    "coverage drop item 72 47",
+    "coverage frames compared 100612",
+    "coverage frames in state 0.000000 440",
+    "coverage frames in state 1.000000 8195",
+    "coverage frames in state 3.000000 53783",
+    "coverage frames in state 4.000000 38194",
+    "coverage frames with collideX 2180",
+    "coverage frames with collideY 2554",
+    "coverage hits (alive) 64",
+    "coverage hits (dead) 42",
+    "TOTAL: 100 cases, 403256 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "mono-granite-focus-x86_64",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/captures/granite-focus-x86_64-20261120-232607/native.json"
+   ],
+   "expect": "TOTAL: 100 cases, 403256 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 100",
+    "coverage drop item 3086 42",
+    "coverage drop item 3109 2",
+    "coverage drop item 4036 1",
+    "coverage drop item 4400 1",
+    "coverage drop item 71 49",
+    "coverage drop item 72 47",
+    "coverage frames compared 100612",
+    "coverage frames in state 0.000000 440",
+    "coverage frames in state 1.000000 8195",
+    "coverage frames in state 3.000000 53783",
+    "coverage frames in state 4.000000 38194",
+    "coverage frames with collideX 2180",
+    "coverage frames with collideY 2554",
+    "coverage hits (alive) 64",
+    "coverage hits (dead) 42",
+    "TOTAL: 100 cases, 403256 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-bat-mixed",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/capture-2x5zce8o/native.json"
+   ],
+   "expect": "TOTAL: 60 cases, 74372 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 60",
+    "coverage drop item 18 1",
+    "coverage drop item 71 58",
+    "coverage drop item 72 36",
+    "coverage frames compared 18441",
+    "coverage frames erratic (ai1 > 200) 8",
+    "coverage frames with collideX 68",
+    "coverage frames with collideY 71",
+    "coverage hits (alive) 38",
+    "coverage hits (dead) 46",
+    "TOTAL: 60 cases, 74372 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-bat-flight",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/capture-g0w7cfdn/native.json"
+   ],
+   "expect": "TOTAL: 300 cases, 1218788 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 300",
+    "coverage drop item 1325 1",
+    "coverage drop item 18 1",
+    "coverage drop item 71 145",
+    "coverage drop item 72 96",
+    "coverage frames compared 304159",
+    "coverage frames erratic (ai1 > 200) 41035",
+    "coverage frames with collideX 4237",
+    "coverage frames with collideY 1598",
+    "coverage hits (alive) 139",
+    "coverage hits (dead) 116",
+    "TOTAL: 300 cases, 1218788 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-bat-loot",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/capture-iqmethh0/native.json"
+   ],
+   "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 6000",
+    "coverage drop item 1325 23",
+    "coverage drop item 18 47",
+    "coverage drop item 5097 21",
+    "coverage drop item 71 7412",
+    "coverage drop item 72 4786",
+    "coverage frames compared 6000",
+    "coverage frames with collideY 33",
+    "coverage hits (dead) 6000",
+    "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-granite-natural",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-0xwqjwxz/native.json",
+    ".lake/original-cavern-enemies/natural-input/world.wld",
+    ".lake/original-cavern-enemies/natural-input/A-native.json"
+   ],
+   "expect": "TOTAL: 3 cases, 27529 checks, 0 mismatches",
+   "stdoutLines": [
+    "natural region: 18200 cells, 0 differ from the real loader",
+    "coverage cases fully equal 3",
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 2",
+    "coverage drop item 71 2",
+    "coverage drop item 72 2",
+    "coverage frames compared 2289",
+    "coverage frames compared with Main A's natural recording 105",
+    "coverage frames in state 0.000000 20",
+    "coverage frames in state 3.000000 280",
+    "coverage frames in state 4.000000 1989",
+    "coverage frames with collideX 24",
+    "coverage frames with collideY 13",
+    "coverage hits (alive) 3",
+    "coverage hits (dead) 2",
+    "TOTAL: 3 cases, 27529 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-granite-mixed",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-6s24x0bx/native.json"
+   ],
+   "expect": "TOTAL: 80 cases, 101368 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 80",
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 60",
+    "coverage drop item 3109 2",
+    "coverage drop item 4036 2",
+    "coverage drop item 4400 1",
+    "coverage drop item 6167 2",
+    "coverage drop item 71 81",
+    "coverage drop item 72 66",
+    "coverage frames compared 25122",
+    "coverage frames in state 0.000000 19",
+    "coverage frames in state 1.000000 24508",
+    "coverage frames in state 3.000000 563",
+    "coverage frames in state 4.000000 32",
+    "coverage frames with a NaN position (zero-length Normalize) 1",
+    "coverage frames with collideX 1877",
+    "coverage frames with collideY 631",
+    "coverage hits (alive) 70",
+    "coverage hits (dead) 60",
+    "TOTAL: 80 cases, 101368 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-granite-flight",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-s1mhfl0u/native.json"
+   ],
+   "expect": "TOTAL: 300 cases, 1143970 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage despawned by CheckActive 1",
+    "coverage drop item 3086 145",
+    "coverage drop item 3109 4",
+    "coverage drop item 4036 3",
+    "coverage drop item 4400 6",
+    "coverage drop item 6167 2",
+    "coverage drop item 6167 with a prefix 1",
+    "coverage drop item 71 186",
+    "coverage drop item 72 160",
+    "coverage frames compared 285332",
+    "coverage frames in state 0.000000 1345",
+    "coverage frames in state 1.000000 205892",
+    "coverage frames in state 3.000000 34115",
+    "coverage frames in state 4.000000 43980",
+    "coverage frames with a NaN position (zero-length Normalize) 1",
+    "coverage frames with collideX 13671",
+    "coverage frames with collideY 12033",
+    "coverage hits (alive) 218",
+    "coverage hits (dead) 145",
+    "TOTAL: 300 cases, 1143970 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-granite-loot",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-m8idl6dd/native.json"
+   ],
+   "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 6000",
+    "coverage drop item 3086 6000",
+    "coverage drop item 3109 231",
+    "coverage drop item 4036 120",
+    "coverage drop item 4400 347",
+    "coverage drop item 6167 65",
+    "coverage drop item 6167 with a prefix 52",
+    "coverage drop item 71 7131",
+    "coverage drop item 72 6895",
+    "coverage frames compared 6000",
+    "coverage frames in state 1.000000 5706",
+    "coverage frames in state 3.000000 175",
+    "coverage frames in state 4.000000 119",
+    "coverage hits (dead) 6000",
+    "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-granite-expert",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-z2_bf7sh/native.json"
+   ],
+   "expect": "TOTAL: 120 cases, 608898 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 120",
+    "coverage drop item 3086 15",
+    "coverage drop item 71 12",
+    "coverage drop item 72 17",
+    "coverage expert births (ScaleStats from the native record) 120",
+    "coverage frames compared 149703",
+    "coverage frames in state -1.000000 38897",
+    "coverage frames in state 0.000000 799",
+    "coverage frames in state 1.000000 78345",
+    "coverage frames in state 3.000000 14199",
+    "coverage frames in state 4.000000 17463",
+    "coverage frames with collideX 5384",
+    "coverage frames with collideY 35624",
+    "coverage hits (alive) 2409",
+    "coverage hits (dead) 15",
+    "TOTAL: 120 cases, 608898 checks, 0 mismatches"
+   ]
+  },
+  {
+   "name": "legacy-granite-focus",
+   "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-gtegmpz8/native.json"
+   ],
+   "expect": "TOTAL: 100 cases, 403256 checks, 0 mismatches",
+   "stdoutLines": [
+    "coverage cases fully equal 100",
+    "coverage drop item 3086 42",
+    "coverage drop item 3109 2",
+    "coverage drop item 4036 1",
+    "coverage drop item 4400 1",
+    "coverage drop item 71 49",
+    "coverage drop item 72 47",
+    "coverage frames compared 100612",
+    "coverage frames in state 0.000000 440",
+    "coverage frames in state 1.000000 8195",
+    "coverage frames in state 3.000000 53783",
+    "coverage frames in state 4.000000 38194",
+    "coverage frames with collideX 2180",
+    "coverage frames with collideY 2554",
+    "coverage hits (alive) 64",
+    "coverage hits (dead) 42",
+    "TOTAL: 100 cases, 403256 checks, 0 mismatches"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-cavern-enemies/negatives/n1",
+  "resultsSha256": "9b3bfb7ea217ae9419b3e334d6dc2c8291e37809088ff277e143e1692b1ab053",
+  "total": 83,
+  "DETECTED": 83,
+  "SURVIVED": 0,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 0,
+  "equivalent": {},
+  "holes": {}
+ },
+ "scanNotes": {
+  "Float64": {
+   "count": 6,
+   "first": [
+    "Lean4Terria/OriginalCavernEnemies.lean:200: timeLeft := (Float.ofInt world.activeTime * 1.25).toInt64.toInt }",
+    "Lean4Terria/OriginalCavernEnemies.lean:306: (direction : Int) (dealt : Float) (random : UnifiedRandom) : HitEffects := Id.run do",
+    "Lean4Terria/OriginalCavernEnemies.lean:314: while Float.ofNat i < dealt / Float.ofInt n.lifeMax * 30 do",
+    "Lean4Terria/OriginalCavernEnemies.lean:374: timeLeft := (Float.ofInt world.activeTime * 1.25).toInt64.toInt } }",
+    "Lean4Terria/OriginalCavernEnemies.lean:538: def hitEffect (pool : DustPool) (n : Slime) (direction : Int) (dealt : Float) (random : UnifiedRandom) : HitEffects := Id.run do",
+    "Lean4Terria/OriginalCavernEnemies.lean:549: while Float.ofNat i < dealt / Float.ofInt (n.lifeMax * 50) do"
+   ]
+  }
+ },
+ "scope": "Cave Bat and Granite Elemental per-frame update, collision, frames, hit effects and drops against the real desktop 1.4.5.8 methods; granite also from Main A natural update-38 birth (real world loader) and expert shell. See INTERFACE.md / REPORT.md.",
+ "limits": [
+  "Native corpora: Steam's Mono 6.13 on the unmodified Terraria.exe, captured on arm64 and x86_64 (`capture_mono.py`, ports of the .NET 8 probes made by `port_probe.py`). The nine legacy corpora of the older .NET 8 harness (x86_64) are kept as extra replays: on x86_64 the Mono corpora are byte-identical to them (bat-flight, granite mixed/flight/loot/expert/focus; bat-mixed differs only by the added `mode` key, granite-natural only by two diagnostic stack-trace strings); arm64 differs from x86_64 only in the default-NaN sign (canonicalised by the drivers), see runs-arm/compare-all.log.",
+  "Liquids (wet) are unsupported; Remix / Don't Starve rules, expert ScaleStats, combat text, pools, banners, sounds, contact damage and actor scheduling are the caller's."
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "mono-bat-mixed-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/captures/bat-mixed-arm64-20261120-234225/native.json"
+    ],
+    "expect": "TOTAL: 60 cases, 74372 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-bat-mixed-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/captures/bat-mixed-x86_64-20261120-234917/native.json"
+    ],
+    "expect": "TOTAL: 60 cases, 74372 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-bat-flight-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/captures/bat-flight-arm64-20261120-233314/native.json"
+    ],
+    "expect": "TOTAL: 300 cases, 1218788 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-bat-flight-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/captures/bat-flight-x86_64-20261120-233626/native.json"
+    ],
+    "expect": "TOTAL: 300 cases, 1218788 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-bat-loot-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/captures/bat-loot-arm64-20261120-234258/native.json"
+    ],
+    "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-bat-loot-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/captures/bat-loot-x86_64-20261120-235014/native.json"
+    ],
+    "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-natural-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541/native.json",
+     ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541/world.wld",
+     ".lake/original-cavern-enemies/captures/granite-natural-arm64-20261120-232541/A-native.json"
+    ],
+    "expect": "TOTAL: 3 cases, 27529 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-natural-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541/native.json",
+     ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541/world.wld",
+     ".lake/original-cavern-enemies/captures/granite-natural-x86_64-20261120-232541/A-native.json"
+    ],
+    "expect": "TOTAL: 3 cases, 27529 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-mixed-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-mixed-arm64-20261120-232812/native.json"
+    ],
+    "expect": "TOTAL: 80 cases, 101368 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-mixed-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-mixed-x86_64-20261120-232937/native.json"
+    ],
+    "expect": "TOTAL: 80 cases, 101368 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-flight-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-flight-arm64-20261120-233814/native.json"
+    ],
+    "expect": "TOTAL: 300 cases, 1143970 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-flight-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-flight-x86_64-20261120-234309/native.json"
+    ],
+    "expect": "TOTAL: 300 cases, 1143970 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-loot-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-loot-arm64-20261121-001134/native.json"
+    ],
+    "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-loot-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-loot-x86_64-20261121-003018/native.json"
+    ],
+    "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-expert-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-expert-arm64-20261120-232914/native.json"
+    ],
+    "expect": "TOTAL: 120 cases, 608898 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-expert-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-expert-x86_64-20261120-233115/native.json"
+    ],
+    "expect": "TOTAL: 120 cases, 608898 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-focus-arm64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-focus-arm64-20261120-232558/native.json"
+    ],
+    "expect": "TOTAL: 100 cases, 403256 checks, 0 mismatches"
+   },
+   {
+    "name": "mono-granite-focus-x86_64",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/captures/granite-focus-x86_64-20261120-232607/native.json"
+    ],
+    "expect": "TOTAL: 100 cases, 403256 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-bat-mixed",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/capture-2x5zce8o/native.json"
+    ],
+    "expect": "TOTAL: 60 cases, 74372 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-bat-flight",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/capture-g0w7cfdn/native.json"
+    ],
+    "expect": "TOTAL: 300 cases, 1218788 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-bat-loot",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "bat",
+     ".lake/original-cavern-enemies/capture-iqmethh0/native.json"
+    ],
+    "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-granite-natural",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/capture-0xwqjwxz/native.json",
+     ".lake/original-cavern-enemies/natural-input/world.wld",
+     ".lake/original-cavern-enemies/natural-input/A-native.json"
+    ],
+    "expect": "TOTAL: 3 cases, 27529 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-granite-mixed",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/capture-6s24x0bx/native.json"
+    ],
+    "expect": "TOTAL: 80 cases, 101368 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-granite-flight",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/capture-s1mhfl0u/native.json"
+    ],
+    "expect": "TOTAL: 300 cases, 1143970 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-granite-loot",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/capture-m8idl6dd/native.json"
+    ],
+    "expect": "TOTAL: 6000 cases, 78000 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-granite-expert",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/capture-z2_bf7sh/native.json"
+    ],
+    "expect": "TOTAL: 120 cases, 608898 checks, 0 mismatches"
+   },
+   {
+    "name": "legacy-granite-focus",
+    "exe": ".lake/original-cavern-enemies/builds/b1/replay",
+    "args": [
+     "granite",
+     ".lake/original-cavern-enemies/capture-gtegmpz8/native.json"
+    ],
+    "expect": "TOTAL: 100 cases, 403256 checks, 0 mismatches"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-cavern-enemies/negatives/n1/results.json"
+  }
+ }
+}

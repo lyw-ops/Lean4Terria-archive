@@ -1,0 +1,4 @@
+f4e441d5aafe6a500afdddf6d5e478a2adb528e9731ff85d85b3d914621d0e2c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/candle-animation-bound-ignored/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+7d3c79a4f00d846206fdc31811b9c90aa90ea3da0dc413ee1e763e2d067f89ba  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/candle-animation-bound-ignored/OriginalHeldItemLight.olean
+41d82e80396a78d86f4e9ccf7fd10c84f59a426f59dc74c2044c2934b4d35ea1  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/candle-animation-bound-ignored/replay

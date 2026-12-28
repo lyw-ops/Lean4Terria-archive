@@ -1,0 +1,4 @@
+937c937
+<     clickDisabledMs := max base.clickDisabledMs 200
+---
+>     clickDisabledMs := 0

@@ -1,0 +1,473 @@
+{
+ "mutants": [
+  {
+   "name": "walk-speed-max",
+   "kind": "constant float",
+   "why": "town walking cap 1 px/frame",
+   "old": "    let mut maxSpeed : Float32 := 1      -- V_71",
+   "new": "    let mut maxSpeed : Float32 := 1.1      -- V_71"
+  },
+  {
+   "name": "walk-accel",
+   "kind": "constant float",
+   "why": "walking acceleration 0.07",
+   "old": "    let mut accel : Float32 := 0.07      -- V_72",
+   "new": "    let mut accel : Float32 := 0.075      -- V_72"
+  },
+  {
+   "name": "walk-overspeed-x-only",
+   "kind": "order",
+   "why": "over the cap the whole velocity is scaled by 0.8 while grounded",
+   "old": "if n.velocity.y == 0 then upd i fun n => { n with velocity := ⟨n.velocity.x * 0.8, n.velocity.y * 0.8⟩ }",
+   "new": "if n.velocity.y == 0 then upd i fun n => { n with velocity := ⟨n.velocity.x * 0.8, n.velocity.y⟩ }"
+  },
+  {
+   "name": "walk-left-clamp-sane",
+   "kind": "boundary",
+   "why": "the IL clamps a leftward walk against +max (a quirk)",
+   "old": "      let v := vx - accel\n      upd i fun n => { n with velocity.x := if !leU v maxSpeed then maxSpeed else v }",
+   "new": "      let v := vx - accel\n      upd i fun n => { n with velocity.x := if v < -maxSpeed then -maxSpeed else v }"
+  },
+  {
+   "name": "walk-timer-home-pull",
+   "kind": "constant",
+   "why": "far from home and walking away costs 5 extra ticks",
+   "old": "if n.position.x < f (rx * 16) && n.direction == -1 then upd i fun n => { n with ai1 := n.ai1 - 5 }",
+   "new": "if n.position.x < f (rx * 16) && n.direction == -1 then upd i fun n => { n with ai1 := n.ai1 - 4 }"
+  },
+  {
+   "name": "walk-home-range",
+   "kind": "boundary",
+   "why": "the home pull starts beyond 35 tiles",
+   "old": "(tx < rx - 35 || tx > rx + 35) then\n      if n.position.x",
+   "new": "(tx < rx - 34 || tx > rx + 35) then\n      if n.position.x"
+  },
+  {
+   "name": "walk-end-draw-order",
+   "kind": "order",
+   "why": "ai[1] = 300 + Next(300) before Next(900)",
+   "old": "      let r ← next 300\n      let r2 ← next 900",
+   "new": "      let r2 ← next 900\n      let r ← next 300"
+  },
+  {
+   "name": "walk-stuck-30",
+   "kind": "boundary",
+   "why": "the stuck counter turns at 30",
+   "old": "      if !ltU c 30 then",
+   "new": "      if !ltU c 29 then"
+  },
+  {
+   "name": "walk-stuck-gravity",
+   "kind": "flag",
+   "why": "the stuck test adds NPC.gravity to the velocity",
+   "old": "n.oldVelocity == ⟨n.velocity.x + 0, n.velocity.y + g⟩",
+   "new": "n.oldVelocity == ⟨n.velocity.x + 0, n.velocity.y⟩"
+  },
+  {
+   "name": "walk-turn-localAI3",
+   "kind": "constant",
+   "why": "a turn at the remembered x stores 180",
+   "old": "upd i fun n => { n with direction := n.direction * -1, netUpdate := true, localAI3 := 180 }",
+   "new": "upd i fun n => { n with direction := n.direction * -1, netUpdate := true, localAI3 := 120 }"
+  },
+  {
+   "name": "walk-localAI3-reset",
+   "kind": "flag",
+   "why": "localAI[3] = -1 on dry land",
+   "old": "      upd i fun n => { n with localAI3 := -1 }",
+   "new": "      upd i fun n => { n with localAI3 := n.localAI3 }"
+  },
+  {
+   "name": "fall-guard-solids",
+   "kind": "boundary",
+   "why": "three solid tiles under the feet keep walking",
+   "old": "        if !(solids > 2) then",
+   "new": "        if !(solids > 1) then"
+  },
+  {
+   "name": "fall-guard-wait",
+   "kind": "constant",
+   "why": "a ledge stop waits 50 + Next(50)",
+   "old": "          let r ← next 50\n          upd i fun n => { n with ai0 := 0, ai1 := f (50 + r)",
+   "new": "          let r ← next 60\n          upd i fun n => { n with ai0 := 0, ai1 := f (50 + r)"
+  },
+  {
+   "name": "jump-6",
+   "kind": "constant",
+   "why": "two-tile wall: vy = -6",
+   "old": "upd i fun n => { n with velocity.y := -6, netUpdate := true }",
+   "new": "upd i fun n => { n with velocity.y := -6.5, netUpdate := true }"
+  },
+  {
+   "name": "jump-5",
+   "kind": "constant",
+   "why": "one-tile wall: vy = -5",
+   "old": "upd i fun n => { n with velocity.y := -5, netUpdate := true }",
+   "new": "upd i fun n => { n with velocity.y := -5.5, netUpdate := true }"
+  },
+  {
+   "name": "jump-step-20",
+   "kind": "boundary",
+   "why": "a step jump needs more than 20 px",
+   "old": "!leU (n.position.y + f n.height - f (ay * 16)) 20",
+   "new": "!leU (n.position.y + f n.height - f (ay * 16)) 21"
+  },
+  {
+   "name": "jump-ahead-15",
+   "kind": "constant",
+   "why": "the probe tile is 15 px ahead",
+   "old": "      let ax := trunc ((n.position.x + f (cdiv n.width 2) + f (15 * n.direction)) / 16)   -- V_76",
+   "new": "      let ax := trunc ((n.position.x + f (cdiv n.width 2) + f (16 * n.direction)) / 16)   -- V_76"
+  },
+  {
+   "name": "door-roll-10",
+   "kind": "constant",
+   "why": "a door is tried one frame in ten (Next(10))",
+   "old": "        let r ← next 10\n        if r == 0 || goHome then",
+   "new": "        let r ← next 9\n        if r == 0 || goHome then"
+  },
+  {
+   "name": "door-ignore-gohome",
+   "kind": "flag",
+   "why": "going home opens doors at once",
+   "old": "        if r == 0 || goHome then",
+   "new": "        if r == 0 then"
+  },
+  {
+   "name": "door-ai1-80",
+   "kind": "constant",
+   "why": "opening a door adds 80 ticks",
+   "old": "upd i fun n => { n with closeDoor := true, doorX := ax, doorY := ay - 2, netUpdate := true, ai1 := n.ai1 + 80 }\n          else",
+   "new": "upd i fun n => { n with closeDoor := true, doorX := ax, doorY := ay - 2, netUpdate := true, ai1 := n.ai1 + 60 }\n          else"
+  },
+  {
+   "name": "door-open-frame-left",
+   "kind": "constant",
+   "why": "a door opened to the left uses frame column 36",
+   "old": "  if direction == -1 then openX := openX + 36",
+   "new": "  if direction == -1 then openX := openX + 18"
+  },
+  {
+   "name": "door-close-distance",
+   "kind": "boundary",
+   "why": "the door closes once the NPC is 2 tiles past it",
+   "old": "      if cx > f (n.doorX + 2) || !geU cx (f (n.doorX - 2)) then",
+   "new": "      if cx > f (n.doorX + 1) || !geU cx (f (n.doorX - 2)) then"
+  },
+  {
+   "name": "door-close-frame-roll",
+   "kind": "order",
+   "why": "CloseDoor rolls Main.rand.Next(3) for the frame",
+   "old": "          let k ← next 3\n          setTile",
+   "new": "          let k : Int := 0\n          setTile"
+  },
+  {
+   "name": "door-close-ignores-occupant",
+   "kind": "flag",
+   "why": "a door does not close on an NPC or player",
+   "old": "      if !emptyTile w (← get) col (top + r) true then return false",
+   "new": "      pure ()"
+  },
+  {
+   "name": "idle-friction",
+   "kind": "constant",
+   "why": "idle friction 0.1",
+   "old": "      if n.velocity.x > 0.1 then upd i fun n => { n with velocity.x := n.velocity.x - 0.1 }\n      else if n.velocity.x < -0.1 then upd i fun n => { n with velocity.x := n.velocity.x + 0.1 }\n      else upd i fun n => { n with velocity.x := 0 }",
+   "new": "      if n.velocity.x > 0.1 then upd i fun n => { n with velocity.x := n.velocity.x - 0.12 }\n      else if n.velocity.x < -0.1 then upd i fun n => { n with velocity.x := n.velocity.x + 0.1 }\n      else upd i fun n => { n with velocity.x := 0 }"
+  },
+  {
+   "name": "idle-start-walk",
+   "kind": "constant",
+   "why": "idle ends with 200 + Next(300)",
+   "old": "          let r ← next 300\n          upd i fun n => { n with ai0 := 1, ai1 := f (200 + r), ai2 := 0, localAI3 := 0, netUpdate := true }\n        else",
+   "new": "          let r ← next 300\n          upd i fun n => { n with ai0 := 1, ai1 := f (199 + r), ai2 := 0, localAI3 := 0, netUpdate := true }\n        else"
+  },
+  {
+   "name": "idle-turn-80",
+   "kind": "constant",
+   "why": "near home an idle NPC turns with Next(80)",
+   "old": "        if (← next 80) == 0 && (← me i).localAI3 == 0 then",
+   "new": "        if (← next 81) == 0 && (← me i).localAI3 == 0 then"
+  },
+  {
+   "name": "idle-home-25",
+   "kind": "boundary",
+   "why": "the near-home band is 25 tiles",
+   "old": "      if tx < rx - 25 || tx > rx + 25 then",
+   "new": "      if tx < rx - 25 || tx > rx + 24 then"
+  },
+  {
+   "name": "gohome-ignores-night",
+   "kind": "flag",
+   "why": "night sends a resident home",
+   "old": "  if !w.dayTime then goHome := true",
+   "new": "  if false then goHome := true"
+  },
+  {
+   "name": "gohome-direction",
+   "kind": "order",
+   "why": "east of home turns west",
+   "old": "        upd i fun n => { n with direction := if tx > rx then -1 else 1 }",
+   "new": "        upd i fun n => { n with direction := if tx ≥ rx then -1 else 1 }"
+  },
+  {
+   "name": "teleport-ignores-players",
+   "kind": "flag",
+   "why": "a seen resident does not teleport",
+   "old": "          if p.active && intersects (trunc p.position.x) (trunc p.position.y) p.width p.height x0 y0",
+   "new": "          if false && p.active && intersects (trunc p.position.x) (trunc p.position.y) p.width p.height x0 y0"
+  },
+  {
+   "name": "teleport-y-offset",
+   "kind": "constant",
+   "why": "teleport puts the feet 0.1 px above the floor",
+   "old": "f (fy * 16 - n.height) - 0.1⟩",
+   "new": "f (fy * 16 - n.height) - 0.2⟩"
+  },
+  {
+   "name": "sit-duration",
+   "kind": "constant",
+   "why": "sitting lasts 900 + Next(10800)",
+   "old": "  let r ← next 10800\n  let dir : Int := if frameX t != 0 then 1 else -1\n  let bottom : Vector := ⟨f (fx * 16 + 8 + 2 * dir), f (fy * 16)⟩",
+   "new": "  let r ← next 10000\n  let dir : Int := if frameX t != 0 then 1 else -1\n  let bottom : Vector := ⟨f (fx * 16 + 8 + 2 * dir), f (fy * 16)⟩"
+  },
+  {
+   "name": "rest-spot-range",
+   "kind": "boundary",
+   "why": "seats are searched 7 tiles around home",
+   "old": "  let mut x := fx - 7\n  while x ≤ fx + 7 do",
+   "new": "  let mut x := fx - 6\n  while x ≤ fx + 7 do"
+  },
+  {
+   "name": "danger-range-200",
+   "kind": "constant",
+   "why": "the default danger range is 200",
+   "old": "if r == -1 then 200 else f r   -- V_19",
+   "new": "if r == -1 then 250 else f r   -- V_19"
+  },
+  {
+   "name": "danger-flee-wait",
+   "kind": "constant",
+   "why": "fleeing walks 120 + Next(120)",
+   "old": "        let r ← next 120\n        upd i fun n => { n with ai0 := 1, ai1 := f (120 + r), ai2 := 0, localAI3 := 0,",
+   "new": "        let r ← next 100\n        upd i fun n => { n with ai0 := 1, ai1 := f (120 + r), ai2 := 0, localAI3 := 0,"
+  },
+  {
+   "name": "danger-flee-speed",
+   "kind": "constant",
+   "why": "a frightened NPC runs at 1.5 + 0.9 × hurt",
+   "old": "      maxSpeed := 1.5\n",
+   "new": "      maxSpeed := 1.4\n"
+  },
+  {
+   "name": "talk-direction",
+   "kind": "order",
+   "why": "a talked-to NPC faces the player (≥ means right)",
+   "old": "talkDir := if geU (p.position.x + f (cdiv p.width 2)) (n.position.x + f (cdiv n.width 2)) then 1 else -1",
+   "new": "talkDir := if geU (p.position.x + f (cdiv p.width 2)) (n.position.x + f (cdiv n.width 2)) then -1 else 1"
+  },
+  {
+   "name": "talk-ai1-300",
+   "kind": "constant",
+   "why": "being talked to sets ai[1] = 300",
+   "old": "upd i fun n => { n with ai0 := 0, ai1 := 300, localAI3 := 100 }",
+   "new": "upd i fun n => { n with ai0 := 0, ai1 := 300, localAI3 := 90 }"
+  },
+  {
+   "name": "tail-chat-300",
+   "kind": "constant",
+   "why": "NPC chat chance Next(300)",
+   "old": "      if (← next 300) == 0 then\n        done := true\n        let dur ← chatDuration\n        startChat w i dur 3 4 false",
+   "new": "      if (← next 301) == 0 then\n        done := true\n        let dur ← chatDuration\n        startChat w i dur 3 4 false"
+  },
+  {
+   "name": "tail-pause-skipped",
+   "kind": "order",
+   "why": "the pause roll Next(1800) is drawn every idle frame",
+   "old": "        if (← next 1800) == 0 then\n          done := true\n          let r ← next2 1 2",
+   "new": "        if false then\n          done := true\n          let r ← next2 1 2"
+  },
+  {
+   "name": "tail-talk-1200",
+   "kind": "constant",
+   "why": "talk-to-player chance Next(1200)",
+   "old": "        if (← next 1200) == 0 then\n          done := true\n          talkToPlayer w i 220 150 7 false",
+   "new": "        if (← next 1100) == 0 then\n          done := true\n          talkToPlayer w i 220 150 7 false"
+  },
+  {
+   "name": "tail-sit-walking-only",
+   "kind": "flag",
+   "why": "sitting is rolled only while walking",
+   "old": "      if free && n.ai0 == 1 && n.velocity.y == 0 && sitChance > 0 then",
+   "new": "      if free && n.ai0 ≤ 1 && n.velocity.y == 0 && sitChance > 0 then"
+  },
+  {
+   "name": "tail-attack-chance",
+   "kind": "rounding",
+   "why": "(int)(AttackAverageChance × V_3)",
+   "old": "    let mut k := (f avg * chance).toInt32.toInt",
+   "new": "    let mut k := (f avg * chance).toInt32.toInt + 1"
+  },
+  {
+   "name": "tail-chat-hoisted",
+   "kind": "order",
+   "why": "a draw only happens when its preceding conditions hold",
+   "old": "    if canTalk && free && n.ai0 == 0 && n.velocity.y == 0 then\n      if (← next 300) == 0 then",
+   "new": "    let roll ← next 300\n    if canTalk && free && n.ai0 == 0 && n.velocity.y == 0 then\n      if roll == 0 then"
+  },
+  {
+   "name": "frame-walk-speed",
+   "kind": "constant",
+   "why": "walking frames advance after 6",
+   "old": "  let speed : Float := 6",
+   "new": "  let speed : Float := 7"
+  },
+  {
+   "name": "frame-walk-base",
+   "kind": "constant",
+   "why": "walking rows start at 2",
+   "old": "  let base := num * 2",
+   "new": "  let base := num * 1"
+  },
+  {
+   "name": "frame-airborne-row",
+   "kind": "constant",
+   "why": "airborne row 1",
+   "old": "    upd i fun n => { n with frameCounter := 0, frameY := num }",
+   "new": "    upd i fun n => { n with frameCounter := 0, frameY := num * 2 }"
+  },
+  {
+   "name": "frame-sit-row",
+   "kind": "constant",
+   "why": "sitting row V_67 - 3",
+   "old": "    upd i fun n => { n with frameY := num * (top - 3), frameCounter := 0 }",
+   "new": "    upd i fun n => { n with frameY := num * (top - 2), frameCounter := 0 }"
+  },
+  {
+   "name": "frame-sprite-follows",
+   "kind": "flag",
+   "why": "spriteDirection follows direction on the ground",
+   "old": "  if n.direction == 1 then upd i fun n => { n with spriteDirection := 1 }",
+   "new": "  if n.direction == 1 then upd i fun n => { n with spriteDirection := n.spriteDirection }"
+  },
+  {
+   "name": "gravity-floor-quarter",
+   "kind": "constant float",
+   "why": "the gravity factor is at least 0.25",
+   "old": "  if fac.toFloat < 0.25 then fac := 0.25",
+   "new": "  if fac.toFloat < 0.2 then fac := 0.2"
+  },
+  {
+   "name": "gfx-ease",
+   "kind": "constant",
+   "why": "gfxOffY eases by 1 + |vx|/3",
+   "old": "  let ease := 1 + n.velocity.x.abs / 3",
+   "new": "  let ease := 1 + n.velocity.x.abs / 2"
+  },
+  {
+   "name": "vx-deadzone",
+   "kind": "boundary",
+   "why": "|vx| < 0.005 becomes 0",
+   "old": "n.velocity.x.toFloat < 0.005 && n.velocity.x.toFloat > -0.005",
+   "new": "n.velocity.x.toFloat < 0.004 && n.velocity.x.toFloat > -0.005"
+  },
+  {
+   "name": "breath-regain",
+   "kind": "constant",
+   "why": "breath regains 3 per frame",
+   "old": "upd i fun n => { n with breath := if n.breath + 3 > 200 then 200 else n.breath + 3, breathCounter := 0 }",
+   "new": "upd i fun n => { n with breath := if n.breath + 2 > 200 then 200 else n.breath + 2, breathCounter := 0 }"
+  },
+  {
+   "name": "platform-fall-16",
+   "kind": "boundary",
+   "why": "a resident more than 16 tiles above home falls through platforms",
+   "old": "    if n.homeTileY - feet > 16 then fall := true",
+   "new": "    if n.homeTileY - feet > 15 then fall := true"
+  },
+  {
+   "name": "stairfall-night",
+   "kind": "flag",
+   "why": "at night the stair-fall test always runs",
+   "old": "    if !w.dayTime || w.eclipse then v8 := true",
+   "new": "    if w.eclipse then v8 := true"
+  },
+  {
+   "name": "hit-above-001",
+   "kind": "constant float",
+   "why": "a ceiling hit leaves vy = 0.01",
+   "old": "  if hit.hitAbove then v := { v with y := 0.01 }",
+   "new": "  if hit.hitAbove then v := { v with y := 0 }"
+  },
+  {
+   "name": "nurse-debuff-100",
+   "kind": "constant",
+   "why": "each removable debuff over 60 ticks adds 100",
+   "old": "    if w.debuff t && time > 60 && removable w t then cost := i32 (cost + 100)",
+   "new": "    if w.debuff t && time > 60 && removable w t then cost := i32 (cost + 90)"
+  },
+  {
+   "name": "nurse-debuff-60",
+   "kind": "boundary",
+   "why": "debuffs of 60 ticks or less are free",
+   "old": "    if w.debuff t && time > 60 && removable w t then cost := i32 (cost + 100)",
+   "new": "    if w.debuff t && time ≥ 60 && removable w t then cost := i32 (cost + 100)"
+  },
+  {
+   "name": "nurse-boss1-3x",
+   "kind": "constant",
+   "why": "after the Eye the price triples",
+   "old": "  else if w.downedBoss1 then cost := i32 (cost * 3)",
+   "new": "  else if w.downedBoss1 then cost := i32 (cost * 2)"
+  },
+  {
+   "name": "nurse-boss3-before-boss2",
+   "kind": "order",
+   "why": "Skeleton / Queen Bee (×25) are checked before the evil boss (×10)",
+   "old": "  else if w.downedBoss3 || w.downedQueenBee then cost := i32 (cost * 25)\n  else if w.downedBoss2 then cost := i32 (cost * 10)",
+   "new": "  else if w.downedBoss2 then cost := i32 (cost * 10)\n  else if w.downedBoss3 || w.downedQueenBee then cost := i32 (cost * 25)"
+  },
+  {
+   "name": "nurse-dialog-quarter",
+   "kind": "boundary",
+   "why": "under a quarter of life: dialog 227",
+   "old": "let dialog := if life < max * 0.25 then 227",
+   "new": "let dialog := if life ≤ max * 0.25 then 227"
+  },
+  {
+   "name": "nurse-keeps-potion-sickness",
+   "kind": "flag",
+   "why": "NurseCannotRemoveDebuff is respected",
+   "old": "  !(0 ≤ t && t < w.buffCount && w.nurseCannotRemoveDebuff t)",
+   "new": "  true"
+  },
+  {
+   "name": "nurse-refusal-roll",
+   "kind": "constant",
+   "why": "an unpaid heal rolls Next(3)",
+   "old": "    let (r, rng) := rng.next 0 3\n    return { cost, paid := false, patient := { p with wallet }",
+   "new": "    let (r, rng) := rng.next 0 2\n    return { cost, paid := false, patient := { p with wallet }"
+  },
+  {
+   "name": "nurse-healeffect-amount",
+   "kind": "constant",
+   "why": "HealEffect shows the missing life",
+   "old": "      let amount := p.statLifeMax2 - p.statLife",
+   "new": "      let amount := p.statLifeMax2 - p.statLife + 1"
+  },
+  {
+   "name": "stepup-ignored-table-unused",
+   "kind": "flag",
+   "why": "StepUp's special checks mode 1 consults TileID.Sets.IgnoredByNpcStepUp (tables, …)",
+   "old": "ignoredByNpcStepUp := w.tables.ignoredByNpcStepUp }",
+   "new": "ignoredByNpcStepUp := fun _ => false }"
+  },
+  {
+   "name": "emote-talk-frame-16",
+   "kind": "boundary",
+   "why": "the talking emote is picked at frameCounter 16",
+   "old": "    if fc == 16 || fc == 160 then stop .emote",
+   "new": "    if fc == 17 || fc == 160 then stop .emote"
+  }
+ ]
+}

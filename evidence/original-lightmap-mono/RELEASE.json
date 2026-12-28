@@ -1,0 +1,453 @@
+{
+  "gate": "shipped macOS Mono runtime for Lean4Terria.OriginalLightMap",
+  "verdict": "MATCH",
+  "time": "2026-11-19T17:47:43",
+  "formalSource": {
+    "path": "Lean4Terria/OriginalLightMap.lean",
+    "sha256": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+    "unchanged": true
+  },
+  "releasedPackage": {
+    "RELEASE.json": "ac91b23d9204442ee1ea71e8111670e707be66191d252c1ce66764decc759a7f",
+    "replayExecutable": "4c7f7ce3711d8e0d4592b9a6151e4df96b83c127f10d086573a6e016ec76bf42",
+    "responseFile": "9c3222c5b3d0d805edcd5eb67bcaae9e1482dd85864d726c20a03faed40e62cb",
+    "olean": "b72e0e710775f840be6b57b489195f56b896ccb32b37787da4393659128802e6",
+    "object": "a3fb99716ff2727028b369410a77688a27ce9b7fcc40c6ff020e793a02754e48"
+  },
+  "doubleWaterControl": {
+    "source": "3824f8ce7aeb670b3c4e32b087e94269441ee282bfbc0f46308bc6f08d571da8",
+    "executable": "8aeec40aadfb96a37bcdd3883689eeb1236bc925c2ef4ce7e5ffba32f4e610c3",
+    "responseFile": "5be34a8b236b87104916212fc204a64ad806dbc84d456c64cdcb275a359a3797",
+    "units": [
+      {
+        "module": "Lean4Terria.OriginalLightMap",
+        "boundSource": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/controls/double-water/build/src/Lean4Terria/OriginalLightMap.lean",
+        "sourceSha256": "3824f8ce7aeb670b3c4e32b087e94269441ee282bfbc0f46308bc6f08d571da8",
+        "oleanSha256": "69797120e52a79566256abcfe238181bb59cf1071b0dc5a89816b89b87e3c52a",
+        "ileanSha256": "82b53dd4d996a37a4eb483dbdb54292a7a230600c4e58eb35dfdbde17fc728d1",
+        "cSha256": "35d351cfcaf70d2038aca586c393166948afa0de357fdb03b44aed6d28afea7f",
+        "objectSha256": "f49fde4443d4c74386bc4a30a3e5b1ad3b02d52047053d8187fcffbf025d19e7"
+      },
+      {
+        "module": "ReplayLightMap",
+        "boundSource": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/controls/double-water/build/src/ReplayLightMap.lean",
+        "sourceSha256": "b7907378b17f2564deec5d8c9d71a493affd61789d28387d340bd49116180663",
+        "oleanSha256": "3cee8c22fd05a3b64c1d594516d1aecb81f1172bb810305190c45d7322ea5004",
+        "ileanSha256": "66359e7c549874cca361136db916841741ab984ccd5828e75fdf0b46cc4dd1f3",
+        "cSha256": "25b0ae62182ce708f4719f87dc109d62601aaceb13d95dad157a1073f9913bdd",
+        "objectSha256": "3e78c85d3c1c2371dd5df7b01ad3eb00e967fa58cd46ca90443e31e0dd39f511"
+      }
+    ],
+    "receipt": "8184352292cc5488491f1ad886afbeb91e01c62dd53f312e26acaa5f5f009846"
+  },
+  "runs": [
+    {
+      "capture": "mono-arm64-5xp9ei7g",
+      "corpusSha256": "b316d70ace1c8b0334f68defdaa03d211dd4ab339a5073a11e16f06625887076",
+      "scalarsSha256": "536c0c86047ad3d750e87b17286dfab5c703dabce83fbe447d72eb3669a7d0be",
+      "capture.json": {
+        "arch": "arm64",
+        "seed": "20261119",
+        "parts": "water",
+        "command": [
+          "/usr/bin/sandbox-exec",
+          "-f",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/mono.sb",
+          "/usr/bin/arch",
+          "-arm64",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/host/LightMapMono.app/Contents/MacOS/LightMapMono.bin.osx",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/corpus.bin",
+          "20261119",
+          "water"
+        ],
+        "cwd": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/host/LightMapMono.app/Contents/MacOS",
+        "env": {
+          "PATH": "/usr/bin:/bin",
+          "HOME": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/mono-home",
+          "TMPDIR": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/mono-tmp",
+          "DYLD_LIBRARY_PATH": "./osx/",
+          "SDL_VIDEODRIVER": "dummy",
+          "SDL_AUDIODRIVER": "dummy"
+        },
+        "exitCode": 0,
+        "stdout": "captured; runtime=6.13.0 (main/bac5187f) clr=4.0.30319.42000 is64=True ProcessorCount=14 ReLogic=ReLogic, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null reLogicLocation='' terraria=Terraria, Version=1.4.5.8, Culture=neutral, PublicKeyToken=null\n",
+        "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+        "installedTerrariaBinOsxSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+        "launcherLipo": "Architectures in the fat file: ~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-5xp9ei7g/host/LightMapMono.app/Contents/MacOS/LightMapMono.bin.osx are: x86_64 arm64",
+        "copiedResourcesSha256": {
+          "FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+          "FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+          "I18N.West.dll": "e9054516fe6d75f376f7091b406001404b2ef54d2e52941431ecf54888c68e6c",
+          "I18N.dll": "d87308179b69ca7879f890278bd2c54d429fc32126fb83dd1d1fecf9847e5172",
+          "Mono.Posix.dll": "b5b12ed8df49db5a4597a3393ee1d2a340621e00fa320655323ae39793ef5f30",
+          "Mono.Security.dll": "77dc191189335bbc7886751a697669a2fa352f1a5723105546e06218eba43df8",
+          "System.Configuration.dll": "c1f69221dbbda2c25a4fbf2c63a5024b0994b4e70caeed3f25d5f095731fed8e",
+          "System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+          "System.Data.dll": "b8d59d74f00d9874cedefeddfa7dcf70b0a6febb90fe109044fc7c2e5c42c3c6",
+          "System.Drawing.dll": "184cda72ae8beac7da8e6ef97619c890d24a59ffd31b6750d2617494b6589ab4",
+          "System.Numerics.dll": "c4cd050b23c2b55b5175417c60d6607192d0490fbc2dd8fad5db5a0515abb00f",
+          "System.Runtime.Serialization.dll": "0809c50a60d0554c2207297ca4ae81f748db57bee142dfd4985a275e8defdb08",
+          "System.Security.dll": "30e9679c5496c6f3d01558535c7a20eac65110671ab43315d9383e6cd43b69cd",
+          "System.Windows.Forms.dll": "0c850cd1d5343599a1c3cb2751e280903fb3668c29ef0aed93e3d84c453beecf",
+          "System.Xml.Linq.dll": "291f5a1e50a73682ecf2ea40747422840c10c8974cd81575b5821acceaf73d52",
+          "System.Xml.dll": "b1f3de84046b5d8905b31c759c0c66a8328734c931f2e33849e380c785afbcab",
+          "System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+          "Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+          "WindowsBase.dll": "d4db491de06752ee77e2d2090a086bd4b79c7987efdcd9373ed4272df85edbbf",
+          "monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+          "monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+          "mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf"
+        },
+        "osxLibsSha256": {
+          "libFAudio.0.dylib": "cdf21b0b8015dcf82512d35f300fb5f3b03b8539b2123e9173e675c5ede0076a",
+          "libFNA3D.0.dylib": "adfa2a8b6f9569bb82d6333b251be2de0f18a5ca6b476794e462b32a6bc16b9b",
+          "libSDL3.0.dylib": "648058651dee72677d909c03992a85d551795b05bbf5465b8d89b16a6c6fe283",
+          "libnfd.dylib": "b94606955b60bfe28768d5a9fa8290dd9876d14bc4179e29fd96c0500c7670d1",
+          "libsteam_api.dylib": "025a42fe02a40411429bc6afa7ff0092547408b03bf57d89da68413faed80176"
+        },
+        "probeSourceSha256": "d46cd9a8c96db05a4ef93f38800806dc735cce4bbb085a6ad30b2c19f018e01b",
+        "probeExeSha256": "1f4eff6fd7dce59612a85c9116e3610d80cce897e1f79d92e9ba62cb9429613d",
+        "targetsSha256": "ba51625897376dc96dcb269ea8d6aa34519aff0bbe46b74bd8a616787402ea12",
+        "corpusSha256": "b316d70ace1c8b0334f68defdaa03d211dd4ab339a5073a11e16f06625887076",
+        "scalarsSha256": "536c0c86047ad3d750e87b17286dfab5c703dabce83fbe447d72eb3669a7d0be"
+      },
+      "inputIntegrity": {
+        "before": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        },
+        "after": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        }
+      },
+      "replays": {
+        "release": {
+          "exitCode": 0,
+          "total": [
+            "TOTAL checks 44179044 mismatches 0 ops 237 faults 0 rng 0"
+          ],
+          "firstMismatch": null
+        },
+        "doubleWaterControl": {
+          "exitCode": 1,
+          "total": [
+            "TOTAL checks 44179386 mismatches 8239 ops 237 faults 0 rng 0"
+          ],
+          "firstMismatch": "MISMATCH [water-target-0-mt] op9._colors[1].X lean 1065909299 native 1065909298"
+        }
+      }
+    },
+    {
+      "capture": "mono-arm64-4wkvhs13",
+      "corpusSha256": "c9f6c757f8abc566067031ae4086a09988486b8b161580bc4de112dbd47928fd",
+      "scalarsSha256": "536c0c86047ad3d750e87b17286dfab5c703dabce83fbe447d72eb3669a7d0be",
+      "capture.json": {
+        "arch": "arm64",
+        "seed": "20261119",
+        "parts": "water,rng,maps",
+        "command": [
+          "/usr/bin/sandbox-exec",
+          "-f",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/mono.sb",
+          "/usr/bin/arch",
+          "-arm64",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/host/LightMapMono.app/Contents/MacOS/LightMapMono.bin.osx",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/corpus.bin",
+          "20261119",
+          "water,rng,maps"
+        ],
+        "cwd": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/host/LightMapMono.app/Contents/MacOS",
+        "env": {
+          "PATH": "/usr/bin:/bin",
+          "HOME": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/mono-home",
+          "TMPDIR": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/mono-tmp",
+          "DYLD_LIBRARY_PATH": "./osx/",
+          "SDL_VIDEODRIVER": "dummy",
+          "SDL_AUDIODRIVER": "dummy"
+        },
+        "exitCode": 0,
+        "stdout": "arch=Arm64 os='Unix 27.2.0.0' intptr=8 monoEnv=''\ncaptured; runtime=6.13.0 (main/bac5187f) clr=4.0.30319.42000 is64=True ProcessorCount=14 ReLogic=ReLogic, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null reLogicLocation='' terraria=Terraria, Version=1.4.5.8, Culture=neutral, PublicKeyToken=null\n",
+        "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+        "installedTerrariaBinOsxSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+        "launcherLipo": "Architectures in the fat file: ~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-arm64-4wkvhs13/host/LightMapMono.app/Contents/MacOS/LightMapMono.bin.osx are: x86_64 arm64",
+        "copiedResourcesSha256": {
+          "FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+          "FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+          "I18N.West.dll": "e9054516fe6d75f376f7091b406001404b2ef54d2e52941431ecf54888c68e6c",
+          "I18N.dll": "d87308179b69ca7879f890278bd2c54d429fc32126fb83dd1d1fecf9847e5172",
+          "Mono.Posix.dll": "b5b12ed8df49db5a4597a3393ee1d2a340621e00fa320655323ae39793ef5f30",
+          "Mono.Security.dll": "77dc191189335bbc7886751a697669a2fa352f1a5723105546e06218eba43df8",
+          "System.Configuration.dll": "c1f69221dbbda2c25a4fbf2c63a5024b0994b4e70caeed3f25d5f095731fed8e",
+          "System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+          "System.Data.dll": "b8d59d74f00d9874cedefeddfa7dcf70b0a6febb90fe109044fc7c2e5c42c3c6",
+          "System.Drawing.dll": "184cda72ae8beac7da8e6ef97619c890d24a59ffd31b6750d2617494b6589ab4",
+          "System.Numerics.dll": "c4cd050b23c2b55b5175417c60d6607192d0490fbc2dd8fad5db5a0515abb00f",
+          "System.Runtime.Serialization.dll": "0809c50a60d0554c2207297ca4ae81f748db57bee142dfd4985a275e8defdb08",
+          "System.Security.dll": "30e9679c5496c6f3d01558535c7a20eac65110671ab43315d9383e6cd43b69cd",
+          "System.Windows.Forms.dll": "0c850cd1d5343599a1c3cb2751e280903fb3668c29ef0aed93e3d84c453beecf",
+          "System.Xml.Linq.dll": "291f5a1e50a73682ecf2ea40747422840c10c8974cd81575b5821acceaf73d52",
+          "System.Xml.dll": "b1f3de84046b5d8905b31c759c0c66a8328734c931f2e33849e380c785afbcab",
+          "System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+          "Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+          "WindowsBase.dll": "d4db491de06752ee77e2d2090a086bd4b79c7987efdcd9373ed4272df85edbbf",
+          "monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+          "monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+          "mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf"
+        },
+        "osxLibsSha256": {
+          "libFAudio.0.dylib": "cdf21b0b8015dcf82512d35f300fb5f3b03b8539b2123e9173e675c5ede0076a",
+          "libFNA3D.0.dylib": "adfa2a8b6f9569bb82d6333b251be2de0f18a5ca6b476794e462b32a6bc16b9b",
+          "libSDL3.0.dylib": "648058651dee72677d909c03992a85d551795b05bbf5465b8d89b16a6c6fe283",
+          "libnfd.dylib": "b94606955b60bfe28768d5a9fa8290dd9876d14bc4179e29fd96c0500c7670d1",
+          "libsteam_api.dylib": "025a42fe02a40411429bc6afa7ff0092547408b03bf57d89da68413faed80176"
+        },
+        "probeSourceSha256": "44165f2b9f5ccaecdd39562094ee60d5c8050ca5f6b4c215d88ad9df049676db",
+        "probeExeSha256": "7e0fc765cc7575cb201d73a5170eb0d189d3f1f8360908023bc4baef23fe0111",
+        "targetsSha256": "ba51625897376dc96dcb269ea8d6aa34519aff0bbe46b74bd8a616787402ea12",
+        "corpusSha256": "c9f6c757f8abc566067031ae4086a09988486b8b161580bc4de112dbd47928fd",
+        "scalarsSha256": "536c0c86047ad3d750e87b17286dfab5c703dabce83fbe447d72eb3669a7d0be"
+      },
+      "inputIntegrity": {
+        "before": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        },
+        "after": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        }
+      },
+      "replays": {
+        "release": {
+          "exitCode": 0,
+          "total": [
+            "TOTAL checks 139061265 mismatches 0 ops 770 faults 24 rng 2974"
+          ],
+          "firstMismatch": null
+        },
+        "doubleWaterControl": {
+          "exitCode": 1,
+          "total": [
+            "TOTAL checks 139062176 mismatches 57785 ops 770 faults 24 rng 2974"
+          ],
+          "firstMismatch": "MISMATCH [water-target-0-mt] op9._colors[1].X lean 1065909299 native 1065909298"
+        }
+      }
+    },
+    {
+      "capture": "mono-x86_64-e0_yskbg",
+      "corpusSha256": "c8c75ee19b6946773d1d856ed9f1e3ad38b6a9f8c33ec46ea95441b8cb906d9d",
+      "scalarsSha256": "536c0c86047ad3d750e87b17286dfab5c703dabce83fbe447d72eb3669a7d0be",
+      "capture.json": {
+        "arch": "x86_64",
+        "seed": "20261119",
+        "parts": "water,rng,maps",
+        "command": [
+          "/usr/bin/sandbox-exec",
+          "-f",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/mono.sb",
+          "/usr/bin/arch",
+          "-x86_64",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/host/LightMapMono.app/Contents/MacOS/LightMapMono.bin.osx",
+          "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/corpus.bin",
+          "20261119",
+          "water,rng,maps"
+        ],
+        "cwd": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/host/LightMapMono.app/Contents/MacOS",
+        "env": {
+          "PATH": "/usr/bin:/bin",
+          "HOME": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/mono-home",
+          "TMPDIR": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/mono-tmp",
+          "DYLD_LIBRARY_PATH": "./osx/",
+          "SDL_VIDEODRIVER": "dummy",
+          "SDL_AUDIODRIVER": "dummy"
+        },
+        "exitCode": 0,
+        "stdout": "arch=X64 os='Unix 27.2.0.0' intptr=8 monoEnv=''\ncaptured; runtime=6.13.0 (main/bac5187f) clr=4.0.30319.42000 is64=True ProcessorCount=14 ReLogic=ReLogic, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null reLogicLocation='' terraria=Terraria, Version=1.4.5.8, Culture=neutral, PublicKeyToken=null\n",
+        "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+        "installedTerrariaBinOsxSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+        "launcherLipo": "Architectures in the fat file: ~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap-mono/mono-x86_64-e0_yskbg/host/LightMapMono.app/Contents/MacOS/LightMapMono.bin.osx are: x86_64 arm64",
+        "copiedResourcesSha256": {
+          "FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+          "FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+          "I18N.West.dll": "e9054516fe6d75f376f7091b406001404b2ef54d2e52941431ecf54888c68e6c",
+          "I18N.dll": "d87308179b69ca7879f890278bd2c54d429fc32126fb83dd1d1fecf9847e5172",
+          "Mono.Posix.dll": "b5b12ed8df49db5a4597a3393ee1d2a340621e00fa320655323ae39793ef5f30",
+          "Mono.Security.dll": "77dc191189335bbc7886751a697669a2fa352f1a5723105546e06218eba43df8",
+          "System.Configuration.dll": "c1f69221dbbda2c25a4fbf2c63a5024b0994b4e70caeed3f25d5f095731fed8e",
+          "System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+          "System.Data.dll": "b8d59d74f00d9874cedefeddfa7dcf70b0a6febb90fe109044fc7c2e5c42c3c6",
+          "System.Drawing.dll": "184cda72ae8beac7da8e6ef97619c890d24a59ffd31b6750d2617494b6589ab4",
+          "System.Numerics.dll": "c4cd050b23c2b55b5175417c60d6607192d0490fbc2dd8fad5db5a0515abb00f",
+          "System.Runtime.Serialization.dll": "0809c50a60d0554c2207297ca4ae81f748db57bee142dfd4985a275e8defdb08",
+          "System.Security.dll": "30e9679c5496c6f3d01558535c7a20eac65110671ab43315d9383e6cd43b69cd",
+          "System.Windows.Forms.dll": "0c850cd1d5343599a1c3cb2751e280903fb3668c29ef0aed93e3d84c453beecf",
+          "System.Xml.Linq.dll": "291f5a1e50a73682ecf2ea40747422840c10c8974cd81575b5821acceaf73d52",
+          "System.Xml.dll": "b1f3de84046b5d8905b31c759c0c66a8328734c931f2e33849e380c785afbcab",
+          "System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+          "Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+          "WindowsBase.dll": "d4db491de06752ee77e2d2090a086bd4b79c7987efdcd9373ed4272df85edbbf",
+          "monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+          "monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+          "mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf"
+        },
+        "osxLibsSha256": {
+          "libFAudio.0.dylib": "cdf21b0b8015dcf82512d35f300fb5f3b03b8539b2123e9173e675c5ede0076a",
+          "libFNA3D.0.dylib": "adfa2a8b6f9569bb82d6333b251be2de0f18a5ca6b476794e462b32a6bc16b9b",
+          "libSDL3.0.dylib": "648058651dee72677d909c03992a85d551795b05bbf5465b8d89b16a6c6fe283",
+          "libnfd.dylib": "b94606955b60bfe28768d5a9fa8290dd9876d14bc4179e29fd96c0500c7670d1",
+          "libsteam_api.dylib": "025a42fe02a40411429bc6afa7ff0092547408b03bf57d89da68413faed80176"
+        },
+        "probeSourceSha256": "44165f2b9f5ccaecdd39562094ee60d5c8050ca5f6b4c215d88ad9df049676db",
+        "probeExeSha256": "e595dfd58f8c4f37d3307dc8c10dcc51772ddb1cd1b41a9d2b0963e815659e41",
+        "targetsSha256": "ba51625897376dc96dcb269ea8d6aa34519aff0bbe46b74bd8a616787402ea12",
+        "corpusSha256": "c8c75ee19b6946773d1d856ed9f1e3ad38b6a9f8c33ec46ea95441b8cb906d9d",
+        "scalarsSha256": "536c0c86047ad3d750e87b17286dfab5c703dabce83fbe447d72eb3669a7d0be"
+      },
+      "inputIntegrity": {
+        "before": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        },
+        "after": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        }
+      },
+      "replays": {
+        "release": {
+          "exitCode": 0,
+          "total": [
+            "TOTAL checks 139061265 mismatches 0 ops 770 faults 24 rng 2974"
+          ],
+          "firstMismatch": null
+        },
+        "doubleWaterControl": {
+          "exitCode": 1,
+          "total": [
+            "TOTAL checks 139062172 mismatches 59003 ops 770 faults 24 rng 2974"
+          ],
+          "firstMismatch": "MISMATCH [water-target-0-mt] op9._colors[1].X lean 1065909299 native 1065909298"
+        }
+      }
+    }
+  ],
+  "integrityAtRelease": {
+    "installed": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll.config": "c935003d1bb00b56935a136562bc91333b0629eff1adaf1aef118a5da778a3f9",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/mscorlib.dll": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.dll": "f991747c3c6aeb3fac4009f06258fc1d4d6b46cf593e1f4f8704da6c63c7e96b",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/System.Core.dll": "3562db19a87d1d1267468fba7f311a4d2f0f0cec78b6148143ae1d4845cd2771",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monoconfig": "e17c6ad82aaf940ccaf60039ec219b88ae584c871cc5ac195d3b22f9037731ec",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/monomachineconfig": "d2fbbcc3c8fa4565fece9b1293ffdeb3dbd177f0a2a8e38e07eca2ad08b07b11",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria": "4150ed57f3a0db37dd118a838ca2771edff74412d32289e84196f2221ffa456f",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/Terraria.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/MacOS/TerrariaServer.bin.osx": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450"
+    },
+    "saves": {
+      "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+      "~/Documents/My Games/Terraria": "absent"
+    }
+  },
+  "sourceSha256File": "4677dc17add5ec1511b2600c93e7c2ad391bd16a12a4093b3284ef75ced3f173"
+}

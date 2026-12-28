@@ -1,0 +1,31 @@
+{
+ "leaf": "export-defaults Projectile",
+ "formal": [
+  "Generated.ProjectileDefaults"
+ ],
+ "sources": {
+  "Generated.ProjectileDefaults": "Generated/ProjectileDefaults.lean"
+ },
+ "driver": "Check.lean",
+ "probe": "DefaultsProbe.cs",
+ "projectPrefixes": [
+  "Generated"
+ ],
+ "captures": [
+  {
+   "name": "projectile",
+   "args": [
+    "Projectile"
+   ],
+   "timeout": 1800
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:projectile-arm64}"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "leaf": ".lake/original-merchant-shop",
+ "time": "2026-11-20T15:41:04",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "mutant executable missing, rebuild disabled: pylon-universal-below-surface",
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalMerchantShop.lean:36: | _ => none)",
+  "scan Float64: 1 (e.g. Lean4Terria/OriginalMerchantShop.lean:211: private def roundEven (x : Float) : Float :=)",
+  "scan partial: 2 (e.g. Lean4Terria/OriginalMerchantShop.lean:338: private partial def introSort (a : Array Pt) (lo size depth : Nat) : Array Pt)",
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalMerchantShop.lean:617: `belowSurface` is `Player.ShoppingZone_BelowSurface`. Report text is not mode)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 107,
+  "unbound": 1,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-merchant-shop/build-replay/build-receipt.json"
+  ],
+  "summary": {
+   "evidence/ok": 105,
+   "formal/ok": 2
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "source-sha256.json.desktopTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-merchant-shop/gc/GC-20261120-123300.json",
+   "archive": "8 chunk(s)",
+   "members": 312,
+   "archived": 0
+  }
+ ],
+ "replay": [
+  {
+   "name": "all",
+   "exe": ".lake/original-merchant-shop/build-replay/shopreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "sort: 2541 comparisons, all equal",
+   "expected": 9,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-merchant-shop/controls/results.json",
+  "total": 45,
+  "counts": {
+   "DETECTED": 45
+  },
+  "reruns": [
+   {
+    "name": "pylon-universal-below-surface",
+    "recorded": "DETECTED",
+    "exe": "controls/pylon-universal-below-surface/replay/shopreplay",
+    "status": "MISSING"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 1
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalMerchantShop.lean",
+   "Lean4Terria/OriginalMerchantShop/Tables.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:36: | _ => none"
+    ]
+   },
+   "Float64": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:211: private def roundEven (x : Float) : Float :="
+    ]
+   },
+   "partial": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:338: private partial def introSort (a : Array Pt) (lo size depth : Nat) : Array Pt × Bool :=",
+     "Lean4Terria/OriginalMerchantShop.lean:492: private partial def doCoins (inv : Array ShopItem) (i : Nat) : Array ShopItem := Id.run do"
+    ]
+   },
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:617: `belowSurface` is `Player.ShoppingZone_BelowSurface`. Report text is not modelled."
+    ]
+   }
+  },
+  "allowed": 3
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 1
+}

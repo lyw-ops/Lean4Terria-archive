@@ -1,0 +1,4 @@
+a3a0aa59b7e2c4465ca365a4407fcb8794ccaee62b4b14fa47b466c563f58ac6  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/screen-bottom-kill-dropped/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+1602e9340487c8a843a076511825b462d9315e1ed66a75a4688c44b920a582ee  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/screen-bottom-kill-dropped/OriginalHeldItemLight.olean
+81fbe3d474e798b2b5abed54506068f65bba1e8a4f8dfe1713af9f273bd22d60  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/screen-bottom-kill-dropped/replay

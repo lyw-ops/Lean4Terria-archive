@@ -1,0 +1,4 @@
+964c964
+<   let mut out := { out with mouseInterface := true, craftingHide := true, hoverItem := some r.create }
+---
+>   let mut out := { out with mouseInterface := true, hoverItem := some r.create }

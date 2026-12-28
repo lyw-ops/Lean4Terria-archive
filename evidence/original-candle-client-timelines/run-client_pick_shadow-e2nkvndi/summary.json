@@ -1,0 +1,37 @@
+{
+  "run": ".lake/original-candle-client-timelines/run-client_pick_shadow-e2nkvndi",
+  "ticks": 152,
+  "flags": {
+    "dedServ": false,
+    "gameMenu": false,
+    "netMode": 0,
+    "audioSupported": false,
+    "maxDustToDraw": 6000,
+    "soundVolume": 1,
+    "ambientVolume": 1,
+    "dustStage": true,
+    "drawDustExecuted": false,
+    "sourceImage": "TerrariaServer.exe",
+    "runtimeIdentity": "TerrariaServer",
+    "captureCameraProjection": true
+  },
+  "events": {
+    "townAssets": 1,
+    "init": 1,
+    "snapshot": 760,
+    "soundRequest": 8,
+    "soundReturn": 8,
+    "dustRequest": 16,
+    "dustReturn": 16,
+    "light": 975,
+    "finish": 1
+  },
+  "dustCreated": 16,
+  "dustTypes": {
+    "29": 16
+  },
+  "maxActive": 16,
+  "resolvedSounds": 0,
+  "digInstances": 0,
+  "complete": true
+}

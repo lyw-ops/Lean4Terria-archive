@@ -1,0 +1,8 @@
+# Root review: OriginalWeaponStats - ACCEPT-WITH-NOTES
+
+1. Hashes: source/Model/Tables under Lean4Terria/ equal RELEASE.json sourceHashes; all captures, tools, il dumps, replay binary (b1f67787...) in source-sha256.json match; 7 modules in build-replay/build-receipt.json show no source drift.
+2. Replay: `HOME=root-review/home python3 run_replay.py build-replay/weaponreplay survey-dghqak8n sweep-i8vajfvu prefix-impcqq22 stats-w102rw_3 root-review/replay.log` -> survey 31591, sweep 209899, prefix 765302, stats 51570 (1719 ticks), all equal; identical to replay-2.log.
+3. Controls: all 36 source hashes + results.json match; reran round-half-up (DETECTED, prefix step 13), effects-minion-crit and damage-epsilon-double (both survive, 0 mismatches).
+   - damage-epsilon-double: 1-ulp change of 5e-6f; absorbed by float32 add rounding except exact ties -> practically unreachable, relabel "unreachable/untestable", not truly equivalent.
+   - effects-minion-crit (Stats.ofEffects magicCrit := meleeCrit): NOT equivalent. COVERAGE HOLE: stats ticks with armor always use sword 3507 + melee, so effects->stats wiring of magicCrit (Wizard hat +10) and rangedCrit (Necro +10) is never observed against native. Only weaponCrit's selection logic is covered (sweep). Should be relabelled/closed with a Wizard hat + magic weapon and Necro + ranged tick.
+4. Fidelity: no sorry/axiom/opaque/unsafe; Float32 used for float fields (roundEven uses Float only on exact float32->double widened values); GetWeaponKnockback IL (order glove/buff/shroomite/vortex, 2.0/1.5/0.5) matches weaponKnockback. Known limits in RELEASE.json (natural Prefix(-1/-2) unmodelled) are honest.

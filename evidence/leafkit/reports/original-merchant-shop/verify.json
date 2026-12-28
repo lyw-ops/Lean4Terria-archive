@@ -1,0 +1,124 @@
+{
+ "leaf": ".lake/original-merchant-shop",
+ "time": "2026-11-20T11:03:35",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalMerchantShop.lean:36: | _ => none)",
+  "scan Float64: 1 (e.g. Lean4Terria/OriginalMerchantShop.lean:211: private def roundEven (x : Float) : Float :=)",
+  "scan partial: 2 (e.g. Lean4Terria/OriginalMerchantShop.lean:338: private partial def introSort (a : Array Pt) (lo size depth : Nat) : Array Pt)",
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalMerchantShop.lean:617: `belowSurface` is `Player.ShoppingZone_BelowSurface`. Report text is not mode)",
+  "leaf safeio.py refuses aliased paths and `.lake` is now a symlink/missing: rerun its scripts via ~/Documents/ChatGPT/Lean4Terria/.lake.nosync/original-merchant-shop"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 107,
+  "unbound": 1,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-merchant-shop/build-replay/build-receipt.json"
+  ],
+  "summary": {
+   "evidence/ok": 105,
+   "formal/ok": 2
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "source-sha256.json.desktopTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   }
+  ]
+ },
+ "replay": [
+  {
+   "name": "all",
+   "exe": ".lake/original-merchant-shop/build-replay/shopreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "sort: 2541 comparisons, all equal",
+   "expected": 9,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-merchant-shop/controls/results.json",
+  "total": 45,
+  "counts": {
+   "DETECTED": 45
+  },
+  "reruns": [
+   {
+    "name": "pylon-universal-below-surface",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-merchant-shop/controls/pylon-universal-below-surface/replay/shopreplay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST DIFFERENCE in stock: stock case 3 (\"pylon-underground-classic\"): #[88, 87, 35, 1991, 3509, 3506, 8, 28, 110, 40, 42, 965, 1786, 4876, 4917] vs #[88, 87, 3",
+    "status": "SAME"
+   },
+   {
+    "name": "buy-ammo-slots-count",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-merchant-shop/controls/buy-ammo-slots-count/replay/shopreplay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST DIFFERENCE in buy: buy case 0: ok true vs true; #[#[0, 0, 1, 1, 0, false], #[0, 1, 8, 18, 0, false], #[0, 2, 1, 1, 0, false], #[0, 3, 8, 1, 0, false], #[0",
+    "status": "SAME"
+   },
+   {
+    "name": "mood-princess-missing",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-merchant-shop/controls/mood-princess-missing/replay/shopreplay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST DIFFERENCE in mood: mood case 21: 1064346583 vs 1063339950; case {\"npcs\":[[17,true,false,2734,408,1193981952,1170382848,false],[663,true,false,2748,397,11",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalMerchantShop.lean",
+   "Lean4Terria/OriginalMerchantShop/Tables.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:36: | _ => none"
+    ]
+   },
+   "Float64": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:211: private def roundEven (x : Float) : Float :="
+    ]
+   },
+   "partial": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:338: private partial def introSort (a : Array Pt) (lo size depth : Nat) : Array Pt × Bool :=",
+     "Lean4Terria/OriginalMerchantShop.lean:492: private partial def doCoins (inv : Array ShopItem) (i : Nat) : Array ShopItem := Id.run do"
+    ]
+   },
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMerchantShop.lean:617: `belowSurface` is `Player.ShoppingZone_BelowSurface`. Report text is not modelled."
+    ]
+   }
+  },
+  "allowed": 3
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 5
+}

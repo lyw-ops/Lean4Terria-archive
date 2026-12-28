@@ -1,0 +1,28 @@
+{
+ "schema": "leafkit/1",
+ "shared": "df32231b2e534b5add008eef3abf2e30964b8a230c3480657134d0b2926bc06c",
+ "runs": [
+  {
+   "args": [
+    ".lake/leafkit/example/captures/utils-arm64-20261120-122056/corpus.ndjson.gz"
+   ],
+   "rc": 0,
+   "identical": true,
+   "stdoutSha256": "b774e9ccbf11d685cd5a0207a30180b8bf29ba25895ba3a8cfe12439744afe36",
+   "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "args": [
+    ".lake/leafkit/example/captures/utils-x86_64-20261120-122101/corpus.ndjson.gz"
+   ],
+   "rc": 0,
+   "identical": true,
+   "stdoutSha256": "b774e9ccbf11d685cd5a0207a30180b8bf29ba25895ba3a8cfe12439744afe36",
+   "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ],
+ "static": "08b33539d6953b33461a529010fa2ddb02b73d5c38c8e549134460e49ea3a650",
+ "staticBytes": 101501008,
+ "sharedBytes": 96544,
+ "identical": true
+}

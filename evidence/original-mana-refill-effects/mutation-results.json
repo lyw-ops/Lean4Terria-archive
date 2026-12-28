@@ -1,0 +1,156 @@
+[
+  {
+    "name": "ignore-restored-gate",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: none-0 tick 1: sound request: Lean true; native false"
+  },
+  {
+    "name": "ignore-maximum-gate",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: not-yet-full tick 0: sound request: Lean true; native false"
+  },
+  {
+    "name": "ignore-local-player",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15008 tick 0: sound request: Lean true; native false"
+  },
+  {
+    "name": "ignore-animation-gate",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15002 tick 0: sound request: Lean true; native false"
+  },
+  {
+    "name": "ignore-reuse-gate",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15001 tick 0: sound request: Lean true; native false"
+  },
+  {
+    "name": "ignore-mana-v2-switch",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15005 tick 0: sound request: Lean false; native true"
+  },
+  {
+    "name": "only-four-attempts",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit full RNG: Lean (#[0, 227539007, 207423750, 1262462371, 434049337, 1056840345, 55802434, 1624551821, 1520891077, 1563488277, 1160004290,"
+  },
+  {
+    "name": "wrong-scale-range",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit scale/rotation: Lean (0, 0); native (1074664571, 0)"
+  },
+  {
+    "name": "client-no-allocation",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit full RNG: Lean (#[0, 227539007, 207423750, 1262462371, 434049337, 1056840345, 383632467, 1451929394, 119545415, 1185457923, 1297531753,"
+  },
+  {
+    "name": "ignore-pool-occupancy",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit position/velocity: Lean ((1121845248, 1131151360), 1036831949, 3207803699); native ((1121058816, 1130496000), 3206125978, 0)"
+  },
+  {
+    "name": "wrong-dust-type",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit slot 0 fields: Lean (0, 44, 255, true); native (0, 45, 255, true)"
+  },
+  {
+    "name": "wrong-alpha",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit slot 0 fields: Lean (0, 45, 0, true); native (0, 45, 255, true)"
+  },
+  {
+    "name": "no-gravity-flag-omitted",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit slot 0 fields: Lean (0, 45, 255, false); native (0, 45, 255, true)"
+  },
+  {
+    "name": "omit-creation-half-speed",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: after emit position/velocity: Lean ((1121058816, 1130496000), 3214514586, 0); native ((1121058816, 1130496000), 3206125978, 0)"
+  },
+  {
+    "name": "wrong-update-damping",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: continuous-still tick 0: after dust position/velocity: Lean ((1122821734, 1129516237), 3204464027, 3210722935); native ((1122821734, 1129516237), 3203471273, 3209843138)"
+  },
+  {
+    "name": "omit-wet-half-movement",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: continuous-wet tick 0: after dust position/velocity: Lean ((1122343322, 1130636902), 1048805701, 1061634043); native ((1122245018, 1130628710), 1048805701, 1061634043)"
+  },
+  {
+    "name": "omit-small-scale-decay",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: continuous-still tick 6: after dust scale/rotation: Lean (1064430478, 3216138701); native (1063423845, 3216138701)"
+  },
+  {
+    "name": "wrong-light-strength",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: continuous-still tick 0: light requests: Lean #[(7, 13, 1037348688, 1026172378, 1045737296), (6, 12, 1034838816, 1024164480, 1043227424),"
+  },
+  {
+    "name": "ordinary-alpha-formula",
+    "kind": "replay",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: gates-15000 tick 0: GetAlpha: Lean #[(0, 0), (1, 0), (2, 0), (3, 0), (4, 0)]; native #[(0, 9461832), (1, 9461832), (2, 9461832), (3, 9461832), (4, 9461832)]"
+  },
+  {
+    "name": "wrong-draw-origin",
+    "kind": "draw",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: originX: Lean 0, original 1056964607"
+  },
+  {
+    "name": "wrong-camera-truncation",
+    "kind": "draw",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: DrawDust active writeback: Lean false, original true"
+  },
+  {
+    "name": "omit-draw-active-writeback",
+    "kind": "draw",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: DrawDust active writeback: Lean true, original false"
+  }
+]

@@ -1,0 +1,398 @@
+family	kind	members	m1Members	data	transcribed	verified	wired	accepted	unknown	heads	leaves	active
+item:accessory	item	506	3	506	0	0	0	0	0			
+item:ammo	item	64	2	63	0	0	1	0	0		player-arrows	
+item:armor	item	256	7	255	1	0	0	0	0		liquid-buckets	
+item:export-error	item	8	0	8	0	0	0	0	0			
+item:fishing	item	11	0	11	0	0	0	0	0			
+item:misc	item	465	3	464	1	0	0	0	0		dungeon-slime	
+item:placeable-tile	item	3109	25	3107	2	0	0	0	0		items	
+item:placeable-wall	item	292	0	292	0	0	0	0	0			
+item:potion	item	150	6	113	0	0	37	0	0		healing-potions,potion-buffs	
+item:tool	item	105	6	100	1	0	4	0	0		items,mining-tools,tree	
+item:usable-other	item	378	3	361	16	1	0	0	0		bank-projectiles,eye-of-cthulhu,king-slime,liquid-buckets	king-slime
+item:vanity	item	392	0	392	0	0	0	0	0			
+item:weapon	item	459	6	456	2	0	1	0	0		bow-arrow-audio,bow-use,player-arrows,starter-melee	
+methods:Animation	methods	7	0	7	0	0	0	0	0			
+methods:Chest	methods	47	0	37	0	3	0	0	7		merchant-shop,travel-merchant	
+methods:Cloud	methods	9	0	9	0	0	0	0	0			
+methods:Collision	methods	61	0	51	3	0	0	0	7		forest-critter,starter-melee	
+methods:CombatText	methods	4	0	4	0	0	0	0	0			
+methods:Dust	methods	17	0	8	0	0	0	0	9			
+methods:Framing	methods	8	0	7	1	0	0	0	0		world-gen-terrain	world-gen-terrain
+methods:GameContent.Events.DD2Event	methods	52	0	52	0	0	0	0	0			
+methods:GameContent.Events.Sandstorm	methods	9	0	9	0	0	0	0	0			
+methods:GameContent.ItemDropRules.ItemDropDatabase	methods	55	0	55	0	0	0	0	0			
+methods:GameContent.ShopHelper	methods	22	0	21	0	1	0	0	0		merchant-shop	
+methods:Gore	methods	13	0	10	3	0	0	0	0		gore,night-enemies	
+methods:IO.PlayerFileData	methods	14	0	14	0	0	0	0	0			
+methods:IO.WorldFile	methods	20	0	20	0	0	0	0	0			
+methods:Item	methods	106	0	90	2	0	3	0	11		item-throw,items,liquid-buckets,weapon-stats	
+methods:Lang	methods	38	0	38	0	0	0	0	0			
+methods:Lighting	methods	14	0	7	0	0	0	0	7			
+methods:Liquid	methods	24	0	15	0	0	0	0	9			
+methods:Main	methods	639	0	517	7	0	1	0	114		dungeon-mechanic,dungeon-spike-ball,forest-guide-arrow,forest-night-enemies,forest-old-man-curse,forest-spawn,items,night-enemies,player-arrows,rain-npcs,town-npc-ai	rain-npcs,town-npc-ai
+methods:Map.WorldMap	methods	14	0	14	0	0	0	0	0			
+methods:Minecart	methods	27	0	27	0	0	0	0	0			
+methods:Mount	methods	70	0	70	0	0	0	0	0			
+methods:NPC	methods	329	0	299	12	10	2	0	6		angry-bones,cavern-enemies,cursed-skull,dark-caster,dungeon-mechanic,dungeon-slime,dungeon-spike-ball,eye-of-cthulhu,forest-critter,forest-guide-bow,forest-night-enemies,forest-old-man-curse,forest-snail,green-slime,king-slime,night-enemies,old-slime,player-arrows,rain-npcs,starter-melee,surface-night-spawn,town-npc-spawn,zombie-variants	cavern-enemies,king-slime,rain-npcs,zombie-variants
+methods:NPCSpawnParams	methods	1	0	1	0	0	0	0	0			
+methods:Player	methods	640	0	525	14	6	11	0	84		bow-use,eye-of-cthulhu,forest-guide,healing-potions,item-throw,items,king-slime,liquid-buckets,merchant-shop,mining-tools,potion-buffs,spawn-luck,starter-melee,town-npc-ai,travel-merchant,tree,weapon-stats	king-slime,town-npc-ai
+methods:PopupText	methods	16	0	16	0	0	0	0	0			
+methods:Projectile	methods	234	0	231	1	0	2	0	0		bank-projectiles,forest-guide-arrow,forest-guide-bow,player-arrows,starter-melee	
+methods:Rain	methods	6	0	6	0	0	0	0	0			
+methods:Recipe	methods	76	0	69	1	0	0	0	6		tree	
+methods:Sign	methods	4	0	4	0	0	0	0	0			
+methods:Star	methods	6	0	6	0	0	0	0	0			
+methods:Tile	methods	58	0	58	0	0	0	0	0			
+methods:UI.ItemSorting	methods	15	0	15	0	0	0	0	0			
+methods:Utilities.UnifiedRandom	methods	8	0	5	1	2	0	0	0		world-gen-plan,world-gen-terrain	world-gen-terrain
+methods:Wiring	methods	47	0	44	0	0	0	0	3			
+methods:WorldBuilding.Passes+ScatterCustom	methods	2	0	2	0	0	0	0	0			
+methods:WorldBuilding.WorldGenerator	methods	5	0	2	0	3	0	0	0		world-gen-plan	
+methods:WorldGen	methods	720	0	657	12	15	1	0	35		homeless-npc,mining-tools,town-npc-ai,town-npc-spawn,travel-merchant,tree,world-gen-plan,world-gen-terrain,world-grass-growth	homeless-npc,town-npc-ai,world-gen-terrain
+npc-ai:0	npc-ai	14	2	12	2	0	0	0	0	NPC::AI_000_TransformBoundNPC	dungeon-mechanic	
+npc-ai:1	npc-ai	41	13	36	5	0	0	0	0	NPC::AI_001_Slimes	dungeon-slime,green-slime,old-slime,rain-npcs	rain-npcs
+npc-ai:10	npc-ai	4	0	2	2	0	0	0	0		cursed-skull	
+npc-ai:100	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:101	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:102	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:103	npc-ai	5	0	5	0	0	0	0	0			
+npc-ai:104	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:105	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:106	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:107	npc-ai	21	0	21	0	0	0	0	0	NPC::AI_107_ImprovedWalkers		
+npc-ai:108	npc-ai	6	0	6	0	0	0	0	0	NPC::AI_108_DivingFlyer		
+npc-ai:109	npc-ai	3	0	3	0	0	0	0	0	NPC::AI_109_DarkMage		
+npc-ai:11	npc-ai	3	0	0	3	0	0	0	0		forest-old-man-curse	
+npc-ai:110	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_110_Betsy		
+npc-ai:111	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_111_DD2LightningBug		
+npc-ai:112	npc-ai	4	4	4	0	0	0	0	0	NPC::AI_112_FairyCritter		
+npc-ai:113	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_113_WindyBalloon		
+npc-ai:114	npc-ai	8	0	8	0	0	0	0	0	NPC::AI_114_Dragonflies		
+npc-ai:115	npc-ai	4	0	4	0	0	0	0	0	NPC::AI_115_LadyBugs		
+npc-ai:116	npc-ai	3	0	3	0	0	0	0	0	NPC::AI_116_WaterStriders		
+npc-ai:117	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_117_BloodNautilus		
+npc-ai:118	npc-ai	3	0	3	0	0	0	0	0	NPC::AI_118_Seahorses		
+npc-ai:119	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_119_Dandelion		
+npc-ai:12	npc-ai	2	0	1	1	0	0	0	0		forest-old-man-curse	
+npc-ai:120	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_120_HallowBoss		
+npc-ai:121	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_121_QueenSlime		
+npc-ai:122	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_122_PirateGhost		
+npc-ai:123	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_123_Deerclops		
+npc-ai:125	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_125_ClumsySlimeBalloon		
+npc-ai:126	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_126_StatueMimic		
+npc-ai:127	npc-ai	3	0	3	0	0	0	0	0	NPC::AI_127_Pal		
+npc-ai:13	npc-ai	7	2	7	0	0	0	0	0			
+npc-ai:14	npc-ai	18	7	16	2	0	0	0	0		cavern-enemies	cavern-enemies
+npc-ai:15	npc-ai	2	0	0	2	0	0	0	0	NPC::AI_015_KingSlime	king-slime	king-slime
+npc-ai:16	npc-ai	14	0	14	0	0	0	0	0			
+npc-ai:17	npc-ai	3	2	3	0	0	0	0	0			
+npc-ai:18	npc-ai	7	0	7	0	0	0	0	0			
+npc-ai:19	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:2	npc-ai	20	15	18	2	0	0	0	0	NPC::AI_002_FloatingEye	forest-night-enemies,night-enemies	
+npc-ai:20	npc-ai	2	0	0	2	0	0	0	0		dungeon-spike-ball	
+npc-ai:21	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:22	npc-ai	11	2	11	0	0	0	0	0			
+npc-ai:23	npc-ai	4	0	4	0	0	0	0	0			
+npc-ai:24	npc-ai	12	0	10	2	0	0	0	0		forest-bird	
+npc-ai:25	npc-ai	4	0	4	0	0	0	0	0			
+npc-ai:26	npc-ai	8	0	8	0	0	0	0	0	NPC::AI_026_Unicorns		
+npc-ai:27	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:28	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:29	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:3	npc-ai	219	78	186	33	0	0	0	0	NPC::AI_003_Fighters	angry-bones,forest-night-enemies,night-enemies,rain-npcs,zombie-variants	rain-npcs,zombie-variants
+npc-ai:30	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:31	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:32	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:33	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:34	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:35	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:36	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:37	npc-ai	4	0	4	0	0	0	0	0	NPC::AI_037_Destroyer		
+npc-ai:38	npc-ai	4	0	4	0	0	0	0	0			
+npc-ai:39	npc-ai	6	3	6	0	0	0	0	0			
+npc-ai:4	npc-ai	2	2	0	0	2	0	0	0		eye-of-cthulhu	
+npc-ai:40	npc-ai	6	0	6	0	0	0	0	0			
+npc-ai:41	npc-ai	4	0	4	0	0	0	0	0			
+npc-ai:42	npc-ai	2	2	2	0	0	0	0	0			
+npc-ai:43	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:44	npc-ai	5	2	3	2	0	0	0	0		rain-npcs	rain-npcs
+npc-ai:45	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_045_Golem		
+npc-ai:46	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:47	npc-ai	3	0	3	0	0	0	0	0	NPC::AI_047_GolemFist		
+npc-ai:48	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:49	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:5	npc-ai	39	26	37	0	2	0	0	0	NPC::AI_005_EaterOfSouls	eye-of-cthulhu	
+npc-ai:50	npc-ai	3	0	3	0	0	0	0	0			
+npc-ai:51	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:52	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:53	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:54	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:55	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:56	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:57	npc-ai	3	0	3	0	0	0	0	0			
+npc-ai:58	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:59	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:6	npc-ai	48	3	48	0	0	0	0	0	NPC::AI_006_Worms		
+npc-ai:60	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:61	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:62	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:63	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:64	npc-ai	5	4	5	0	0	0	0	0			
+npc-ai:65	npc-ai	5	2	5	0	0	0	0	0	NPC::AI_065_Butterflies		
+npc-ai:66	npc-ai	9	3	9	0	0	0	0	0			
+npc-ai:67	npc-ai	4	3	2	2	0	0	0	0		forest-snail	
+npc-ai:68	npc-ai	5	0	5	0	0	0	0	0			
+npc-ai:69	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_069_DukeFishron		
+npc-ai:7	npc-ai	83	13	72	11	0	0	0	0	NPC::AI_007_TownEntities	dungeon-mechanic,forest-critter,forest-guide,forest-guide-bow,forest-old-man-curse,forest-resident-night,town-npc-ai	town-npc-ai
+npc-ai:70	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:71	npc-ai	3	0	3	0	0	0	0	0			
+npc-ai:72	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:73	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:74	npc-ai	3	0	3	0	0	0	0	0			
+npc-ai:75	npc-ai	7	0	7	0	0	0	0	0			
+npc-ai:76	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:77	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_077_MoonLordCore		
+npc-ai:78	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_078_MoonLordHands		
+npc-ai:79	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_079_MoonLordHead		
+npc-ai:8	npc-ai	14	3	13	1	0	0	0	0		dark-caster	
+npc-ai:80	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:81	npc-ai	2	0	2	0	0	0	0	0	NPC::AI_081_TrueEyeOfCthulhu		
+npc-ai:82	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:83	npc-ai	3	0	3	0	0	0	0	0			
+npc-ai:84	npc-ai	3	0	3	0	0	0	0	0	NPC::AI_084_LunaticCultist		
+npc-ai:85	npc-ai	4	0	4	0	0	0	0	0			
+npc-ai:86	npc-ai	3	0	3	0	0	0	0	0			
+npc-ai:87	npc-ai	5	0	5	0	0	0	0	0			
+npc-ai:88	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:89	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:9	npc-ai	8	0	7	1	0	0	0	0		dark-caster	
+npc-ai:90	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:91	npc-ai	2	2	2	0	0	0	0	0			
+npc-ai:92	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:93	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:94	npc-ai	5	0	5	0	0	0	0	0			
+npc-ai:95	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:96	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:97	npc-ai	2	0	2	0	0	0	0	0			
+npc-ai:99	npc-ai	2	0	2	0	0	0	0	0			
+proj-ai:0	proj-ai	9	0	9	0	0	0	0	0			
+proj-ai:1	proj-ai	161	3	159	0	0	2	0	0	Projectile::AI_001	forest-guide-arrow,player-arrows	
+proj-ai:10	proj-ai	24	0	24	0	0	0	0	0	Projectile::AI_010		
+proj-ai:100	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_100_Medusa		
+proj-ai:101	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:102	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:103	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:104	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:105	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_105_SporeSac		
+proj-ai:106	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:107	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:108	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:109	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:11	proj-ai	5	0	5	0	0	0	0	0			
+proj-ai:110	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:111	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_111_DryadsWard		
+proj-ai:112	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:113	proj-ai	7	0	7	0	0	0	0	0	Projectile::AI_113_TargetSticker		
+proj-ai:114	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:115	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:116	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:117	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:118	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:119	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:12	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:120	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_120_StardustGuardian		
+proj-ai:121	proj-ai	5	0	5	0	0	0	0	0	Projectile::AI_121_StardustDragon		
+proj-ai:122	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:123	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_123_FloatingTurrets		
+proj-ai:124	proj-ai	8	0	8	0	0	0	0	0			
+proj-ai:125	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:126	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:127	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:128	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:129	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:13	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:130	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_130_FlameBurstTower		
+proj-ai:131	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_131_FlameBurstShot		
+proj-ai:132	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:133	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:134	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_134_Ballista		
+proj-ai:135	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_135_OgreStomp		
+proj-ai:136	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_136_BetsyBreath		
+proj-ai:137	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_137_LightningAura		
+proj-ai:138	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_138_ExplosiveTrap		
+proj-ai:139	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_139_ExplosiveTrapExplosion		
+proj-ai:14	proj-ai	30	2	30	0	0	0	0	0			
+proj-ai:140	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_140_MonkStaffT1		
+proj-ai:141	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_141_MonkStaffT1Explosion		
+proj-ai:142	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_142_MonkStaffT2And3		
+proj-ai:143	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_143_MonkStaffT2Ghast		
+proj-ai:144	proj-ai	6	0	6	0	0	0	0	0	Projectile::AI_144_DD2Pet		
+proj-ai:145	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_145_BookStaffStorm		
+proj-ai:146	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_146_DD2Victory		
+proj-ai:147	proj-ai	5	0	5	0	0	0	0	0	Projectile::AI_147_Celeb2Rocket		
+proj-ai:148	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_148_StarSpawner		
+proj-ai:149	proj-ai	16	0	16	0	0	0	0	0	Projectile::AI_149_GolfBall		
+proj-ai:15	proj-ai	11	0	11	0	0	0	0	0	Projectile::AI_015_Flails		
+proj-ai:150	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_150_GolfClubHelper		
+proj-ai:151	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_151_SuperStar		
+proj-ai:152	proj-ai	5	0	5	0	0	0	0	0	Projectile::AI_152_SuperStarSlash		
+proj-ai:153	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_153_ToiletPop		
+proj-ai:154	proj-ai	2	0	0	2	0	0	0	0	Projectile::AI_154_VoidLens	bank-projectiles	
+proj-ai:155	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_155_MysticSnakeCoil		
+proj-ai:156	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_156_BatOfLight		
+proj-ai:157	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_157_SharpTears		
+proj-ai:158	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_158_BabyBird		
+proj-ai:159	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_159_PaperAirplanes		
+proj-ai:16	proj-ai	83	0	83	0	0	0	0	0	Projectile::AI_016_Bombs		
+proj-ai:160	proj-ai	25	0	25	0	0	0	0	0	Projectile::AI_160_Kites		
+proj-ai:161	proj-ai	12	2	11	1	0	0	0	0	Projectile::AI_161_RapierStabs	starter-melee	
+proj-ai:162	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_162_TigerPounce		
+proj-ai:163	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_163_Chum		
+proj-ai:164	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_164_StormTigerGem		
+proj-ai:165	proj-ai	19	0	19	0	0	0	0	0	Projectile::AI_165_Whip		
+proj-ai:166	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_166_Dove		
+proj-ai:167	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_167_SparkleGuitar		
+proj-ai:168	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_168_FirstFractal		
+proj-ai:169	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_169_Smolstars		
+proj-ai:17	proj-ai	12	0	12	0	0	0	0	0			
+proj-ai:171	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_171_HallowBossRainbowStreak		
+proj-ai:172	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_172_HallowBossRainbowPelletStorm		
+proj-ai:173	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_173_HallowBossRainbowTrail		
+proj-ai:174	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_174_MultisegmentPet		
+proj-ai:175	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_175_TitaniumStormShards		
+proj-ai:176	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_176_EdgyLightning		
+proj-ai:177	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_177_IceWhipSlicer		
+proj-ai:178	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_178_FireExplosion		
+proj-ai:179	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_179_FairyQueenLance		
+proj-ai:18	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:180	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_180_FairyQueenSunDance		
+proj-ai:181	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_181_FairyQueenRangedItemShot		
+proj-ai:182	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_182_FinalFractal		
+proj-ai:183	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_183_ZoologistStrike		
+proj-ai:184	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_184_BadTorchLuck		
+proj-ai:185	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_185_LifeDrain		
+proj-ai:186	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_186_PrincessWeapon		
+proj-ai:187	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_187_ShadowHand		
+proj-ai:188	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_188_LightsBane		
+proj-ai:189	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_189_Volcano		
+proj-ai:19	proj-ai	22	0	22	0	0	0	0	0	Projectile::AI_019_Spears		
+proj-ai:190	proj-ai	8	0	8	0	0	0	0	0	Projectile::AI_190_NightsEdge		
+proj-ai:191	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_191_TrueNightsEdge		
+proj-ai:192	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_192_JuminoAnimation		
+proj-ai:193	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_193_Flamethrower		
+proj-ai:194	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_194_HorsemanPumpkin		
+proj-ai:195	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_195_JimsDrone		
+proj-ai:196	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_196_Petal		
+proj-ai:197	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_197_CeilingAndHoverTurret		
+proj-ai:198	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_198_Flint		
+proj-ai:199	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_199_MeteorOre		
+proj-ai:2	proj-ai	42	2	42	0	0	0	0	0			
+proj-ai:20	proj-ai	27	0	27	0	0	0	0	0			
+proj-ai:200	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_200_BirdDroppings		
+proj-ai:201	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_201_ThrownMelee		
+proj-ai:202	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_202_TorchGodHelper		
+proj-ai:203	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_203_StormLightning		
+proj-ai:204	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_204_Digtoise		
+proj-ai:205	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_205_RemoteControlCar		
+proj-ai:206	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_206_ForbiddenMinion		
+proj-ai:208	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_208_GlacierFangShot		
+proj-ai:209	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_209_ChlorophyteClaymoreBladeSlam		
+proj-ai:21	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:210	proj-ai	3	0	3	0	0	0	0	0	Projectile::AI_210_YoyoShots		
+proj-ai:22	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:23	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:24	proj-ai	5	0	5	0	0	0	0	0			
+proj-ai:25	proj-ai	14	0	14	0	0	0	0	0			
+proj-ai:26	proj-ai	73	0	71	2	0	0	0	0	Projectile::AI_026	bank-projectiles	
+proj-ai:27	proj-ai	8	0	8	0	0	0	0	0			
+proj-ai:28	proj-ai	10	0	10	0	0	0	0	0			
+proj-ai:29	proj-ai	14	0	14	0	0	0	0	0	Projectile::AI_029_GemStaffs		
+proj-ai:3	proj-ai	37	0	37	0	0	0	0	0	Projectile::AI_003_Boomerang		
+proj-ai:30	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:31	proj-ai	9	0	9	0	0	0	0	0			
+proj-ai:32	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:33	proj-ai	7	0	7	0	0	0	0	0			
+proj-ai:34	proj-ai	9	0	9	0	0	0	0	0			
+proj-ai:35	proj-ai	5	0	5	0	0	0	0	0			
+proj-ai:36	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:37	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:38	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:39	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:4	proj-ai	8	0	8	0	0	0	0	0			
+proj-ai:40	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_040_LeafBlower		
+proj-ai:41	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:42	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:43	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:44	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:45	proj-ai	8	0	8	0	0	0	0	0			
+proj-ai:46	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:47	proj-ai	2	0	2	0	0	0	0	0	Projectile::AI_047_MagnetSphere		
+proj-ai:48	proj-ai	6	0	6	0	0	0	0	0	Projectile::AI_048_GetStartPositionSettingDelay		
+proj-ai:49	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:5	proj-ai	13	0	13	0	0	0	0	0			
+proj-ai:50	proj-ai	5	0	5	0	0	0	0	0			
+proj-ai:51	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:52	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:53	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_053_FrostHydra		
+proj-ai:54	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:55	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:56	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:57	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:58	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:59	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:6	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:60	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:61	proj-ai	20	0	20	0	0	0	0	0	Projectile::AI_061_FishingBobber		
+proj-ai:62	proj-ai	7	0	7	0	0	0	0	0	Projectile::AI_062		
+proj-ai:63	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:64	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:65	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:66	proj-ai	4	0	4	0	0	0	0	0	Projectile::AI_066_TryInterceptingTarget		
+proj-ai:67	proj-ai	19	0	19	0	0	0	0	0	Projectile::AI_067_FreakingPirates		
+proj-ai:68	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:69	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:7	proj-ai	33	0	33	0	0	0	0	0	Projectile::AI_007_GrapplingHooks		
+proj-ai:70	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:71	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:72	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:73	proj-ai	5	0	5	0	0	0	0	0			
+proj-ai:74	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:75	proj-ai	14	0	14	0	0	0	0	0	Projectile::AI_075		
+proj-ai:76	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:77	proj-ai	3	0	3	0	0	0	0	0			
+proj-ai:78	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:79	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:8	proj-ai	8	0	8	0	0	0	0	0			
+proj-ai:80	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:81	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:82	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:83	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:84	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:85	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:86	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:87	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:88	proj-ai	4	0	4	0	0	0	0	0			
+proj-ai:89	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:9	proj-ai	5	0	5	0	0	0	0	0	Projectile::AI_009_MagicMissiles		
+proj-ai:90	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:91	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:92	proj-ai	6	0	6	0	0	0	0	0			
+proj-ai:93	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:94	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:95	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:96	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:97	proj-ai	2	0	0	2	0	0	0	0		bank-projectiles	
+proj-ai:98	proj-ai	2	0	2	0	0	0	0	0			
+proj-ai:99	proj-ai	30	0	30	0	0	0	0	0	Projectile::AI_099_1_Counterweights,Projectile::AI_099_2_Yoyos		
+system:draw	system	49	49	35	1	0	0	0	13	Main::DoDraw	gore,night-enemies	
+system:main-time	system	20	20	11	0	2	0	0	7	Main::UpdateTime,Main::UpdateWeather	eye-of-cthulhu,town-npc-spawn	
+system:main-update	system	44	44	35	0	0	0	0	9	Main::DoUpdate,Main::DoUpdateInWorld		
+system:npc-update	system	30	30	22	3	5	0	0	0	NPC::UpdateNPC,NPC::SpawnNPC	angry-bones,cavern-enemies,cursed-skull,dark-caster,dungeon-slime,dungeon-spike-ball,eye-of-cthulhu,forest-bird,forest-critter,forest-guide,forest-guide-arrow,forest-guide-bow,forest-night-spawn,forest-old-man-curse,forest-resident-night,forest-snail,forest-spawn,green-slime,king-slime,night-enemies,old-slime,rain-npcs,town-npc-ai,zombie-variants	cavern-enemies,king-slime,rain-npcs,town-npc-ai,zombie-variants
+system:player-itemcheck	system	33	33	16	0	0	6	0	11	Player::ItemCheck	bank-projectiles,bow-arrow-audio,bow-use,healing-potions,liquid-buckets,potion-buffs,starter-melee,weapon-stats	
+system:player-update	system	137	137	113	3	0	7	0	14	Player::Update	angry-bones,cursed-skull,dungeon-spike-ball,healing-potions,item-throw,items,night-enemies,potion-buffs,spawn-luck	
+system:proj-update	system	13	13	9	1	0	3	0	0	Projectile::Update	bank-projectiles,player-arrows	
+system:save	system	41	41	38	0	0	0	0	3			
+system:ui	system	1	1	0	0	0	0	0	1	Main::DrawInterface		
+system:worldgen-runtime	system	21	21	14	0	3	0	0	4	WorldGen::GenerateWorld,WorldGen::UpdateWorld,WorldGen::playWorldCallBack	town-npc-spawn,world-gen-plan	
+worldgen-pass	worldgen-pass	106	106	105	1	0	0	0	0		world-gen-terrain	world-gen-terrain

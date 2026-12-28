@@ -1,0 +1,54 @@
+{
+ "sources": {
+  "Lean4Terria/OriginalWeaponStats.lean": "e4b06cfec0f6688de205c0896cccfa014fe2d9226b11b9d6e15e513ce9d55308",
+  "Lean4Terria/OriginalWeaponStats/Model.lean": "fc8340cc950ea45f568b0385aa836c91dc60bd6ed5229d7531f719d5213f76d5",
+  "Lean4Terria/OriginalWeaponStats/Tables.lean": "cfe579c1bbc8ecf1d983e55b4eddd9cea7f0a69f5d54868dd408b52aefb0d989"
+ },
+ "captures": {
+  "survey-dghqak8n/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "survey-dghqak8n/WeaponProbe.dll": "fad4b21e9a2ecbb14933f90c945b18b4c4cf10f988cf87d6af788dc51ca4a999",
+  "survey-dghqak8n/WeaponProbe.cs": "9881f101388b709f3bd8ec0b1bbfa61f6932fb77e3d5bd7b6c460e530d74fe25",
+  "survey-dghqak8n/native.json": "009131c96ccfc3e62eec126c5dfbb8edf946bd55373ba20e558774c6a42ef721",
+  "sweep-i8vajfvu/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "sweep-i8vajfvu/WeaponProbe.dll": "3d94d6b48f6838fc624a9eba3a16ace65e13b554c0ac3abb65f633733af40c58",
+  "sweep-i8vajfvu/WeaponProbe.cs": "c1113772cd00bbab833b278e25bca13b0d573bfe736bed2bd9a994b80da139ea",
+  "sweep-i8vajfvu/native.json": "c520130f453f02a081bfb0bf3b99456bb48cfc127e655e0d534d16cc426ea821",
+  "sweep-i8vajfvu/sweep-scenarios.json": "30e673f443a4f25feb1e177accbeb97196422c9da8d97d0039632b31dfefc2de",
+  "prefix-impcqq22/prefix-scenarios.json": "58c2f569ddaf62d2465fcadad7d1841a4f1c24159a210cfbc2dad5c763d2d0e1",
+  "prefix-impcqq22/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "prefix-impcqq22/WeaponProbe.dll": "fedc814bf8cb0e39227a09337b603c8b032556144ef531e29df2318f0b75eb4d",
+  "prefix-impcqq22/WeaponProbe.cs": "c1113772cd00bbab833b278e25bca13b0d573bfe736bed2bd9a994b80da139ea",
+  "prefix-impcqq22/native.json": "e38d2940ceb3c419aa50bf99c0662703dfbad13ffd64ade1dc5cdfc66f13c513",
+  "stats-wvidlooi/input-integrity.json": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+  "stats-wvidlooi/stats-scenarios.json": "ffa048f4c1193ec5671987d3b9994eb6a1a704e1848c2f0c5658b17fceed525e",
+  "stats-wvidlooi/WeaponProbe.dll": "dab3e32864e85318525f866eb56e5702d77039e8e4188e20584a63d38f45d5e2",
+  "stats-wvidlooi/WeaponProbe.cs": "9ec4d2e373d54d4e6c349cb6c197f48f5e29737b0b9c00076b69da199e9c3b08",
+  "stats-wvidlooi/native.json": "58c6866213e3be3afd90c14cc6e139348136084addcb5a3c7104fec80d5bd83e"
+ },
+ "tools": {
+  "WeaponProbe.cs": "9ec4d2e373d54d4e6c349cb6c197f48f5e29737b0b9c00076b69da199e9c3b08",
+  "WeaponReplay.lean": "5710705b51e2ac37db2942f4524cc0937ebcbf4194fb3aa5fd2585a4e5ff50c8",
+  "gen_tables.py": "672a0679b73b04ab918eee785e056ebca923160db1c7ccef188ae0e3bb6883dd",
+  "scenarios.py": "1447b47bac9dd29c8561f39923bf0dd1f4b51ec6739f10516f88081692038728",
+  "controls.py": "83e25de17307d9efe9292236cdfcaf8af9260d77b706f6528bfc2fcbec979c1a",
+  "capture.py": "8df1779eb57c5f5faeb3371f454120b27fb77fc5b7588bac8da076c233b02fad",
+  "build_replay.py": "feb7beed766757e553e6dd290af1c68e0575d61402fc0765ee459732e71b02a6",
+  "run_replay.py": "e9ff2e44aaf818019f9f07a084e1aced312372cb16a85f1b453d9810a60c76e4",
+  "make_release.py": "97d76cf12681b442f88131c29aef8153f526643204ee91d024bea5f9ab109112",
+  "il-Terraria.Player.GetWeaponKnockback.txt": "f26f44da2dc733b7ed6a51be3ba77877f76665910b102d85359fa8896389498c",
+  "il-Terraria.Player.GetWeaponCrit.txt": "92e7c51864b5e85ca507b8d4a0274559e2509905fafe498b6a59ffd0be929f97",
+  "il-Terraria.Item.TryGetPrefixStatMultipliersForItem.txt": "da823a2657cff1d0af61d3e7a0ead68f49fe9e49905c42a8efcd0343be785baf",
+  "il-Terraria.Item.CanHavePrefixes.txt": "3d5959a5fa77b60abcc97d290d80a4d34b2d368d0ef63d5e81952e44d5537b11",
+  "il-Terraria.Item.GetRollablePrefixes.txt": "4a12dff6c74d02f67e798be0c7ffa63b0bdf38042357d5111b44e25cf8808bd1",
+  "il-Terraria.Item.RollAPrefix.txt": "c4610fefcb543b3c73dfba6fbca0e4957390708d31e82875e09cee032f56ad19",
+  "il-Terraria.Item.IsAPrefixableAccessory.txt": "060f9a91866ab242f74d7f7a068ba55058e53f763d2b2326b92744654c1c1ec4",
+  "il-Terraria.Item.Prefix.txt": "17331e42fec9245c6e821eeb8de8b7babaad7981d16eaecb3b68f9b3784baa8b",
+  "il-Terraria.Item.BestPrefixValue.txt": "43358538adc40034b4787d04bf67f2a5549b14eb0f64b5c1d108bee05b561620",
+  "il-Terraria.Player.GetWeaponDamageMultiplier.txt": "c6ebc48540c2a4d7f45701583bc8b26c35cf2b0a88508f3889a5338dd480c2e6",
+  "il-Terraria.Player.GetWeaponDamage.txt": "68f1acfa606ebfecc27a79403e91d2bc74cb85d86ebd1b59b5704d92e0c4b0e7"
+ },
+ "replayBinary": {
+  "build-replay/weaponreplay": "7055d1e141e125c335896db0892460f3f87b0535825b9309d37ede8d017f22e8"
+ },
+ "desktopTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+}

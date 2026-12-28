@@ -1,0 +1,4 @@
+4aae6dc75b662f77b212ec6f8ea0cb3395e56b27a123fa59a464caacaa85f539  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/global-paused-blocked/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+41dbc92d0f90f00c595be3f82fbd1514a99bb8c01490e41cc269790cf15d6275  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/global-paused-blocked/OriginalPickupSound.olean
+c98df681661077a1df145e069d97aad4b25cf0d5ca07caee957427c9a6b50848  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/global-paused-blocked/replay

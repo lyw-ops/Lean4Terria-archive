@@ -1,0 +1,4 @@
+30c2b27147defffd45a16119ad61fe7d9ef87ae87a0df12318c29d71caf4d8da  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/moss-break-count-ten/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+c61e6dcfc9301cd5cba812a8abf1ab05d5f62b6b88e26e7426078737ead2f0f3  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/moss-break-count-ten/OriginalTileHitEffects.olean
+1f0810a7c6a177aad28dce59c0b04251d357f892a42a2719f63e5d418b6848e5  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/moss-break-count-ten/prefixreplay

@@ -1,0 +1,60 @@
+--- a/Lean4Terria/OriginalPlayerLiquidHealth.lean
++++ b/Lean4Terria/OriginalPlayerLiquidHealth.lean
+@@ -80,6 +80,9 @@
+   lavaMax : Int := 0
+   buffType : Array Nat := Array.replicate maxBuffs 0
+   buffTime : Array Int := Array.replicate maxBuffs 0
++  /-- ResetEffects / UpdateBuffs flags for this tick, including an expiring Cursed buff. -/
++  noItems : Bool := false
++  cursed : Bool := false
+   onFire : Bool := false
+   honey : Bool := false
+   lavaWet : Bool := false
+@@ -171,12 +174,13 @@
+ 
+ /-! ## Buffs -/
+ 
+-/-- `Player.DelBuff`: clear the slot, then move the live buffs down over the gaps. -/
++/-- `Player.DelBuff`: clear the slot, then compact the first `maxBuffs - 1` slots.
++The final slot is cleared when requested but is not moved by compaction. -/
+ def Health.delBuff (h : Health) (i : Nat) : Health := Id.run do
+   let mut ty := h.buffType.set! i 0
+   let mut tm := h.buffTime.set! i 0
+   let mut free := 0
+-  for j in [:ty.size] do
++  for j in [:ty.size - 1] do
+     if tm[j]! != 0 && ty[j]! != 0 then
+       if free < j then
+         ty := (ty.set! free ty[j]!).set! j 0
+@@ -264,10 +268,11 @@
+     h := { h with immuneTime := h.immuneTime - 1 }
+     if h.immuneTime ≤ 0 then h := { h with immune := false, immuneNoBlink := false }
+   h := { h with hurtCooldowns := h.hurtCooldowns.map fun c => if c > 0 then c - 1 else c }
+-  h := { h with lifeRegen := 0, statLifeMax2 := h.statLifeMax, onFire := false, honey := false, lavaMax := 0 }
++  h := { h with lifeRegen := 0, statLifeMax2 := h.statLifeMax, onFire := false, honey := false, lavaMax := 0, noItems := false, cursed := false }
+   for i in [:h.buffType.size] do
+     if h.buffType[i]! > 0 && h.buffTime[i]! > 0 then
+       h := { h with buffTime := h.buffTime.set! i (h.buffTime[i]! - 1) }
++      if h.buffType[i]! == 23 then h := { h with noItems := true, cursed := true }
+       if h.buffType[i]! == onFireBuff then h := { h with onFire := true }
+       if h.buffType[i]! == honeyBuff then h := { h with honey := true }
+   for i in [:h.buffType.size] do
+--- a/Lean4Terria/OriginalCursedSkull.lean
++++ b/Lean4Terria/OriginalCursedSkull.lean
+@@ -136,15 +136,7 @@
+   if health.buffType.contains cursedBuff || health.buffType.contains 0 then health.addBuff cursedBuff 240
+   else match health.buffType.findIdx? (fun id => !nativeDebuffs.contains id) with
+     | some index =>
+-      -- Native DelBuff compacts only the first maxBuffs - 1 entries.
+-      let last := health.buffType.size - 1
+-      let firstSlots := { health with
+-        buffType := health.buffType.extract 0 last, buffTime := health.buffTime.extract 0 last }
+-      let compacted := if index < last then firstSlots.delBuff index else firstSlots
+-      let compacted := { compacted with
+-        buffType := compacted.buffType.push (if index == last then 0 else health.buffType[last]!)
+-        buffTime := compacted.buffTime.push (if index == last then 0 else health.buffTime[last]!) }
+-      compacted.addBuff cursedBuff 240
++      (health.delBuff index).addBuff cursedBuff 240
+     | none => health
+ 
+ /-- `StatusFromNPC` rolls after an effective, nonlethal contact. Immunity to

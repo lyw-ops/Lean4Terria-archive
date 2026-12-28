@@ -1,0 +1,4 @@
+c6db0fd8dc347b9abfb6741f462262f2330c942b2d5dd2b292fe30c87b1c5e44  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/grab-wrong-upper-bound/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+5ce312106a5a785dbf35d25d9e2c9ac3a4ee42e5df687be3061cdef78df50bd0  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/grab-wrong-upper-bound/OriginalPickupSound.olean
+989b9903ed43e6cad337408f74e1927c5575be602ab5c3ba3803b615492822ef  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/grab-wrong-upper-bound/replay

@@ -1,0 +1,1574 @@
+[
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": false,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": false,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.125,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 0.5,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": false,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 750,
+    "selected": true,
+    "paused": true,
+    "shimmer": 1,
+    "menu": true,
+    "lightPattern": true
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -20.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -20.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -20.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -20.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -20.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -20.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -4,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -3.9,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -3.9,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -3.9,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -3.9,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -3.9,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": -3.9,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1595.9,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1595.9,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1595.9,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1595.9,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1595.9,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1595.9,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596.1,
+    "py": 1500,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 0.5,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 1,
+    "shimmer": 0.125
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1596.1,
+    "py": 1596,
+    "lightPattern": true,
+    "lightBrightness": 2,
+    "shimmer": 0.125
+  }
+]

@@ -1,0 +1,4 @@
+439c439
+<     (!f.has 17 && !f.has 18 && h == 55, .key "GuideHelpText.Help_1065"),
+---
+>     (!f.has 18 && h == 55, .key "GuideHelpText.Help_1065"),

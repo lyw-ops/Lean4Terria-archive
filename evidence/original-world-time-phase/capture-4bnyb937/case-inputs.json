@@ -1,0 +1,64 @@
+{
+  "traces": [
+    {
+      "name": "eye_announcement",
+      "input": {
+        "action": "Phase",
+        "life": 400,
+        "time": 53999,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37
+        ],
+        "seed": 1,
+        "defense": 12,
+        "evil": true
+      },
+      "steps": 8
+    },
+    {
+      "name": "blood_announcement",
+      "input": {
+        "action": "Phase",
+        "life": 400,
+        "time": 53999,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37
+        ],
+        "seed": 2,
+        "defense": 0,
+        "evil": true
+      },
+      "steps": 8
+    },
+    {
+      "name": "meteor_schedule",
+      "input": {
+        "action": "Phase",
+        "life": 400,
+        "time": 53999,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37
+        ],
+        "seed": 35,
+        "defense": 12,
+        "evil": true
+      },
+      "steps": 8
+    }
+  ]
+}

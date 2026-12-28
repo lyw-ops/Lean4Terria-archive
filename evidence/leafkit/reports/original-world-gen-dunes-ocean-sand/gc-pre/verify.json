@@ -1,0 +1,355 @@
+{
+ "leaf": ".lake/original-world-gen-dunes-ocean-sand",
+ "time": "2026-11-20T22:48:00",
+ "format": "leafkit/1",
+ "defects": [
+  "negatives claim SURVIVED=3 but results have 2"
+ ],
+ "notes": [
+  "scan Float64: 25 (e.g. Lean4Terria/OriginalWorldGenDunesOceanSand.lean:67: chanceOfPyramid : Float)"
+ ],
+ "reject": [],
+ "holes": {
+  "surface-margin": "SurfaceMap width 40 vs 41: the extra column is never indexed by any native run (hills reach at most 14 tiles outside the dune rectangle); an index beyond the map would be an IndexOutOfRange natively and a Fault in Lean, but the original never does it for these seeds. Also the TileID.Sets.Clouds bran"
+ },
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 163,
+  "unbound": 18,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-world-gen-dunes-ocean-sand/builds/b3/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 2,
+   "evidence/ok": 155,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "5fb9cc7ae1d5309fd7fde286e2e2833ae40009543181f2b3f502c5efbdb0bb9e"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "2ffcc8839dd82bb01ea3ccead0cd60bba72a7266e9c048d4bef4b47e432520d6"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "f56a74bee001143c29b2d3716c51fb282d4a76067b8e85c63a0d659c11d76809"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "ae9c5c9d33ba64103502f7385f30441824cbc5ab5eaf66f2595218e5323b9ef1"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "d0bf0c147ab7eb82c1e9cb97dc2c09aaad43138fb227113bdeed60bd7ba00674"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "600b89121010ac2ce803193346df8a6cad6f40e00014e103fdc054d08a978510"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-dunes-ocean-sand/captures/main-arm64-20261120-223557.corpusSha256",
+    "sha256": "1269e171d4da23335242f896c46f4523bc9be641a737933a8a57328d3c71ef3a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-dunes-ocean-sand/captures/main-arm64-20261120-223557.probeSourceSha256",
+    "sha256": "d44d3cd3714f1774f110bd6d71ecacb27f5ccc166d4e57a50d3b475c39b0ab4a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-dunes-ocean-sand/captures/main-arm64-20261120-223557.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-dunes-ocean-sand/captures/main-x86_64-20261120-223713.corpusSha256",
+    "sha256": "57fa0d29a90e02f28fc6830949fa999f241f429b932d02652e625625719f9dc0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-dunes-ocean-sand/captures/main-x86_64-20261120-223713.probeSourceSha256",
+    "sha256": "d44d3cd3714f1774f110bd6d71ecacb27f5ccc166d4e57a50d3b475c39b0ab4a"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-dunes-ocean-sand/captures/main-x86_64-20261120-223713.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.negatives.resultsSha256",
+    "sha256": "299d2081d16b93bf0c45ce4ffddcea6597bffe0615075671cfb0ebe6de15dec5"
+   },
+   {
+    "json": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/receipt.json.units[0].cache",
+    "sha256": "fd189a2a2797b6261dc7498d0482b806765cb0dec388897dea56dd9198bbb1da"
+   },
+   {
+    "json": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/receipt.json.units[1].cache",
+    "sha256": "e90a741cd1808e2e37cf6310300e3fbcec229e4a4a29558d08ee7288dddeaab4"
+   },
+   {
+    "json": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/receipt.json.units[2].cache",
+    "sha256": "8c0a7255ce38c0b0996c321602ebe9215cffe74df0c0131a4b22d19be0487f8a"
+   },
+   {
+    "json": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/receipt.json.units[3].cache",
+    "sha256": "2925b6fe998b480aeedab88ce0fee2ade8a1ca2cf12f3fc8e188cbc87a8e4482"
+   },
+   {
+    "json": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/receipt.json.executableSha256",
+    "sha256": "d0bf0c147ab7eb82c1e9cb97dc2c09aaad43138fb227113bdeed60bd7ba00674"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS cases 60 lerp 24000",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS cases 60 lerp 24000",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3/results.json",
+  "total": 21,
+  "counts": {
+   "DETECTED": 18,
+   "HOLE": 1,
+   "SURVIVED": 2
+  },
+  "reruns": [
+   {
+    "name": "surface-margin",
+    "recorded": "HOLE",
+    "exe": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3/surface-margin/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "ocean-scale-const",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3/ocean-scale-const/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "ocean-width-bound",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3/ocean-width-bound/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "dunes-height-bound",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3/dunes-height-bound/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 1: Dunes: [structures Lean #[1579,589,225,133, 1703,604,249,103, 3485,437,238,120, 3623,439,216,117] native #[1579,589,225,132, 1703,604,2",
+    "status": "SAME"
+   }
+  ],
+  "equivalenceChecks": {
+   "ocean-scale-const": {
+    "rc": 0,
+    "tail": ""
+   },
+   "ocean-width-bound": {
+    "rc": 0,
+    "tail": ""
+   }
+  },
+  "equivalent": {
+   "ocean-scale-const": "in Ocean Sand pass i == 1 the extended width V2 (the only user of maxTilesX/4200) is overwritten by the second Next(35,90) draw and the pass then continues to the next i, so the value never reaches a ",
+   "ocean-width-bound": "the first Next(35,90) of each Ocean Sand iteration only feeds V3 = V1 - V2, which is overwritten in every reachable branch (i == 0: 0, i == 2: rightBeachStart, i == 1: skipped); the upper bound change"
+  },
+  "rerunCount": 4,
+  "mutantKinds": [
+   [
+    "dunes-height-bound",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "dunes-left-offset",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "surface-margin",
+    "constant",
+    "HOLE"
+   ],
+   [
+    "desc-order",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "wind-branch",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "pyramid-compare",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "drunk-or-desert",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "dunes-skyblock",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "dual-setup-callee",
+    "callee",
+    "DETECTED"
+   ],
+   [
+    "ocean-scale-const",
+    "float constant",
+    "SURVIVED"
+   ],
+   [
+    "curve-step",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "lerp-form",
+    "float arith",
+    "DETECTED"
+   ],
+   [
+    "hill-amplitude",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "nan-conversion",
+    "float NaN",
+    "DETECTED"
+   ],
+   [
+    "pyr-counter",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "pyr-dunes-offset",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ocean-width-bound",
+    "boundary",
+    "SURVIVED"
+   ],
+   [
+    "ocean-sand-compare",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "pyr-ocean-branch",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "clear-keeps-sand",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "ocean-order-skip",
+    "branch",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalWorldGenDunesOceanSand.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 25,
+    "first": [
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:67: chanceOfPyramid : Float",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:69: heightScale : Float",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:94: def conv (e : Env) (v : Float) : M Int32 := if v.isNaN then pure e.nanToInt else convI4 v",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:105: def drawD (s : State) : Float × State :=",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:134: let scale : Float :=",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:138: conv e (scale * Float.ofInt v.toInt)",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:188: def lerpD (a b t : Float) : Float := a + (b - a) * t",
+     "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:193: let v1 : Float × Float := (Float.ofInt a.1.toInt, Float.ofInt a.2.toInt)"
+    ]
+   }
+  },
+  "allowed": 8
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 21,
+  "categories": {
+   "arith": 1,
+   "boundary": 2,
+   "branch": 3,
+   "callee": 1,
+   "compare": 3,
+   "constant": 6,
+   "flag": 2,
+   "float": 5,
+   "order": 1,
+   "state": 1
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 177
+}

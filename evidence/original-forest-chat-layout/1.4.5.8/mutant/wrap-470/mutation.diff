@@ -1,0 +1,4 @@
+599c599
+<   let lines ← wordwrap mouseText input.text 460 10
+---
+>   let lines ← wordwrap mouseText input.text 470 10

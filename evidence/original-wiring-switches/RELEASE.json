@@ -1,0 +1,44 @@
+{
+ "module": "Lean4Terria.OriginalWiringSwitches",
+ "status": "RELEASED",
+ "game": "Terraria 1.4.5.8 desktop (Classic, single player)",
+ "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+ "sources": {
+  "Lean4Terria/OriginalWiringSwitches.lean": "64e0bafcd001cf01b900942be007f37b454cce9564f4da12d6b6267467144828",
+  "Lean4Terria/OriginalWiringSwitches/Tables.lean": "85bc39fc2c4512243c5c95ea0e64035e615a3b1535ccb993e16af65a56027e39"
+ },
+ "closureModules": 31,
+ "replayBinarySha256": "c931f86c2424419cbbcc8a4ff00532b1cae4478108b95a8acb5be4336c785afe",
+ "presses": {
+  "main": "total 17/17"
+ },
+ "controls": {
+  "neighbour-order-up-first": "DETECTED",
+  "no-dedup-counts": "DETECTED",
+  "start-cells-hit": "DETECTED",
+  "colour-order-reversed": "DETECTED",
+  "edge-bound-zero": "DETECTED",
+  "switch-toggles-frameX": "DETECTED",
+  "lever-delta-always-plus": "DETECTED",
+  "deactive-ignores-tile-above": "DETECTED",
+  "lihzahrd-not-refused": "DETECTED",
+  "mech-no-pitch-draw": "DETECTED",
+  "reactive-no-reframe": "DETECTED",
+  "start-count-3": "DETECTED",
+  "new-cell-count-2": "DETECTED",
+  "square-frame-row-major": "DETECTED",
+  "tileframe-bound-4": "DETECTED"
+ },
+ "equivalentControls": {},
+ "controlRerun": "controls-r4/rerun.json",
+ "gates": {
+  "capture main: installed binaries unchanged": true,
+  "capture main-repeat: installed binaries unchanged": true,
+  "replay main: all presses": true,
+  "build closure: no source drift since the build": true,
+  "negative controls: all detected or explained": true
+ },
+ "evidence": "evidence-sha256.json",
+ "interface": "INTERFACE.md",
+ "report": "REPORT.md"
+}

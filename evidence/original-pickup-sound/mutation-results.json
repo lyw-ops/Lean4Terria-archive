@@ -1,0 +1,232 @@
+[
+  {
+    "name": "ignore-audio-gate",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix9 presence: Lean true, native false"
+  },
+  {
+    "name": "ignore-dedicated-gate",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix81 presence: Lean true, native false"
+  },
+  {
+    "name": "fixed-skip-one-while-silent",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix0 independently advanced RNG cursor: Lean 1, native 0"
+  },
+  {
+    "name": "grab-adds-dig-variation",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix33 resolved fields: Lean (0, 1, 0, 1017370378), native (0, 1, 0, 3182973419)"
+  },
+  {
+    "name": "grab-wrong-upper-bound",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix40 resolved fields: Lean (0, 1056964608, 0, 1025758986), native (0, 1056964608, 0, 1028443340)"
+  },
+  {
+    "name": "grab-wrong-pitch-scale",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix33 resolved fields: Lean (0, 1, 0, 3191362027), native (0, 1, 0, 3182973419)"
+  },
+  {
+    "name": "global-net2-blocked",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix35 presence: Lean false, native true"
+  },
+  {
+    "name": "global-generating-blocked",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix304 presence: Lean false, native true"
+  },
+  {
+    "name": "global-menu-blocked",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix320 presence: Lean false, native true"
+  },
+  {
+    "name": "global-paused-blocked",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix296 presence: Lean false, native true"
+  },
+  {
+    "name": "tile-effect-flags-block-pickup",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix289 presence: Lean false, native true"
+  },
+  {
+    "name": "missing-volume-clamp",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix45 resolved fields: Lean (0, 1069547520, 0, 3170222735), native (0, 1065353216, 0, 3170222735)"
+  },
+  {
+    "name": "fixed-volume-one",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix24 presence: Lean true, native false"
+  },
+  {
+    "name": "positioned-pan",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix33 resolved fields: Lean (0, 1, 1056964608, 3182973419), native (0, 1, 0, 3182973419)"
+  },
+  {
+    "name": "coin-only-three-assets",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix162 resolved fields: Lean (1, 1, 0, 3156465419), native (2, 1, 0, 3156465419)"
+  },
+  {
+    "name": "coin-no-variation-draw",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix162 resolved fields: Lean (0, 1, 0, 3137540719), native (2, 1, 0, 3156465419)"
+  },
+  {
+    "name": "coin-wrong-pitch-bound",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix165 resolved fields: Lean (0, 0, 0, 3170222736), native (0, 0, 0, 3169148994)"
+  },
+  {
+    "name": "coin-wrong-pitch-scale",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix162 resolved fields: Lean (2, 1, 0, 3175926988), native (2, 1, 0, 3156465419)"
+  },
+  {
+    "name": "coin-ignores-star-volume",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix163 resolved fields: Lean (0, 1, 0, 1025222116), native (0, 0, 0, 1025222116)"
+  },
+  {
+    "name": "coin-gates-after-star-underflow",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix163 presence: Lean false, native true"
+  },
+  {
+    "name": "grab-wrong-request-type",
+    "scope": "helper",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: matrix33 request: Lean (0, -1, -1, 1, 1065353216, 0), native (7, -1, -1, 1, 1065353216, 0)"
+  },
+  {
+    "name": "backend-grab-wrongly-overlaps",
+    "scope": "backend-contract-model",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: grab-repeat/1 native Stop/create/play policy: Lean #[(\"create\", 2), (\"play\", 2)], native #[(\"stop\", 1), (\"create\", 2), (\"play\", 2)]"
+  },
+  {
+    "name": "backend-coin-wrongly-stops-prior-variant",
+    "scope": "backend-contract-model",
+    "compiled": true,
+    "linked": true,
+    "detected": true,
+    "exitCode": 1,
+    "productionSHA256": "b999e6036caac903451d351733bc5951d04ac3e26e65434d0bc72af5bdfac554",
+    "firstFailure": "uncaught exception: coin-repeat/3 native Stop/create/play policy: Lean #[(\"stop\", 1), (\"create\", 4), (\"play\", 4)], native #[(\"create\", 4), (\"play\", 4)]"
+  }
+]

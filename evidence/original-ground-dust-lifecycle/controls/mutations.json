@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Mutant00",
+    "label": "quality-as-capacity",
+    "from": "if slot \u2265 pool.capacity then",
+    "to": "if slot \u2265 min pool.capacity pool.drawBudget then"
+  },
+  {
+    "name": "Mutant01",
+    "label": "wrong-drag",
+    "from": "dust.velocity.x * 0.99",
+    "to": "dust.velocity.x * 0.98"
+  },
+  {
+    "name": "Mutant02",
+    "label": "wrong-gravity",
+    "from": "then 0 else 0.1",
+    "to": "then 0 else 0.2"
+  },
+  {
+    "name": "Mutant03",
+    "label": "wrong-noGravity-drag",
+    "from": "velocity.x * 0.92, velocity.y * 0.92",
+    "to": "velocity.x * 0.90, velocity.y * 0.90"
+  },
+  {
+    "name": "Mutant04",
+    "label": "wrong-shrink",
+    "from": "dust.scale - 0.01",
+    "to": "dust.scale - 0.02"
+  },
+  {
+    "name": "Mutant05",
+    "label": "wrong-spin",
+    "from": "velocity.x * 0.5",
+    "to": "velocity.x * 0.6"
+  },
+  {
+    "name": "Mutant06",
+    "label": "missing-black-cull",
+    "from": "if base != 0x000000ff then live := live.push particle",
+    "to": "if true then live := live.push particle"
+  },
+  {
+    "name": "Mutant07",
+    "label": "transparent-black-cull",
+    "from": "if base != 0x000000ff then live := live.push particle",
+    "to": "if (base &&& 0xffffff00) != 0 then live := live.push particle"
+  },
+  {
+    "name": "Mutant08",
+    "label": "missing-overlay",
+    "from": "if particle.request.color != 0 && overlay != 0 then",
+    "to": "if false then"
+  },
+  {
+    "name": "Mutant09",
+    "label": "wrong-origin",
+    "from": "(projectColor rgba) particle.rotation 4 4",
+    "to": "(projectColor rgba) particle.rotation 0 0"
+  },
+  {
+    "name": "Mutant10",
+    "label": "wrong-draw-rotation",
+    "from": "(projectColor rgba) particle.rotation 4 4",
+    "to": "(projectColor rgba) 0 4 4"
+  },
+  {
+    "name": "Mutant11",
+    "label": "missing-offscreen-cull",
+    "from": "  return \u27e8live,sprites\u27e9",
+    "to": "      else\n        live := live.push particle\n  return \u27e8live,sprites\u27e9"
+  },
+  {
+    "name": "Mutant12",
+    "label": "no-alpha-clamp",
+    "from": "(max 0 (min 255 v)).toNat.toUInt32",
+    "to": "v.toNat.toUInt32"
+  }
+]

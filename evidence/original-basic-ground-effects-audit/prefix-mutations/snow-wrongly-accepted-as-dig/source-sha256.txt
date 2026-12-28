@@ -1,0 +1,4 @@
+3d7ddb551753b847f24c43a4121acbb498d97ac2ca3d2a4138e7dd77559bc803  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/snow-wrongly-accepted-as-dig/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+e943e372dc4fe183de9f4f1430cd54e12b312e86a45392d60c47e72b298b87fc  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/snow-wrongly-accepted-as-dig/OriginalTileHitEffects.olean
+a5a74c4f32bbb7dd6612b63d70944312af9f4c65a3bad21cdc3f8d0c8c847c68  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/snow-wrongly-accepted-as-dig/prefixreplay

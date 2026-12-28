@@ -1,0 +1,4 @@
+226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/HeldRegression.lean
+bc3d6c4e787e3ecce3cea1a4f025bb6ab5243212ff649c828832377bdb687884  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/held-regression/OriginalHeldItemLight.olean
+279571f9caafcf8fc6e6f66ea2b942a0e4ad1e50c5d81c973955897f5c3bd438  ~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-removal/held-regression/heldregression

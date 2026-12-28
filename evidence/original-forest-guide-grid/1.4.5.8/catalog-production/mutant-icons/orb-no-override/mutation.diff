@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridLayout.lean	2026-11-18 01:26:38
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/orb-no-override/src.lean	2026-11-18 01:34:10
+@@ -904,7 +904,7 @@
+   let rt := cat.icons
+   let tex := if it.texture.isEmpty then s!"Images/Item_{it.type}" else it.texture
+   -- 5644 asks its animation for frame 0 unless the slot is context 31 or the player spectates
+-  let frameOverride := it.type == 5644 && ctx != 31 && !rt.anyoneToSpectate
++  let frameOverride := false
+   let frame : Rect := match it.animation with
+     | none => ⟨0, 0, it.texW, it.texH⟩
+     | some (n, f, pp) =>

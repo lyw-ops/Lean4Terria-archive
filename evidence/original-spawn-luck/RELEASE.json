@@ -1,0 +1,232 @@
+{
+  "status": "RELEASE",
+  "scope": "OriginalForestSpawn: marble/granite flags split and read only where SpawnAnNPC reads them; exact Terraria.GameContent.Luck consumers on the transcribed spawn path; OriginalLuck: Player.luck producer (UpdateEquips bonus, RecalculateLuck, ladybug, coin). Not whole game, not Root runtime acceptance.",
+  "sourceOriginalDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "changedSources": {
+    "Lean4Terria/OriginalForestSpawn.lean": {
+      "before": "6ed5a7ba1cc91eba307f202e706cf57bf6898d0839c717dd942e117ed32a44dd",
+      "after": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869"
+    },
+    "Lean4Terria/OriginalLuck.lean": {
+      "before": null,
+      "after": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f"
+    }
+  },
+  "originalMethodIdentity": {
+    "dump": ".lake/original-spawn-luck/dump-9vsft6_v/il",
+    "exeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+    "methods": {
+      "Luck.RollBadLuck-100672605.il": "5d0baad86256ae5712254bbd4506e67e49444ebbd1bdde5a562de497660732a4",
+      "Luck.RollBadLuckExtreme-100672607.il": "deabed449c6fc3e81ec9094652954c74edfe5ca047b319d8356245ee45371b4a",
+      "Luck.RollLuck-100672604.il": "0a80e3704047023f5bb8d2f74659a26384cda060880ebd99106629485f921530",
+      "Luck.RollOnlyBadLuck-100672606.il": "bca84ce1004ad4c16f446fa64b4481d0d1611839bf813652b09d5450da2b0b6a",
+      "Luck.RollOnlyBadLuckExtreme-100672608.il": "98ccdb56df0e888d22d39c19cd1ca94936d58edf4a1f11b1fa9b613599237383",
+      "NPC.SpawnNPC-100664934.il": "99f26cb4938426867121eea032644bd952c7b52b06d6c858b55de4c72b63ef6c",
+      "Player.AddCoinLuck-100665645.il": "55cd41b683d4e6b54d2c257a37f34bc5b49ca4e0ce3e1fb0db7465d2dfb9be57",
+      "Player.ApplyEquipFunctional-100665594.il": "39ddef27ed84e0a7092a6cd77bb39ecb09710b83a9efc47722fa44ca72c22948",
+      "Player.CalculateCoinLuck-100665647.il": "d832b5b0167f488cdbbab0b50770909abf49adfd60b34528b80edbf6a7348be5",
+      "Player.GetClosestPlayersLuck-100665650.il": "f7b169485c7f51c2d3790909a6d8749a4916a4ad2c2e1e2793f6f3ef646b4cda",
+      "Player.GetClosestPlayersLuck-100665651.il": "0d3a27c7bce93f239148bedf00a3a4886f457415d539c82fbbd726e7d80f3c51",
+      "Player.GetClosestRollBadLuck-100665661.il": "c97d453a42a879e5f29984b7e8e4c6cb064b542de045881c6e779e8b122fbcc3",
+      "Player.GetClosestRollBadLuck-100665662.il": "0c82da6fa21990ffadb928952d5f72840f65187eb0e11dc7e20e2069893521fe",
+      "Player.GetClosestRollLuck-100665659.il": "12b9a8213718970955194f93239ca5ad41af0865da886692d68d7d2c38ac6471",
+      "Player.GetClosestRollLuck-100665660.il": "52628eb0be25d37eacf5eaba8a320fe63b38e1b826da08d318022b40f5ed8ddb",
+      "Player.GetLadyBugLuck-100665649.il": "e01e09ff0dfca4194715d551270acb41f4bcffbbc3b7c2642a9d1b469253e4ec",
+      "Player.GetPlayerWithHighestLuck-100665658.il": "7532493e6ca02e008be9a8539fe1f2ede625b8d676e4a9c7ae6b9b50590ce772",
+      "Player.RecalculateLuck-100665778.il": "14967248018b7035cf20f898d3bba93ac86c06554196347b374839a4b899b78a",
+      "Player.ResetEffects-100665664.il": "d41cbbe392fa0ade573df02336315017d3d7757e1a34d11a80db6fc003ba6b08",
+      "Player.RollBadLuck-100665654.il": "5e244da5632712e4499ec59f0c8472ae854176bbc3cc3d003414d1b25a027405",
+      "Player.RollBadLuckExtreme-100665656.il": "b85696f15e5cbc7b070835da2d3a9b4c6b860e8de69357951f37f19434372e46",
+      "Player.RollLuck-100665653.il": "7585119209da26af800c443845f102ef2e8f3da793f8e2d11a04b61df81b878b",
+      "Player.RollOnlyBadLuck-100665655.il": "f62cc575e705b92afc766fd4095d92c26071780099910876be6adf1c616603d0",
+      "Player.RollOnlyBadLuckExtreme-100665657.il": "3ccf2510674b02209bd899b286452c53b67c30ccbe0fee0b853263b7188b881d",
+      "Player.TryRecalculatingTorchLuck-100665641.il": "cad6f0a05ef61dbbc53f0db7f61573c422cae2467f83cca746d9ed47b9026d6d",
+      "Player.Update-100665742.il": "946ebc0c8d6f275cd0a9485c9f93e962ec3b576b9de6ff03bdb476658a0d754a",
+      "Player.UpdateBrokenMirrorLuck-100665779.il": "aba72a5a7ea82f89f660268b1694c299ced96ced9a464a44dea775ab29560ff8",
+      "Player.UpdateCoinLuck-100665646.il": "791e2416d94e7efd2d27d54eeb245481e140c7c33f22d45820e65f1171f8b541",
+      "Player.UpdateEquips-100665581.il": "3c65529d24f6ab06f7b31ad8fd82ff35df3021be3d9d3b279ce0a2acc4b504bb",
+      "Player.UpdateLadyBugLuckTime-100665665.il": "5591338a941c3a2894d6b37169a05f75f06624762f30fa81d58aa846066f514b",
+      "Player.UpdateLuck-100665773.il": "ecfff269c65fddf0940dca9e6ab4d1d7958c46840945e2fde394d9d6d302b414",
+      "Player.UpdateLuckFactors-100665777.il": "e513175b8dfd2a3d08c28cb97aef7721dc334ee0373e4bb7f25899cd61cfe00d",
+      "Player.UpdateTorchLuck_ConsumeCountersAndCalculate-100665644.il": "5c89db3a1c9ddbe5c332a96b3ee477940d1029f31e90ef0f014e4cee83dd1833",
+      "Player.get_NormalizedLuck-100665648.il": "5c15a21f03195e39b3c517cdc25f970547a12f3d19a955dd4e4db4388b39b771",
+      "Spawner..cctor-100679379.il": "0bd7ad4fd46c12e2f066fd1094d2d71562197ed13c76947578abe30ac0caaa6e",
+      "Spawner..ctor-100679331.il": "adda013d1ddf5765d5d25211b952aa87f203173be678bb06203251ee97b1cc36",
+      "Spawner.CanSpawnDevourer-100679363.il": "ac87acbed9aba3611b7e7b92933b6800136a27a00f671a221ee897a4c0ba7824",
+      "Spawner.CanSpawnEnemiesNear-100679334.il": "7e23b8bef222687940e2ccefe8c76656f5a69609d5df847aad1d58f3782a0dac",
+      "Spawner.CanSpawnInTile-100679356.il": "056a9cd114e62dd5ba9afe15f7e741d1673370a1d428f8530ae9369e3ea76bb9",
+      "Spawner.CanSpawnInTiles-100679355.il": "d1c14aa2f21318e46247667664df39aa8de3d3b226adf1fde3be62896be9f6f0",
+      "Spawner.CheckNotSpawningOnScreen-100679357.il": "29e028fb77208c412b4a91f1619eff32b830d01f5baf80b97c9a10708fa38935",
+      "Spawner.CheckToSpawnRockGolem-100679372.il": "e04df79a521a6158b69e8905e1e91971e322a792a253ddf14985d1fb90945b4e",
+      "Spawner.CheckToSpawnSpider-100679371.il": "b28e0981f56e8109329f55d02a95a23a291b678fc6a71db901399c37f672f8e5",
+      "Spawner.CheckToSpawnUndergroundFairy-100679373.il": "d1bf4aca6665135e147a880ab246460eed694fd87175a41cbf68bac1d0b1b801",
+      "Spawner.CheckToSpawnUndergroundGnomes-100679370.il": "4318630d8c90c34aa22c2a6bb355b9c92782934d2f65e1e6ac9cb96531dd7b38",
+      "Spawner.FindGroundTile-100679375.il": "68d40b9329e4e2ea65596606b54d81873d3a3b17666e4f224814943c12abb1b7",
+      "Spawner.FindSpawnTile-100679340.il": "4c26ef8461f83b2956e8351f39cb5415ba3fae0cd9c4c8279ab0378e7eb51cfb",
+      "Spawner.GetBasicSlimeToSpawn-100679366.il": "b1789f76385b2c40884d9baa4106697d094d4817fc91d07c4d9b04556aae2a27",
+      "Spawner.GetBasicSlimeToSpawn_ChanceToBeHolidaySlime-100679367.il": "1a40ccf48944eb7201287c1a21c6236444a3b4ea1234a72d55d07beac7daff5d",
+      "Spawner.GetGemBunnyToSpawn-100679368.il": "dc40184b1f68a8665ef40c14d5986e049556d6b168a484e93f596071ce1ce64a",
+      "Spawner.GetGemSquirrelToSpawn-100679369.il": "8b2444d2cc7f8592877af197610d5c9aa3419ed5265e7b28bf725278070fb8fe",
+      "Spawner.GetGnomeChance-100679353.il": "799d978d45854b3950c7edf43c9f878d4d7a2f0bd15ab510642ced7cb261028b",
+      "Spawner.GetSpawnArea-100679339.il": "78fb59b1a93a06365c38a82d3831fbd4d74e342164938c83f523daacc1737b34",
+      "Spawner.GetSpawnRate-100679338.il": "ca425da20f92f468be58e6c357033bd86c54dec5dfac44649be6283ac1892027",
+      "Spawner.GetSpawnWallType-100679341.il": "d59e74074ef7bb82c8c5022535b708c67ff7a72dfa980c91db82ef6dc105826a",
+      "Spawner.GetZombieSettings-100679364.il": "13abd936ac28182649c884b6fef8436d3315c3829089f4420166d7734a04f213",
+      "Spawner.HasTileSpawnSpace-100679354.il": "99d1c3825a88a3be8b759fd4d5d4262b46342545a84a8a067f05ef0095ee9dd0",
+      "Spawner.IsValidSpawningGroundTile-100679376.il": "a414f8f01a782cc9d17778430393f4eb4640be7dd62b3591b8032f035b6a7aa5",
+      "Spawner.PostCheckChosenSpawnTile-100679342.il": "3dde544d3845b88402a49fd34476c1dd47cc8082ebceb7b10f0fa546d636b69e",
+      "Spawner.RollBadLuck-100679349.il": "a175abcc4f71faa0c75c78b1a04a38f25bf4e84c3ea60a57a443cc9ea51efd09",
+      "Spawner.RollBadLuckExtreme-100679351.il": "aee5375b0488cd48bdc49e13fc27d855379ad0539bb74165e331cf3ea00adc63",
+      "Spawner.RollDragonflyType-100679360.il": "83c9a0bcb5da6d93ce837c43d9e07092c388649fd1a48380502e807323db21c0",
+      "Spawner.RollLuck-100679348.il": "e6674d3373da0dc7c9e9dfa2254d2c88f6684bdabd4635fbce306514982a3701",
+      "Spawner.RollOnlyBadLuck-100679350.il": "922bbc104134c436301dee08b8a846cc6dfef89ef1e880fa8bb137d83c0c0b0f",
+      "Spawner.RollOnlyBadLuckExtreme-100679352.il": "8f5e903271fe93bb480282c30fab145a9844ab6165e8a6c0c872d1f8c3636dd9",
+      "Spawner.SetSpawnFlags-100679335.il": "acf3dfe2d1c307df7bed8caa350fcb81d56536003a20e9f6659d51943c696d81",
+      "Spawner.SetSpawnFlagsForChosenTile-100679343.il": "96622e481130128acd893b2b12b8b85482097a234e431676e71c3ae3f5f4a0d8",
+      "Spawner.SetSpawnFlagsForChosenTile_ForDualDungeon-100679336.il": "41bcf0feae615108a1e54db060b99f10a995aa1f59c174e149d414bdf9c4eac3",
+      "Spawner.SharkSpawnChance-100679362.il": "a20d574d781c9de4b4ae1ee971e3f1f15eb841303a77fbfae025671634d77eca",
+      "Spawner.ShouldSpawnInvasionEnemies-100679337.il": "24a903d627cc03532bfcd34b9b8289dbc152d29c2027eb3e390730ea6d2ba7bf",
+      "Spawner.SlimeRainSpawns-100679377.il": "108295c317ac77a426f8696401544b5e52dc73481df050a02469df68feecbe5e",
+      "Spawner.SpawnAnNPC-100679344.il": "7efb0e11e756a6e5edd2a9e2a0aa9400943a81eb1cdea3a741c224b733e92cf9",
+      "Spawner.SpawnFaelings-100679378.il": "8f93a128f8e8c61ccb51adaaa77f9e9c64d9cca2b8654fa3cee0419022571058",
+      "Spawner.SpawnFrog-100679365.il": "3befae9af1f1cfe42b84644712f7f30def0030488a230910d6bd50055c03c1de",
+      "Spawner.SpawnHornet-100679347.il": "f89a3329eacc63d643212b7765fdc5083964cddab5e3fa77fb0e821845590dc4",
+      "Spawner.SpawnLavaBaitCritters-100679374.il": "215dd10c7077c5b04f1943846f288990f402601b6aefa4296ee54b28c4b625ba",
+      "Spawner.SpawnNPC-100679332.il": "9af35c81db146464dcfd1eec72b2f7aae9af54d49ae70ab95a43f087f92024c1",
+      "Spawner.SpawnNPC-100679345.il": "0b2446470db544e31a434cb5d3d6ce91d613297f6886b73e530a0360a0ff5da7",
+      "Spawner.SpawnTileOrAboveHasAnyWallInSet-100679361.il": "e5efc0f64cfadb94130384937a57e5921dfb3d23330a7912d4c90010d5d706af",
+      "Spawner.Spawning_FlyingAntlionCheck-100679359.il": "75dc22ca9653fb356b38bcf6142fd8f7cc6a11e617227991503d1d2a2ea57db1",
+      "Spawner.Spawning_SandstoneCheck-100679358.il": "ed647922e1d42259954e8313a6ffd13e8ad3f0414fc2c48db04f3162130a9160",
+      "Spawner.SyncNewlySpawnedNPCs-100679346.il": "0fa06a5b84b38a1d265db530478ee330b019f6eb094331ccb1326e033f4b1fe2",
+      "Spawner.TrySpawnAnNPC-100679333.il": "03564433b051b8c99402405d1667a7e3adb209be00323910f1467effd154b61a",
+      "Utils.NextFloat-100667407.il": "c6a1f4f3a438aa740692c1abf9f61bc053a5bf53ae153f5211ee33652cc587fe",
+      "Utils.NextFloat-100667409.il": "0c2cd1dafc089c226517be18883e6455e98caa569435603116ff21135d44b660"
+    }
+  },
+  "privateBuild": {
+    "receipt": ".lake/original-spawn-luck/build-release-units/receipt.json",
+    "receiptSha256": "3f0159fc60067798bb2184d0860ddaf6a6d63350de71785f9b94922d739a9844",
+    "executableSha256": "31d087908380c6d7c5bd935c95f91c5f468896ebe27c00a935340a68773cf853",
+    "responseFileSha256": "a93bb40cf904dedd107a0e299848ff31c2d3705731c73604497a9ea7f8d3d39b",
+    "closure": {
+      "Lean4Terria.OriginalCandleBuffs": {
+        "sourceSha256": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1",
+        "oleanSha256": "f048ccc6a4e3300fb455324cae8465dd4aaaa116ac819af6154978bc2d1666fe",
+        "cSha256": "db199d078d54cb550e815e46878991e2b5cb41aad5b3e51da40980b78a6e2fae",
+        "objectSha256": "0bb7df77ef79750a1ca9104203198e59bcb0b540d84e325e80be693942b1fcd6"
+      },
+      "Lean4Terria.OriginalForestSpawn": {
+        "sourceSha256": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+        "oleanSha256": "1e17289b2f044424f552b9cfd910a286e17923d2274ac48a85b6dbc44a48c812",
+        "cSha256": "07b3881580b2b7f7eeacb34a5bf1d5baa0ccfdb61225f7d367e62bc96fb6e189",
+        "objectSha256": "839529c778d2f78acd24929a3884238f562e34a0710e6f325ee6656f17521c43"
+      },
+      "Lean4Terria.OriginalLuck": {
+        "sourceSha256": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f",
+        "oleanSha256": "b6336b1f6efb71510fc62b2e9670afe60ce1ee418b3ddb99147df20a694336a2",
+        "cSha256": "e0bfae8feb2c188bcc5964e47af6b7f3131048101742343ed1f8e406a911e30f",
+        "objectSha256": "b37c9fa1e52af1e271fc0336976d8d907839d155a8541fa359410887c4e63ed7"
+      },
+      "ReplayUnits": {
+        "sourceSha256": "43502488e5d5ad20c1a71783ad460247fd825c7922b6cf54876cc77107d4d47a",
+        "oleanSha256": "2ea2a3fe2aababd84f4d2ccace1376eaabab5c7167b3f6be571ea74205a72647",
+        "cSha256": "db2ac864eafbd1cd58bbf92f9819e708ff1e589a8d723d093bdb4bf75e5c4e2c",
+        "objectSha256": "b125789ca753a59d90205e8ae4ebc388fdfbf5aba28b76c5ffabe0e1281fbf35"
+      }
+    }
+  },
+  "positive": {
+    "unitCorpus": ".lake/original-spawn-luck/capture-fnkz44dq/native.json",
+    "unitCorpusSha256": "e597b8fa25476d7fa968b4ec396d25398b6b49ab9aba53b30562c1f2886bf259",
+    "unitResult": "TOTAL: 8764 checks, 0 mismatches",
+    "sessionMirror": {
+      "A": {
+        "results": ".lake/original-spawn-luck/hurt-mirror/replay-A-20261119-164013-71984/results.json",
+        "executableSha256": "454361c43697d073bbad7d044b54e21a4c29323894fa484d97e96d09a3fa39f9",
+        "receipt": ".lake/original-spawn-luck/hurt-mirror/build-A/receipt.json",
+        "receiptSha256": "ce8c31ca4ab32bc88b700182fcfcb825e51ff931d472aa009e0d08434466c997",
+        "linkResponseSha256": "0adf31b2876cc7902b0ae6d9ecea0816878c73d1285a7b50e386f0431aa1d9f1",
+        "mirrorManifest": {
+          "variant": "A",
+          "frozenSource": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/pickup-dust-client/hurt-frozen-build-r4/source",
+          "frozenSpawnSha256": "6ed5a7ba1cc91eba307f202e706cf57bf6898d0839c717dd942e117ed32a44dd",
+          "driverSha256": "baef709063ab370b41454fb4fbbbc60e0288e754bd1e5f7479a04d114cca3841",
+          "changedFromFrozen": {
+            "Lean4Terria/OriginalForestSpawn.lean": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+            "Lean4Terria/OriginalLuck.lean": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f"
+          }
+        },
+        "passed": 39,
+        "captures": 41,
+        "failed": [
+          "hurt_fall_horseshoe-real-client-audio-on",
+          "hurt_fall_landing_horseshoe-real-client-audio-on"
+        ]
+      },
+      "B": {
+        "results": ".lake/original-spawn-luck/hurt-mirror/replay-B-20261119-164500-71983/results.json",
+        "executableSha256": "dfbe03bfe747841ccfaf7436b4140dec03e457e6b84a5d8013cb1ce48b9a834c",
+        "receipt": ".lake/original-spawn-luck/hurt-mirror/build-B/receipt.json",
+        "receiptSha256": "4b156a00881516a2fb85a084f0b2daf20249a2fa9c8e9ab739cc30bdc92729b9",
+        "linkResponseSha256": "5fb4fec3c76933ef295be8c7b1c9fa01e88dea94975d9aebefd634185f66b833",
+        "mirrorManifest": {
+          "variant": "B",
+          "frozenSource": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/pickup-dust-client/hurt-frozen-build-r4/source",
+          "frozenSpawnSha256": "6ed5a7ba1cc91eba307f202e706cf57bf6898d0839c717dd942e117ed32a44dd",
+          "driverSha256": "baef709063ab370b41454fb4fbbbc60e0288e754bd1e5f7479a04d114cca3841",
+          "changedFromFrozen": {
+            "Lean4Terria/OriginalForest.lean": "d5d8ddaa3043ed1c59a8fc595659e1c7a10bd8aa951e922c6e51d7abb21d33d0",
+            "Lean4Terria/OriginalForestSpawn.lean": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+            "Lean4Terria/OriginalLuck.lean": "f3afb287f2090fa56dd43d3c4563e9881f992a61d215d9d2fc489dd24203a07f",
+            "Lean4Terria/OriginalSession.lean": "f5d36c15d7d99548014c218b5c681f3297b80b32ce93593266551d74399bae9e"
+          }
+        },
+        "passed": 41,
+        "captures": 41,
+        "failed": []
+      }
+    }
+  },
+  "negatives": {
+    "unitFirst": {
+      "SURVIVED": 5,
+      "detected": 25
+    },
+    "unitFinal": {
+      "SURVIVED": 3,
+      "detected": 26,
+      "equivalent": 1
+    },
+    "session": [
+      {
+        "name": "early-marble-guard",
+        "status": "detected",
+        "captures": 41,
+        "rejectedBy": [
+          "hurt2_contact_twice-real-client-audio-on"
+        ]
+      },
+      {
+        "name": "luck-rejected",
+        "status": "detected",
+        "captures": 41,
+        "rejectedBy": [
+          "hurt_fall_horseshoe-real-client-audio-on",
+          "hurt_fall_landing_horseshoe-real-client-audio-on"
+        ]
+      },
+      {
+        "name": "nocturnal-plain-next",
+        "status": "SURVIVED",
+        "captures": 41,
+        "rejectedBy": []
+      }
+    ],
+    "allAttempts": "negative-attempts.ndjson"
+  },
+  "artifacts": {
+    "INTERFACE.md": "40573844eb655108bef4dd5d8111ad91159bd58bbdd9eb6767f3eaa03b2ddb04",
+    "REPORT.md": "eca8f63b90248d2ca7d711949bd2a74462a6a330c79273a93e0d0b50a58974ef",
+    "source-sha256.json": "0bd43c1f4be43c55b49383c387308ebd2069f5986bcd0b3e7286ff67a4cb3405"
+  }
+}

@@ -1,0 +1,4 @@
+1114c1114
+<       let v := single inp.mouseY - inner.y - st.dragYOffset
+---
+>       let v := single inp.mouseY - inner.y

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "default-white-mouse",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: static default mouse: Lean 4294967295, original 4284429055"
+  },
+  {
+    "name": "opaque-black-default-border",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: static default border: Lean 4278190080, original 1077952576"
+  },
+  {
+    "name": "initial-color-derived-before-update",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: static initial cursor: Lean 2986344448, original 4294967295"
+  },
+  {
+    "name": "mouse-alpha-controls-cursor-alpha",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: tick30 after update clock/color: Lean (1064094926, -1, 1066003333, 384338210), original (1064094926, -1, 1066003333, 4192766242)"
+  },
+  {
+    "name": "rgb-does-not-pulse",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: tick0 after update clock/color: Lean (1059145646, 1, 1065168667, 3808428031), original (1059145646, 1, 1065168667, 3802177696)"
+  },
+  {
+    "name": "alpha-uses-final-scale",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: tick0 after update clock/color: Lean (1059145646, 1, 1065168667, 4238385312), original (1059145646, 1, 1065168667, 3802177696)"
+  },
+  {
+    "name": "rgb-rounds-instead-of-truncates",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: tick0 after update clock/color: Lean (1059145646, 1, 1065168667, 3802243489), original (1059145646, 1, 1065168667, 3802177696)"
+  },
+  {
+    "name": "border-alpha-only-gate",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix5 ThickMouse: Lean false, original true"
+  },
+  {
+    "name": "omit-border",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix1 thick offset: Lean (0, 0), original (1073741824, 1073741824)"
+  },
+  {
+    "name": "border-origin-zero",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix1 sprite0 originX: Lean 0, original 1038323257"
+  },
+  {
+    "name": "border-order-reversed",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix1 sprite0 destinationX: Lean 1065353216, original 1073741824"
+  },
+  {
+    "name": "thick-does-not-offset-foreground",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix1 thick offset: Lean (0, 0), original (1073741824, 1073741824)"
+  },
+  {
+    "name": "border-scale-not-inflated",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix121 sprite0 destinationW: Lean 1099767480, original 1100692325"
+  },
+  {
+    "name": "shadow-rgb-quarter",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 color/effects: Lean (2134851391, 0), original (2134061875, 0)"
+  },
+  {
+    "name": "shadow-alpha-not-halved",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 color/effects: Lean (4281545523, 0), original (2134061875, 0)"
+  },
+  {
+    "name": "shadow-missing-one-offset",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationX: Lean 0, original 1065353216"
+  },
+  {
+    "name": "foreground-scale-inflated",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix120 sprite1 destinationW: Lean 1097955542, original 1096516895"
+  },
+  {
+    "name": "main-before-shadow",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix0 sprite0 destinationX: Lean 0, original 1065353216"
+  },
+  {
+    "name": "wrong-border-texture",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix1 sprite0 texture: Lean \"Images/UI/Cursor_0\", original \"Images/UI/Cursor_11\""
+  },
+  {
+    "name": "sun-grab-hides-world-cursor",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix488 total sprite count: Lean 0, original 2"
+  }
+]

@@ -1,0 +1,4 @@
+058682a486357b3fb5e145671b8a588fb16644f7f365df582c2d1344fb87f055  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/hold-location-ignores-texture/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+9df7e1dc58d4a123327af64ba907abaa0b45cd5b8f5d3c7d7895dcd05dfdc5be  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/hold-location-ignores-texture/OriginalHeldItemLight.olean
+9a55055e90b246a6cfbb19660d05cc5b794ff4950286f74062e3f8f509c2bc20  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/hold-location-ignores-texture/replay

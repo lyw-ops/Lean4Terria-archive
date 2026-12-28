@@ -1,0 +1,181 @@
+{
+ "leaf": ".lake/original-homeless-npc",
+ "time": "2026-11-20T15:52:11",
+ "format": "legacy+adapter",
+ "defects": [
+  "evidence hash mismatch: .lake/original-homeless-npc/HomelessReplay.lean (.lake/original-homeless-npc/build-replay/build-receipt.json.replay.sha256)",
+  "negatives claim total=43 but results have 66",
+  "negatives claim DETECTED=41 but results have 62",
+  "mutant announcement-range: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)",
+  "mutant housed-new-npc-category-zero: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)",
+  "mutant housed-new-npc-not-homeless: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)",
+  "mutant housed-event-ignored: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)",
+  "mutant unspawn-ignores-sight: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)",
+  "mutant search-bottom-clamp-missing: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)",
+  "mutant birth-slot-zero: no argument set gave a conclusive run (inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAW)"
+ ],
+ "notes": [
+  "scan Float64: 2 (e.g. Lean4Terria/OriginalHomelessNpc.lean:230: let mut bottom : Float := Float.ofInt (bestY + (ring : Int)))",
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalHomelessNpc.lean:270: - `SpawnHomelessNPC` with `QuickFindHome` assumed to leave the new NPC's home )"
+ ],
+ "reject": [
+  "formal source changed: Lean4Terria/OriginalHomelessNpc.lean",
+  "replay all rc=1 missing=['spawn: 6569 comparisons, all equal', 'spawn2: 3076 comparisons, all equal'] first=uncaught exception: no such file or directory (error code: 2)",
+  "undeclared surviving mutant announcement-range",
+  "undeclared surviving mutant housed-new-npc-category-zero",
+  "undeclared surviving mutant housed-new-npc-not-homeless",
+  "undeclared surviving mutant housed-event-ignored"
+ ],
+ "holes": {},
+ "timeoutDetections": [
+  "boundary-town-spawn-timeout",
+  "boundary-spawned-ignores-timeout",
+  "boundary-spawned-continues"
+ ],
+ "hashes": {
+  "checked": 77,
+  "unbound": 1,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-homeless-npc/build-replay/build-receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 17,
+   "evidence/MISMATCH": 1,
+   "evidence/ok": 57,
+   "formal/MISMATCH": 1,
+   "formal/ok": 1
+  },
+  "problems": [
+   {
+    "where": ".lake/original-homeless-npc/build-replay/build-receipt.json.modules[5].sha256",
+    "path": "Lean4Terria/OriginalHomelessNpc.lean",
+    "expected": "c47bb6b512887c86eeb02ee4b14f125dceb69d7eca051969b366245e8c789687",
+    "category": "formal",
+    "guessed": false,
+    "status": "MISMATCH",
+    "actual": "4272a626fbac50507c7a37e06fb3effe254f95715c6deb2ce381b2fc98f7478c"
+   },
+   {
+    "where": ".lake/original-homeless-npc/build-replay/build-receipt.json.replay.sha256",
+    "path": ".lake/original-homeless-npc/HomelessReplay.lean",
+    "expected": "04b3498cec3faf2c5a4353d8b6e37eea0ed1a46bd90b62ac36a727646ce244fd",
+    "category": "evidence",
+    "guessed": false,
+    "status": "MISMATCH",
+    "actual": "d857cb63827b4ae1571503347c3022086c318639b25a107d5615f84eff760d46"
+   }
+  ],
+  "unboundFirst": [
+   {
+    "json": "source-sha256.json.replayBinary",
+    "sha256": "38bd357212f014f4a36672468a28b3a9ed94a4a8095e9932421b815c5ad5cec5"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "all",
+   "exe": ".lake/original-homeless-npc/build-replay/homelessreplay",
+   "bound": true,
+   "rc": 1,
+   "summary": "",
+   "expected": 4,
+   "missingExpected": [
+    "spawn: 6569 comparisons, all equal",
+    "spawn2: 3076 comparisons, all equal",
+    "spawn3: 586 comparisons, all equal",
+    "unspawn: 2873 comparisons, all equal"
+   ],
+   "refusals": [],
+   "status": "FAIL"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-homeless-npc/controls/results.json",
+  "total": 66,
+  "counts": {
+   "DETECTED": 62,
+   "SURVIVED": 4
+  },
+  "reruns": [
+   {
+    "name": "announcement-range",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-homeless-npc/controls/announcement-range/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N SPAWN5 SPAW"
+   },
+   {
+    "name": "housed-new-npc-category-zero",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-homeless-npc/controls/housed-new-npc-category-zero/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N SPAWN5 SPAW"
+   },
+   {
+    "name": "housed-new-npc-not-homeless",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-homeless-npc/controls/housed-new-npc-not-homeless/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N SPAWN5 SPAW"
+   },
+   {
+    "name": "housed-event-ignored",
+    "recorded": "SURVIVED",
+    "exe": ".lake/original-homeless-npc/controls/housed-event-ignored/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N SPAWN5 SPAW"
+   },
+   {
+    "name": "unspawn-ignores-sight",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-homeless-npc/controls/unspawn-ignores-sight/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N"
+   },
+   {
+    "name": "search-bottom-clamp-missing",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-homeless-npc/controls/search-bottom-clamp-missing/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N"
+   },
+   {
+    "name": "birth-slot-zero",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-homeless-npc/controls/birth-slot-zero/replay/homelessreplay",
+    "status": "INCONCLUSIVE",
+    "first": "inconclusive rc=2: usage: homelessreplay SURVEY SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N SPAWN4 SPAWN4_N"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 7
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalHomelessNpc.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalHomelessNpc.lean:230: let mut bottom : Float := Float.ofInt (bestY + (ring : Int))",
+     "Lean4Terria/OriginalHomelessNpc.lean:234: while Float.ofInt y < bottom do"
+    ]
+   },
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalHomelessNpc.lean:270: - `SpawnHomelessNPC` with `QuickFindHome` assumed to leave the new NPC's home as it is (valid only where no room check can"
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "verdict": "REJECT",
+ "seconds": 1
+}

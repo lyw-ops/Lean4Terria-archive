@@ -1,0 +1,18 @@
+{
+  "Lean4Terria/OriginalCandleBuffs.lean": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1",
+  "Lean4Terria/OriginalPlayerBuffBar.lean": "299c45ab6f56d653fa7bd050f7fc64794ee28a86878c3a1fcaeb0c00b90c1e09",
+  ".lake/original-candle-buffs/CandleProbe.cs": "cd9e7155978e378b8beeab7e0ee090337f5c3e34e074b79b9b32b0730b179724",
+  ".lake/original-candle-buffs/CandlePatch.cs": "f2a84d2d856ab7ad5ed0c91ede8649a8d5e757a3af26cc864f5bd40fa12db38b",
+  ".lake/original-candle-buffs/BuffProbe.cs": "19591cc62c76043a9d8bb8e21edb24858ea7793a7cac886bc448ca50ef933e1c",
+  ".lake/original-candle-buffs/BuffPatch.cs": "c5e9768c854aaf234402ac3cd29620797d7b409aae7ac66361b67861c451b4ab",
+  ".lake/original-candle-buffs/Replay.lean": "b04d73cf62fedd74e71ab00d0b7c45a7042c862f9768ba8cd12264a3b551de95",
+  ".lake/original-candle-buffs/UIReplay.lean": "0990434d2583cf2bfa0c78bb7eb2fbd7a722895ed529e9cb66852713576ddfd5",
+  ".lake/original-candle-buffs/capture.py": "6501e98fc5f25cbab298b1a4a5a0dae00324677dbe0215670d3a0b0b1f764d92",
+  ".lake/original-candle-buffs/capture_ui.py": "9da759407691a3c58d56509378fbe48510e2d4bf4c5d96dc447ab4f7065a6adf",
+  ".lake/original-candle-buffs/safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+  ".lake/original-candle-buffs/mutations.py": "8d11d1969230e722075fcbad4739d60cee33d643688aa240c7629a76bca483d8",
+  ".lake/original-candle-buffs/prepare_assets.py": "32cba47ba3b6f12496b4208da7d2776c73f39e02e90cc5fb443fac0ce9206acf",
+  ".lake/original-candle-buffs/replay.sh": "fc7af38da8cdbf87f9b91e13f557e2ce07529dc8660dab0f598e9bfee3781596",
+  ".lake/original-candle-buffs/REPORT.md": "65df221492b2a62511e36456d4477b239e815326e1ed1c61036afe51c3cadebc",
+  ".lake/original-candle-buffs/INTERFACE.md": "6c28d7233edccaf5d49f753322991d204e49d3437409401d9a6e4a2fc29512e9"
+}

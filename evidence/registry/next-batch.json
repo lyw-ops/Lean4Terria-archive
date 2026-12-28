@@ -1,0 +1,401 @@
+[
+ {
+  "kind": "helper",
+  "family": "methods:WorldGen",
+  "module": "OriginalAddBuriedChest",
+  "methods": [
+   "WorldGen::AddBuriedChest"
+  ],
+  "members": [],
+  "m1Open": 3,
+  "users": [
+   "pass:060",
+   "pass:061",
+   "pass:062"
+  ],
+  "metrics": {
+   "instructions": 5232,
+   "floatOps": 30
+  },
+  "boss": false,
+  "styleKind": "helper",
+  "style": null,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   []
+  ],
+  "rank": 1,
+  "model": "Opus",
+  "modelWhy": "IL 5232 条指令 > 2500",
+  "verification": "整数为主：单架构（arm64）+ ≥10 个负控",
+  "floatWhy": "floatOps 30 / 指令 5232（0.006）",
+  "slug": "add-buried-chest"
+ },
+ {
+  "kind": "npc-ai",
+  "family": "npc-ai:2",
+  "module": "OriginalNpcAiFloatingEye",
+  "methods": [
+   "NPC::AI_002_FloatingEye"
+  ],
+  "owner": "NPC",
+  "inline": false,
+  "helpersInDispatch": [],
+  "members": [
+   "npc:-43 Demon Eye [DemonEye2]",
+   "npc:-38 Demon Eye [CataractEye2]",
+   "npc:190 Demon Eye",
+   "npc:-39 Demon Eye [SleepyEye2]",
+   "npc:191 Demon Eye",
+   "npc:-40 Demon Eye [DialatedEye2]",
+   "npc:192 Demon Eye",
+   "npc:-41 Demon Eye [GreenEye2]",
+   "npc:193 Demon Eye",
+   "npc:-42 Demon Eye [PurpleEye2]",
+   "npc:317 Demon Eye",
+   "npc:318 Demon Eye"
+  ],
+  "m1Open": 12,
+  "familySize": 13,
+  "coveredElsewhere": [
+   "forest-night-enemies",
+   "night-enemies"
+  ],
+  "activeTouching": [],
+  "metrics": {
+   "dispatchFound": true,
+   "floatOps": 439,
+   "helpers": [],
+   "inlineInAI": false,
+   "inlineInstructions": 3,
+   "instructions": 1743
+  },
+  "boss": false,
+  "styleKind": "npc",
+  "style": 2,
+  "depState": 0,
+  "deps": [
+   [
+    "NPC::TargetClosest（verified）"
+   ],
+   [],
+   [
+    "NPC::DespawnEncouragement_AIStyle2_FloatingEye_IsDiscouraged",
+    "NPC::EncourageDespawn"
+   ]
+  ],
+  "bundled": [
+   "NPC::DespawnEncouragement_AIStyle2_FloatingEye_IsDiscouraged",
+   "NPC::EncourageDespawn"
+  ],
+  "sharedPrereq": [],
+  "headsOpen": [
+   "NPC::AI_002_FloatingEye"
+  ],
+  "chunk": 1,
+  "chunks": 1,
+  "rank": 2,
+  "model": "Sonnet",
+  "modelWhy": "机械类（IL 1743 条指令）",
+  "verification": "浮点密集：双架构（arm64 + x86_64）+ ≥15 个负控",
+  "floatWhy": "floatOps 439 / 指令 1743（0.252）",
+  "slug": "npc-ai-floating-eye"
+ },
+ {
+  "kind": "worldgen-pass",
+  "family": "worldgen-pass",
+  "module": "OriginalWorldGenDunesOceanSand",
+  "methods": [
+   "WorldGen/<>c.<AddPasses>b__285_1",
+   "WorldGen/<>c.<AddPasses>b__285_2"
+  ],
+  "members": [
+   "pass:001 Dunes（IL 205 行）",
+   "pass:002 Ocean Sand（IL 286 行）"
+  ],
+  "m1Open": 2,
+  "metrics": {
+   "instructions": 491,
+   "floatOps": 22
+  },
+  "boss": false,
+  "styleKind": "pass",
+  "style": null,
+  "heavy": false,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   []
+  ],
+  "bundled": [],
+  "sharedPrereq": [],
+  "passIndex": "pass:001",
+  "coveredElsewhere": [],
+  "activeTouching": [],
+  "rank": 3,
+  "model": "Sonnet",
+  "modelWhy": "机械类（IL 491 条指令）",
+  "verification": "整数为主：单架构（arm64）+ ≥10 个负控",
+  "floatWhy": "floatOps 22 / 指令 491（0.045）",
+  "slug": "world-gen-dunes-ocean-sand"
+ },
+ {
+  "kind": "proj-ai",
+  "family": "proj-ai:14",
+  "module": "OriginalProjAiStyle14",
+  "methods": [
+   "Projectile::AI@aiStyle=14"
+  ],
+  "owner": "Projectile",
+  "inline": true,
+  "helpersInDispatch": [
+   "GetProjectileSource_FromThis",
+   "NewProjectile",
+   "Kill"
+  ],
+  "members": [
+   "proj:50 Glowstick"
+  ],
+  "m1Open": 1,
+  "familySize": 29,
+  "coveredElsewhere": [],
+  "activeTouching": [],
+  "metrics": {
+   "dispatchFound": true,
+   "floatOps": 416,
+   "helpers": [
+    "GetProjectileSource_FromThis",
+    "NewProjectile",
+    "Kill"
+   ],
+   "inlineInAI": true,
+   "inlineInstructions": 2346,
+   "instructions": 2346
+  },
+  "boss": false,
+  "styleKind": "proj",
+  "style": 14,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   []
+  ],
+  "bundled": [],
+  "sharedPrereq": [],
+  "headsOpen": [],
+  "chunk": 1,
+  "chunks": 1,
+  "rank": 4,
+  "model": "Sonnet",
+  "modelWhy": "机械类（IL 2346 条指令）",
+  "verification": "浮点密集：双架构（arm64 + x86_64）+ ≥15 个负控",
+  "floatWhy": "floatOps 416 / 指令 2346（0.177）",
+  "slug": "proj-ai-style14"
+ },
+ {
+  "kind": "npc-ai",
+  "family": "npc-ai:64",
+  "module": "OriginalNpcAiStyle64",
+  "methods": [
+   "NPC::AI@aiStyle=64"
+  ],
+  "owner": "NPC",
+  "inline": true,
+  "helpersInDispatch": [
+   "TargetClosest"
+  ],
+  "members": [
+   "npc:355 Firefly",
+   "npc:358 Lightning Bug",
+   "npc:654 Lavafly"
+  ],
+  "m1Open": 3,
+  "familySize": 4,
+  "coveredElsewhere": [],
+  "activeTouching": [],
+  "metrics": {
+   "dispatchFound": true,
+   "floatOps": 129,
+   "helpers": [
+    "TargetClosest"
+   ],
+   "inlineInAI": true,
+   "inlineInstructions": 1230,
+   "instructions": 1230
+  },
+  "boss": false,
+  "styleKind": "npc",
+  "style": 64,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   []
+  ],
+  "bundled": [],
+  "sharedPrereq": [],
+  "headsOpen": [],
+  "chunk": 1,
+  "chunks": 1,
+  "rank": 5,
+  "model": "Sonnet",
+  "modelWhy": "机械类（IL 1230 条指令）",
+  "verification": "浮点密集：双架构（arm64 + x86_64）+ ≥15 个负控",
+  "floatWhy": "floatOps 129 / 指令 1230（0.105）",
+  "slug": "npc-ai-style64"
+ },
+ {
+  "kind": "worldgen-pass",
+  "family": "worldgen-pass",
+  "module": "OriginalWorldGenWavyCavesGenerateIceBiome",
+  "methods": [
+   "WorldGen/<>c.<AddPasses>b__285_14",
+   "WorldGen/<>c.<AddPasses>b__285_15"
+  ],
+  "members": [
+   "pass:014 Wavy Caves（IL 129 行）",
+   "pass:015 Generate Ice Biome（IL 311 行）"
+  ],
+  "m1Open": 2,
+  "metrics": {
+   "instructions": 440,
+   "floatOps": 13
+  },
+  "boss": false,
+  "styleKind": "pass",
+  "style": null,
+  "heavy": false,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   [
+    "WorldGen::WavyCaverer"
+   ]
+  ],
+  "bundled": [
+   "WorldGen::WavyCaverer"
+  ],
+  "sharedPrereq": [],
+  "passIndex": "pass:014",
+  "coveredElsewhere": [],
+  "activeTouching": [],
+  "rank": 6,
+  "model": "Sonnet",
+  "modelWhy": "机械类（IL 440 条指令）",
+  "verification": "整数为主：单架构（arm64）+ ≥10 个负控",
+  "floatWhy": "floatOps 13 / 指令 440（0.030）",
+  "slug": "world-gen-wavy-caves-generate-ice-biome"
+ },
+ {
+  "kind": "proj-ai",
+  "family": "proj-ai:2",
+  "module": "OriginalProjAiStyle2",
+  "methods": [
+   "Projectile::AI@aiStyle=2"
+  ],
+  "owner": "Projectile",
+  "inline": true,
+  "helpersInDispatch": [
+   "Colliding",
+   "Kill"
+  ],
+  "members": [
+   "proj:3 Shuriken"
+  ],
+  "m1Open": 1,
+  "familySize": 41,
+  "coveredElsewhere": [],
+  "activeTouching": [],
+  "metrics": {
+   "dispatchFound": true,
+   "floatOps": 375,
+   "helpers": [
+    "Colliding",
+    "Kill"
+   ],
+   "inlineInAI": true,
+   "inlineInstructions": 2597,
+   "instructions": 2597
+  },
+  "boss": false,
+  "styleKind": "proj",
+  "style": 2,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   []
+  ],
+  "bundled": [],
+  "sharedPrereq": [],
+  "headsOpen": [],
+  "chunk": 1,
+  "chunks": 1,
+  "rank": 7,
+  "model": "Opus",
+  "modelWhy": "IL 2597 条指令 > 2500",
+  "verification": "浮点密集：双架构（arm64 + x86_64）+ ≥15 个负控",
+  "floatWhy": "floatOps 375 / 指令 2597（0.144）",
+  "slug": "proj-ai-style2"
+ },
+ {
+  "kind": "npc-ai",
+  "family": "npc-ai:39",
+  "module": "OriginalNpcAiStyle39",
+  "methods": [
+   "NPC::AI@aiStyle=39"
+  ],
+  "owner": "NPC",
+  "inline": true,
+  "helpersInDispatch": [
+   "TargetClosest",
+   "GetKnockbackMultiplier_ScaledByDifficulty",
+   "GetAttackDamage_LerpBetweenFinalValues"
+  ],
+  "members": [
+   "npc:496 Giant Shelly",
+   "npc:497 Giant Shelly"
+  ],
+  "m1Open": 2,
+  "familySize": 5,
+  "coveredElsewhere": [],
+  "activeTouching": [],
+  "metrics": {
+   "dispatchFound": true,
+   "floatOps": 395,
+   "helpers": [
+    "TargetClosest",
+    "GetKnockbackMultiplier_ScaledByDifficulty",
+    "GetAttackDamage_LerpBetweenFinalValues"
+   ],
+   "inlineInAI": true,
+   "inlineInstructions": 3068,
+   "instructions": 3068
+  },
+  "boss": false,
+  "styleKind": "npc",
+  "style": 39,
+  "depState": 0,
+  "deps": [
+   [],
+   [],
+   []
+  ],
+  "bundled": [],
+  "sharedPrereq": [],
+  "headsOpen": [],
+  "chunk": 1,
+  "chunks": 1,
+  "rank": 8,
+  "model": "Opus",
+  "modelWhy": "IL 3068 条指令 > 2500",
+  "verification": "浮点密集：双架构（arm64 + x86_64）+ ≥15 个负控",
+  "floatWhy": "floatOps 395 / 指令 3068（0.129）",
+  "slug": "npc-ai-style39"
+ }
+]

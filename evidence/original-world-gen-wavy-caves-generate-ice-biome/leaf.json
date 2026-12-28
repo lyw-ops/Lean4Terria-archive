@@ -1,0 +1,71 @@
+{
+ "leaf": "worldgen-pass:WavyCavesGenerateIceBiome",
+ "family": "worldgen-pass",
+ "familyArg": "WavyCavesGenerateIceBiome",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalWorldGenWavyCavesGenerateIceBiome"
+ ],
+ "sources": {
+  "Lean4Terria.OriginalWorldGenWavyCavesGenerateIceBiome": "../../Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean"
+ },
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "timeout": 7200
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "holes": {
+  "wavy-kill-draws": "KillTile consumed no genRand samples in any generated world (killDraws empty in all 31 worlds x 2 architectures): the `advance rng draws` path is only structurally exercised.",
+  "ice-type-set": "Type 23 (corrupt grass) never exists in a world after passes 000..013 (the evil biome is placed later), so dropping it from the 0/2/23/40/53 -> 147 set is not observable."
+ },
+ "scanAllow": {},
+ "originalMethods": [
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_14 (0x06004029, pass 014 Wavy Caves)",
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_15 (0x0600402a, pass 015 Generate Ice Biome)",
+  "Terraria.WorldGen.WavyCaverer (0x060013b1)"
+ ],
+ "types": [],
+ "typesFrom": null,
+ "scope": "Classic world generation passes 014 Wavy Caves (+ WorldGen.WavyCaverer) and 015 Generate Ice Biome on small (4200x1200) and medium (6400x1800) worlds; flags plain, dontStarve (pass 014 live, ~260k-600k KillTile calls per world), dontStarve+remix, remix, drunk, dualDungeons, noSurface, skyblock; pass 015 over the whole map (tile/wall/liquid and all nine tile fields), GenVars snowTop/snowBottom/snowMinX/snowMaxX and RNG state; pass 014: exact KillTile call sequence (Cecil-recorded) and RNG state, world effect of KillTile NOT ported (replay checks changed cells lie within 3 of a killed cell and killed active cells become inactive).",
+ "limits": [
+  "KillTile + TileFrame world effect of a live pass 014 is not computed in Lean (callee; native w1 used as the pass-015 input)",
+  "native exceptions swallowed by the pass's try/catch have no Lean counterpart (they would shorten the call sequence; none occurs)",
+  "(int)NaN is CPU dependent (nanToInt), no NaN arises in generated worlds",
+  "WavyCaverer's PlaceTile branch (type >= 0) is not transcribed: the pass always passes -1",
+  "WorldGen.gen does not exist in this build; probe sets only isGeneratingOrLoadingWorld = true and Main.remixWorld = remix flag"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "cases.ndjson",
+  "ProbeLeaf.cs",
+  "make_probe.py",
+  "Patch.cs",
+  "il"
+ ],
+ "generated": {
+  "by": "leafkit new",
+  "time": "2026-11-21T02:04:49"
+ }
+}

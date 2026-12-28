@@ -1,0 +1,106 @@
+{
+  "status": "RELEASE",
+  "scope": "SpawnAnNPC IL_45d5..end for a non-friendly spawn below the surface, day and night, in an ordinary pre-hardmode forest underground (dirt and cavern layers) with typed boundaries; plus SetSpawnFlagsForChosenTile IL_0312..IL_03f2 (spiderScan) and SpawnAnNPC IL_107e..IL_11c9 (spiderBranch). Not actors/allocator/caller; not whole game.",
+  "sourceOriginalDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "formalSource": {
+    "Lean4Terria/OriginalUndergroundSpawn.lean": "e117bd32f526fa3d0c834ae4b88884cc1f097c1aef7624dbf5d1d389914552b0"
+  },
+  "frozenDependencies": {
+    ".lake/original-underground-spawn/frozen-deps/Lean4Terria/OriginalForestSpawn.lean": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+    ".lake/original-underground-spawn/frozen-deps/Lean4Terria/OriginalCandleBuffs.lean": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1",
+    ".lake/original-underground-spawn/frozen-deps/Lean4Terria/OriginalSurfaceNightSpawn.lean": "e84a84ebd8022632f28752a5c10af2f34b7c3da62ccba9688496de297b4039f3",
+    ".lake/original-underground-spawn/frozen-deps/Lean4Terria/OriginalWorld.lean": "eddd402b8da01762672564fdcdecb9bfab6fa54548d7e80ea84b39eb20043b10"
+  },
+  "originalMethodIdentity": {
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SpawnAnNPC-100679344.il": "7efb0e11e756a6e5edd2a9e2a0aa9400943a81eb1cdea3a741c224b733e92cf9",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.CheckToSpawnUndergroundFairy-100679373.il": "d1bf4aca6665135e147a880ab246460eed694fd87175a41cbf68bac1d0b1b801",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.CheckToSpawnUndergroundGnomes-100679370.il": "4318630d8c90c34aa22c2a6bb355b9c92782934d2f65e1e6ac9cb96531dd7b38",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.GetGnomeChance-100679353.il": "799d978d45854b3950c7edf43c9f878d4d7a2f0bd15ab510642ced7cb261028b",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.GetBasicSlimeToSpawn-100679366.il": "b1789f76385b2c40884d9baa4106697d094d4817fc91d07c4d9b04556aae2a27",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.CheckToSpawnRockGolem-100679372.il": "e04df79a521a6158b69e8905e1e91971e322a792a253ddf14985d1fb90945b4e",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.CheckToSpawnSpider-100679371.il": "b28e0981f56e8109329f55d02a95a23a291b678fc6a71db901399c37f672f8e5",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SpawnNPC-100679345.il": "0b2446470db544e31a434cb5d3d6ce91d613297f6886b73e530a0360a0ff5da7",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SetSpawnFlags-100679335.il": "acf3dfe2d1c307df7bed8caa350fcb81d56536003a20e9f6659d51943c696d81",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.GetZombieSettings-100679364.il": "13abd936ac28182649c884b6fef8436d3315c3829089f4420166d7734a04f213",
+    ".lake/original-surface-night-spawn/dump-gncha3g8/il/Spawner.SetSpawnFlagsForChosenTile-100679343.il": "96622e481130128acd893b2b12b8b85482097a234e431676e71c3ae3f5f4a0d8"
+  },
+  "privateBuild": {
+    "receipt": ".lake/original-underground-spawn/build-release/receipt.json",
+    "receiptSha256": "a5103ba2dda7cebc55b591e77c25340db3e68726cc1f5e88a4355663efb9fdf0",
+    "executableSha256": "d66ec64d5227ffa3a791dd75448e004fead0b534a8a1dc97e0440af472615b65",
+    "responseFileSha256": "26a828597496e89583d17e6c379f5bb77b04b7d1a08ff741feb3e9a96b5f6337",
+    "closure": {
+      "Lean4Terria.OriginalSurfaceNightSpawn": {
+        "sourceSha256": "e84a84ebd8022632f28752a5c10af2f34b7c3da62ccba9688496de297b4039f3",
+        "oleanSha256": "0f986ac88d863361c1981bc18e065fe8471b72296c8ba22ff2a521707889d924",
+        "cSha256": "4530a858e24ab0e1388a87ac67b9431a7a62b152519321cd2677ba9ef4c5d3be",
+        "objectSha256": "ccca5303c3556dd8dcaf583e02d1fb6e1b0222cfe59c7b6c78a5ea594de9cc66"
+      },
+      "Lean4Terria.OriginalUndergroundSpawn": {
+        "sourceSha256": "e117bd32f526fa3d0c834ae4b88884cc1f097c1aef7624dbf5d1d389914552b0",
+        "oleanSha256": "7202320baa954ed4f020dc7bc6bf1b6b0c3a4e9ee17b03a012b7469b3cad1ff7",
+        "cSha256": "eff1db100042fc43b51bd27d39ac75868f65cf897e068149a0f823fea158202b",
+        "objectSha256": "e32938e66ac51f3b94e653e0d8b49bc9808b91648197c4e96566facd7213f51b"
+      },
+      "Lean4Terria.OriginalCandleBuffs": {
+        "sourceSha256": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1",
+        "oleanSha256": "f048ccc6a4e3300fb455324cae8465dd4aaaa116ac819af6154978bc2d1666fe",
+        "cSha256": "db199d078d54cb550e815e46878991e2b5cb41aad5b3e51da40980b78a6e2fae",
+        "objectSha256": "0bb7df77ef79750a1ca9104203198e59bcb0b540d84e325e80be693942b1fcd6"
+      },
+      "Lean4Terria.OriginalForestSpawn": {
+        "sourceSha256": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+        "oleanSha256": "1e17289b2f044424f552b9cfd910a286e17923d2274ac48a85b6dbc44a48c812",
+        "cSha256": "07b3881580b2b7f7eeacb34a5bf1d5baa0ccfdb61225f7d367e62bc96fb6e189",
+        "objectSha256": "839529c778d2f78acd24929a3884238f562e34a0710e6f325ee6656f17521c43"
+      },
+      "ReplayUnderground": {
+        "sourceSha256": "a2c2e96e7350d37bf29d277e54dd5a9897bc66f79a9e2359e3aafa00e28406d5",
+        "oleanSha256": "f071b3a212c0c1ab384b0b15aa3e54db0fc6e8fb4be944cde0b5d73e849ea393",
+        "cSha256": "3f62856742c985299280eacf5704cf59961d734e0d234b00b21a4b12206b08c5",
+        "objectSha256": "7a6d55c6c9c81f8e17b918ab569d99b98f10a1d1d4b52c746eca08595aed9a04"
+      }
+    }
+  },
+  "positive": {
+    "corpus": ".lake/original-underground-spawn/capture-pqyjnmem/native.json",
+    "corpusSha256": "fd695b559486ae98f8dccdd0b08e960dfb457507a5ce1ade1a3c53919b4c7b59",
+    "result": "TOTAL: 47000 SpawnAnNPC calls, 343364 checks, 0 mismatches"
+  },
+  "naturalMainACases": {
+    "build": {
+      "receipt": ".lake/original-underground-spawn/build-release-natural/receipt.json",
+      "executableSha256": "71398250b718594dcd19dad598e2bb10d5d665259b90a42a85b0ee8236b61dba"
+    },
+    "night_surface_spawn update 49": {
+      "run": ".lake/original-player-death-client/run-night_surface_spawn-9bah5fu0",
+      "worldSha256": "9e1c29f84ccee169f0d9830ea08216901150548384b710f468b41ba4478eb2b4",
+      "nativeSha256": "e84d510a12c9c4651e1a26f566cb87a04df3c504fcaa17c33bf2507bcfd1dd1b",
+      "result": "TOTAL: 3 checks, 0 mismatches",
+      "log": "natural-release-night_surface_spawn-49.log"
+    },
+    "night_zombie_contact update 38": {
+      "run": ".lake/original-player-death-client/run-night_zombie_contact-5uufioe9",
+      "worldSha256": "9e1c29f84ccee169f0d9830ea08216901150548384b710f468b41ba4478eb2b4",
+      "nativeSha256": "ad1a573f10f362af2b023ce7c6770a505cc712362f3d23d9d143f19add880856",
+      "result": "TOTAL: 3 checks, 0 mismatches",
+      "log": "natural-release-night_zombie_contact-38.log"
+    }
+  },
+  "negatives": {
+    "final": {
+      "detected": 49,
+      "equivalent": 1
+    },
+    "first": {
+      "SURVIVED": 4,
+      "detected": 46
+    },
+    "allAttempts": "negative-attempts.ndjson"
+  },
+  "artifacts": {
+    "INTERFACE.md": "d5dd8152d686c783a4c602ffbd55c18d13ea85e622c88b5561abbc1e645b99fd",
+    "REPORT.md": "512f1894118e327fd56b9c9f5540b9a2821e9f13ca9282f38792a9bb19885ed8",
+    "source-sha256.json": "f4a8ec41298e986084b1ac8a71ae95a26fe6aea7bebda90a8cfa154b90349356"
+  }
+}

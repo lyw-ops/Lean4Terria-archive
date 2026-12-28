@@ -1,0 +1,81 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using System.Reflection;
+using System.Runtime.Serialization;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Microsoft.Xna.Framework.Audio;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
+using Terraria;
+public static class ClientRecorder {
+ const BindingFlags F=BindingFlags.Static|BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic;
+ static StreamWriter output;
+ static Dictionary<SoundEffect,string> effectNames=new Dictionary<SoundEffect,string>();
+ static Dictionary<SoundEffectInstance,string> instanceNames=new Dictionary<SoundEffectInstance,string>();
+ public static SoundEffectInstance AudioCreate(SoundEffect effect){var instance=(SoundEffectInstance)FormatterServices.GetUninitializedObject(typeof(SoundEffectInstance));GC.SuppressFinalize(instance);Field(typeof(SoundEffectInstance),"probeState").SetValue(instance,2);instanceNames.Add(instance,effectNames[effect]);return instance;}
+ static object ReadySound(Type assetType,string name){var a=Activator.CreateInstance(assetType,F,null,new object[]{name},null);var effect=(SoundEffect)FormatterServices.GetUninitializedObject(typeof(SoundEffect));GC.SuppressFinalize(effect);effectNames.Add(effect,name);assetType.GetProperty("Value",F).SetValue(a,effect,null);var state=assetType.GetProperty("State",F);state.SetValue(a,Enum.Parse(state.PropertyType,"Loaded"),null);return a;}
+ static void AudioInit(Type engine){var type=typeof(Main).Assembly.GetType("Terraria.Audio.LegacySoundPlayer");var legacy=FormatterServices.GetUninitializedObject(type);var layout=JObject.Parse(File.ReadAllText(Path.Combine(Path.GetDirectoryName(typeof(Main).Assembly.Location),"sound-array-layout.json")));
+  foreach(var field in type.GetFields(F).Where(f=>!f.IsStatic)){var t=field.FieldType;
+   if(t.IsArray){var element=t.GetElementType();if(element==typeof(SoundEffectInstance)||element.IsGenericType&&element.GetGenericArguments()[0]==typeof(SoundEffect)){
+    int count;if(layout[field.Name]!=null)count=(int)layout[field.Name];else if(field.Name=="TrackableSounds"||field.Name=="TrackableSoundInstances")count=Convert.ToInt32(typeof(Terraria.ID.SoundID).GetProperty("TrackableLegacySoundCount",F).GetValue(null,null));else throw new InvalidOperationException("unknown native audio array "+field.Name);var array=Array.CreateInstance(element,count);if(element!=typeof(SoundEffectInstance))for(int i=0;i<count;i++)array.SetValue(ReadySound(element,field.Name+":"+i),i);field.SetValue(legacy,array);}}
+   else if(t.IsGenericType&&t.GetGenericTypeDefinition().FullName=="ReLogic.Content.Asset`1"&&t.GetGenericArguments()[0]==typeof(SoundEffect))field.SetValue(legacy,ReadySound(t,field.Name));
+   else if(t.IsGenericType&&t.GetGenericTypeDefinition()==typeof(List<>))field.SetValue(legacy,Activator.CreateInstance(t));
+  }
+  Field(engine,"LegacySoundPlayer").SetValue(null,legacy);
+  var playerType=typeof(Main).Assembly.GetType("Terraria.Audio.SoundPlayer");Field(engine,"SoundPlayer").SetValue(null,Activator.CreateInstance(playerType,F,null,new object[0],null));
+ }
+
+ static int tick;static string phase="initial";static int legacyDepth,soundSequence;
+ static FieldInfo Field(Type t,string n){for(var c=t;c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f;}throw new MissingFieldException(t.FullName,n);}
+ static object G(object o,string n){var f=o.GetType().GetField(n,F);if(f!=null)return f.GetValue(o);return o.GetType().GetProperty(n,F).GetValue(o,null);}
+ static uint U(float f){return BitConverter.ToUInt32(BitConverter.GetBytes(f),0);}
+ static uint[] V(Vector2 v){return new[]{U(v.X),U(v.Y)};}
+ static void Write(object o){if(output!=null)output.WriteLine(JsonConvert.SerializeObject(o));}
+ static object Rng(){return RngOf(Main.rand);}
+ static object RngOf(object r){return new{table=((int[])Field(r.GetType(),"SeedArray").GetValue(r)).Clone(),index=Convert.ToInt32(Field(r.GetType(),"inext").GetValue(r))};}
+ static object P(int slot){var d=Main.dust[slot];return new{slot,d.active,d.type,position=V(d.position),velocity=V(d.velocity),scale=U(d.scale),rotation=U(d.rotation),d.alpha,d.noGravity,d.noLight,d.firstFrame,fadeIn=U(d.fadeIn),color=d.color.PackedValue,customDataNull=d.customData==null,shaderNull=d.shader==null,frame=new[]{d.frame.X,d.frame.Y,d.frame.Width,d.frame.Height},getAlphaWhite=d.GetAlpha(Color.White).PackedValue};}
+ static void TownAssets(string path){var assembly=typeof(ReLogic.Content.Asset<>).Assembly;var repoType=assembly.GetType("ReLogic.Content.AssetRepository");var modeType=assembly.GetType("ReLogic.Content.AssetRequestMode");var repo=Activator.CreateInstance(repoType,F,null,new object[]{null,null,false},null);var request=repoType.GetMethods(F).Single(m=>m.Name=="Request"&&m.IsGenericMethodDefinition).MakeGenericMethod(typeof(Texture2D));
+  var metadata=JObject.Parse(File.ReadAllText(path));var npcField=typeof(Terraria.GameContent.TextureAssets).GetField("Npc",F);var npcAssets=(Array)npcField.GetValue(null);if(npcAssets==null){npcAssets=Array.CreateInstance(npcField.FieldType.GetElementType(),Convert.ToInt32(Field(typeof(Terraria.ID.NPCID),"Count").GetValue(null)));npcField.SetValue(null,npcAssets);}foreach(var entry in metadata){var asset=request.Invoke(repo,new object[]{entry.Key,Enum.ToObject(modeType,0)});var texture=(Texture2D)FormatterServices.GetUninitializedObject(typeof(Texture2D));GC.SuppressFinalize(texture);Field(typeof(Texture2D),"<Width>k__BackingField").SetValue(texture,(int)entry.Value["width"]);Field(typeof(Texture2D),"<Height>k__BackingField").SetValue(texture,(int)entry.Value["height"]);asset.GetType().GetProperty("Value",F).SetValue(asset,texture,null);var state=asset.GetType().GetProperty("State",F);state.SetValue(asset,Enum.Parse(state.PropertyType,"Loaded"),null);if(entry.Key.StartsWith("Images/NPC_"))npcAssets.SetValue(asset,int.Parse(entry.Key.Substring(11)));}
+  Field(typeof(Main),"Assets").SetValue(null,repo);Write(new{kind="townAssets",declared=metadata.Count});
+ }
+ public static void Init(string path,string texturesPath,bool audio,bool dedicated){
+  output=new StreamWriter(new FileStream(path,FileMode.CreateNew));output.AutoFlush=true;
+  var texField=typeof(Terraria.GameContent.TextureAssets).GetField("Item",F);var assets=(Array)texField.GetValue(null);if(assets==null){assets=Array.CreateInstance(texField.FieldType.GetElementType(),6000);texField.SetValue(null,assets);}
+  foreach(var entry in JObject.Parse(File.ReadAllText(texturesPath))){int id=int.Parse(entry.Key);var d=entry.Value;var texture=(Texture2D)FormatterServices.GetUninitializedObject(typeof(Texture2D));GC.SuppressFinalize(texture);Field(typeof(Texture2D),"<Width>k__BackingField").SetValue(texture,(int)d["width"]);Field(typeof(Texture2D),"<Height>k__BackingField").SetValue(texture,(int)d["height"]);var a=Activator.CreateInstance(assets.GetType().GetElementType(),F,null,new object[]{"declared-real-size-"+id},null);a.GetType().GetProperty("Value",F).SetValue(a,texture,null);var state=a.GetType().GetProperty("State",F);if(state!=null&&state.GetSetMethod(true)!=null)state.SetValue(a,Enum.Parse(state.PropertyType,"Loaded"),null);else{var f=a.GetType().GetFields(F).First(v=>v.FieldType.IsEnum&&v.FieldType.Name.Contains("AssetState"));f.SetValue(a,Enum.Parse(f.FieldType,"Loaded"));}assets.SetValue(a,id);}
+  TownAssets(Path.Combine(Path.GetDirectoryName(texturesPath),"town-assets.json"));
+  var engine=typeof(Terraria.Main).Assembly.GetType("Terraria.Audio.SoundEngine");Field(engine,"<IsAudioSupported>k__BackingField").SetValue(null,audio);if(audio)AudioInit(engine);
+  Field(typeof(Main).Assembly.GetType("Terraria.FocusHelper"),"IsSelectedApplication").SetValue(null,true);Main.soundVolume=1f;Main.ambientVolume=1f;Main.maxDustToDraw=6000;Main.gameMenu=false;Main.gamePaused=false;Main.dedServ=dedicated;Main.netMode=0;
+  var mapField=Field(typeof(Main),"Map");if(mapField.GetValue(null)==null)mapField.SetValue(null,Activator.CreateInstance(mapField.FieldType,new object[]{Main.maxTilesX,Main.maxTilesY}));
+  InactiveDd2FilterBootstrap.Init();
+  if(!dedicated)CaptureCameraProjection.Init();
+  var torch=typeof(Terraria.ID.TorchID);if(Field(torch,"_lights").GetValue(null)==null)torch.GetMethod("Initialize",F).Invoke(null,null);
+  typeof(Terraria.GameContent.ChildSafety).GetField("Disabled",F).SetValue(null,true);
+  Write(new{kind="init",audio,selectedApplication=(bool)Field(typeof(Main).Assembly.GetType("Terraria.FocusHelper"),"IsSelectedApplication").GetValue(null),Main.dedServ,Main.gameMenu,Main.netMode,Main.maxDustToDraw,soundVolume=U(Main.soundVolume),ambientVolume=U(Main.ambientVolume),screenPosition=V(Main.screenPosition),Main.screenWidth,Main.screenHeight,itemObservationMembers=Main.item[0].GetType().GetFields(F).Select(f=>f.Name).Concat(Main.item[0].GetType().GetProperties(F).Select(f=>f.Name)).ToArray(),initialDust=Enumerable.Range(0,6000).Where(i=>Main.dust[i].active).Select(i=>P(i)).ToArray()});
+ }
+ public static void AdvanceClock(){var f=Field(typeof(Main),"_gameUpdateCount");f.SetValue(null,Convert.ChangeType(Convert.ToUInt64(f.GetValue(null))+1,f.FieldType));}
+ public static void Stage(int number,string name){tick=number;phase=name;}
+ public static void Phase(int number,string name){tick=number;phase=name;Snapshot();}
+ static object Item(int slot){var d=Main.item[slot];var output=new Dictionary<string,object>{{"slot",slot},{"type",Convert.ToInt32(G(d,"type"))},{"stack",Convert.ToInt32(G(d,"stack"))},{"position",V((Vector2)G(d,"position"))},{"velocity",V((Vector2)G(d,"velocity"))},{"width",Convert.ToInt32(G(d,"width"))},{"height",Convert.ToInt32(G(d,"height"))}};foreach(string name in new[]{"timeSinceItemSpawned","grabDelayTime","grabDelayPlayer","grabDelayAllPlayers","enemyGrabDelay","enemyGrabDelayTime","beingGrabbed","wetCount","wet","lavaWet","honeyWet","shimmerWet"})if(d.GetType().GetField(name,F)!=null||d.GetType().GetProperty(name,F)!=null)output.Add(name,G(d,name));return output;}
+ static object Player(){var p=Main.player[Main.myPlayer];return new{p.whoAmI,position=V(p.position),velocity=V(p.velocity),p.selectedItem,p.itemTime,p.itemTimeMax,p.itemAnimation,p.itemAnimationMax,p.releaseUseItem,p.controlUseItem,p.statLife,p.statMana,p.dead,p.noThrow,buffTypes=(int[])p.buffType.Clone(),buffTimes=(int[])p.buffTime.Clone()};}
+ public static void Snapshot(){Write(new{kind="snapshot",tick,phase,player=Player(),random=Rng(),density=U(Dust.dCount),items=Enumerable.Range(0,400).Where(i=>(bool)G(Main.item[i],"active")).Select(i=>Item(i)).ToArray(),dust=Enumerable.Range(0,6000).Where(i=>Main.dust[i].active).Select(i=>P(i)).ToArray()});}
+ public static void NewDust(Vector2 pos,int width,int height,int type,float sx,float sy,int alpha,Color color,float scale){if(output==null)return;Write(new{kind="dustRequest",tick,phase,position=V(pos),width,height,type,speed=V(new Vector2(sx,sy)),alpha,color=color.PackedValue,scale=U(scale),random=Rng()});}
+ public static void DustReturned(int slot){if(output==null)return;Write(new{kind="dustReturn",tick,phase,slot,particle=slot<6000?P(slot):null,random=Rng()});}
+ public static void Sound(int type,int x,int y,int style,float volume,float pitch){if(output==null)return;soundSequence++;Write(new{kind="soundRequest",tick,phase,soundSequence,type,x,y,style,volume=U(volume),pitch=U(pitch),random=Rng()});}
+ public static void SoundReturned(SoundEffectInstance sound){if(output==null)return;Write(new{kind="soundReturn",tick,phase,soundSequence,played=sound!=null,asset=sound==null?null:instanceNames[sound],volume=sound==null?0:U((float)G(sound,"probeVolume")),pan=sound==null?0:U((float)G(sound,"probePan")),pitch=sound==null?0:U((float)G(sound,"probePitch")),random=Rng()});}
+ public static void BeginLegacy(){if(output!=null)legacyDepth++;}
+ public static void EndLegacy(){if(output!=null)legacyDepth--;}
+ public static void LegacyException(object error){if(output!=null)Write(new{kind="legacyException",tick,phase,soundSequence,error=error.ToString()});}
+ public static void BeginRoll(object random,int low,int high){if(output!=null&&legacyDepth>0)Write(new{kind="soundRandomBefore",tick,phase,soundSequence,low,high,random=RngOf(random)});}
+ public static void EndRoll(int value,object random,int low,int high){if(output!=null&&legacyDepth>0)Write(new{kind="soundRandomAfter",tick,phase,soundSequence,low,high,value,random=RngOf(random)});}
+ public static void LightEngine(int x,int y,Vector3 color){if(output!=null)Write(new{kind="lightEngine",tick,phase,x,y,rgb=new[]{U(color.X),U(color.Y),U(color.Z)}});}
+ public static void LightI(int x,int y,float r,float g,float b){if(output!=null)Write(new{kind="light",tick,phase,overload="rgb",x,y,rgb=new[]{U(r),U(g),U(b)}});}
+ static uint[] TorchRgb(int torch,float amount){var args=new object[]{torch,0f,0f,0f};typeof(Terraria.ID.TorchID).GetMethod("TorchColor",F).Invoke(null,args);return new[]{U((float)args[1]*amount),U((float)args[2]*amount),U((float)args[3]*amount)};}
+ public static void LightT(int x,int y,int torch,float amount){if(output!=null)Write(new{kind="light",tick,phase,overload="torch",x,y,torch,amount=U(amount),rgb=TorchRgb(torch,amount)});}
+ public static void LightV(Vector2 pos,float r,float g,float b){if(output!=null)Write(new{kind="light",tick,phase,overload="vector",position=V(pos),rgb=new[]{U(r),U(g),U(b)}});}
+ public static void LightV3(Vector2 pos,Vector3 color){if(output!=null)Write(new{kind="light",tick,phase,overload="vector3",position=V(pos),rgb=new[]{U(color.X),U(color.Y),U(color.Z)}});}
+ public static void LightVT(Vector2 pos,int torch){if(output!=null)Write(new{kind="light",tick,phase,overload="vectorTorch",position=V(pos),torch});}
+ public static void Finish(){Write(new{kind="finish",tick,phase});output.Dispose();output=null;}
+}

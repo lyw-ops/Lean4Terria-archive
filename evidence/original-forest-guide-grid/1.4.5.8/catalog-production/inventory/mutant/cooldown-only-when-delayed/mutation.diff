@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/cooldown-only-when-delayed/src.lean	2026-11-18 03:01:28
+@@ -313,7 +313,7 @@
+       let cdy := cy - natF cdh * scale / 2
+       let alphaOf := OriginalItemIcon.getAlpha cat.icons it.type it.alpha it.bossBag light
+       -- drawn whenever the item is a potion / restores mana, also at delay 0 (a transparent sprite; 0 / 0 → 0)
+-      if potionTypes.contains type then
++      if potionTypes.contains type && d.player.potionDelay > 0 then
+         let f := single d.player.potionDelay / single d.player.potionDelayTime
+         out := out.push (drawScaled "Images/CoolDown" cdw cdh cdx cdy none (scaleColor alphaOf f) 0 0 finalScale finalScale)
+       if (← defs.item type).healMana > 0 then

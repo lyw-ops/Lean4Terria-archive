@@ -1,0 +1,4 @@
+654c654
+<     box := { box with x := box.x + (box.w + 30) }
+---
+>     box := { box with x := box.x + (box.w + 31) }

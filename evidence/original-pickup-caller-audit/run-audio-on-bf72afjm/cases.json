@@ -1,0 +1,19 @@
+{
+  "audio": true,
+  "seed": 42,
+  "cases": [
+    {
+      "name": "single",
+      "inventory": [],
+      "vault": [],
+      "items": [
+        [
+          0,
+          9,
+          5
+        ]
+      ],
+      "steps": 3
+    }
+  ]
+}

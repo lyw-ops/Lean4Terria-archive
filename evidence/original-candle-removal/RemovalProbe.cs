@@ -1,0 +1,82 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.Loader;
+using System.Text.Json;
+using Microsoft.Xna.Framework;
+public static class RemovalProbe {
+ const BindingFlags F=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
+ static Assembly game;static Type main;static object player;static List<object> events=new();static HashSet<int> filler=new();static List<object> lights=new();
+ static Color[] alphaLights={Color.White,new Color(40,90,200,255),new Color(10,20,30,60),new Color(255,0,128,0),new Color(0,1,2,128),Color.Transparent,new Color(254,253,252,254)};
+ public static void LightTorch(int x,int y,int torch,float amount){var args=new object[]{torch,0f,0f,0f};T("Terraria.ID.TorchID").GetMethod("TorchColor",F).Invoke(null,args);lights.Add(new{x,y,torch,amount=U(amount),rgb=new[]{U((float)args[1]*amount),U((float)args[2]*amount),U((float)args[3]*amount)}});}
+ public static void LightEntry(int x,int y,float r,float g,float b){lights.Add(new{x,y,rgb=new[]{U(r),U(g),U(b)}});}
+ static Type T(string n)=>game.GetType(n,true);
+ static FieldInfo Field(Type t,string n){for(var c=t;c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f;}throw new MissingFieldException(t.FullName,n);}
+ static object G(Type t,string n)=>Field(t,n).GetValue(null);static object G(object o,string n){var t=o.GetType();for(var c=t;c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f.GetValue(o);}return t.GetProperty(n,F)?.GetValue(o)??throw new MissingMemberException(t.FullName,n);}
+ static void S(Type t,string n,object v)=>Field(t,n).SetValue(null,v);static void S(object o,string n,object v)=>Field(o.GetType(),n).SetValue(o,v);
+ static object N(Type t,params object[] a)=>Activator.CreateInstance(t,BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance,null,a,null);
+ static object C(Type t,object o,string n,params object[] a)=>t.InvokeMember(n,F|BindingFlags.InvokeMethod|BindingFlags.OptionalParamBinding,null,o,a);
+ static object Call(object o,string n,params object[] a)=>C(o.GetType(),o,n,a);
+ static int I(object x)=>Convert.ToInt32(x);static uint U(float x)=>BitConverter.SingleToUInt32Bits(x);static uint[] V(Vector2 x)=>new[]{U(x.X),U(x.Y)};
+ static object Random(){var r=G(main,"rand");return new{table=((int[])G(r,"SeedArray")).Clone(),index=I(G(r,"inext"))};}
+ static object Tile(int x,int y){var t=((Array)G(main,"tile")).GetValue(x,y);return new{x,y,active=(bool)Call(t,"active"),type=I(G(t,"type")),frameX=I(G(t,"frameX")),frameY=I(G(t,"frameY")),half=(bool)Call(t,"halfBrick"),slope=I(Call(t,"slope")),inactive=(bool)Call(t,"inActive"),wall=I(G(t,"wall")),liquid=I(G(t,"liquid"))};}
+ static object Particle(int slot){var d=((Array)G(main,"dust")).GetValue(slot);var r=(Rectangle)G(d,"frame");return new{slot,active=(bool)G(d,"active"),type=I(G(d,"type")),position=V((Vector2)G(d,"position")),velocity=V((Vector2)G(d,"velocity")),scale=U((float)G(d,"scale")),rotation=U((float)G(d,"rotation")),alpha=I(G(d,"alpha")),noGravity=(bool)G(d,"noGravity"),noLight=(bool)G(d,"noLight"),firstFrame=(bool)G(d,"firstFrame"),getAlphaWhite=((Color)Call(d,"GetAlpha",Color.White)).PackedValue,getAlpha=alphaLights.Select(c=>((Color)Call(d,"GetAlpha",c)).PackedValue).ToArray(),visualScale=U((float)Call(d,"GetVisualScale")),visualRotation=U((float)Call(d,"GetVisualRotation")),frame=new[]{r.X,r.Y,r.Width,r.Height}};}
+ static object Item(int slot){var d=((Array)G(main,"item")).GetValue(slot);return new{slot,active=(bool)G(d,"active"),type=I(G(d,"type")),stack=I(G(d,"stack")),position=V((Vector2)G(d,"position")),velocity=V((Vector2)G(d,"velocity")),width=I(G(d,"width")),height=I(G(d,"height"))};}
+ public static void KillEntry(int x,int y,bool fail,bool effectOnly,bool noItem){events.Add(new{kind="kill",x,y,fail,effectOnly,noItem,tile=Tile(x,y),random=Random()});}
+ public static void DustEntry(Vector2 p,int width,int height,int type,float speedX,float speedY,int alpha,Color color,float scale){events.Add(new{kind="dustRequest",position=V(p),width,height,type,speedX=U(speedX),speedY=U(speedY),alpha,color=color.PackedValue,scale=U(scale),random=Random()});}
+ public static void DustReturned(int slot){events.Add(new{kind="dustReturn",slot,particle=Particle(slot),random=Random()});}
+ public static void ItemReturned(int slot){events.Add(new{kind="itemReturn",slot,item=Item(slot),random=Random()});}
+ static object Snapshot(){var tiles=new List<object>();for(int x=48;x<=53;x++)for(int y=98;y<=103;y++)tiles.Add(Tile(x,y));var items=new List<object>();var dust=new List<object>();
+  for(int i=0;i<400;i++)if((bool)G(((Array)G(main,"item")).GetValue(i),"active"))items.Add(Item(i));
+  for(int i=0;i<6000;i++)if(!filler.Contains(i)&&(bool)G(((Array)G(main,"dust")).GetValue(i),"active"))dust.Add(Particle(i));
+  var data=(Array)G(G(player,"hitTile"),"data");var hits=new List<object>();for(int i=0;i<data.Length;i++){var h=data.GetValue(i);if(I(G(h,"damage"))>0)hits.Add(new{slot=i,x=I(G(h,"X")),y=I(G(h,"Y")),damage=I(G(h,"damage")),ttl=I(G(h,"timeToLive"))});}
+  return new{random=Random(),lights,density=U((float)G(T("Terraria.Dust"),"dCount")),tiles,items,dust,hits};
+ }
+ static object tileArray;
+ static object SetTile(int x,int y,int type,int fx=0,int fy=0){var t=((Array)tileArray).GetValue(x,y);Call(t,"active",true);S(t,"type",(ushort)type);S(t,"frameX",(short)fx);S(t,"frameY",(short)fy);return t;}
+ static object DustContract(string name,int seed,int candle,bool fail,string mode,int prefix,int[] free,float density=0f,bool outside=false){
+  S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),seed));S(main,"gameMenu",mode=="menu");S(main,"netMode",mode=="net2"?2:0);S(main,"dedServ",true);
+  S(main,"screenPosition",outside?new Vector2(10000,10000):new Vector2(0,900));S(main,"screenWidth",1920);S(main,"screenHeight",1080);
+  SetTile(50,100,candle);var dust=(Array)G(main,"dust");filler=new();for(int slot=0;slot<dust.Length;slot++){var d=N(T("Terraria.Dust"));S(d,"dustIndex",slot);bool on=slot<prefix&&!free.Contains(slot);S(d,"active",on);if(on)filler.Add(slot);dust.SetValue(d,slot);}S(T("Terraria.Dust"),"dCount",density);
+  events=new();var initial=Snapshot();C(T("Terraria.WorldGen"),null,"KillTile",50,100,fail,true,true);var after=Snapshot();
+  var captured=events.ToArray();object update=null;if(mode=="client"&&prefix==0&&!outside){C(T("Terraria.Dust"),null,"UpdateDust");update=Snapshot();}
+  return new{name,seed,candle,fail,mode,prefix,free,density=U(density),outside,initial,after,events=captured,update};
+ }
+ static object Lifetime(string name,int seed,int candle,bool fail,bool noGravity,bool lowBottom){
+  S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),seed));S(main,"gameMenu",false);S(main,"netMode",0);S(main,"dedServ",true);var screen=new Vector2(0,lowBottom?540:900);S(main,"screenPosition",screen);S(main,"screenWidth",1920);S(main,"screenHeight",1080);SetTile(50,100,candle);
+  var dust=(Array)G(main,"dust");filler=new();for(int slot=0;slot<dust.Length;slot++){var d=N(T("Terraria.Dust"));S(d,"dustIndex",slot);dust.SetValue(d,slot);}S(T("Terraria.Dust"),"dCount",0f);events=new();lights=new();var initial=Snapshot();
+  C(T("Terraria.WorldGen"),null,"KillTile",50,100,fail,true,true);var spawned=Snapshot();var createEvents=events.ToArray();
+  if(noGravity)for(int slot=0;slot<6000;slot++){var d=dust.GetValue(slot);if((bool)G(d,"active"))S(d,"noGravity",true);}
+  var rows=new List<object>();for(int tick=0;tick<160;tick++){lights=new();var before=Snapshot();C(T("Terraria.Dust"),null,"UpdateDust");rows.Add(JsonSerializer.SerializeToElement(new{tick,before,after=Snapshot()}));}
+  return new{name,seed,candle,fail,noGravity,screen=new[]{U(screen.X),U(screen.Y),1920u,1080u},initial,spawned,createEvents,rows};
+ }
+ static object AlphaCases(){var rows=new List<object>();foreach(int type in new[]{29,242})foreach(int alpha in new[]{-255,-4,-1,0,1,75,100,200,254,255,256,300,1020,1021}){
+  var d=N(T("Terraria.Dust"));S(d,"type",type);S(d,"alpha",alpha);foreach(var light in alphaLights)rows.Add(new{type,alpha,light=light.PackedValue,result=((Color)Call(d,"GetAlpha",light)).PackedValue});}
+  return rows;
+ }
+ public static void Main(string[] args){
+  var root=AppContext.BaseDirectory;AssemblyLoadContext.Default.Resolving+=(c,a)=>{var p=Path.Combine(root,a.Name+".dll");return File.Exists(p)?c.LoadFromAssemblyPath(p):null;};game=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(root,"Terraria.exe"));main=T("Terraria.Main");S(T("Terraria.Program"),"SavePath",Path.Combine(root,"save"));
+  var instance=RuntimeHelpers.GetUninitializedObject(main);GC.SuppressFinalize(instance);S(main,"instance",instance);S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),42));C(main,null,"Initialize_TileAndNPCData1");S(main,"myPlayer",0);S(T("Terraria.GameContent.ChildSafety"),"Disabled",true);
+  S(main,"dedServ",true);C(T("Terraria.Lighting"),null,"Initialize");S(main,"maxDustToDraw",6000);if(G(T("Terraria.ID.TorchID"),"_lights")==null)C(T("Terraria.ID.TorchID"),null,"Initialize");
+  S(main,"maxTilesX",120);S(main,"maxTilesY",260);S(main,"worldSurface",80d);S(main,"rockLayer",160d);
+  tileArray=Array.CreateInstance(T("Terraria.Tile"),120,260);for(int x=0;x<120;x++)for(int y=0;y<260;y++)((Array)tileArray).SetValue(N(T("Terraria.Tile")),x,y);S(main,"tile",tileArray);SetTile(50,101,19,36);SetTile(51,101,19,18);
+  player=N(T("Terraria.Player"));S(player,"whoAmI",0);S(player,"active",true);S(player,"position",new Vector2(780,1550));((Array)G(main,"player")).SetValue(player,0);
+  var worldItems=(Array)G(main,"item");for(int i=0;i<worldItems.Length;i++)worldItems.SetValue(N(worldItems.GetType().GetElementType()),i);
+  if(args.Length>2&&args[2]=="lifecycle"){
+   var life=new List<object>();int lifeSeed=900;foreach(int id in new[]{49,372,646})foreach(bool fail in new[]{false,true})foreach(bool gravity in new[]{false,true})foreach(bool low in new[]{false,true})life.Add(Lifetime(id+"-"+fail+"-"+gravity+"-"+low,lifeSeed++,id,fail,gravity,low));
+   using var lifeOutput=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(lifeOutput,new{desktopSha256=args[1],alphaLights=alphaLights.Select(c=>c.PackedValue).ToArray(),alphaCases=AlphaCases(),life});return;
+  }
+  var traces=new List<object>();int seed=700;foreach(int id in new[]{49,372,646})foreach(bool fail in new[]{false,true}){
+   foreach(string mode in new[]{"menu","net2","client"})traces.Add(DustContract(id+"-"+fail+"-"+mode,seed++,id,fail,mode,0,Array.Empty<int>()));
+   traces.Add(DustContract(id+"-"+fail+"-mixed",seed++,id,fail,"client",6000,new[]{1,3,8,21}));
+   traces.Add(DustContract(id+"-"+fail+"-full",seed++,id,fail,"client",6000,Array.Empty<int>()));
+   traces.Add(DustContract(id+"-"+fail+"-last",seed++,id,fail,"client",5999,Array.Empty<int>()));
+   traces.Add(DustContract(id+"-"+fail+"-pressure",seed++,id,fail,"client",4300,new[]{4302,4305},0.5f));
+   traces.Add(DustContract(id+"-"+fail+"-outside",seed++,id,fail,"client",0,Array.Empty<int>(),0f,true));
+  }
+  using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,new{desktopSha256=args[1],traces});
+ }
+}

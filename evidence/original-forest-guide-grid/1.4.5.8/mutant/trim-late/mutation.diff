@@ -1,0 +1,4 @@
+686c686
+<     while truncI (st.dims.getD .textBox {}).dims.x + truncI st.textBoxMinW > right && st.shownText.length > 0 do
+---
+>     while truncI (st.dims.getD .textBox {}).dims.x + truncI st.textBoxMinW > right + 20 && st.shownText.length > 0 do

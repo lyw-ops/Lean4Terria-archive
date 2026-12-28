@@ -1,0 +1,99 @@
+{
+  "status": "RELEASE",
+  "scope": "Rain/music owned methods, typed splash/draw continuation and weather caller protocol; no complete-game/GPU/dust-callee claim",
+  "sourceOriginalDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "formalSources": {
+    "Lean4Terria/OriginalRainAtmosphere.lean": "db5a004475c35b9420a8b28ec21b0d870ded26f89ae10b9dceb9f78455ed9235",
+    "Lean4Terria/OriginalRainWeatherFrame.lean": "be9e0cdaf77996ca385d73f7aa99e222677a1e69f7e32e055d68d493680cfa4b"
+  },
+  "privateBuildReceipt": "build-release/receipt.json",
+  "privateExecutable": {
+    "path": "build-release/Replay",
+    "sha256": "d3610fc2e3608c3f0344c9b005c66e5ec9e18627ee963f679b795d62ddef0f45"
+  },
+  "acceptedCalls": 8830,
+  "acceptedCategories": {
+    "completeRainMusicFocusMethods": 6684,
+    "explicitDustPendingPrefixPostblock": 159,
+    "exactScalarSlices": 1528,
+    "nativeHostWeatherPrefixes": 459
+  },
+  "negatives": {
+    "distinctCompiledLinkedVariants": 28,
+    "runtimeAttempts": 29,
+    "initialDetected": 27,
+    "initialSurvived": 1,
+    "finallyDetected": 28,
+    "invalidBuilds": 0,
+    "receipt": "negative-results-final.json"
+  },
+  "originalObserverParityCalls": 49,
+  "artifactHashes": {
+    "REPORT.md": "bd848bb520ed04aa326689d6a5aff6de21cbc573f49f3ecab951bde7a9a0d071",
+    "INTERFACE.md": "51379f710db3383057e008657d44a764e326d5317ecde078091397d6eb56fdc6",
+    "STATE-ORDER.md": "46d7eac16e6dd5d30b0159aabbfe301cf6c2e78d28a6704b741903fad2e9e3b1",
+    "EVIDENCE.json": "0373360ed1bc7bd26a318717d4249f4aa00afc3bc5453c721daf21c771166301",
+    "positive-results.json": "76af4e0ed81d789164dd8d3986a05179528fd3d56b29c9338fb2b0a94ed20d84",
+    "negative-results-final.json": "5ff8f40cf7e6171afd2224d743e2d7b9def9d519c7f7b3383e4cffaa2510975e",
+    "original-observer-parity.json": "d62c5908944fb6ad3d89f9c05f1d24387be23c6e4df6599c248ed4217dd7a805",
+    "Replay.lean": "4d3b8b005558352009a0f29aed8141ba50214a58f5895bc37ff81d33b91173eb",
+    "WeatherProbe.cs": "6c3db327ff1e039ab6c904573adba462a915c1425173471d8e8240ca1fb3a680",
+    "Observe.cs": "3a4cbcc449a15fcf4232698830b2a0120494a819029e8495deef57266e1584e9",
+    "ObserveFna.cs": "e6a7b7b5669a3148c20b4380001212996139df57228c92be9f8dec5fcf5f7f3b",
+    "AlphaSlices.cs": "1bc4caa591e3a6c182a04559cc15b97e66d2754bed6a69699b3b4a2a586c2906",
+    "native.py": "64d3eb24a583eb368b80c94cc6f2e79d5df2e43f763b9ce45c13c958b91d8d05",
+    "safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+    "build.py": "41212f7adfb126ceae9743dea4fcd27413943b132e421b63ea9396fad7b1ad13",
+    "negatives.py": "0440dc199050b8603616b818e80abfc7bf1e9b80d0b5f9aa37ebdf51a96ee845",
+    "build-release/receipt.json": "f13808bc0d47b5617e57625973593266c74e72bbb2924c95b6a7a75f91d69c45",
+    "build-release/source-snapshot.json": "d4e54c6a26f064a2a1e7049da5060be1c6bb1b9cd8cc4bb0529ea58374f96a67"
+  },
+  "privateClosureHashes": {
+    "build-release/lib/Replay.olean": "e899768ccb5e3a2902509e70a86c5fa8f539aed5ce4ce158b0f3cb821fd29c45",
+    "build-release/lib/Lean4Terria/OriginalCollision.olean": "adb6725f320cb74f4b6962a7162b5993426bf158d7073094e33ece24f77c0dd8",
+    "build-release/lib/Lean4Terria/OriginalOuterWeather.olean": "87f27a51785c182319ca5e4476d071668eae876213f8546160b195afe71ca541",
+    "build-release/lib/Lean4Terria/OriginalForestClock.olean": "1a012fbe4fb5c11b86242b815ed59b4dac1408c38aee2e8027710c89fe62d362",
+    "build-release/lib/Lean4Terria/OriginalWorldWeather.olean": "e432d3ed44db7651d9b13d9260094b2adf77ea8db54388584349701626babe65",
+    "build-release/lib/Lean4Terria/OriginalRainWeatherFrame.olean": "1f9e8c861a79e7dedfcc0043ee6ab2597ddfcc71d1c11491656f66cb996abf9c",
+    "build-release/lib/Lean4Terria/OriginalSlimeRain.olean": "dec63de30843769dd790af48f269f2f38db9a8293d18ec12a7b3b059ae0ee2df",
+    "build-release/lib/Lean4Terria/OriginalRainAtmosphere.olean": "29b4d6476b71598a8ca9166641ce70134df13ebc9e746a1b39775eadf9c1fb77",
+    "build-release/lib/Lean4Terria/OriginalSceneMetricsClock.olean": "dddb1fba1489f1f85e2c05041ec9861c7b48e50c5758bd3c79cf1520f0d7d72c",
+    "build-release/lib/Lean4Terria/UnifiedRandom.olean": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+    "build-release/lib/Lean4Terria/OriginalWorld.olean": "15cfd3ec81ba95171b1abb692f972d19c0a3d5a87ebcd081d732d432559f166c",
+    "build-release/ir/Replay.c": "87f854c171e70beac4d454cf07986b0fee61888aa08145a98d70e8b72a7fd991",
+    "build-release/ir/OriginalRainAtmosphere.c": "7bbdc69dc596ba5cb0b34a41fa5072e866b29a960e3b869ca28a39d27a42a487",
+    "build-release/ir/OriginalForestClock.c": "89acc5daea8818aa516ee316a1e9949711bc70ac4e3c5969489ecc58f0687fe6",
+    "build-release/ir/UnifiedRandom.c": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c",
+    "build-release/ir/OriginalRainWeatherFrame.o": "0e7fa57227ffcbb4bf035c04b832db6cecfc1045964cc6c7b103e913c1ad592a",
+    "build-release/ir/OriginalOuterWeather.o": "e42ff0edc893b4b1236f9d776f5d95fb77ad29a4ee9bb37cbcb19fed10d8b407",
+    "build-release/ir/OriginalCollision.c": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab",
+    "build-release/ir/OriginalSlimeRain.o": "f267000d42e595bd705a5ad9cc46d61b40909700558dd371a6895692ea34c7c1",
+    "build-release/ir/OriginalSceneMetricsClock.o": "0694ae498316086abdb316b89a83d572f9db22670156b871eb34dcb1e501e1c8",
+    "build-release/ir/OriginalWorld.c": "0a624c856b7e27fd3a802b0c951766bf9422469489f199a9a64941028b2f0e30",
+    "build-release/ir/OriginalWorldWeather.c": "c986fc91481f407d5baf2d7291764dfccb021ce93c336755a93061eda0cb0a31",
+    "build-release/ir/OriginalRainAtmosphere.o": "a857e4e1853430eea37b69db311d90f437afad1ae08dd39d75f5383c06ab1dcf",
+    "build-release/ir/Replay.o": "8454b24bf4cf7ed4ceebd570925b1970d2991d94b9e28a51538296022e5438aa",
+    "build-release/ir/OriginalCollision.o": "18f1b941d628ce401f63f22ec7070ef24307d8a85c006e87e9fb40da36c3236d",
+    "build-release/ir/OriginalOuterWeather.c": "22b44178b5bfe2e2c21b4851b12f7c470a38bb1daa0bbc5e62cfb783defbb2de",
+    "build-release/ir/UnifiedRandom.o": "7770cf50458c6bdabf2d3261213f1715523bdf00808b650e2e0ef3e48531cb3a",
+    "build-release/ir/OriginalForestClock.o": "b726d8bf75be1185d84db4312663b2a41154a5fee8f584c1fd302f8a7c807d94",
+    "build-release/ir/OriginalRainWeatherFrame.c": "19a9f9e5c8a64946dbaecf4e22ff3120cf7d6d0188bfc2b531a9be19c3a2ca2e",
+    "build-release/ir/OriginalWorld.o": "3a0e1ea0a10270dfe55eaefe231881b7c1f2989c4940851ecb3bf3bd9c83049d",
+    "build-release/ir/OriginalSlimeRain.c": "a57e03c53b3c1e2ef2995ca15d853c4128f907984a93e0e35e1173484132e5f2",
+    "build-release/ir/OriginalSceneMetricsClock.c": "8fb801630668a713a2b0b747ffb14e5ab02b920580057530e4c5e44fe8099faf",
+    "build-release/ir/OriginalWorldWeather.o": "cd388001bffb7a22917386692a2b0421ffebf79b2d8e40a1e075fb910bade604"
+  },
+  "unresolvedCallees": [
+    "Dust.NewDust full water leaf (pending, includes sentinel postblock)",
+    "generic Lighting/audioOn Sound43",
+    "AmbienceServer/BackgroundFlashes/GolfState real external state",
+    "UnpausedUpdateSeed/Main.Ambience/snowing/Sandstorm.EmitDust external methods"
+  ],
+  "boundaryNotes": [
+    "Native DrawRain executes managed Begin/Draw/PushSprite only, no GPU End, XNB dimension texture projection",
+    "scalar helpers are not complete GPU parent methods",
+    "native host prefix stops before UnpausedUpdateSeed and is not entire Main.DoUpdate",
+    "No native RNG/state is fed back into independently carried model; returned dust is input only to explicit postblock",
+    "Previously released four formal modules unchanged; no shared build/Git/GUI/original installation or real saves modified"
+  ]
+}

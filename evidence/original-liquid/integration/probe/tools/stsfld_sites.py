@@ -1,0 +1,10 @@
+import sys
+sys.path.insert(0, sys.argv[1])
+from cil_probe import Assembly, decode
+asm = Assembly(sys.argv[2]); pat = sys.argv[3]
+for t, m, rid, rva in asm.methods():
+    if not rva: continue
+    try: ins = list(decode(asm.body(rva)))
+    except Exception: continue
+    for o, name, v, kind in ins:
+        if kind == "tok" and name == "stsfld" and pat in asm.token(v): print("%s::%s IL_%04x" % (t, m, o))

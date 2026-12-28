@@ -1,0 +1,22 @@
+using System;
+using System.IO;
+using System.Linq;
+using Mono.Cecil;
+public static class Dump {
+ static System.Collections.Generic.IEnumerable<TypeDefinition> All(TypeDefinition t){yield return t;foreach(var n in t.NestedTypes)foreach(var x in All(n))yield return x;}
+ public static void Main(string[] args) {
+  using var a=AssemblyDefinition.ReadAssembly(args[0]);
+  var wanted=new[]{"Terraria.Main","Terraria.Utilities.FastRandom","Terraria.FocusHelper","Terraria.Lighting","Terraria.Graphics.Light.Lightmap","Terraria.Graphics.Light.LightingEngine","Terraria.Graphics.Light.LegacyLighting","Terraria.SceneMetrics","Terraria.GameContent.Events.Sandstorm","Terraria.GameContent.Events.LanternNight","Terraria.GameContent.Events.BirthdayParty","Terraria.NPC","Terraria.WorldGen","Terraria.Player","Terraria.Utilities.Luck","Terraria.Graphics.Effects.SkyManager","Terraria.GameContent.Skies.SlimeSky"};
+  string[] names={"ResetWindCounter","CreateWithRandomSeed","DoUpdate","DoUpdateInWorld_Inner","NewLightning","get_IsItStorming","get_SceneMetrics","GetAreaToLight","get_UpdateBackgroundThunder","Initialize","Initialize_AlmostEverything","ProcessArea","LightTiles","Rebuild","set_Mode","get_Mode","set_UpdateRate","UpdateTime_StartNight","UpdateTime_StartDay","UpdateTime_SpawnTownNPCs","UnspawnTravelNPC","SpawnTravelNPC","SpawnHomelessNPC","UnspawnHomelessNPC","ShouldNormalEventsBeAbleToStart","HandleMeteorFall","UpdateTime","UpdateWeather","updateCloudLayer","StartRain","StopRain","ChangeRain","StartSlimeRain","StopSlimeRain","UpdateSlimeRainWarning","AnyPlayerReadyToFightKingSlime","UpdateTimeRate","get_isThereAWorldSurface","IsFastForwardingTime","get_expertMode","get_IsRainingForever","BusyWithAnyInvasionOfSorts","GetWorldUpdateRate","StartSandstorm","StopSandstorm","UpdateSeverity","UpdateSandstorm","ChangeSeverityIntentions","HasSufficientWind","get_LanternsUp","GetPlayerWithHighestLuck","RollLuck","Activate","Deactivate",".ctor"};
+  Directory.CreateDirectory(args[1]);
+  foreach(var t in a.MainModule.Types.SelectMany(All).Where(t=>wanted.Contains(t.FullName)||t.FullName=="Terraria.GameContent.Luck"||t.Name=="SlimeSky"||t.Name=="CreativePowerManager"||t.Name=="MysticLogFairiesEvent"||t.Name=="TeleportPylonsSystem"||t.Name=="FreezeRainPower"||t.Name=="ASharedTogglePower"||t.Name=="ChatMessageContainer"||t.Name.StartsWith("<LayoutSnippets>"))) {
+   File.WriteAllLines(Path.Combine(args[1],t.Name+".fields"),t.Fields.Select(f=>f.FullName));
+   File.WriteAllLines(Path.Combine(args[1],t.Name+".methods"),t.Methods.Select(m=>m.FullName));
+   foreach(var m in t.Methods.Where(m=>m.HasBody&&(names.Contains(m.Name)||t.Name=="SlimeSky"||t.Name=="ChatMessageContainer"||t.Name.StartsWith("<LayoutSnippets>"))))
+    File.WriteAllLines(Path.Combine(args[1],t.Name+"."+m.Name+"-"+m.MetadataToken.RID+".il"),new[]{m.FullName}.Concat(m.Body.Variables.Select(v=>"LOCAL "+v.Index+" "+v.VariableType.FullName)).Concat(m.Body.Instructions.Select(i=>i.ToString())));
+  }
+  foreach(var resource in a.MainModule.Resources.OfType<EmbeddedResource>().Where(r=>r.Name.Contains("ReLogic")&&r.Name.EndsWith(".dll")))
+   File.WriteAllBytes(Path.Combine(args[1],"ReLogic.dll"),resource.GetResourceData());
+  Console.WriteLine("Fresh desktop method/field dump complete.");
+ }
+}

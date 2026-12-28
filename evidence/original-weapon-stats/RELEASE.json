@@ -1,0 +1,34 @@
+{
+ "module": "OriginalWeaponStats",
+ "date": "2026-11-19",
+ "native": "Terraria 1.4.5.8 desktop, unmodified physical private copy, hashes unchanged before/after (input-integrity.json in each capture)",
+ "comparisons": {
+  "survey": 31591,
+  "sweep": 209899,
+  "prefix": 765302,
+  "stats": 54314
+ },
+ "negativeControls": {
+  "total": 38,
+  "detected": 37,
+  "untestable": [
+   "damage-epsilon-double"
+  ],
+  "buildFailures": 0,
+  "note": "table-pool-sword-drops-81: first attempt had a wrong pattern (never built, not counted); rerun detected. effects-minion-crit survived against the first replay (coverage hole found by Root review); closed with Wizard/Necro set ticks (replay-4.log) and two sibling mutants. The 33 other controls ran against the earlier, weaker replay (stats-w102rw_3); the new replay only adds checks."
+ },
+ "sourceHashes": {
+  "Lean4Terria/OriginalWeaponStats.lean": "e4b06cfec0f6688de205c0896cccfa014fe2d9226b11b9d6e15e513ce9d55308",
+  "Lean4Terria/OriginalWeaponStats/Model.lean": "fc8340cc950ea45f568b0385aa836c91dc60bd6ed5229d7531f719d5213f76d5",
+  "Lean4Terria/OriginalWeaponStats/Tables.lean": "cfe579c1bbc8ecf1d983e55b4eddd9cea7f0a69f5d54868dd408b52aefb0d989"
+ },
+ "replay": "replay-4.log",
+ "limits": [
+  "natural Prefix(-1/-2) not modelled (prefix? returns none)",
+  "NaN/out-of-range float->int differ x64 host vs arm64 (excluded: rangedMultDamage 0)",
+  "stats compared only for equipment OriginalPlayerEquipment supports (36 prefixable accessories + 150 armor pieces, all supported); class-specific crit gear untested",
+  "Wizard/Necro pieces have untranslated own effects in OriginalPlayerEquipment (reported unsupported); their crit is verified as native(whole) == 4 + sum(native single pieces over 4) + this module's set-bonus delta, not as a full-equipment equality"
+ ],
+ "controls": "controls/results.json",
+ "status": "RELEASED"
+}

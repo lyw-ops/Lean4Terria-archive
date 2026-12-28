@@ -1,0 +1,50 @@
+[
+  {
+    "name": "initial-phase-metrics",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: ordinary-draw-48 initial phase/mapDelay/renderCount: Lean (1, 2, 99), original (0, 2, 99)"
+  },
+  {
+    "name": "skip-minimap-after-blur",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: ordinary-draw-48 operation 3 after phase/mapDelay/renderCount: Lean (1, 1, 2), original (0, 1, 2)"
+  },
+  {
+    "name": "clear-resets-phase",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: clear-preserves-phase operation 1 after phase/mapDelay/renderCount: Lean (0, -3, 3), original (1, -3, 3)"
+  },
+  {
+    "name": "rebuild-preserves-phase",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: rebuild-resets-phase operation 6 after phase/mapDelay/renderCount: Lean (2, 0, 0), original (0, 0, 0)"
+  },
+  {
+    "name": "negative-map-delay-decrements",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: ordinary-draw-48 operation 8 after phase/mapDelay/renderCount: Lean (1, -1, 3), original (1, 0, 3)"
+  },
+  {
+    "name": "zero-map-delay-skips-export",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: ordinary-draw-48 operation 8 after all observed phase call counts: Lean (2, 2, 2, 2, 2, 2, 2, 0), original (2, 2, 2, 2, 2, 2, 2, 1)"
+  },
+  {
+    "name": "wrong-metrics-render-count",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: ordinary-draw-48 operation 1 after phase/mapDelay/renderCount: Lean (2, 1, 1), original (2, 1, 0)"
+  },
+  {
+    "name": "blur-also-scans-metrics",
+    "compiled": true,
+    "rejected": true,
+    "firstDifference": "uncaught exception: ordinary-draw-48 operation 3 after all observed phase call counts: Lean (2, 2, 2, 2, 1, 1, 1, 0), original (1, 1, 1, 1, 1, 1, 1, 0)"
+  }
+]

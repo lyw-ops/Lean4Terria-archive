@@ -1,0 +1,4 @@
+d6a60e242d4b4d6524085b7d663b34a94eb85fe6d1023a2ad14e2d40e8490d1f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/swing-phase-threshold/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+93eb854c8478c7a14f52ba8f490a70ba7e2c10b98a6312bdc9aefddcbb34b21f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/swing-phase-threshold/OriginalHeldItemLight.olean
+7f2773a2d9e766f10f1230de9267b0952cd282a574d3ec33a7d999e3c05adfc3  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/swing-phase-threshold/replay

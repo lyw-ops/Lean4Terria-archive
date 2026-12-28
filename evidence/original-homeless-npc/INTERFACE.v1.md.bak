@@ -1,0 +1,9 @@
+# OriginalHomelessNpc — caller contract (desktop 1.4.5.8)
+
+File: `Lean4Terria/OriginalHomelessNpc.lean`; imports `OriginalTravelMerchant` (TileMap, PlayerBox, solidTile/solidTiles, TileTables) and `UnifiedRandom`. Evidence: `RELEASE.json`, `replay-2.log`, `controls/results.json`, `source-sha256.json`.
+
+- `spawnHomelessNPC (w : HWorld) npcs players tiles (townSpawn : TownSpawn) rng : SpawnResult` — `WorldGen.SpawnHomelessNPC`: `{rng, timeout, birth?}`. `birth` is the `NPC.NewNPC(prioritized type, x, y, start 1, target 255)` request with the fields written after it (home tile, homeless, homelessDespawn, netUpdate, direction) and the announcement variant (`Main.rand.Next(6)`); `rng` already includes the NewNPC draws (2, or 3 when `getGoodWorld`). `timeout` is `WorldGen.homelessSpawnTimeout` afterwards.
+  `townSpawn` is the typed boundary for `WorldGen.SpawnTownNPC(LastFoundHouse)`: pass `.notSpawned` when it spawns nothing (it then draws nothing); pass `.spawned rngAfter` when it spawned an NPC (you ran it): the module returns that stream with timeout 54000. `QuickFindHome` is assumed to keep the home tile.
+- `unspawnHomelessNPC npcs players : UnspawnResult` — `WorldGen.UnspawnHomelessNPC`: `cleared` = NPC whose `homelessDespawn` is reset (not an active homeless town NPC), `removed` = NPC to deactivate (`active = false`, `life = 0`, broadcast). No random numbers.
+- `anyHomeless npcs` — `WorldGen.FindAnyHomelessTownNPC(true) != -1`.
+- Do not use prioritized type 160 (Truffle) outside this boundary: its `QuickFindHome` needs the mushroom-biome scans.

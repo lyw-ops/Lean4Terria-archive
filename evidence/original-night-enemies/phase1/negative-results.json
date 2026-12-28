@@ -1,0 +1,66 @@
+[
+  {
+    "name": "fighter-acceleration",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/fighter-acceleration/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: 3/flat/0: position: Lean ((3911.080078, 1165259080), 2360.000000, 1158905856); original ((3911.070068, 1165259039), 2360.000000, 1158905856)\n"
+  },
+  {
+    "name": "eye-acceleration",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/eye-acceleration/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: 2/flat/0: position: Lean ((3905.110107, 1165234627), 2367.959961, 1158938460); original ((3905.100098, 1165234586), 2367.959961, 1158938460)\nPASS 3/flat: 400 continuous updates\nPASS 3/air: 400 continuous updates\nPASS 3/day: 400 continuous updates\nPASS 3/dead: 400 continuous updates\nPASS 3/far: 400 continuous updates\nPASS 3/hit: 400 continuous updates\nPASS 3/wall: 1000 continuous updates\nPASS 3/step: 400 continuous updates\nPASS 3/cliff: 400 continuous updates\nPASS 3/water: 400 continuous updates\n"
+  },
+  {
+    "name": "eye-random-bound",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/eye-random-bound/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: 2/flat/16: live dust count: Lean 1; original 0\nPASS 3/flat: 400 continuous updates\nPASS 3/air: 400 continuous updates\nPASS 3/day: 400 continuous updates\nPASS 3/dead: 400 continuous updates\nPASS 3/far: 400 continuous updates\nPASS 3/hit: 400 continuous updates\nPASS 3/wall: 1000 continuous updates\nPASS 3/step: 400 continuous updates\nPASS 3/cliff: 400 continuous updates\nPASS 3/water: 400 continuous updates\n"
+  },
+  {
+    "name": "zombie-random-bound",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/zombie-random-bound/replay",
+    "exitCode": 0,
+    "detected": false,
+    "output": "PASS 3/flat: 400 continuous updates\nPASS 3/air: 400 continuous updates\nPASS 3/day: 400 continuous updates\nPASS 3/dead: 400 continuous updates\nPASS 3/far: 400 continuous updates\nPASS 3/hit: 400 continuous updates\nPASS 3/wall: 1000 continuous updates\nPASS 3/step: 400 continuous updates\nPASS 3/cliff: 400 continuous updates\nPASS 3/water: 400 continuous updates\nPASS 2/flat: 400 continuous updates\nPASS 2/air: 400 continuous updates\nPASS 2/day: 400 continuous updates\nPASS 2/dead: 400 continuous updates\nPASS 2/far: 400 continuous updates\nPASS 2/hit: 400 continuous updates\nPASS 2/wall: 1000 continuous updates\nPASS 2/step: 400 continuous updates\nPASS 2/cliff: 400 continuous updates\nPASS 2/water: 400 continuous updates\nPASS total 9200 updates, independent states, full56 RNG and f32/f64 bits\n"
+  },
+  {
+    "name": "eye-animation",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/eye-animation/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: 2/flat/7: animation: Lean (0, 4620693217682128896); original (24, 0)\nPASS 3/flat: 400 continuous updates\nPASS 3/air: 400 continuous updates\nPASS 3/day: 400 continuous updates\nPASS 3/dead: 400 continuous updates\nPASS 3/far: 400 continuous updates\nPASS 3/hit: 400 continuous updates\nPASS 3/wall: 1000 continuous updates\nPASS 3/step: 400 continuous updates\nPASS 3/cliff: 400 continuous updates\nPASS 3/water: 400 continuous updates\n"
+  },
+  {
+    "name": "water-gravity",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/water-gravity/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: 3/water/0: oldVelocity: Lean ((0.070000, 1032805417), 0.210000, 1045891645); original ((0.070000, 1032805417), 0.200000, 1045220557)\nPASS 3/flat: 400 continuous updates\nPASS 3/air: 400 continuous updates\nPASS 3/day: 400 continuous updates\nPASS 3/dead: 400 continuous updates\nPASS 3/far: 400 continuous updates\nPASS 3/hit: 400 continuous updates\nPASS 3/wall: 1000 continuous updates\nPASS 3/step: 400 continuous updates\nPASS 3/cliff: 400 continuous updates\n"
+  },
+  {
+    "name": "water-displacement",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/water-displacement/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: 3/water/0: position: Lean ((3911.041992, 1165258924), 2360.000000, 1158905856); original ((3911.034912, 1165258895), 2360.000000, 1158905856)\nPASS 3/flat: 400 continuous updates\nPASS 3/air: 400 continuous updates\nPASS 3/day: 400 continuous updates\nPASS 3/dead: 400 continuous updates\nPASS 3/far: 400 continuous updates\nPASS 3/hit: 400 continuous updates\nPASS 3/wall: 1000 continuous updates\nPASS 3/step: 400 continuous updates\nPASS 3/cliff: 400 continuous updates\n"
+  },
+  {
+    "name": "zombie-damage",
+    "compiledLinked": true,
+    "stage": "~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase1/controls/zombie-damage/replay",
+    "exitCode": 1,
+    "detected": true,
+    "output": "uncaught exception: combat stats: Lean (45,\n 15,\n 6,\n 6,\n #[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]); original (45,\n 14,\n 6,\n 6,\n #[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n   0, 0, 0, 0, 0, 0, 0, 0"
+  }
+]

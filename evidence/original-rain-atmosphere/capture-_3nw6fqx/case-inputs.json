@@ -1,0 +1,56 @@
+[
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": false,
+    "px": 1600,
+    "py": 1600,
+    "vx": 0.3,
+    "vy": 14
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 0,
+    "selected": true,
+    "px": 1600,
+    "py": 1600,
+    "vx": 0.3,
+    "vy": 14
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": false,
+    "px": 1600,
+    "py": 1600,
+    "vx": 0.3,
+    "vy": 14
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 1,
+    "selected": true,
+    "px": 1600,
+    "py": 1600,
+    "vx": 0.3,
+    "vy": 14
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": false,
+    "px": 1600,
+    "py": 1600,
+    "vx": 0.3,
+    "vy": 14
+  },
+  {
+    "action": "DrawRain",
+    "activeCount": 3,
+    "selected": true,
+    "px": 1600,
+    "py": 1600,
+    "vx": 0.3,
+    "vy": 14
+  }
+]

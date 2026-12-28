@@ -1,0 +1,49 @@
+{
+ "_comment": "leafkit verify adapter (hand-checked; replay/args from the leaf's controls.py and REVIEW.md)",
+ "formal": [
+  "Lean4Terria/OriginalMiningTools.lean",
+  "Lean4Terria/OriginalMiningTools/Tables.lean"
+ ],
+ "module": "Lean4Terria.OriginalMiningTools",
+ "driver": "replay/MiningReplay.lean",
+ "receipts": [
+  "build/build-receipt.json"
+ ],
+ "sums": [
+  "SHA256SUMS-release-v2.txt"
+ ],
+ "replay": [
+  {
+   "name": "main",
+   "exe": "build/miningreplay",
+   "args": [
+    "replay/replay-input.json"
+   ],
+   "expectFrom": "replay/replay-final.log"
+  },
+  {
+   "name": "goodworld",
+   "exe": "build/miningreplay",
+   "args": [
+    "replay/replay-input-goodworld.json"
+   ],
+   "expectFrom": "replay/replay-goodworld.log"
+  }
+ ],
+ "negatives": {
+  "results": "controls/results.json",
+  "exe": "controls/{name}/build/miningreplay",
+  "mutantSource": "controls/{name}/mirror/Lean4Terria/OriginalMiningTools.lean",
+  "argsList": [
+   [
+    "replay/replay-input.json"
+   ],
+   [
+    "replay/replay-input-goodworld.json"
+   ]
+  ],
+  "driver": "replay/MiningReplay.lean",
+  "module": "Lean4Terria.OriginalMiningTools",
+  "timeout": 300
+ }
+}

@@ -1,0 +1,4 @@
+04e0793aa77c3edd552b63af470c7bf895a6c46d6bf0ff233fb050f07bedeb2a  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/dust-scale-decay/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+fc42d385b596be99b518a63ffb5a7927c3367adcb2101ab5b6122bb4640274d5  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/dust-scale-decay/OriginalHeldItemLight.olean
+9b159b19f35bd4251e8b97c02a8f9ac93c059278df4596423b6c226a8aa8b034  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/dust-scale-decay/replay

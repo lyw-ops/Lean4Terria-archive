@@ -1,0 +1,98 @@
+[
+  {
+    "name": "repeat-on-held-button",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 3 after LookFor frameX: reference 0, original 18"
+  },
+  {
+    "name": "hover-needs-click",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,"
+  },
+  {
+    "name": "smart-hover-without-pointer",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: smart-empty-pointer tick 1 after LookFor all interaction state: reference { releaseUseTile := false,"
+  },
+  {
+    "name": "zero-frame-decreases",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 2 after LookFor frameX: reference -18, original 18"
+  },
+  {
+    "name": "snap-to-zero-or-eighteen",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: frames-49--32768 tick 1 after LookFor frameX: reference 18, original -32750"
+  },
+  {
+    "name": "exclude-left-range-edge",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: range-(251, 256) tick 1 after LookFor all interaction state: reference { releaseUseTile := false,"
+  },
+  {
+    "name": "ignore-projectile651",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: projectile651-blocks-use-not-hover tick 2 after LookFor all interaction state: reference { releaseUseTile := true,"
+  },
+  {
+    "name": "wires-skip-hover",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: wire-blocks-use-not-hover tick 2 after LookFor all interaction state: reference { releaseUseTile := true,"
+  },
+  {
+    "name": "ui-rearms-release",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: ui-release-not-physical tick 3 after UpdateRelease all interaction state: reference { releaseUseTile := true,"
+  },
+  {
+    "name": "map-clears-old-attempt",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: map-keeps-attempt tick 3 after LookFor all interaction state: reference { releaseUseTile := false,"
+  },
+  {
+    "name": "consume-release-in-leaf",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 2 after LookFor all interaction state: reference { releaseUseTile := false,"
+  },
+  {
+    "name": "no-grapple-cooldown",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 2 after LookFor all interaction state: reference { releaseUseTile := true,"
+  },
+  {
+    "name": "ignore-lock-timer",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: lock-release tick 1 after UpdateRelease all interaction state: reference { releaseUseTile := true,"
+  },
+  {
+    "name": "show-empty-gamepad-icon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: gamepad-npc tick 2 after LookFor all interaction state: reference { releaseUseTile := true,"
+  },
+  {
+    "name": "one-tick-noThrow",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,"
+  },
+  {
+    "name": "wrong-water-icon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,"
+  }
+]

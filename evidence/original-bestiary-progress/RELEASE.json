@@ -1,0 +1,183 @@
+{
+  "modules": {
+    "Lean4Terria/OriginalBestiaryProgress.lean": "656faa6aa2e9fb99bb749d7eda104a582a36cc1c1cad173cb78c10a23f815769",
+    "Lean4Terria/OriginalBestiaryProgress/Provider.lean": "72601277ac19bdeb068f205cacc3ba8ad8ae7e4157f50bdc5aea4e9a27b3faf2",
+    "Lean4Terria/OriginalBestiaryProgress/Database.lean": "b0a26129a401b6c3721be4224fa000cce664c6eeb2e56587a6a9cbd6b1b92c97"
+  },
+  "replaySha256": "facce3d89bd5ac644aee45889317516901f525a143486e4a038ec702552cd664",
+  "probeSha256": "7699dea25be1bc05f29b02f076d9d6a266f054e56e26740672b35058c1b20689",
+  "fixturesSha256": "56b7624e73b8d660339c931eea023891a16666fe7573898b6875daca8912f63b",
+  "fixtureGeneratorSha256": "ed908a1ed21099ce07e60fb2cd904822692ca6e372662feeb7b4b8f04ae342d1",
+  "databaseGeneratorSha256": "3245491a23ab249a7ec4615c15b1cf85fdefa67c7f0d5e5bd85bfd84b112881f",
+  "nativeCapture": "~/Documents/ChatGPT/Lean4Terria/.lake/original-bestiary-progress/bestiary-6bat0mny/native.json",
+  "nativeSha256": "1f609d47e545e975dfd9bcb999259deeadddf8c03554814fe9803c607dcf892d",
+  "integrity": {
+    "before": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    },
+    "after": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    }
+  },
+  "runsWithUnchangedInstalledHashes": 10,
+  "runsChanged": 0,
+  "replay": [
+    "PASS embedded database equals the real Main.BestiaryDB (546 entries) and credit tables",
+    "PASS 420 fixtures (6 native load failures reproduced); 141 distinct unlock counts; exact per-entry UnlockState values seen #[0, 1, 2, 3, 4] compared for all 546 entries of each loaded fixture; CompletionPercent compared bit for bit"
+  ],
+  "closure": [
+    {
+      "module": "Lean4Terria.UnifiedRandom",
+      "source": "Lean4Terria/UnifiedRandom.lean",
+      "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+      "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "objectSha256": "0ff44a1431baba943dba8439324990e2f0fb02dd521cb8de9e2b527557870b38",
+      "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c"
+    },
+    {
+      "module": "Lean4Terria.OriginalBestiaryProgress.Provider",
+      "source": "Lean4Terria/OriginalBestiaryProgress/Provider.lean",
+      "sourceSha256": "72601277ac19bdeb068f205cacc3ba8ad8ae7e4157f50bdc5aea4e9a27b3faf2",
+      "oleanSha256": "095da97f19743905a647838179f486db86256406711e463057e57906593fa38f",
+      "objectSha256": "9d9880ea5284d465602c105cb59865381e8ae904852dd28a7ca783139556647b",
+      "cSha256": "a0454ce27a0f078ca7b0d5e7eb021feb0ffd4aa07f2471baf22c67d8025a9296"
+    },
+    {
+      "module": "Lean4Terria.OriginalBestiaryProgress.Database",
+      "source": "Lean4Terria/OriginalBestiaryProgress/Database.lean",
+      "sourceSha256": "b0a26129a401b6c3721be4224fa000cce664c6eeb2e56587a6a9cbd6b1b92c97",
+      "oleanSha256": "88ff488f8dc5a30a2fb1a06880dc1cc10353e019d78ed96fe0a8838fb9176086",
+      "objectSha256": "22258ea49e8f2dbd127d8250b7c83df699c2d21f055ac9bad8c460a7c37d47bd",
+      "cSha256": "b25118c2e58fcd695f71f410624939269ebb8759feadf1824bf882da66cd0eaa"
+    },
+    {
+      "module": "Lean4Terria.OriginalBestiaryProgress",
+      "source": "Lean4Terria/OriginalBestiaryProgress.lean",
+      "sourceSha256": "656faa6aa2e9fb99bb749d7eda104a582a36cc1c1cad173cb78c10a23f815769",
+      "oleanSha256": "073d35060f3828516aa7f3cd4877bff59bd0a9553c23ab514fdd5cfda4ea2ddd",
+      "objectSha256": "f3c3043d8da38a45770dc59507d32b160d2e6bc6accf6efd4a5dc9339b752cd0",
+      "cSha256": "60b2768e801b608dd3343e2b7e33d3f55d4a1a5121a11956036c5a904490ad62"
+    }
+  ],
+  "replayBinary": {
+    "path": "build/bin/bestiary-replay",
+    "sha256": "6423cca7bfbc96d45638f891e71c804feeb6d55a08ecd62dfe645b28b1d24c6b",
+    "replayC": "e1fb35d5be7a236cac9f24f85a2935573cc31a17b5e2732faec6a8e3f71ad78e",
+    "replayOlean": "16c8ade4df788f53a9fa57110dd70e6fa678881477695c1d9c6ef55f86458c9d"
+  },
+  "hostExecutables": {
+    "Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+    "BestiaryProbe.dll": "9c383ddcdd639583629125ba57a8bc77459db56f3e5f31ada99c0a1599351372"
+  },
+  "fixtures": {
+    "total": 420,
+    "realWorldSections": [
+      {
+        "name": "real-v319-fd4c0b48be60",
+        "worldId": 1019984126,
+        "formatVersion": 319,
+        "sha256": "fd4c0b48be6051702855d6eb03c70d28ef4f4e88f5d6e8f5dfb1cc483a3c9c53",
+        "bytes": 705712,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v319-f557c05596de",
+        "worldId": 1019984126,
+        "formatVersion": 319,
+        "sha256": "f557c05596debf8dd4105f172eb027fb1bc618d84dd0107e899a353411fe04a2",
+        "bytes": 705722,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v238-77982710bbaa",
+        "worldId": 1019984126,
+        "formatVersion": 238,
+        "sha256": "77982710bbaa94a7e024a4bf9f561dc48e47cefbcca0d6642631f37e829b965e",
+        "bytes": 702834,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v315-62d3f56cc23e",
+        "worldId": 1061263744,
+        "formatVersion": 315,
+        "sha256": "62d3f56cc23e0a6af482c51204d92d13208d8af71e469ee389a51bc39bf9184f",
+        "bytes": 7569375,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v315-cdabb63b19bf",
+        "worldId": 1061263744,
+        "formatVersion": 315,
+        "sha256": "cdabb63b19bfae3c91fd8652f5526a5c74f10dac99de937b4596b5a50344b0f1",
+        "bytes": 7566451,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v315-ce96acfaa573",
+        "worldId": 1061263744,
+        "formatVersion": 315,
+        "sha256": "ce96acfaa573f89b7c41887b8377de55538fd86bb523fa0000cf8e201f39a57e",
+        "bytes": 7560202,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v319-553e97654bee",
+        "worldId": 1850861552,
+        "formatVersion": 319,
+        "sha256": "553e97654bee75655636242180599eb9a2c4e96b74837e16e5983feb45200145",
+        "bytes": 7216999,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v319-b93b69f10ff0",
+        "worldId": 1850861552,
+        "formatVersion": 319,
+        "sha256": "b93b69f10ff0d1a1bb3a31cf775c00a114fd42f60d7a0c6607a6c0c02504f510",
+        "bytes": 7212352,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v319-5690b246f4ea",
+        "worldId": 1850861552,
+        "formatVersion": 319,
+        "sha256": "5690b246f4eab1a550363484efebc10d038caf92aabc67bed800124767287aba",
+        "bytes": 7204629,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v319-d175e890eb42",
+        "worldId": 257190899,
+        "formatVersion": 319,
+        "sha256": "d175e890eb42e1758e687d784a24cead422b628203f37e54b49c1933753481d3",
+        "bytes": 6952925,
+        "sectionCount": 11
+      },
+      {
+        "name": "real-v326-910d73d83b32",
+        "worldId": 75846583,
+        "formatVersion": 326,
+        "sha256": "910d73d83b327cd8c012101b4f0e87ef6a5542c0636d3040e95b9b6222d75652",
+        "bytes": 2941854,
+        "sectionCount": 11
+      }
+    ]
+  },
+  "controls": {
+    "total": 25,
+    "detected": 24,
+    "survivors": [
+      {
+        "label": "empty-report-zero",
+        "classification": "equivalent (empty-database branch unreachable: the database has 546 entries)"
+      }
+    ],
+    "results": "controls/results.json",
+    "rounds": "controls-round1* 18/25, controls-round2* 20/25 (the three threshold mutants and the salamander initial-value mutant survived because only UnlockState>0 was compared); this round compares the exact 0..4 UnlockState of every entry against the original, so those four are now detected"
+  },
+  "scope": "netMode 0; DB built as Main.Initialize_AlmostEverything does (Populate + RebuildBestiarySortingIDs; drop merges do not affect entries); tracker loaded by the real BestiaryUnlocksTracker.Load; world id and section bytes extracted by python from the file header/section table (not by WorldFile.LoadWorld)",
+  "exactUnlockStateEvidence": "probe calls each entry UIInfoProvider.GetEntryUICollectionInfo().UnlockState on the real tracker; replay compares unlockState for all 546 entries of every loaded fixture; values seen 0,1,2,3,4"
+}

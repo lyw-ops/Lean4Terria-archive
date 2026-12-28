@@ -1,0 +1,12 @@
+{
+  "Lean4Terria/OriginalGore.lean": "75abdedaf28371ee90c81532e9ba8ca970a2d9b8f23a31b021eee98c764d587a",
+  ".lake/original-gore/Replay.lean": "e4c8c950f684a83c506a36b28ec8d45a76d0895d3eca235cb6383397334a74e3",
+  ".lake/original-gore/DrawReplay.lean": "08155a40afbb78e4fe566e28c77b9f302ee5eaa8f3b1b4567dbc1cb74cfe18a2",
+  ".lake/original-gore/probe/capture_update.py": "e8ad0c12064ecc0a7f62e8d16da82cc552986d2e54ab55107d5b7665626d67e9",
+  ".lake/original-gore/probe/capture_edges.py": "a0c761052023262f276b1fd5ab6180daa70777948b6951e4041e92cc723da6b4",
+  ".lake/original-gore/probe/capture_draw.py": "dfd7ce7b68311cd8b5aaa700ebef18799a84f7b526e811cbac9a8dffc1ed46c6",
+  ".lake/original-gore/work/update.json": "28e83572658c3c3b290fe55ac8f7594dd77814f2d7810b01663c0aba9576202f",
+  ".lake/original-gore/work/edges.json": "8b90adb79969114d1f941f50e07b09a091255860dedc7092841c83b62aa6c8db",
+  ".lake/original-gore/work/draw.json": "db7dbbe4ed09b2dd63eb9d522d8afb74d9174d8d7484d3acf1a03b2d064688cb",
+  ".lake/original-gore/mutation-results.json": "5b93b265452eb8207d28ca52e6aac7c9995806f3d2f69eaa0769f1a4ec7e8bfc"
+}

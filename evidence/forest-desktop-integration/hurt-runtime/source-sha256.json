@@ -1,0 +1,74 @@
+{
+ "Lean4Terria/OriginalPlayerHurt.lean": {
+  "sha256": "7256e1276f15b42c815427b78ce65a2db4b38a11000f6fb97c4e1644f4f773d9",
+  "before": null
+ },
+ "Lean4Terria/OriginalPlayerFall.lean": {
+  "sha256": "ee94e086a8b35afc9f6bdf9164fed488628661ddebbb248d6ba64499fd93979d",
+  "before": null
+ },
+ "Lean4Terria/OriginalPlayerHurtText.lean": {
+  "sha256": "6b7fe450fe750501c912a39edf4f3586198add6dab71eacf35ca2d5c58de61e1",
+  "before": "61958dc51a1eb1e241de6c60224c2a19df410a7a3135853ebe43a549aa1e793d"
+ },
+ "Lean4Terria/OriginalAngryBones.lean": {
+  "sha256": "cbc110f343c4d7262b3833b5d8af53b4e67f3f12f9442e9dbe622dd7a421f181",
+  "before": "68242fc9b6076575d55382fd67e18cc36bdf5ab7139f711250e53df5f441bf14"
+ },
+ "Lean4Terria/OriginalDarkCaster.lean": {
+  "sha256": "986cc4e9a68d5b205c6832792d5116d09fb4e3dc7c14cabb313a8b40ef76cede",
+  "before": "fb0938e6be0830ea09c1e86f070ebce31c02b6838262dd311feb90366d480ed5"
+ },
+ "Lean4Terria/OriginalDungeonSlime.lean": {
+  "sha256": "8b754d5d213a6a69352d33a81279cb0aba739029a003c8a08cb411999cb7f90e",
+  "before": "7b6ad7c21ca1e1f36a511e2dc4e6dcc21bee5a3920fca02786177ad670fcbb60"
+ },
+ "Lean4Terria/OriginalCursedSkull.lean": {
+  "sha256": "d66dd0a85dc61e0f88acfac663b203b0d90d336b78c1e1bd61eaef15d75c4a1b",
+  "before": "29078ce432751614e8a4345b050a4da9a0fc3dd405c1b7c2bb7eed1bbf89063d"
+ },
+ "Lean4Terria/OriginalDungeonSpikeBall.lean": {
+  "sha256": "663b1b5e739ef28f6b168bd2673d5becbc413b915dcf30e206ed9186bed81caf",
+  "before": "7bce0b91734d21daf59a3b941b3750514ba7b8f9f9c3019f9541a3103dd9d19f"
+ },
+ "Lean4Terria/OriginalPlayerLiquidHealth.lean": {
+  "sha256": "21167fcbb70b82efc2b017d761a16b420c862f7e5465850016516eef7a08c9ca",
+  "before": "62e3e2474ff80f2547cdcf27e1ddd31612ec6037ae9d0faa69d1637b07cdbb31"
+ },
+ "Lean4Terria/OriginalTownCombat.lean": {
+  "sha256": "b3831190593d1b3165fa5bf78ab10057f35cf35b214ab528f8ad89d9c0709e86",
+  "before": "bd5334b25f83e0497b110920543911ef079b890b5a57adc1fa5b1f0fb004d09b"
+ },
+ "Lean4Terria/OriginalDungeonMechanic.lean": {
+  "sha256": "c8ecf873a7a47cec0fb7ef8655d56401674d5ef3301d53b284a69785440f5284",
+  "before": "86b04153425dfd1045340344394ac7d579ac1f7b0b5c26b3f639735e62cd99cb"
+ },
+ "Lean4Terria/OriginalCombat.lean": {
+  "sha256": "34999257605e32e1e1612276638d3e181f89ff6a615cce768ee39a14309af5ea",
+  "before": "c2503d1c13710096b4a39391a4a43af7bda7c32c27e9fffac8d3670ecbfb3019"
+ },
+ "Lean4Terria/OriginalSession.lean": {
+  "sha256": "9b56c386cd54d0c2418119c2eb1c074024a7fb9a1f793767e7326740d6b31708",
+  "before": "b042065029d3bd52096f52cc4f61df554d4dab24de178200724d64b77411495a"
+ },
+ "Lean4Terria/OriginalDesktop.lean": {
+  "sha256": "540cd74b347fb99105f6e81e3434dd8807ebe2fc0a6a343d4fdbd3762a21ab22",
+  "before": "d4a211e3c40f8644d076f60076b6fcac2a398f51cdf24d8e1e7daff559c9fb39"
+ },
+ "native/desktop.c": {
+  "sha256": "a0377d4d0806e9c105e9e122145a85edbd8473158e5ec28c7d38f762497788fe",
+  "before": "6e8220e561210ae0c78659ff3431d1a632e29efecfd0cecee415aa40ee3b85ca"
+ },
+ "Lean4Terria/OriginalPlayerHurtEffects.lean": {
+  "sha256": "dafd3cd1e19bb1d7ef7bd7d5d5914046811303c2910ff7bae0fc75672a6f2d7f",
+  "before": "dafd3cd1e19bb1d7ef7bd7d5d5914046811303c2910ff7bae0fc75672a6f2d7f"
+ },
+ "Lean4Terria/OriginalBloodDust.lean": {
+  "sha256": "9751af862ef89de08b174b39c22b615c83389a671f144ea4c3ece25b15b3e9aa",
+  "before": "9751af862ef89de08b174b39c22b615c83389a671f144ea4c3ece25b15b3e9aa"
+ },
+ "Lean4Terria/OriginalNightEnemies.lean": {
+  "sha256": "c5c893a66372fa4885cfa737512d5a686162e8be081468c3829e5fbe8fe64621",
+  "before": null
+ }
+}

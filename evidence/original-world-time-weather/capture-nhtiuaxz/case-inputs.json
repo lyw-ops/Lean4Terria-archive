@@ -1,0 +1,164 @@
+[
+  {
+    "action": "StartRain",
+    "seed": 42,
+    "rainTime": 5183999,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 1147,
+    "rainTime": 5183999,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": -17,
+    "rainTime": 5183999,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 42,
+    "rainTime": 5183999,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 1147,
+    "rainTime": 5183999,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": -17,
+    "rainTime": 5183999,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 42,
+    "rainTime": 5184000,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 1147,
+    "rainTime": 5184000,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": -17,
+    "rainTime": 5184000,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 42,
+    "rainTime": 5184000,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 1147,
+    "rainTime": 5184000,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": -17,
+    "rainTime": 5184000,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 42,
+    "rainTime": 5184001,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 1147,
+    "rainTime": 5184001,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": -17,
+    "rainTime": 5184001,
+    "rain": false,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 42,
+    "rainTime": 5184001,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": 1147,
+    "rainTime": 5184001,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  },
+  {
+    "action": "StartRain",
+    "seed": -17,
+    "rainTime": 5184001,
+    "rain": true,
+    "rainStrength": 0.5,
+    "life": 400,
+    "defense": 9
+  }
+]

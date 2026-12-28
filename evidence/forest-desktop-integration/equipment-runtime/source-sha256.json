@@ -1,0 +1,64 @@
+{
+ "formal": {
+  "Lean4Terria/OriginalSession.lean": "b042065029d3bd52096f52cc4f61df554d4dab24de178200724d64b77411495a",
+  "Lean4Terria/OriginalDesktop.lean": "d4a211e3c40f8644d076f60076b6fcac2a398f51cdf24d8e1e7daff559c9fb39",
+  "Lean4Terria/OriginalCombat.lean": "c2503d1c13710096b4a39391a4a43af7bda7c32c27e9fffac8d3670ecbfb3019",
+  "Lean4Terria/OriginalPlayerFile.lean": "49fbaac1f389e8184f1b0a05c9ebaed79e8776342d03aaa9d7a9a7ef3721422d",
+  "Lean4Terria/OriginalPlayerEquipment.lean": "87c5de856606f590e0e549a8027f3bf14f7d4478d10bac18fa6030340261662d",
+  "Lean4Terria/OriginalPlayerEquipment/Model.lean": "f12712ba02baf4a5cdd4072536f5c3f9146892d0e13c2cf763722b734583dac9",
+  "Lean4Terria/OriginalPlayerEquipment/Tables.lean": "484225e70261d949427ad1f53f14beeb86bc3b6a34fe75f4fcd5ada67a723cc6"
+ },
+ "before": {
+  "OriginalSession.lean": "35a5e4656e6abb1f143d6c4c65222717995e4c56d4bf7290202400cee151b36e",
+  "OriginalDesktop.lean": "e559090b71a2d123b555cc73eb0c0e0b1bfd5293d82e2845b878b64b925741b9",
+  "OriginalCombat.lean": "c2503d1c13710096b4a39391a4a43af7bda7c32c27e9fffac8d3670ecbfb3019"
+ },
+ "combatUnchanged": true,
+ "frozenBuild": ".lake/forest-desktop-integration/pickup-dust-client/equipment-frozen-build",
+ "frozenReceiptSha256": "bfdaa141350c233823e30bda2e0833bbf6b1485d219029813859b565883695cc",
+ "testedExecutableSha256": "e541fb459a730ea2f1fd4123a4fe9836255b804e3d78857602536cedf599294a",
+ "equipmentReplay": {
+  "driverSha256": "e8e3aa64e0b330bbbc2571b87368dfe408ea16125bbfd6a5c3014fb5d0774ee7",
+  "executableSha256": "567cd2b110c1ad18071e9118d403be97601b0e9dee9d21bca0f55ef5df7d28ef",
+  "workspaceDriftAtBuild": []
+ },
+ "rootDriverReplayOnThisBuild": "3d337a4ec4a93e568bd2acf6121f7662ec4635bef2991db07a1b7e05fe33bfa7",
+ "nativeRuns": {
+  "run-equip_contact_bare-i7emp5b9": "9b9af8e90763ef34edd047b468b4156cdc04f9e01a0aa1e87c366cfabec1410b",
+  "run-equip_contact_gold-aqo7ee5g": "8ceed399cba1ba696a3d23edc74f0ece2e994a1414f7b4f158e5e5846de8d173",
+  "run-equip_contact_wood-cq8uh_ux": "a5f29eea95656542ae96f338b4e813687bcc61ab3b5cc79a5354c36127010bb9",
+  "run-equip_jump_balloon-7jrtdjwr": "700b264e27cc3b05b77b7f772ebd19add17364a172999242e58989e1df317d58",
+  "run-equip_jump_bare-pmuh23l5": "21548f90b56221c3f257b1c8dea360f8d72c48d69cee119d5ee2029157ad7953",
+  "run-equip_mana_cap-7s00snjw": "65dd549ae5d8c1de98c04ac74292730ec1c18d8646fa464a8a1996e6496b48b6",
+  "run-equip_regen_bands-yl10cn9o": "ab8fb7d02d79fa7f93f62f94730e1412f6228877b28ea4b822ede03ccf91355b",
+  "run-equip_regen_bare-q85cprv7": "c88be1c77d1b2d5bea3f8456ad35842a2e622ccc1509a7dc351d625da9d0b406",
+  "run-equip_run_aglet-ma5hx6oq": "952c44fd382c541b39c77cf5b5e981ee66ac9a37cc0f7e2faee2784d6e54f79d",
+  "run-equip_run_bare-jrv8avex": "20a1d766ad3dc263117d23c33642d05ec76b789690ba47d34a8b4925ca90ec82",
+  "run-equip_run_hermes-wtosy3w2": "8aefcdbfebd1c127b2c91bb5d6b1d8429bb6d3b86ddcb91945a8d6cf235c8086",
+  "run-equip_slots_classic-9b2ybhkx": "9600df0b8b9227789cf6c7dd9e61af85cd8d626505b6cb8496b1e33ac55c6be6",
+  "run-equip_sprint_bare-z4l96_0m": "20746b96af396565687e93756d66dad5c31715bc45a2177e1223a192bf02e786",
+  "run-equip_sprint_hermes-vff1ydme": "67cb26f385da4b45abc57d6a6fc8b171d8c119a95f539695d19544991bf6ebc7"
+ },
+ "harness": {
+  "timeline.py": "20a174e216655c6433dd314cdcc70daecc1001f33132509452635857ba29f87f",
+  "TextFixture.cs": "5d2a6979edb2a724c4da4d8c45e7b9692f2ac39a0bdb1d5107b857192fca0514",
+  "Patch.cs": "61183edc3719cdad214f0530e5b05b16c35e1285cfb3852e15e903771bdbfc55",
+  "ClientRecorder.cs": "c0ab16634a3f03ee247740d0f37025acb36d254b3361e5aec90be6640149c1ee",
+  "candlelib.py": "b9eed2da7c9307453d4872bfa394ae90cfef977cdfcedc66a76b889eb840749d"
+ },
+ "evidence": {
+  "EquipmentReplay.lean": "e8e3aa64e0b330bbbc2571b87368dfe408ea16125bbfd6a5c3014fb5d0774ee7",
+  "run-replays.py": "ac5c8101bffe549d63d6c77f4eabcd10b11372766d6257db7a162b40d887d530",
+  "negatives.py": "61c795af35084838ffe3578b447a61dfb29f9c50089fbd04223c4f7b12df0e3b",
+  "negatives-run.log": "d17bbb85a4d0cb83aa8df1eb64db53d7a5d78477cb9286dffb8493bbc5743c28",
+  "caller-negatives/results.json": "e047262b9389cce50e66fdd193eacf30f8b750831774ef03fe39084abbf8c0a6",
+  "traces-accepted/results.json": "3e08a88711f303a4e7e6c21d98a1cedc9543237734ca33c34894dddab1318692",
+  "replays.log": "22fcd93e34cc472465b1dc47fd50cb09a7a01c4b60fb402762d782dd8d5bcf79",
+  "replays-72-first.log": "2de07351fff563ac617c6f07345b4adfb83782e01b7c9c1a0ada89e071b8c845",
+  "regression-nine-cases.log": "55a729d3e768453a4f01a39c4fd27f8c205ba4506400dfc85cba14c0e3acbe1c",
+  "full-regression.log": "1fb637ffb966f52b90e62365641b06d1351f441d6e97283755479da00859e428",
+  "bound-build-run.log": "6115a6d2de8dbb5a71ce8a9a0b4544117a9d3e82a7dbb26ce7f3880e53fa8b3b",
+  "replay/binding.json": "cdb404e654c9273a96ff808ca41bac6a74546f661be96ab8c7de98649d5a77fc",
+  "replay/client-replay": "567cd2b110c1ad18071e9118d403be97601b0e9dee9d21bca0f55ef5df7d28ef"
+ }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "duration-one",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: water-enter-leave/0 refresh all 44 Buff types/timers: Lean { types := #[86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "reverse-order",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: all-three/0 refresh all 44 Buff types/timers: Lean { types := #[350, 157, 86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "remote-refresh",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: remote/0 refresh all 44 Buff types/timers: Lean { types := #[86, 157, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "ignore-immunity",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: water-immune/0 refresh all 44 Buff types/timers: Lean { types := #[86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "full-slots-no-eviction",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: full-all-buff/0 refresh all 44 Buff types/timers: Lean { types := #[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,"
+  },
+  {
+    "name": "compact-last-slot",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: full-all-buff/0 refresh all 44 Buff types/timers: Lean { types := #[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2,"
+  },
+  {
+    "name": "shorten-existing",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: existing-longer/0 refresh all 44 Buff types/timers: Lean { types := #[86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "wrong-held-water",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: held-water-only/0 SceneMetrics held additions: Lean { water := false, peace := false, shadow := false }, original { water := true, peace := false, shadow := false }"
+  },
+  {
+    "name": "leave-zero-timer",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: water-enter-leave/20 cleanup all 44 Buff types/timers: Lean { types := #[86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "off-frame-counted",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: frame-49-18 native placed-tile counts: Lean #[1, 0, 0], original #[0, 0, 0]"
+  },
+  {
+    "name": "inactive-tile-counted",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: inactive-tile-49 native placed-tile counts: Lean #[1, 0, 0], original #[0, 0, 0]"
+  },
+  {
+    "name": "wrong-water-tile",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: frame-49--18 native placed-tile counts: Lean #[0, 0, 0], original #[1, 0, 0]"
+  },
+  {
+    "name": "water-needs-two",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: frame-49--18 native scene zones: Lean { water := false, peace := false, shadow := false }, original { water := true, peace := false, shadow := false }"
+  },
+  {
+    "name": "wrong-water-rate",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native candle rate/maximum factors: Lean { rate := 47, maximum := 0 }, original { rate := 44, maximum := 0 }"
+  },
+  {
+    "name": "maximum-uses-double",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native candle rate/maximum factors: Lean { rate := 0, maximum := 12582913 }, original { rate := 0, maximum := 12582914 }"
+  },
+  {
+    "name": "water-wins-over-peace",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native candle rate/maximum factors: Lean { rate := 0, maximum := 3 }, original { rate := 0, maximum := 2 }"
+  },
+  {
+    "name": "sky-rounded-threshold",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native water/sky factor: Lean 0, original 1"
+  },
+  {
+    "name": "sky-canceled-by-peace",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native water/sky factor: Lean 1, original 0"
+  },
+  {
+    "name": "shadow-keeps-ground-restriction",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native shadow/town/worm flags: Lean { townNPCs := 0, noWorms := false, noGroundWorms := true }, original { townNPCs := 0, noWorms := false, noGroundWorms := false }"
+  },
+  {
+    "name": "shadow-keeps-house-restriction",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native shadow/town/worm flags: Lean { townNPCs := 0, noWorms := true, noGroundWorms := false }, original { townNPCs := 0, noWorms := false, noGroundWorms := false }"
+  },
+  {
+    "name": "ground-flag-affects-sky",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: native shadow/town/worm flags: Lean { townNPCs := 3, noWorms := true, noGroundWorms := true }, original { townNPCs := 3, noWorms := false, noGroundWorms := true }"
+  },
+  {
+    "name": "water-cancelable",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: production metadata 86: Lean (\"Water Candle\", \"Increased monster spawn rate\", false, false), native (\"Water Candle\", \"Increased monster spawn rate\", true, false)"
+  },
+  {
+    "name": "water-no-time",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: production metadata 86: Lean (\"Water Candle\", \"Increased monster spawn rate\", true, true), native (\"Water Candle\", \"Increased monster spawn rate\", true, false)"
+  },
+  {
+    "name": "water-wrong-key",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: production metadata 86: Lean (\"Peace Candle\", \"Increased monster spawn rate\", true, false), native (\"Water Candle\", \"Increased monster spawn rate\", true, false)"
+  },
+  {
+    "name": "show-one-tick-timer",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: candle-hover-86/0: sprite count: Lean 4, native 1"
+  }
+]

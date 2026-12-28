@@ -1,0 +1,134 @@
+[
+  {
+    "name": "no-animation-gate",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: busy-0-cursor-148/0 entry using/time getters: Lean (false, true), native (true, true)"
+  },
+  {
+    "name": "no-reuse-gate",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: busy-2-cursor-148/0 entry using/time getters: Lean (false, true), native (true, true)"
+  },
+  {
+    "name": "no-channel-gate",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: busy-3-cursor-148/0 entry using/time getters: Lean (false, true), native (true, true)"
+  },
+  {
+    "name": "no-pending-reuse-gate",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: busy-4-cursor-148/0 entry using/time getters: Lean (false, true), native (true, true)"
+  },
+  {
+    "name": "negative-time-can-change",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: busy-5-cursor-148/0 Update four selection fields: Lean { selected := 58, hotbar := 0, buffered := none, overridden := some 0 }, native { selected := 0, hotbar := 0, buffered := none, overridden := none }"
+  },
+  {
+    "name": "select-effective-immediately",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/5 Select four selection fields: Lean { selected := 1, hotbar := 1, buffered := some 1, overridden := none }, native { selected := 0, hotbar := 1, buffered := some 1, overridden := none }"
+  },
+  {
+    "name": "hotbar-not-updated",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/5 Select four selection fields: Lean { selected := 0, hotbar := 0, buffered := some 1, overridden := none }, native { selected := 0, hotbar := 1, buffered := some 1, overridden := none }"
+  },
+  {
+    "name": "no-restore-prior-slot",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/1 Update four selection fields: Lean { selected := 58, hotbar := 0, buffered := none, overridden := none }, native { selected := 58, hotbar := 0, buffered := none, overridden := some 0 }"
+  },
+  {
+    "name": "ignore-buffered-selection",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/5 Update four selection fields: Lean { selected := 0, hotbar := 1, buffered := none, overridden := none }, native { selected := 1, hotbar := 1, buffered := none, overridden := none }"
+  },
+  {
+    "name": "keep-empty-selected58",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: selected58-air-and-explicit/4 Update four selection fields: Lean { selected := 58, hotbar := 0, buffered := none, overridden := none }, native { selected := 0, hotbar := 0, buffered := none, overridden := none }"
+  },
+  {
+    "name": "mouse-uses-hotbar",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/0 Update four selection fields: Lean { selected := 0, hotbar := 0, buffered := none, overridden := none }, native { selected := 58, hotbar := 0, buffered := none, overridden := some 0 }"
+  },
+  {
+    "name": "no-AFK-reset",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/5 Select timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "wrong-menu-sound",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: selected58-air-and-explicit/8 actual menu sound calls: Lean 0, native 1"
+  },
+  {
+    "name": "ignore-release-on-buffered-change",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: controls-True-False-False-False/0 Update timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "do-not-block-mouse",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: controls-True-False-False-False/1 Update timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "do-not-reset-item-time-max",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/0 Update timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "selection-change-not-success",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/0 Update timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "remote-update-overrides",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: remote-local-boundary/1 Update four selection fields: Lean { selected := 58, hotbar := 1, buffered := none, overridden := some 1 }, native { selected := 1, hotbar := 1, buffered := none, overridden := none }"
+  },
+  {
+    "name": "remote-select-clears-AFK",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: remote-local-boundary/0 Select timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "always-fire-selection-change",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: mouse-candles-alternate/1 Update timer/control/AFK side effects: Lean { itemAnimation := 0,"
+  },
+  {
+    "name": "mouse-release-does-not-clear-block",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: actual TriggersSet mouse release/block/UI gate: Lean (true, false), native (false, false)"
+  },
+  {
+    "name": "ignore-mouse-interface",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: actual TriggersSet mouse release/block/UI gate: Lean (false, true), native (false, false)"
+  }
+]

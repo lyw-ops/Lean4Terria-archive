@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/phase-misc-299/src.lean	2026-11-18 01:33:23
+@@ -230,7 +230,7 @@
+     | some i => phaseColors[i]!
+     | none => white
+   else if s == 1101 || s == 1102 then
+-    let c := multiLerp (single rt.miscCounter / 300) phaseColors
++    let c := multiLerp (single rt.miscCounter / 299) phaseColors
+     if secondPass then withAlpha c (truncI ((255 : Float32) * 0.5)).toNat else c
+   else white
+ 

@@ -1,0 +1,604 @@
+"""Whole-update original captures for candle placement (real `Player.Update`, real world stages, real lighting scan).
+
+Host, per-update stage list and per-draw lighting calls are those of `.lake/client-caller-integration/capture.py`
+(this file is a private copy of that capture with a declared tile fixture, a per-update tile dump and more
+entry counters). Every update, in `DoUpdateInWorld_Inner` order:
+  declared draw-phase leftovers (inputs): KeyStatus, ScrollWheelDelta, mouseX/Y, screenPosition, mouseInterface,
+    changeItem, playerInventory, mouseRight(Release), Main.mouseItem / inventory slot edits;
+  NPC.UpdateProtectedSpawnSlots; Main._gameUpdateCount = 65536 + tick;
+  SwapRandom("UpdatePlayers"); **Main.player[1].Update(1)** (complete method: CopyInto, Select, dropItemCheck,
+    SelectedItemState.Update, ResetEffects, UpdateBuffs, ItemCheck → PlaceThing → TileObject.CanPlace/Place, ...);
+  UpdateWorld_SpawnNPCs; UpdateWorld_NPCs; UpdateWorld_Gores; UpdateWorld_Projectiles; UpdateWorld_Items; UpdateWorld_Time.
+  (Dust, liquid, WorldGen.UpdateWorld and net stages are not run on this host. `Main.gameMenu` is true on this host,
+   so `Dust.NewDust` returns before drawing a random number; `Main.dedServ` makes `SoundEngine.PlaySound` return null.)
+Every declared draw: `Main.ProbeDrawLighting()` (clone of the DoDraw lighting instructions; real `Lighting.LightTiles`
+  → `LightingEngine.ProcessArea` → `Main.UpdateSceneMetrics` → `SceneMetrics.Scan`).
+
+Declared fixture (applied before the fixture scan, identically by Replay.lean): player tile, immunity, inventory,
+and the tile cells of `ARENA_TILES` written with SETTILE (type, frame, shape; no TileFrame is run on them).
+
+usage: timeline.py SCENARIO
+"""
+import argparse
+import json
+import struct
+from candlelib import *
+from craftlib import bestiary_placeholder
+
+SHORTSWORD, PICKAXE, AXE = 3507, 3509, 3506
+WATER, PEACE, SHADOW = 148, 3117, 5322
+DIRT, WOOD = 2, 9
+SCREEN = (1920, 1080)
+PLAYER_TILE = (3246, 566)
+REGION = (3236, 558, 3254, 568)          # tiles dumped after every update
+KEYS = ["MouseLeft", "MouseRight", "Up", "Down", "Left", "Right", "Jump", "Inventory", "Throw",
+        "HotbarPlus", "HotbarMinus"] + ["Hotbar%d" % i for i in range(1, 11)]
+SLOTS = 60
+PLAYER = dict(position="vec2", velocity="vec2", direction="i32", itemAnimation="i32", itemAnimationMax="i32",
+              itemTime="i32", itemTimeMax="i32", reuseDelay="i32", controlUseItem="bool", releaseUseItem="bool",
+              delayUseItem="bool", mouseInterface="bool", changeItem="i32", afkCounter="i32", immuneTime="i32",
+              immune="bool", statLife="i32", statMana="i32", manaRegenCount="i32", dead="bool", noThrow="i32",
+              releaseThrow="bool", controlThrow="bool", lastItemUseAttemptSuccess="bool", fallStart="i32",
+              channel="bool", pendingItemReuse="bool", wet="bool", cursorItemIconEnabled="bool", toolTime="i32")
+SELECTION = ("selected", "hotbar", "buffered", "overridden")
+ZONES = ("ZoneWaterCandle", "ZonePeaceCandle", "ZoneShadowCandle", "ZoneDungeon")
+SLOT_FIELDS = {"active": "bool", "netID": "i32", "type": "i32", "position": "vec2"}
+
+# Declared arena on the dungeon ledge of the fixture world. The natural floor is brick 44 at row 566
+# (x 3245..3248); the natural alchemy table 355 stands at x 3251..3253.
+BRICK = 44
+ARENA_TILES = (
+    [dict(x=x, y=566, type=BRICK) for x in range(3238, 3245)]                                  # floor extension
+    + [dict(x=3239 + i, y=564 + j, type=14, frameX=18 * i, frameY=18 * j) for i in range(3) for j in range(2)]  # table
+    + [dict(x=3243 + i, y=565, type=18, frameX=18 * i, frameY=0) for i in range(2)]              # work bench
+    + [dict(x=3249, y=564, type=19, frameX=36, frameY=0), dict(x=3250, y=564, type=19, frameX=18, frameY=0)]  # platforms
+)
+TABLE = [(3240, 563), (3241, 563)]        # reachable cells over the table (3239 is one column out of reach)
+TABLE_FAR = (3239, 563)
+BENCH = [(3243, 564), (3244, 564)]
+PLATFORM = [(3249, 563), (3250, 563)]
+GROUND = (3242, 565)                      # over the bare brick floor
+AIR = (3249, 561)                         # nothing below
+OCCUPIED = (3243, 565)                    # the work bench itself
+
+
+def camera_for(tile):
+    x, y = tile
+    return [x * 16 - 2 + 10 - SCREEN[0] // 2, y * 16 - 42 + 21 - SCREEN[1] // 2]
+
+
+CAMERA = camera_for(PLAYER_TILE)
+
+
+def aim(cell, dx=8, dy=8):
+    """Screen pixel of a world tile under the declared camera."""
+    return [cell[0] * 16 + dx - CAMERA[0], cell[1] * 16 + dy - CAMERA[1]]
+
+
+class Timeline:
+    def __init__(self, name, description, inventory, tiles=ARENA_TILES, mouse=(1100, 400)):
+        self.sc = dict(name=name, description=description, world=str(WORLD_FIXTURE.relative_to(HERE.parent)),
+                       playerTile=list(PLAYER_TILE), immuneTime=1_000_000, screen=list(SCREEN), ticks=[],
+                       inventory=[list(x) for x in inventory], tiles=[dict(t) for t in tiles], region=list(REGION))
+        self.mouse = list(mouse)
+        self.inventory_open = False
+
+    def tick(self, n=1, keys=(), wheel=0, ui=False, inv=None, change=None, cursor=None, slots=(), draws=1,
+             at=None, mouse=None):
+        if inv is not None:
+            self.inventory_open = inv
+        if at is not None:
+            self.mouse = aim(at)
+        if mouse is not None:
+            self.mouse = list(mouse)
+        for i in range(n):
+            first = i == 0
+            self.sc["ticks"].append(dict(
+                keys=sorted(keys), wheel=wheel if first else 0, scrollWheelDelta=-120 * wheel if first else 0,
+                mouseInterface=ui, inventoryOpen=self.inventory_open,
+                changeItem=change if first else None, cursor=list(cursor) if (cursor is not None and first) else None,
+                slots=[list(x) for x in slots] if first else [], mouse=list(self.mouse), camera=list(CAMERA),
+                draws=draws, drawsBefore=0, between=None, mouseRight="MouseRight" in keys,
+                mouseRightRelease="MouseRight" in keys and first))
+        return self
+
+    def done(self):
+        return self.sc
+
+
+L = ["MouseLeft"]
+
+
+def hotbar(n):
+    return ["Hotbar%d" % n]
+
+
+BASE = [(0, SHORTSWORD, 1), (1, PICKAXE, 1), (2, AXE, 1), (9, DIRT, 50)]
+
+
+def shadow_surfaces():
+    t = Timeline("shadow_surfaces", "Shadow Candle: one press on each accepted surface (work bench, table, platform), "
+                 "then held presses that cannot place (bare floor, air, the work bench itself, one column out of "
+                 "reach), a second candle on an occupied candle cell, both facing directions",
+                 BASE + [(3, SHADOW, 12)])
+    t.tick(3)
+    t.tick(1, keys=hotbar(4))
+    t.tick(3, at=BENCH[0])
+    t.tick(1, keys=L)                      # one-update tap: starts, places in the same update
+    t.tick(18)                             # animation and item time run out with the button up
+    t.tick(3, keys=L, at=TABLE[1])         # short hold on the table
+    t.tick(16)
+    t.tick(2, keys=L, at=PLATFORM[0])
+    t.tick(16)
+    t.tick(22, keys=L, at=GROUND)          # held on bare floor: the animation renews, nothing is placed
+    t.tick(4)
+    t.tick(17, keys=L, at=AIR)
+    t.tick(17, keys=L, at=OCCUPIED)
+    t.tick(17, keys=L, at=TABLE_FAR)       # valid table top, one column beyond reach
+    t.tick(17, keys=L, at=BENCH[0])        # the cell already holds the first candle
+    t.tick(20)
+    t.tick(1, keys=["Left"])               # turn to face left (useTurn items turn only when idle)
+    t.tick(25)
+    t.tick(2, keys=L, at=BENCH[1])         # facing left: work bench right half
+    t.tick(16)
+    t.tick(2, keys=L, at=TABLE[0])
+    t.tick(16)
+    t.tick(12, keys=L, at=PLATFORM[1])
+    t.tick(1, keys=L + ["Right"])          # turn request while the animation runs
+    t.tick(24)
+    return t.done()
+
+
+def water_hold():
+    t = Timeline("water_hold", "Water Candle x5: the button stays down while the cursor walks over valid cells; a candle "
+                 "goes down whenever the item time is zero, the animation renews while held, the fifth candle "
+                 "empties the stack and the slot turns to air when the animation ends; the button stays down after",
+                 BASE + [(5, WATER, 5)])
+    t.tick(2)
+    t.tick(1, keys=hotbar(6))
+    t.tick(4, at=BENCH[0])
+    t.tick(7, keys=L, at=BENCH[0])
+    t.tick(9, keys=L, at=BENCH[1])
+    t.tick(11, keys=L, at=TABLE[1])
+    t.tick(6, keys=L, at=GROUND)           # nothing to place on: the item time stays zero
+    t.tick(3, keys=L, at=TABLE[0])         # placed at once on arrival
+    t.tick(14, keys=L, at=PLATFORM[0])
+    t.tick(30, keys=L, at=PLATFORM[1])     # the last candle; held past the end of the stack
+    t.tick(10)
+    return t.done()
+
+
+def peace_last_scan():
+    t = Timeline("peace_last_scan", "Peace Candle x2: both placed (the second is the last of the stack), then the "
+                 "hotbar moves to the pickaxe: the placed tiles keep ZonePeaceCandle and Buff 157 through the next "
+                 "scene scans; facing left for the second candle",
+                 BASE + [(4, PEACE, 2)])
+    t.tick(2)
+    t.tick(1, keys=hotbar(5))
+    t.tick(8, at=PLATFORM[0])
+    t.tick(1, keys=L)
+    t.tick(20)
+    t.tick(1, keys=["Left"])
+    t.tick(22, at=TABLE[1])
+    t.tick(4, keys=L)                      # last candle, button released before the animation ends
+    t.tick(20)
+    t.tick(1, keys=hotbar(2))              # pickaxe
+    t.tick(40)
+    t.tick(1, keys=hotbar(5))              # the emptied slot
+    t.tick(12, keys=L)
+    t.tick(10)
+    return t.done()
+
+
+def cursor_candle():
+    t = Timeline("cursor_candle", "Inventory open, Shadow Candle x2 on the cursor: a press with the cursor item places "
+                 "from slot 58; the second press uses the last candle of the cursor stack",
+                 BASE + [(3, SHADOW, 2)])
+    t.tick(3, inv=True)
+    t.tick(1, cursor=[SHADOW, 2], slots=[[3, 0, 0]], at=BENCH[0])
+    t.tick(4)
+    t.tick(3, keys=L)
+    t.tick(18)
+    t.tick(3, keys=L, at=BENCH[1])
+    t.tick(24)
+    t.tick(6, keys=L, at=TABLE[1])
+    t.tick(6)
+    return t.done()
+
+
+def cursor_candle_shift3():
+    sc = cursor_candle()
+    t = Timeline("cursor_candle_shift3", "cursor_candle with three more idle updates first (does the emptied cursor "
+                 "stack disappear a fixed number of updates after the placement, or on a GameUpdateCount phase?)",
+                 BASE + [(3, SHADOW, 2)])
+    t.tick(3, inv=True)
+    t.sc["ticks"] += [dict(x) for x in sc["ticks"]]
+    return t.done()
+
+
+def switch_while_held():
+    t = Timeline("switch_while_held", "Water Candle held on a valid cell; a hotbar key during the animation buffers the "
+                 "change (no renewal, no further candle), a press over an interface gives no target, a held button "
+                 "carried over from the shortsword starts the candle at once",
+                 BASE + [(5, WATER, 9), (4, PEACE, 9)])
+    t.tick(2)
+    t.tick(1, keys=hotbar(6))
+    t.tick(3, at=BENCH[0])
+    t.tick(4, keys=L)
+    t.tick(1, keys=L + hotbar(1))          # buffered change to the shortsword while the candle animation runs
+    t.tick(30, keys=L, at=BENCH[1])        # the shortsword takes over when animation and item time end
+    t.tick(1, keys=L + hotbar(5))          # buffered change to the peace candle during a stab
+    t.tick(40, keys=L, at=TABLE[1])        # held through: the peace candle starts without a new press
+    t.tick(12)
+    t.tick(6, keys=L, ui=True, at=TABLE[0])   # cursor over an interface: no item use
+    t.tick(6, at=TABLE[0])
+    t.tick(3, keys=L, at=TABLE[0])
+    t.tick(18)
+    return t.done()
+
+
+def x_candle_use():
+    # The root session's probe scenario (`.lake/client-caller-integration/scenarios.py`), unchanged timeline and
+    # inventory, without the arena fixture: the target is out of reach and nothing can be placed.
+    t = Timeline("x_candle_use", "client-caller probe x_candle_use re-captured: a fresh press with a cursor Shadow "
+                 "Candle starts the 15-update animation; the target is out of reach",
+                 [(0, SHORTSWORD, 1), (1, PICKAXE, 1), (2, AXE, 1), (3, SHADOW, 1), (4, PEACE, 2), (5, WATER, 3),
+                  (9, DIRT, 50), (12, WOOD, 20), (20, PEACE, 1)], tiles=[])
+    t.tick(3, inv=True)
+    t.tick(1, keys=L, cursor=[SHADOW, 1], slots=[[3, 0, 0]])
+    t.tick(20, keys=L)
+    t.tick(5)
+    return t.done()
+
+
+def tap_then_move():
+    t = Timeline("tap_then_move", "Peace Candle: one tap places; the cursor then rests on another valid empty cell "
+                 "with the button up while the animation is still running and the item time is back to zero "
+                 "(nothing may be placed without controlUseItem); a second tap there places",
+                 BASE + [(4, PEACE, 4)])
+    t.tick(2)
+    t.tick(1, keys=hotbar(5))
+    t.tick(3, at=BENCH[0])
+    t.tick(1, keys=L)
+    t.tick(6)
+    t.tick(12, at=BENCH[1])                # button up, animation 7..0, item time reaches zero at 4
+    t.tick(1, keys=L)
+    t.tick(9)
+    t.tick(8, at=TABLE[1])                 # again with the table
+    t.tick(6)
+    return t.done()
+
+
+def y_pick_candle():
+    t = Timeline("y_pick_candle", "PROBE (expected to differ): a placed Shadow Candle is hit with the Copper Pickaxe "
+                 "until it breaks; the production session's mining path has no candle tile rule",
+                 BASE + [(3, SHADOW, 3)])
+    t.tick(2)
+    t.tick(1, keys=hotbar(4))
+    t.tick(3, at=BENCH[0])
+    t.tick(1, keys=L)
+    t.tick(20)
+    t.tick(1, keys=hotbar(2))              # copper pickaxe
+    t.tick(4)
+    t.tick(70, keys=L)                     # mine the candle cell
+    t.tick(10)
+    return t.done()
+
+
+def y_support_removed():
+    t = Timeline("y_support_removed", "PROBE (expected to differ): a Shadow Candle stands on a fixture platform; the "
+                 "Copper Pickaxe then removes that platform",
+                 BASE + [(3, SHADOW, 3)])
+    t.tick(2)
+    t.tick(1, keys=hotbar(4))
+    t.tick(3, at=PLATFORM[0])
+    t.tick(1, keys=L)
+    t.tick(20)
+    t.tick(1, keys=hotbar(2))
+    t.tick(4, at=(PLATFORM[0][0], PLATFORM[0][1] + 1))
+    t.tick(70, keys=L)                     # mine the platform under the candle
+    t.tick(10)
+    return t.done()
+
+
+def y_right_click():
+    t = Timeline("y_right_click", "PROBE (expected to differ): right click on a placed Water Candle "
+                 "(Player.TileInteractionsUse toggles frameX 0 <-> 18); the host gets the bestiary placeholder that "
+                 "lets LookForTileInteractions run on a dedicated build",
+                 BASE + [(5, WATER, 3)])
+    t.sc["bestiaryPlaceholder"] = True
+    t.tick(2)
+    t.tick(1, keys=hotbar(6))
+    t.tick(3, at=BENCH[0])
+    t.tick(1, keys=L)
+    t.tick(20)
+    t.tick(1, keys=hotbar(1))
+    t.tick(4)
+    t.tick(1, keys=["MouseRight"])         # one right click: off
+    t.tick(12)
+    t.tick(1, keys=["MouseRight"])         # again: on
+    t.tick(12)
+    t.tick(6, keys=["MouseRight"])         # held: one toggle per press
+    t.tick(8)
+    return t.done()
+
+
+def candle_tiles(*cells):
+    """Fixture candles as (x, y, tile, frameX); frameX 18 is a candle switched off."""
+    return [dict(x=x, y=y, type=t, frameX=fx, frameY=0) for (x, y, t, fx) in cells]
+
+
+HAMMER = 196
+
+
+def z_bench_candles():
+    t = Timeline("z_bench_candles", "Root, candle breaking: fixture Shadow and Peace Candles stand on the two cells of "
+                 "the work bench; the Copper Pickaxe breaks the left bench cell (both candles fall inside the bench's "
+                 "cell kills, before the bench item)",
+                 BASE, tiles=ARENA_TILES + candle_tiles((3243, 564, 646, 0), (3244, 564, 372, 0)))
+    t.tick(2)
+    t.tick(1, keys=hotbar(2))
+    t.tick(4, at=(3243, 565))
+    t.tick(50, keys=L)
+    t.tick(45)
+    return t.done()
+
+
+def z_off_and_neighbour():
+    t = Timeline("z_off_and_neighbour", "Root, candle breaking: a switched-off Water Candle and a Peace Candle on the two "
+                 "fixture platforms, a switched-off Shadow Candle on the bench. The pickaxe removes the platform under "
+                 "the Water Candle (the Peace Candle on the neighbour stays), then breaks the Peace Candle, then the "
+                 "switched-off Shadow Candle",
+                 BASE, tiles=ARENA_TILES + candle_tiles((3249, 563, 49, 18), (3250, 563, 372, 0), (3244, 564, 646, 18)))
+    t.tick(2)
+    t.tick(1, keys=hotbar(2))
+    t.tick(4, at=(3249, 564))
+    t.tick(40, keys=L)
+    t.tick(30, at=(3250, 563))
+    t.tick(40, keys=L)
+    t.tick(30, at=(3244, 564))
+    t.tick(40, keys=L)
+    t.tick(40)
+    return t.done()
+
+
+def z_hammer_platform():
+    t = Timeline("z_hammer_platform", "Root, candle breaking: Shadow and Water Candles on the two fixture platforms; "
+                 "the Wooden Hammer pounds the left platform through its whole cycle, then the right one",
+                 BASE + [(4, HAMMER, 1)], tiles=ARENA_TILES + candle_tiles((3249, 563, 646, 0), (3250, 563, 49, 0)))
+    t.tick(2)
+    t.tick(1, keys=hotbar(5))
+    t.tick(4, at=(3249, 564))
+    for _ in range(5):
+        t.tick(1, keys=L)
+        t.tick(42)
+    t.tick(4, at=(3250, 564))
+    for _ in range(5):
+        t.tick(1, keys=L)
+        t.tick(42)
+    return t.done()
+
+
+ALL = dict(z_bench_candles=z_bench_candles, z_off_and_neighbour=z_off_and_neighbour, z_hammer_platform=z_hammer_platform, tap_then_move=tap_then_move, y_pick_candle=y_pick_candle, y_support_removed=y_support_removed, y_right_click=y_right_click, shadow_surfaces=shadow_surfaces, water_hold=water_hold, peace_last_scan=peace_last_scan,
+           cursor_candle=cursor_candle, cursor_candle_shift3=cursor_candle_shift3, switch_while_held=switch_while_held, x_candle_use=x_candle_use)
+
+
+def keys(s, pressed):
+    s.b += bytes([68]) + bstr("Terraria.GameInput.PlayerInput, TerrariaServer") + bstr("Triggers")
+    s.b += bytes([69]) + bstr("Current") + bytes([69]) + bstr("KeyStatus")
+    for k in KEYS:
+        s.callm2("ks", "reg", "set_Item", [("str", k), ("bool", k in pressed)])
+
+
+def player(s, label):
+    for name, kind in PLAYER.items():
+        player_reg(s); regf(s, name); regval(s, f"{label}.{name}", kind)
+    for name in SELECTION:
+        player_reg(s); regf(s, "selectedItemState"); regf(s, name); regval(s, f"{label}.sel.{name}", "i32")
+    player_reg(s); s.callm2(label + ".selectedItem", "reg", "get_selectedItem", [], ret="i32")
+    player_reg(s); s.callm2(label + ".held", "reg", "get_HeldItem", [], ret="reg")
+    regf(s, "type"); regval(s, label + ".heldType", "i32")
+    for zone in ZONES:
+        player_reg(s); s.callm2(f"{label}.{zone}", "reg", "get_" + zone, [], ret="bool")
+    for i in range(44):
+        s.getf_idx(f"{label}.buffType{i}", "player", "buffType", i)
+        s.getf_idx(f"{label}.buffTime{i}", "player", "buffTime", i)
+    s.dumpinv(label + ".inventory")
+    s.mouseitem(label + ".mouseItem")
+    for name, kind in (("blockMouse", "bool"), ("playerInventory", "bool"), ("renderNow", "bool"),
+                       ("renderCount", "i32"), ("mapDelay", "i32")):
+        s.gets(f"{label}.Main.{name}", "Terraria.Main", name, kind)
+    for name in ("tileTargetX", "tileTargetY"):
+        s.gets(f"{label}.{name}", "Terraria.Player", name, "i32")
+
+
+def lighting(s, label):
+    sf2reg(s, "Terraria.Lighting", "_activeEngine"); regf(s, "_state"); regstr(s, label + ".engineState")
+    for name, kind in (("renderNow", "bool"), ("renderCount", "i32"), ("mapDelay", "i32")):
+        s.gets(f"{label}.{name}", "Terraria.Main", name, kind)
+
+    def metrics():
+        s.callm2("_m", "static", "get_SceneMetrics", [], ret="reg", static_type="Terraria.Main")
+    metrics(); s.callm2("_t", "reg", "get_LastScanTime", [], ret="reg"); regstr(s, label + ".lastScanTime")
+    metrics(); s.callm2("_c", "reg", "get_Center", [], ret="reg"); regval(s, label + ".center", "vec2")
+    for zone in ZONES[:3]:
+        metrics(); regf(s, zone); regval(s, f"{label}.{zone}", "bool")
+    for name in ("WaterCandleCount", "PeaceCandleCount", "ShadowCandleCount", "DungeonTileCount"):
+        metrics(); s.callm2(f"{label}.{name}", "reg", "get_" + name, [], ret="i32")
+
+
+def build(world, sc):
+    s = load_world(world)
+    s.setf("Main", "ignoreErrors", "bool", False)
+    s.callstatic("Terraria.Lighting", "Initialize")
+    s.callstatic("Terraria.Main", "ProbeInitUnloadedGoreAssets")
+    x, y = sc["playerTile"]
+    px, py = x * 16 - 2, y * 16 - 42
+    s.setf("player", "position", "vec2", (px, py))
+    s.setf("player", "velocity", "vec2", (0, 0))
+    s.setf("player", "fallStart", "i32", py // 16)
+    s.setf("player", "immune", "bool", True)
+    s.setf("player", "immuneTime", "i32", sc["immuneTime"])
+    for slot, item, stack in sc["inventory"]:
+        s.setinv(slot, item, stack)
+    for cell in sc["tiles"]:
+        set_tile(s, cell)
+    if sc.get("bestiaryPlaceholder"):
+        bestiary_placeholder(s)
+    w, h = sc["screen"]
+    s.setf("Main", "screenWidth", "i32", w)
+    s.setf("Main", "screenHeight", "i32", h)
+    s.setf("Main", "mapEnabled", "bool", True)
+    s.setf("Main", "screenPosition", "vec2", tuple(map(float, sc["ticks"][0]["camera"])))
+    scan(s, "fixture")
+    player_reg(s)
+    s.callm2("fixtureBiomes", "reg", "UpdateBiomes", [])
+    s.setf("Main", "renderNow", "bool", True)
+    sf2reg(s, "Terraria.Main", "_gameUpdateCount"); regstr(s, "guc0")
+    player(s, "start")
+    lighting(s, "start.light")
+    counters(s, "start")
+    region = sc["region"]
+    s.dump2("start.tiles", *region)
+    for i in range(SLOTS):
+        for name, kind in SLOT_FIELDS.items():
+            npc_reg(s, i); regf(s, name); regval(s, f"start.n{i}.{name}", kind)
+    for stream in STREAMS:
+        s.swap(stream)
+        rng(s, f"start.{stream}.")
+    for index, tick in enumerate(sc["ticks"], 1):
+        k = str(index)
+        keys(s, set(tick["keys"]))
+        sets(s, "Terraria.GameInput.PlayerInput", "ScrollWheelDelta", "i32", tick["scrollWheelDelta"])
+        s.setf("Main", "screenPosition", "vec2", tuple(map(float, tick["camera"])))
+        s.setf("Main", "mouseX", "i32", tick["mouse"][0])
+        s.setf("Main", "mouseY", "i32", tick["mouse"][1])
+        s.setf("player", "mouseInterface", "bool", tick["mouseInterface"])
+        s.setf("Main", "playerInventory", "bool", tick["inventoryOpen"])
+        s.setf("Main", "mouseRight", "bool", tick.get("mouseRight", False))
+        s.setf("Main", "mouseRightRelease", "bool", tick.get("mouseRightRelease", False))
+        if tick["changeItem"] is not None:
+            s.setf("player", "changeItem", "i32", tick["changeItem"])
+        for slot, item, stack in tick["slots"]:
+            s.setinv(slot, item, stack)
+        if tick["cursor"] is not None:
+            s.setmouse(*tick["cursor"])
+        s.callstatic("Terraria.NPC", "UpdateProtectedSpawnSlots")
+        s.b += (bytes([84]) + bstr("Terraria.Main, TerrariaServer") + bstr("_gameUpdateCount")
+                + struct.pack("<I", GUC0 + index))
+        s.swap("UpdatePlayers")
+        s.calli("Update", WHO)
+        rng(s, k + ".UpdatePlayers.")
+        player(s, k)
+        counters(s, k)
+        s.dump2(k + ".tiles", *region)
+        s.swap("SpawnNPCs")
+        s.callm("spawn", "maininst", "UpdateWorld_SpawnNPCs", [])
+        s.swap("SpawnNPC")
+        rng(s, k + ".SpawnNPC.")
+        s.swap("UpdateNPCs")
+        s.callm("npc", "maininst", "UpdateWorld_NPCs", [])
+        rng(s, k + ".UpdateNPCs.")
+        for i in range(SLOTS):
+            for name, kind in SLOT_FIELDS.items():
+                npc_reg(s, i); regf(s, name); regval(s, f"{k}.n{i}.{name}", kind)
+        s.swap("UpdateGores")
+        s.callm("gores", "maininst", "UpdateWorld_Gores", [])
+        s.swap("UpdateProjectiles")
+        s.callm("projectiles", "maininst", "UpdateWorld_Projectiles", [])
+        s.swap("UpdateItems")
+        s.callm("worldItems", "maininst", "UpdateWorld_Items", [])
+        s.items(k + ".items")
+        s.swap("UpdateTime")
+        s.callm("time", "maininst", "UpdateWorld_Time", [])
+        rng(s, k + ".UpdateTime.")
+        for d in range(tick["draws"]):
+            s.setf("Main", "screenPosition", "vec2", tuple(map(float, tick["camera"])))
+            s.callm("draw", "maininst", "ProbeDrawLighting", [])
+            lighting(s, f"{k}.draw{d}")
+    return s
+
+
+def capture(run, sc):
+    world = fixture_copy(run, HERE.parent / sc["world"])
+    world_hash = sha(world)
+    host = make_host(run)
+    add_instrumentation(run, host)
+    s = build(world, sc)
+    binary, log = native_process(host, run, s.end())
+    assert sha(world) == world_hash
+    flat = flatten(s.decode(binary))
+    assert flat["guc0"] == str(GUC0), flat["guc0"]
+    region = sc["region"]
+
+    def table(label):
+        return dict(table=[flat[f"{label}.rng{i}"] for i in range(56)], index=flat[f"{label}.cursor"])
+
+    def count(label):
+        return {name: flat[f"{label}.count.{name}"] for name in COUNTERS}
+
+    def player_at(label):
+        out = {name: bits(flat[f"{label}.{name}"]) for name in PLAYER}
+        out["selection"] = {name: flat[f"{label}.sel.{name}"] for name in SELECTION}
+        out["selectedItem"] = flat[label + ".selectedItem"]
+        out["heldType"] = flat[label + ".heldType"]
+        out.update({zone: flat[f"{label}.{zone}"] for zone in ZONES})
+        out["buffType"] = [flat[f"{label}.buffType{i}"] for i in range(44)]
+        out["buffTime"] = [flat[f"{label}.buffTime{i}"] for i in range(44)]
+        out["inventory"] = [list(x) for x in flat[label + ".inventory"]]
+        out["mouseItem"] = list(flat[label + ".mouseItem"])
+        out.update({name: flat[f"{label}.Main.{name}"] for name in ("blockMouse", "playerInventory", "renderNow", "renderCount", "mapDelay")})
+        out["tileTargetX"], out["tileTargetY"] = flat[label + ".tileTargetX"], flat[label + ".tileTargetY"]
+        return out
+
+    def light_at(label):
+        out = {name: flat[f"{label}.{name}"] for name in ("engineState", "renderNow", "renderCount", "mapDelay")}
+        out["lastScanTime"] = int(flat[label + ".lastScanTime"])
+        out["center"] = bits(flat[label + ".center"])
+        out.update({name: flat[f"{label}.{name}"] for name in ZONES[:3] + ("WaterCandleCount", "PeaceCandleCount", "ShadowCandleCount", "DungeonTileCount")})
+        return out
+
+    def slots(label):
+        return [{name: bits(flat[f"{label}.n{i}.{name}"]) for name in SLOT_FIELDS} for i in range(SLOTS)]
+
+    def tiles(label):
+        # Only cells that differ from the start dump are stored per update; the start dump is complete.
+        return cell_rows(flat[label + ".tiles"], region)
+
+    start_tiles = tiles("start")
+    rows = []
+    previous = start_tiles
+    for index, tick in enumerate(sc["ticks"], 1):
+        k = str(index)
+        now = tiles(k)
+        changed = [cell for cell, old in zip(now, previous) if cell != old]
+        previous = now
+        rows.append(dict(tick=index, input=tick, player=player_at(k), count=count(k),
+                         rng={name: table(f"{k}.{name}") for name in STREAMS},
+                         slots=slots(k), items=flat[k + ".items"], tilesChanged=changed,
+                         draws=[light_at(f"{k}.draw{d}") for d in range(tick["draws"])]))
+    report = dict(scenario=sc["name"], description=sc["description"], world=sc["world"], worldSha256=world_hash,
+                  loadSeed=LOAD_SEED, gameUpdateCount0=GUC0, playerTile=sc["playerTile"],
+                  immuneTime=sc["immuneTime"], inventory=sc["inventory"], screen=sc["screen"], tiles=sc["tiles"],
+                  region=region, serverSha256=sha(RESOURCES / "TerrariaServer.exe"),
+                  start=dict(player=player_at("start"), light=light_at("start.light"), slots=slots("start"),
+                             count=count("start"), tiles=start_tiles,
+                             streams={name: table(f"start.{name}") for name in STREAMS}),
+                  rows=rows)
+    exclusive(run / "native.json", json.dumps(report, separators=(",", ":")).encode())
+    last = rows[-1]["count"]
+    print(sc["name"], "ticks", len(rows), "ItemCheck", last["ItemCheck"], "StartUse", last["StartUse"],
+          "CanPlace", last["CanPlace"], "PlaceIt", last["PlaceIt"], "KillTile", last["KillTile"],
+          "sounds", last["PlaceItSound"], "HeldLight", last["HeldLight"], "NewDust", last["NewDust"],
+          "tile changes", sum(len(r["tilesChanged"]) for r in rows))
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("scenario", choices=sorted(ALL))
+    args = p.parse_args()
+    sc = ALL[args.scenario]()
+    with private_run("run-" + args.scenario) as run:
+        print("capturing", run, flush=True)
+        exclusive(run / "scenario.json", json.dumps(sc, indent=1).encode())
+        capture(run, sc)

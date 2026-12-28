@@ -1,0 +1,218 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-town-npc-ai",
+ "module": "Lean4Terria.OriginalTownNpcAI",
+ "time": "2026-11-21T00:04:42",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::AI_007_TownEntities",
+  "Terraria.NPC::FindFrame",
+  "Terraria.WorldGen::OpenDoor",
+  "Terraria.WorldGen::CloseDoor",
+  "Terraria.Main::GetNurseHealCost",
+  "Terraria.Main::NPCChatText_DoNurseHeal",
+  "Terraria.Player::HealEffect"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalTownNpcAI",
+   "path": "Lean4Terria/OriginalTownNpcAI.lean",
+   "sha256": "29e36290ecb5a3bcfb8a5d210a52cb864caee68afee010a0c45efc7bd5bfa51e",
+   "oleanSha256": "864fd2686515295262945d7ef10264b2405290540ac3da6025ec5f90041128ab",
+   "cSha256": "6ce87826b1911042d95302b4c093f13f47e83be2b94d32e6055a2e67927f9869",
+   "objectSha256": "7e8cedbb2138f65ab3e0390d06b5ece0100c33f409a0aedb53b6f96bb35a581f"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-town-npc-ai/builds/b2",
+  "receiptSha256": "4dadd8e957169a8cce530b5ce741ba538a2ea05027f6f04aa817b24f9a53a6ad",
+  "executableSha256": "1f0f9ca51fce93e42951cedd1d9d4d4aab20c972990ff0ccaa49f940d7f4e50e",
+  "linkRspSha256": "2e10e7f91630bee280e1f73aaded771173d247df7cf882a15e209df52e712e85",
+  "units": 11,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 6598624,
+  "linkcheck": {
+   "path": ".lake/original-town-npc-ai/builds/b2/linkcheck.json",
+   "sha256": "fb0a0d2ec817eca88e81bb5fa58d4fa4117b32ff0d6edfb1b4f83d978535a4a3"
+  }
+ },
+ "captures": {
+  ".lake/original-town-npc-ai/captures/main-arm64-20261120-111240": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "83f5bba25586fd2e7e4fbd06e2a7ff396a15e157044adca8de90c33d96e35dea",
+   "records": 168,
+   "probeSourceSha256": "e1792c0d392719978c2d58be6b0d7fe1f2c508addbfae6bc8239e7ab6ebe8c88",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1",
+   "integrityUnchanged": true
+  },
+  ".lake/original-town-npc-ai/captures/extra-arm64-20261120-234357": {
+   "capture": "extra",
+   "arch": "arm64",
+   "corpusSha256": "ae1d28b319e3304927947435f5d65bd678e1844fd1b8d856e9d449ee57a6b1a5",
+   "records": 122,
+   "probeSourceSha256": "a11539526019ec77303aa0a5074a7ec40ec4c962769c76bc5a3755fc5f03c543",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1",
+   "integrityUnchanged": true
+  },
+  ".lake/original-town-npc-ai/captures/main-x86_64-20261120-111535": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "83f5bba25586fd2e7e4fbd06e2a7ff396a15e157044adca8de90c33d96e35dea",
+   "records": 168,
+   "probeSourceSha256": "e1792c0d392719978c2d58be6b0d7fe1f2c508addbfae6bc8239e7ab6ebe8c88",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1",
+   "integrityUnchanged": true
+  },
+  ".lake/original-town-npc-ai/captures/extra-x86_64-20261120-234853": {
+   "capture": "extra",
+   "arch": "x86_64",
+   "corpusSha256": "ae1d28b319e3304927947435f5d65bd678e1844fd1b8d856e9d449ee57a6b1a5",
+   "records": 122,
+   "probeSourceSha256": "a11539526019ec77303aa0a5074a7ec40ec4c962769c76bc5a3755fc5f03c543",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "24a02ac357fb572377638282a528d0d1ceeb6e83e52ec44b89b52ed686b259c1",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": true,
+  "extra": true
+ },
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-town-npc-ai/builds/b2/replay",
+   "args": [
+    ".lake/original-town-npc-ai/captures/main-arm64-20261120-111240/corpus.ndjson",
+    ".lake/original-town-npc-ai/captures/extra-arm64-20261120-234357/corpus.ndjson.gz"
+   ],
+   "expect": "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1",
+   "stdoutLines": [
+    "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 7, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 12 1, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 1, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 5, boundary Lean4Terria.OriginalTownNpcAI.Boundary.hurt 1, frame cases 155, frames 209807, heal paid 9, heal refused 3, survey 1",
+    "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-town-npc-ai/builds/b2/replay",
+   "args": [
+    ".lake/original-town-npc-ai/captures/main-x86_64-20261120-111535/corpus.ndjson",
+    ".lake/original-town-npc-ai/captures/extra-x86_64-20261120-234853/corpus.ndjson.gz"
+   ],
+   "expect": "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1",
+   "stdoutLines": [
+    "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 7, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 12 1, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 1, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 5, boundary Lean4Terria.OriginalTownNpcAI.Boundary.hurt 1, frame cases 155, frames 209807, heal paid 9, heal refused 3, survey 1",
+    "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-town-npc-ai/negatives/n4",
+  "resultsSha256": "77cd4282719441a16e00b7df446b2c3ae543bc3ab9004ee84dbcd50920400362",
+  "total": 67,
+  "DETECTED": 64,
+  "SURVIVED": 2,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 1,
+  "equivalent": {
+   "walk-overspeed-x-only": {
+    "why": "inside `if velocity.y == 0` the only binary32 values equal to zero are +0/-0, and ±0 * 0.8f keeps the bits, so dropping `* 0.8` on y stores the same state (IL_26bb: guard velocity.Y != 0f, then Vector2 * 0.8f)",
+    "check": "/usr/bin/python3 -I checks/overspeed_vy_zero.py"
+   },
+   "walk-turn-localAI3": {
+    "why": "dead store: the turn at the remembered x stores localAI[3] = V_78 (180) and the next statement (IL_2a90 → IL_2ad6, not drowning) overwrites localAI[3] = -1f; the drowning path (V_70) is the liquid boundary in the formal walk state, so 180 is never read",
+    "check": "/usr/bin/python3 -I checks/localAI3_dead_store.py"
+   }
+  },
+  "holes": {
+   "danger-range-200": "UNREACHABLE in scope. AI_007 IL_13b2..13d1: V_19 = 200f only when NPCID.Sets.DangerDetectRange[type] == -1. The formal update accepts only townNPC && aiStyle == 7 && !unsupportedType; per the native table (survey of all 4 captures) and SetDefaults of every id (leafkit NPC export), the only townNPC aiStyle-7 id with -1 is 37 (Old Man), which is unsupportedType; every accepted type (17 18 19 20 22 38 107 108 178 207 208 209 227 228 229 353 550 588) has its own range. Evidence: checks/danger_range_default_unreachable.py (+ .out)."
+  }
+ },
+ "scanNotes": {
+  "comment-marker": {
+   "count": 6,
+   "first": [
+    "Lean4Terria/OriginalTownNpcAI.lean:28: ## Boundaries (`Stop.boundary`; the caller must then run the original for this frame)",
+    "Lean4Terria/OriginalTownNpcAI.lean:77: - `TileID.Sets.IgnoredByNpcStepUp` (`Collision.StepUp`, special checks mode 1).",
+    "Lean4Terria/OriginalTownNpcAI.lean:507: - `Collision.EmptyTile(x, y, ignoreTiles)`.",
+    "Lean4Terria/OriginalTownNpcAI.lean:519: kills tiles and is a boundary).",
+    "Lean4Terria/OriginalTownNpcAI.lean:623: - `NPC.AI_007_TryForcingSitting(floorX, floorY)` (types 638, 656 and town slimes are unsupported).",
+    "Lean4Terria/OriginalTownNpcAI.lean:1640: not modelled."
+   ]
+  },
+  "Float64": {
+   "count": 9,
+   "first": [
+    "Lean4Terria/OriginalTownNpcAI.lean:208: frameCounter : Float := 0",
+    "Lean4Terria/OriginalTownNpcAI.lean:448: let tt (x y : Float) : Int × Int := (x.toInt32.toInt >>> 4, y.toInt32.toInt >>> 4)",
+    "Lean4Terria/OriginalTownNpcAI.lean:1300: private def fmod (a b : Float) : Float := a - (a / b).floor * b",
+    "Lean4Terria/OriginalTownNpcAI.lean:1376: let ladder : List (Float × Int) := [(10, 0), (16, top - 5), (22, top - 4), (28, top - 5), (34, top - 4), (40, top - 5)]",
+    "Lean4Terria/OriginalTownNpcAI.lean:1377: let ladder2 : List (Float × Int) := [(70, top - 4), (76, top - 5), (82, top - 4), (88, top - 5), (94, top - 4), (100, top - 5)]",
+    "Lean4Terria/OriginalTownNpcAI.lean:1378: let ladder3 : List (Float × Int) := [(130, top - 4), (136, top - 5), (142, top - 4), (148, top - 5), (154, top - 4), (160, top - 5)]",
+    "Lean4Terria/OriginalTownNpcAI.lean:1379: let pick (l : List (Float × Int)) : Option Int := (l.find? (fun (lim, _) => fc < lim)).map (·.2)",
+    "Lean4Terria/OriginalTownNpcAI.lean:1396: let speed : Float := 6"
+   ]
+  }
+ },
+ "scope": "NPC.UpdateNPC for ordinary town NPCs (AI_007_TownEntities non-attack states incl. doors, chairs, teleport home, danger flight, chats; town FindFrame; town UpdateCollision), WorldGen.OpenDoor/CloseDoor, Shop button table, Nurse heal (GetNurseHealCost, NPCChatText_DoNurseHeal, BuyItem, DelBuff, HealEffect); frame-by-frame vs the original on declared towns",
+ "limits": [
+  "attack states 10/12/13/14/15/24, emote picks, party dance, shimmer: typed boundaries (the replay checks the original enters the same attack state in that frame)",
+  "town pets, slimes, critters and special types (unsupportedType) are not transcribed",
+  "liquids, buffs, multiplayer, tall gates, pressure plates, conveyor belts are boundaries or preconditions",
+  "WorldGen.TileFrame block reframing after a door change is reported as an Effect, not modelled",
+  "FindFrame frame height is 1 in the captures (Main.dedServ = true headless); the client height is a World input",
+  "hostile NPCs stay still in the cases (only town slots are updated)",
+  "the targeted corpus `extra` (gen_extra.py, 122 cases) adds sloped / half tiles (tile column 7) and an initial NPC breath to the probe; the main corpus was captured before those probe additions and does not use them"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "arm64",
+    "exe": ".lake/original-town-npc-ai/builds/b2/replay",
+    "args": [
+     ".lake/original-town-npc-ai/captures/main-arm64-20261120-111240/corpus.ndjson",
+     ".lake/original-town-npc-ai/captures/extra-arm64-20261120-234357/corpus.ndjson.gz"
+    ],
+    "expect": "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1"
+   },
+   {
+    "name": "x86_64",
+    "exe": ".lake/original-town-npc-ai/builds/b2/replay",
+    "args": [
+     ".lake/original-town-npc-ai/captures/main-x86_64-20261120-111535/corpus.ndjson",
+     ".lake/original-town-npc-ai/captures/extra-x86_64-20261120-234853/corpus.ndjson.gz"
+    ],
+    "expect": "PASS boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 10 4, boundary Lean4Terria.OriginalTownNpcAI.Boundary.attack 15 14, boundary Lean4Terria.OriginalTownNpcAI.Boundary.emote 40, frame cases 114, frames 68678, heal paid 7, survey 1"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-town-npc-ai/negatives/n4/results.json"
+  }
+ }
+}

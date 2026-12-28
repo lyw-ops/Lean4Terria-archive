@@ -1,0 +1,148 @@
+{
+ "leaf": "OriginalAccessoryMovement.frame: the local player's Player.Update(0) movement-accessory slice on dry ground, bit-compared per frame with the real Player.Update in the shipped Mono (TrajProbe)",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalAccessoryMovement"
+ ],
+ "sources": {},
+ "driver": "ReplayTraj.lean",
+ "probe": "TrajProbe.cs",
+ "patch": null,
+ "captures": [],
+ "replay": [
+  {
+   "name": "traj-20261127-arm64",
+   "args": [
+    "{leaf}/captures/traj-arm64-dyscbm8j/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261127-x86_64",
+   "args": [
+    "{leaf}/captures/traj-x86_64-sn0l3bti/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261126-arm64",
+   "args": [
+    "{leaf}/captures/traj-arm64-pn0majn3/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261126-x86_64",
+   "args": [
+    "{leaf}/captures/traj-x86_64-zf_3gjw1/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261124-arm64",
+   "args": [
+    "{leaf}/captures/traj-arm64-bi0woftv/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261124-x86_64",
+   "args": [
+    "{leaf}/captures/traj-x86_64-xi6qv38l/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261123-arm64",
+   "args": [
+    "{leaf}/captures/traj-arm64-9q1wdh1n/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261123-x86_64",
+   "args": [
+    "{leaf}/captures/traj-x86_64-47rxab0r/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261121-arm64",
+   "args": [
+    "{leaf}/captures/traj-arm64-a84mwq6_/corpus.txt",
+    "3"
+   ]
+  },
+  {
+   "name": "traj-20261121-x86_64",
+   "args": [
+    "{leaf}/captures/traj-x86_64-t44t1fdg/corpus.txt",
+    "3"
+   ]
+  }
+ ],
+ "negatives": "negatives.json",
+ "link": "shared",
+ "equivalent": {
+  "refresh-autojump-dropped": {
+   "why": "ResetEffects clears justJumped and the start-jump block of JumpMovement sets it only under sliding || vy == 0, which already refreshes the double jumps, so (autoJump && justJumped) adds nothing (Root review 2026-11-20 accepted)"
+  },
+  "wallslide-epsilon": {
+   "why": "-g + 1E-05f and -g + nextafter(1E-05f) are bit-identical for every float32 g in [0.0625, 1) (exhaustive, checks/wallslide_epsilon.py)",
+   "check": "/usr/bin/python3 -I checks/wallslide_epsilon.py"
+  }
+ },
+ "holes": {
+  "ceiling-stop-0.02": "UNREACHABLE in scope (Root decision 2026-11-20: accepted, not extended to slopes). Update IL_8d5d reads Collision.up and then stores velocity.Y = 0.01 (IL_8d6a). Between Player.SlopingCollision (IL_8c6b) and IL_8d5d only StepConveyorBelt runs and nothing stores Collision.up. Player.SlopingCollision -> Collision.SlopeCollision always ends with TileCollision(position, V_4 - position) (IL_067c) whose first instruction clears Collision.up (IL_0001) and which sets it only on an upward-moving scan (IL_0619); without slope tiles V_4 == position, so that velocity is 0 and up stays false (SlopeCollision itself clears it again at IL_0706). Native ceiling hits (scenario 5, y = tile bottom + 0.01, jump 0) are reproduced; the 0.01 stop needs slope tiles. Evidence: checks/ceiling_stop_unreachable.py (+ .out)."
+ },
+ "scanAllow": {
+  "Float64": [
+   "vy\\.toFloat\\s*[<>]\\s*-?0\\.5",
+   "let height \\(factor : Float\\) : Int := \\(Float\\.ofInt p\\.jumpHeight \\* factor\\)\\.toInt32\\.toInt"
+  ]
+ },
+ "originalMethods": [
+  "Terraria.Player::Update(int)",
+  "Terraria.Player::ResizeHitbox",
+  "Terraria.Player::UpdateJumpHeight",
+  "Terraria.Player::RefreshDoubleJumps",
+  "Terraria.Player::JumpMovement",
+  "Terraria.Player::CancelAllJumpVisualEffects",
+  "Terraria.Player::DashMovement",
+  "Terraria.Player::DoCommonDashHandle",
+  "Terraria.Player::WallslideMovement",
+  "Terraria.Player::DoubleJumpVisuals",
+  "Terraria.Player::BordersMovement",
+  "Terraria.Player::UpdateMiscCounter",
+  "Terraria.Player::ApplyEquipFunctional",
+  "Terraria.Collision::StepConveyorBelt"
+ ],
+ "scope": "local player, dry ground, gravity direction 1, controls given, no mount/wings/rocket boots/carpet/grapple/liquid/ice/sand/sticky tiles/NPC contact, Main.windPhysics off; 31 movement accessories (jumps: Cloud/Sandstorm/Blizzard/Fart/Sail, balloons, horseshoe, boots, claws/spikes/tiger gear, frog leg, Tabi/Master Ninja Gear/Shield of Cthulhu dashes); full blocks only (no slopes, platforms, conveyors); every frame compares the whole movement state bit for bit incl. the float round trips of ResizeHitbox and StepConveyorBelt (no refusal of any frame)",
+ "limits": [
+  "slope tiles are out of scope: the 0.01 ceiling stop of Update IL_8d5d is only reachable there (hole ceiling-stop-0.02)",
+  "Shield of Cthulhu NPC bounce, dash types other than 0/1/2, rocket boots, items outside the 31 are an explicit OutOfScope",
+  "visual-only effects (dust, gore, sounds, runSoundDelay) are not modelled",
+  "start-9 cases inject gfxOffY and a hitbox height just above the 2^10 binade as the probe's initial state (recorded in the C line); the other scenarios reach their states by play",
+  "the corpora are byte-identical across arm64 and x86_64 (Rosetta) for every seed"
+ ],
+ "evidence": [
+  "NOTES.md",
+  "TrajProbe.cs",
+  "MicroProbe.cs",
+  "capture_traj.py",
+  "safeio.py",
+  "wrap_captures.py",
+  "mknegatives.py",
+  "negatives.py",
+  "WIP-CHECKPOINT.md",
+  "checks/wallslide_epsilon.py",
+  "checks/ceiling_stop_unreachable.py",
+  "checks/ceiling_stop_unreachable.out",
+  "upd.flat",
+  "SlopeCollision.flat",
+  "SlopingCollision.flat",
+  "TileCollision.flat",
+  "StepConveyorBelt.flat",
+  "DryCollision.flat"
+ ]
+}

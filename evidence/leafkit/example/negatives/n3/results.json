@@ -1,0 +1,324 @@
+{
+ "schema": "leafkit/1",
+ "run": "n3",
+ "seconds": 5,
+ "formal": {
+  "LeafkitExample.Utils": "a97c102975cafa184469c5ce40f07ce7f33a536674b462e4d00d5623e45b4f6e"
+ },
+ "corpora": {
+  "arm64": {
+   "args": [
+    ".lake/leafkit/example/captures/utils-arm64-20261120-122056/corpus.ndjson.gz"
+   ],
+   "sha256": {
+    ".lake/leafkit/example/captures/utils-arm64-20261120-122056/corpus.ndjson.gz": "a1aa03174da7878c196a2cf592ca405942678dfd5a72cfbfdee24a058a12fb49"
+   }
+  },
+  "x86_64": {
+   "args": [
+    ".lake/leafkit/example/captures/utils-x86_64-20261120-122101/corpus.ndjson.gz"
+   ],
+   "sha256": {
+    ".lake/leafkit/example/captures/utils-x86_64-20261120-122101/corpus.ndjson.gz": "a4e38b7919df39ad449ede8bc02771bc2dcf141e8858c89bb0f99258295c96ef"
+   }
+  }
+ },
+ "counts": {
+  "total": 15,
+  "DETECTED": 14,
+  "SURVIVED": 1,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0
+ },
+ "results": [
+  {
+   "name": "clamp-min-first",
+   "module": "LeafkitExample.Utils",
+   "kind": "order",
+   "why": "min > max must return max",
+   "mutantSha256": "0fb281471d410d4b5933f6d4a5c95ee7c01d401cac76fa2d21c63af64b235b0a",
+   "executableSha256": "5bb05e25a4b38de680556a252dbc244a5298974881fb6330c8a0dbb098b43246",
+   "receiptSha256": "3113930842e8fafea033f6085000f118a86aed2df3cdff9fb78616941bd75fa8",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 0: clampInt Lean 11 native 4; input {\"hi\":4,\"lo\":11,\"m\":\"clampInt\",\"v\":10}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 0: clampInt Lean 11 native 4; input {\"hi\":4,\"lo\":11,\"m\":\"clampInt\",\"v\":10}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "clamp-ge-max",
+   "module": "LeafkitExample.Utils",
+   "kind": "boundary",
+   "why": "",
+   "mutantSha256": "f1a8ce627937a0f2f86d4196e44745bc3a62c9a9a0785a252763d26c8af2334e",
+   "executableSha256": "315d020f0e9b5b009dbb7002ec5ed72be1217fdc84ab99f6c1e427f9d2476ee7",
+   "receiptSha256": "556006fa979e53f689aa4f799427eee3f7994ca146be5b5160255fe6c7591ccd",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 14: clampInt Lean 1 native 7; input {\"hi\":1,\"lo\":7,\"m\":\"clampInt\",\"v\":1}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 14: clampInt Lean 1 native 7; input {\"hi\":1,\"lo\":7,\"m\":\"clampInt\",\"v\":1}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "single-plain-compare",
+   "module": "LeafkitExample.Utils",
+   "kind": "NaN order",
+   "why": "CompareTo puts NaN below everything",
+   "mutantSha256": "aac6d87798a88d511a18163a7a38a7620c11411346a3a5360e8cdcee1fb54a66",
+   "executableSha256": "6d967166a6e36b0aedd778261626de78ae96d638d74fc0f001e9c76a1d8ca031",
+   "receiptSha256": "893697090fa2aa5f8483eb4103a9133ef719d402300c90b941c904a1d3491ef1",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 1505: clampSingle Lean 2143289344 native 3239025911; input {\"hi\":1065353216,\"lo\":3239025911,\"m\":\"clampSingle\",\"v\":2143289344}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 1505: clampSingle Lean 2143289344 native 3239025911; input {\"hi\":1065353216,\"lo\":3239025911,\"m\":\"clampSingle\",\"v\":2143289344}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "single-nan-equal-wrong",
+   "module": "LeafkitExample.Utils",
+   "kind": "NaN",
+   "why": "",
+   "mutantSha256": "a611878ac0f3fb2225a877f392877929e55b16e54b218d45c2156bf8b7b17f88",
+   "executableSha256": "6ed10082eeb4615cd0e4157437d751d59b3ae16485e225b98247f691036c63c5",
+   "receiptSha256": "3f215a15ec221d1bb64a763b25c7854375861945c38f0bce4e2f2c983fae8e86",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 1505: clampSingle Lean 2143289344 native 3239025911; input {\"hi\":1065353216,\"lo\":3239025911,\"m\":\"clampSingle\",\"v\":2143289344}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 1505: clampSingle Lean 2143289344 native 3239025911; input {\"hi\":1065353216,\"lo\":3239025911,\"m\":\"clampSingle\",\"v\":2143289344}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-le-branch",
+   "module": "LeafkitExample.Utils",
+   "kind": "boundary",
+   "why": "from == to takes the descending branch",
+   "mutantSha256": "1dd857e2e539a043fa14a2c612dc004b9fadbd8ccbcbbcf24a16ad881985ed2a",
+   "executableSha256": "bd6bad5393101a1ebf65518daa29e7c1cb67b9de2b3dea31e584a0b9af2fa0c0",
+   "receiptSha256": "2288019c1c3007b06cad68342c2c0214a257c9eed0a19eee9ad953173632464f",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 3042: lerp Lean 0 native 1065353216; input {\"c\":true,\"from\":1010446919,\"m\":\"lerp\",\"t\":979715987,\"to\":1010446919}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 3042: lerp Lean 0 native 1065353216; input {\"c\":true,\"from\":1010446919,\"m\":\"lerp\",\"t\":979715987,\"to\":1010446919}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-ignore-clamped",
+   "module": "LeafkitExample.Utils",
+   "kind": "flag",
+   "why": "",
+   "mutantSha256": "01fb8108718567682e61ae06b124320ad0777c482717195b9d438d1bfa6329be",
+   "executableSha256": "7f905542f33be33899013dadc51a1a1efb6f2470f8320d89b6a45dff8369ae35",
+   "receiptSha256": "ef96d2fb0285bd7b07e3b34fb7ec604ba8553922efd5f97deba2f98060f8ffaa",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 3016: lerp Lean 0 native 3159587673; input {\"c\":false,\"from\":1077936128,\"m\":\"lerp\",\"t\":2171986188,\"to\":1131113161}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 3016: lerp Lean 0 native 3159587673; input {\"c\":false,\"from\":1077936128,\"m\":\"lerp\",\"t\":2171986188,\"to\":1131113161}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-desc-swapped",
+   "module": "LeafkitExample.Utils",
+   "kind": "constant",
+   "why": "",
+   "mutantSha256": "cfdc62d1bf3204112437c5f46aa029be56fdfaf31ffb72c623612d7fc42024f3",
+   "executableSha256": "521b680e52bdf4e4b3bbe8b151d32f77bfff2526dd8979279f034f08da5728ef",
+   "receiptSha256": "1d19160c85d6d0c5f36f77197819e98f38366d3a5a5899274db09f6054561a7f",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 3002: lerp Lean 0 native 1065353216; input {\"c\":true,\"from\":1119812574,\"m\":\"lerp\",\"t\":1073968994,\"to\":1077936128}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 3002: lerp Lean 0 native 1065353216; input {\"c\":true,\"from\":1119812574,\"m\":\"lerp\",\"t\":1073968994,\"to\":1077936128}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-reciprocal",
+   "module": "LeafkitExample.Utils",
+   "kind": "rounding",
+   "why": "",
+   "mutantSha256": "0ecb6b21fb71da75d42817f2fd672380bf83c603ad47fd9f56cc7b0a5ebb6584",
+   "executableSha256": "6ac594c032bb6be801f0606b8677410de004726bb97ab419fcf979d9e897d9fd",
+   "receiptSha256": "7d6393a4d5aa4ffd2f986e5d52ee789160ce8f15c8f7cb38385cdf425d9f9ea9",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 3003: lerp Lean 1065353215 native 1065353216; input {\"c\":true,\"from\":1099691392,\"m\":\"lerp\",\"t\":1092616192,\"to\":1092616192}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 3003: lerp Lean 1065353215 native 1065353216; input {\"c\":true,\"from\":1099691392,\"m\":\"lerp\",\"t\":1092616192,\"to\":1092616192}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-in-double",
+   "module": "LeafkitExample.Utils",
+   "kind": "precision (expected equivalent)",
+   "why": "",
+   "mutantSha256": "488a9fcdce033c4a351e2f565d137a429923ca88bb1ea2f1a59d65a46c5f5486",
+   "executableSha256": "df32231b2e534b5add008eef3abf2e30964b8a230c3480657134d0b2926bc06c",
+   "receiptSha256": "8fa7777ffb4da59863c4b3d3cb502a638338da8bee2d83be27297de0fbdb7af3",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 0,
+     "first": ""
+    },
+    {
+     "replay": "x86_64",
+     "rc": 0,
+     "first": ""
+    }
+   ],
+   "executableKept": true,
+   "status": "SURVIVED"
+  },
+  {
+   "name": "compare-nan-above",
+   "module": "LeafkitExample.Utils",
+   "kind": "float NaN",
+   "why": "NaN sorted above numbers (CompareTo puts it below)",
+   "mutantSha256": "5a51542eac56d2eb08750f4102ec78f9aaeba3645237ce28dd88f04bb912c9f8",
+   "executableSha256": "4ab0c312b6f0eb25403ae22c0ec308ba7940c4bda492958e6a37c03417f6b59f",
+   "receiptSha256": "a8eaf090cc840548d05c5c4de6bb785a141afeae54177e16eedfbd88fa7709c8",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 1505: clampSingle Lean 1065353216 native 3239025911; input {\"hi\":1065353216,\"lo\":3239025911,\"m\":\"clampSingle\",\"v\":2143289344}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 1505: clampSingle Lean 1065353216 native 3239025911; input {\"hi\":1065353216,\"lo\":3239025911,\"m\":\"clampSingle\",\"v\":2143289344}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "compare-signed-zero",
+   "module": "LeafkitExample.Utils",
+   "kind": "float compare",
+   "why": "-0 and +0 compared by bits instead of IEEE equality",
+   "mutantSha256": "3f11294f54ec67b841292a52e9ca2e260c18eacafbde6ad96c2b8c94c111c4eb",
+   "executableSha256": "980fc6a7612d145e32175287ea56b3d8b37f2d0cc8d7fdc0f8ff9c6585afda2d",
+   "receiptSha256": "63859ee379afc4272c2e74b0431f6325735e06d926e1e212e6d2649b558a9e65",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 1532: clampSingle Lean 2147483648 native 1161875868; input {\"hi\":2147483648,\"lo\":1161875868,\"m\":\"clampSingle\",\"v\":0}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 1532: clampSingle Lean 2147483648 native 1161875868; input {\"hi\":2147483648,\"lo\":1161875868,\"m\":\"clampSingle\",\"v\":0}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "clamp-int-unsigned",
+   "module": "LeafkitExample.Utils",
+   "kind": "arith",
+   "why": "unsigned comparison of Int32 (wrong IL opcode cgt.un)",
+   "mutantSha256": "d6e767bff9e985dcc0644a2746536d5fa5fd0e82f2e55f2628aa61b6a74fdb80",
+   "executableSha256": "aae0aa01ee09fb9a67d5df92ad3501867623d89122e62191e3ffd54a20ce6ae8",
+   "receiptSha256": "16e005c3668e41643ddffd5b045d8abcad41165d1c13ba99cfff1c07980b8534",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 2: clampInt Lean 0 native -10; input {\"hi\":0,\"lo\":-10,\"m\":\"clampInt\",\"v\":-31}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 2: clampInt Lean 0 native -10; input {\"hi\":0,\"lo\":-10,\"m\":\"clampInt\",\"v\":-31}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-no-first-guard",
+   "module": "LeafkitExample.Utils",
+   "kind": "branch",
+   "why": "early return for t < from dropped",
+   "mutantSha256": "e5b391e49f1bc1aa4e3b281393127d7fbd76b6a22c87bbe85cd19b5ed41134dd",
+   "executableSha256": "3486b49bd6654613ac6cf5cc8e4777696a7c8cc731afe096901c394d8ad97e42",
+   "receiptSha256": "966269ac27e2c5bbc6ae85a4d5d959b77ed574de5123aa4d563d5bcf25381304",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 3004: lerp Lean 3216323230 native 0; input {\"c\":true,\"from\":1100480512,\"m\":\"lerp\",\"t\":3218697703,\"to\":1107721390}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 3004: lerp Lean 3216323230 native 0; input {\"c\":true,\"from\":1100480512,\"m\":\"lerp\",\"t\":3218697703,\"to\":1107721390}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "clamp-int-min-plus-one",
+   "module": "LeafkitExample.Utils",
+   "kind": "constant",
+   "why": "off-by-one constant on the min return",
+   "mutantSha256": "2692fa6a1521802bc728c709610ae2928f2d060c320946a7a5ec8febe83b035f",
+   "executableSha256": "aa1b6e4449b1a215e4aa8212d6c689715e72950626dac79c95e5a01610ae43a5",
+   "receiptSha256": "92ff41014489200185154c167b1fbf654815bf2ddc51e8a7b00d3e7f9acc8c31",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 2: clampInt Lean -9 native -10; input {\"hi\":0,\"lo\":-10,\"m\":\"clampInt\",\"v\":-31}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 2: clampInt Lean -9 native -10; input {\"hi\":0,\"lo\":-10,\"m\":\"clampInt\",\"v\":-31}",
+   "executableKept": true,
+   "status": "DETECTED"
+  },
+  {
+   "name": "lerp-split-division",
+   "module": "LeafkitExample.Utils",
+   "kind": "arith float rounding",
+   "why": "distributes the division: two roundings instead of one",
+   "mutantSha256": "5273d99645d29f176ed61b432b4d313a7f41ebb7a0fd13bfc77bdf5ab3153363",
+   "executableSha256": "6e1780337f5cc1e8c743bafb3fda4d278092947f94486bdb5a031df361c893bd",
+   "receiptSha256": "15b93bd36c8ee2180db0c7a8c3c3bb69b3b5e6b4b44063e72cda6167ca18789b",
+   "runs": [
+    {
+     "replay": "arm64",
+     "rc": 1,
+     "first": "FIRST MISMATCH record 3010: lerp Lean 1055263590 native 1055263591; input {\"c\":false,\"from\":1116226498,\"m\":\"lerp\",\"t\":1094713344,\"to\":3261280795}"
+    }
+   ],
+   "first": "FIRST MISMATCH record 3010: lerp Lean 1055263590 native 1055263591; input {\"c\":false,\"from\":1116226498,\"m\":\"lerp\",\"t\":1094713344,\"to\":3261280795}",
+   "executableKept": true,
+   "status": "DETECTED"
+  }
+ ]
+}

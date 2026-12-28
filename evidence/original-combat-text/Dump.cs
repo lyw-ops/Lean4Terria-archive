@@ -1,0 +1,11 @@
+using System;using System.IO;using System.Linq;using Mono.Cecil;using System.Security.Cryptography;using System.Text.Json;
+static class Dump {
+ static void Save(string dir,TypeDefinition t,MethodDefinition m){using var w=new StreamWriter(Path.Combine(dir,t.Name+"."+m.Name+"-"+m.MetadataToken.ToInt32()+".il"));w.WriteLine(m.FullName);if(!m.HasBody)return;foreach(var v in m.Body.Variables)w.WriteLine("LOCAL "+v.Index+" "+v.VariableType.FullName);foreach(var i in m.Body.Instructions)w.WriteLine(i);}
+ static void Main(string[] a){var dir=a[1];using var game=ModuleDefinition.ReadModule(a[0]);var resources=game.Resources.OfType<EmbeddedResource>().Where(r=>r.Name.IndexOf("ReLogic",StringComparison.OrdinalIgnoreCase)>=0).Select(r=>{var bytes=r.GetResourceData();File.WriteAllBytes(Path.Combine(dir,"embedded-"+r.Name.Replace("/","_")),bytes);return new{name=r.Name,length=bytes.Length,sha256=Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant()};}).ToArray();File.WriteAllText(Path.Combine(dir,"relogic-embedded-provenance.json"),JsonSerializer.Serialize(resources));foreach(var t in game.GetTypes()){
+  if(t.FullName=="Terraria.CombatText"){using var w=new StreamWriter(Path.Combine(dir,"CombatText.fields"));foreach(var f in t.Fields)w.WriteLine(f.FullName);foreach(var m in t.Methods)Save(dir,t,m);}
+  if(t.FullName=="Terraria.Main")foreach(var m in t.Methods.Where(m=>m.HasBody&&(m.Name.Contains("CombatText")||m.Body.Instructions.Any(i=>i.Operand is FieldReference fr&&fr.DeclaringType.FullName=="Terraria.Main"&&fr.Name=="combatText")||m.Body.Instructions.Any(i=>i.Operand is MethodReference mr&&mr.DeclaringType.FullName=="Terraria.CombatText"&&(mr.Name=="UpdateCombatText"||mr.Name=="UpdateWorld_FloatingText")))))Save(dir,t,m);
+ }
+ using var re=ModuleDefinition.ReadModule(Path.Combine(Path.GetDirectoryName(a[0]),"ReLogic.dll"));foreach(var t in re.GetTypes().Where(t=>new[]{"ReLogic.Graphics.DynamicSpriteFont","ReLogic.Graphics.FontPage"}.Contains(t.FullName))){using var w=new StreamWriter(Path.Combine(dir,t.Name+".metadata"));foreach(var f in t.Fields)w.WriteLine(f.FullName);foreach(var m in t.Methods){w.WriteLine(m.FullName);if(m.Name.Contains("Draw")||m.Name.Contains("Measure")||m.Name==".ctor")Save(dir,t,m);}}
+ Console.WriteLine("dumped original CombatText + draw/caller/font CIL");
+ }
+}

@@ -1,0 +1,4 @@
+75b8ea884cddae97e24c20cd45f815f2de25340a5fb397b59b17aa30d1db76b9  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/stone-plays-dig/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+8dab04e0056aa35dd68c5200d76d66006e56bf2bdce45fcf5560f85d8ef324dd  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/stone-plays-dig/OriginalTileHitEffects.olean
+51f17cf86a62a6e138fe68f6d221a6fa24f69cf814d911296a5661d0b4d1a017  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/stone-plays-dig/prefixreplay

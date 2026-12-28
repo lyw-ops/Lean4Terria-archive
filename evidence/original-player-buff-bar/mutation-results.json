@@ -1,0 +1,32 @@
+[
+  {
+    "name": "wrong-row-stride",
+    "detected": true,
+    "firstDifference": "uncaught exception: cancel-2/53: sprite 4: destinationX: Lean 1116733440, native 1116471296"
+  },
+  {
+    "name": "draw-with-updated-alpha",
+    "detected": true,
+    "firstDifference": "uncaught exception: hover-2/3: alpha: Lean #[1055286886, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165,"
+  },
+  {
+    "name": "cancel-debuff",
+    "detected": true,
+    "firstDifference": "uncaught exception: cancel-2/56: alpha: Lean #[1061997774, 1059481190, 1059481190, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165,"
+  },
+  {
+    "name": "inclusive-hover-border",
+    "detected": true,
+    "firstDifference": "uncaught exception: edges/385: alpha: Lean #[1056964608, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165, 1053609165,"
+  },
+  {
+    "name": "compact-final-slot",
+    "detected": true,
+    "firstDifference": "uncaught exception: last-retained/393: buff slots: Lean (#[23, 24, 48, 2, 23, 24, 48, 2, 23, 24, 48, 2, 23, 24, 48, 2, 23, 24, 48, 2, 23, 24, 48, 2, 23, 24, 48, 2, 23, 24, 48,"
+  },
+  {
+    "name": "wrong-tooltip-margin",
+    "detected": true,
+    "firstDifference": "uncaught exception: hover-2/17: sprite 4: destinationX: Lean 1146798080, native 1147060224"
+  }
+]

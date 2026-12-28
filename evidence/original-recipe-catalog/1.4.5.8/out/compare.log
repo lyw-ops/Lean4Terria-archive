@@ -1,0 +1,18 @@
+catalog              PASS  3603 recipes, 34 groups, 3603 quick lookups; mismatches []
+empty                 PASS     0 available  owned  34 keys  sources 0  adjTile  7  +envAt(world)
+hand_wood             PASS     2 available  owned  35 keys  sources 0  adjTile  7  +envAt(world)
+shared_stack          PASS     3 available  owned  36 keys  sources 0  adjTile  7  +envAt(world)
+early_stations        PASS    94 available  owned  50 keys  sources 0  adjTile 11
+inherited_stations    PASS    68 available  owned  50 keys  sources 0  adjTile 14
+dressers              PASS    38 available  owned  37 keys  sources 2  adjTile  6
+dressers_nearby_off   PASS     0 available  owned  34 keys  sources 0  adjTile  6
+banks_open_chest      PASS    21 available  owned  40 keys  sources 5  adjTile  7
+multi_ingredient      PASS     1 available  owned  57 keys  sources 0  adjTile  8
+groups                PASS    36 available  owned  41 keys  sources 0  adjTile 11
+conditions_missing    PASS    28 available  owned  50 keys  sources 2  adjTile 12
+conditions_met        PASS    51 available  owned  50 keys  sources 2  adjTile 12
+water_tile_low_liquid PASS    40 available  owned  50 keys  sources 2  adjTile 13
+massive               PASS  2059 available  owned 172 keys  sources 2  adjTile 41
+guide_wood            PASS   135 available  owned   0 keys  sources 0  adjTile  7  +envAt(world)
+guide_lead_bar        PASS   184 available  owned   0 keys  sources 0  adjTile  7  +envAt(world)
+16/16 scenarios match

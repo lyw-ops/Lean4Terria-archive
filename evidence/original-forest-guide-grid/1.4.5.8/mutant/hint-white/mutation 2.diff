@@ -1,0 +1,4 @@
+798c798
+<   sp := sp ++ (← shadowText cat.mouseText cat.searchHint tb.x (tb.y - 2 * 0.8) ⟨128, 128, 128, 255⟩ 1.5 0.8)
+---
+>   sp := sp ++ (← shadowText cat.mouseText cat.searchHint tb.x (tb.y - 2 * 0.8) white 1.5 0.8)

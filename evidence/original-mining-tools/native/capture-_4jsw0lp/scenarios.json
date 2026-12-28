@@ -1,0 +1,1158 @@
+[
+ {
+  "name": "copper_goodworld_grass_ore",
+  "pick": 3509,
+  "pickName": "copper",
+  "seed": 901,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    2
+   ],
+   [
+    204,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ],
+  "getGoodWorld": true
+ },
+ {
+  "name": "iron_goodworld_grass_ore",
+  "pick": 1,
+  "pickName": "iron",
+  "seed": 902,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    2
+   ],
+   [
+    204,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ],
+  "getGoodWorld": true
+ },
+ {
+  "name": "gold_goodworld_grass_ore",
+  "pick": 3521,
+  "pickName": "gold",
+  "seed": 903,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    2
+   ],
+   [
+    204,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ],
+  "getGoodWorld": true
+ },
+ {
+  "name": "nightmare_goodworld_grass_ore",
+  "pick": 103,
+  "pickName": "nightmare",
+  "seed": 904,
+  "maxTilesX": 400,
+  "maxTilesY": 500,
+  "worldSurface": 100.0,
+  "rockLayer": 150.0,
+  "playerPosition": [
+   3200.0,
+   2518.0
+  ],
+  "box": [
+   198,
+   155,
+   212,
+   161
+  ],
+  "tiles": [
+   [
+    192,
+    160,
+    1
+   ],
+   [
+    193,
+    160,
+    1
+   ],
+   [
+    194,
+    160,
+    1
+   ],
+   [
+    195,
+    160,
+    1
+   ],
+   [
+    196,
+    160,
+    1
+   ],
+   [
+    197,
+    160,
+    1
+   ],
+   [
+    198,
+    160,
+    1
+   ],
+   [
+    199,
+    160,
+    1
+   ],
+   [
+    200,
+    160,
+    1
+   ],
+   [
+    201,
+    160,
+    1
+   ],
+   [
+    202,
+    160,
+    1
+   ],
+   [
+    203,
+    160,
+    1
+   ],
+   [
+    204,
+    160,
+    1
+   ],
+   [
+    205,
+    160,
+    1
+   ],
+   [
+    206,
+    160,
+    1
+   ],
+   [
+    207,
+    160,
+    1
+   ],
+   [
+    208,
+    160,
+    1
+   ],
+   [
+    209,
+    160,
+    1
+   ],
+   [
+    210,
+    160,
+    1
+   ],
+   [
+    203,
+    159,
+    2
+   ],
+   [
+    204,
+    159,
+    2
+   ],
+   [
+    203,
+    158,
+    7
+   ]
+  ],
+  "walls": [],
+  "phases": [
+   {
+    "label": "aim",
+    "frames": 2,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     204,
+     159
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "tap",
+    "frames": 1,
+    "hold": true,
+    "target": [
+     203,
+     158
+    ]
+   },
+   {
+    "label": "release",
+    "frames": 20,
+    "hold": false,
+    "target": [
+     203,
+     158
+    ]
+   }
+  ],
+  "getGoodWorld": true
+ }
+]

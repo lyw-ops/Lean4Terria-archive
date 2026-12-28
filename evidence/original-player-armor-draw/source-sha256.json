@@ -1,0 +1,23 @@
+{
+  "formal": {
+    "Lean4Terria/OriginalPlayerArmorDraw.lean": "1c557f8b6ffd183eaf97bc75c6039d54c505e639257190b28298078429afa9b3",
+    "Lean4Terria/OriginalPlayerArmorDraw/Basic.lean": "99866acd28a667995d87ace9c4b73026d4c1ab4520022b6a97859e52f9892ebc",
+    "Lean4Terria/OriginalPlayerArmorDraw/Tables.lean": "e9afc4e9b36b77d5946c882df753ea17cd873ea343991c9fb59d2cff11ec31a9"
+  },
+  "pinnedDependencies": {
+    "Lean4Terria/OriginalPlayerEquipment/Model.lean": "f12712ba02baf4a5cdd4072536f5c3f9146892d0e13c2cf763722b734583dac9"
+  },
+  "evidence": {
+    "ArmorProbe.cs": "e3eff378ef033ac39f73999f5c51db7b7934e8dcf38ddc75cb24c274c2c0bcca",
+    "capture_armor.py": "5e00b6d7c547b3e426f2a9b6417d487beb04dba4c4c5eb1565b657bedf7f51b7",
+    "safeio.py": "f71086cb8051c95239de9d7dcd105aa6a11b64ddeefd9ef689c12c7f7af851e9",
+    "ReplayArmor.lean": "2edc0654e2ef411f2f6f4bf678ffb584f732e11ba4bc5f5301adde582fe6c389",
+    "build.py": "30abd51ede4362a3b363540dc673939f36e2b200cf4cf66dd00115937905e5f4",
+    "negatives.py": "c61d702a60234e045f2f63bfda0bf59d111ee243687faee37910771a78433f39",
+    "gen_tables.py": "807ea1087588e6351c39bfe77533f40d889bae613d0d1af13e01f2e606a7212a",
+    "DumpBits.cs": "9db2f1e7b8b63c337a723f2d281ea5860bd2de621e04f16afcb824dfb387e3bf",
+    "dump.py": "d2babbbda6b86f2833a73ed9843a3e13dbf6661a7e14c92e68961603ce64d0e7",
+    "negatives.ndjson": "3bdc47b5a4d6ecedbc136d57973b0e3ca332345c4a31cbf9da47f4174a71c3ec",
+    "NOTES.md": "e37ad42941b3dcc27c54a652904747a66c734a34cce3c83dbac54d23f372aff7"
+  }
+}

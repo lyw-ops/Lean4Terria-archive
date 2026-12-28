@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/gfade-turn-151/src.lean	2026-11-18 01:33:39
+@@ -91,7 +91,7 @@
+   if r.gFadeDir == 1 then
+     let f := r.gFader + 0.1
+     let g := u8 (truncI f)
+-    { r with gFader := f, gFade := g, gFadeDir := if g > 150 then 0 else 1 }
++    { r with gFader := f, gFade := g, gFadeDir := if g > 151 then 0 else 1 }
+   else
+     let f := r.gFader - 0.1
+     let g := u8 (truncI f)

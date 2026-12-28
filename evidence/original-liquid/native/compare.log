@@ -1,0 +1,25 @@
+MATCH  fall_shaft             ticks  60  frames  61/ 61  cells    295  queue slots    66  rng draws   0  liquid 255->255
+MATCH  spread_flat            ticks 150  frames 151/151  cells   3675  queue slots   313  rng draws   0  liquid 255->350
+MATCH  small_amounts          ticks  80  frames  81/ 81  cells   1583  queue slots   183  rng draws   0  liquid 55->80
+MATCH  pool_rest              ticks  30  frames  31/ 31  cells    580  queue slots   144  rng draws   0  liquid 4590->4590
+MATCH  dam_break              ticks 200  frames 201/201  cells   2973  queue slots   453  rng draws   0  liquid 3060->3024
+MATCH  dam_break_reverse      ticks 200  frames 201/201  cells   2976  queue slots   508  rng draws   0  liquid 3060->3066
+MATCH  platform               ticks  60  frames  61/ 61  cells    418  queue slots    78  rng draws   0  liquid 255->252
+MATCH  slopes_halfbricks      ticks 150  frames 151/151  cells   1022  queue slots   211  rng draws  31  liquid 1530->1529
+MATCH  actuated               ticks  40  frames  41/ 41  cells    210  queue slots    53  rng draws   0  liquid 255->255
+MATCH  create_on_254          ticks  20  frames  21/ 21  cells     52  queue slots    18  rng draws   0  liquid 509->510
+MATCH  random_254             ticks  60  frames  61/ 61  cells    195  queue slots    24  rng draws   8  liquid 762->765
+MATCH  lava_spread            ticks 120  frames 121/121  cells   1353  queue slots   756  rng draws   0  liquid 255->273
+MATCH  honey_spread           ticks 150  frames 151/151  cells   1533  queue slots  1346  rng draws   0  liquid 255->273
+MATCH  water_lava_contact     ticks 150  frames 151/151  cells   2370  queue slots  1053  rng draws   8  liquid 2040->1044
+MATCH  water_honey_contact    ticks 150  frames 151/151  cells   2237  queue slots   959  rng draws  10  liquid 2040->793
+MATCH  queue_slices           ticks 200  frames 201/201  cells   3428  queue slots  1830  rng draws   0  liquid 3060->3080
+MATCH  buffer_overflow        ticks 300  frames 301/301  cells   5276  queue slots  3911  rng draws   8  liquid 3060->3071
+MATCH  quick_settle           ticks  80  frames  81/ 81  cells   1257  queue slots   390  rng draws   1  liquid 3060->3094
+MATCH  bucket_seed            ticks  60  frames  61/ 61  cells   1041  queue slots   587  rng draws   0  liquid 3060->3080
+MATCH  underworld_evap        ticks  60  frames  61/ 61  cells    443  queue slots   412  rng draws   0  liquid 1020->196
+MATCH  shimmer_spread         ticks  80  frames  81/ 81  cells   1043  queue slots   126  rng draws   0  liquid 255->273
+MATCH  real_pond_shaft        ticks 300  frames 301/301  cells  53101  queue slots  4411  rng draws  96  liquid 39175->39243
+        unported branches hit: t0 AddWater(2025,320): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t1 AddWater(2025,320): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t1 AddWater(2029,317): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t2 AddWater(2030,317): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t5 AddWater(2019,314): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t6 AddWater(2032,313): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t7 AddWater(2032,312): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t7 AddWater(2016,313): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t8 AddWater(2032,311): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t9 AddWater(2032,310): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported
+MATCH  real_pond_channel      ticks 400  frames 401/401  cells 353624  queue slots 86016  rng draws   2  liquid 181708->183865
+        unported branches hit: t3 AddWater(2032,313): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t4 AddWater(2032,312): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t5 AddWater(2032,311): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t6 AddWater(2032,310): CheckWaterDeath/CheckLavaDeath on tile type 52 not ported; t7 AddWater(2019,314): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t9 AddWater(2016,313): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported; t28 AddWater(2045,322): CheckWaterDeath/CheckLavaDeath on tile type 165 not ported; t29 AddWater(2045,323): CheckWaterDeath/CheckLavaDeath on tile type 165 not ported; t34 AddWater(2046,324): CheckWaterDeath/CheckLavaDeath on tile type 165 not ported; t37 AddWater(2048,325): CheckWaterDeath/CheckLavaDeath on tile type 185 not ported

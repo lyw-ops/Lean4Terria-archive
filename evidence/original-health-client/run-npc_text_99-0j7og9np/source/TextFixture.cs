@@ -1,0 +1,18 @@
+using System;using System.Linq;using System.Reflection;using System.Runtime.Serialization;using Microsoft.Xna.Framework;using Microsoft.Xna.Framework.Graphics;using Terraria;using Newtonsoft.Json.Linq;
+public static partial class ClientRecorder {
+ static float B(JToken j){return BitConverter.ToSingle(BitConverter.GetBytes((uint)j),0);}
+ static Rectangle R(JToken j){return new Rectangle((int)j[0],(int)j[1],(int)j[2],(int)j[3]);}
+ static object Construct(Type t,params object[] args){return Activator.CreateInstance(t,F,null,args,null);}
+ static void Fonts(string path){var data=JObject.Parse(System.IO.File.ReadAllText(path));var type=typeof(ReLogic.Content.Asset<>).Assembly.GetType("ReLogic.Graphics.DynamicSpriteFont");var pageType=type.Assembly.GetType("ReLogic.Graphics.FontPage");var f=Field(typeof(Terraria.GameContent.FontAssets),"CombatText");var array=Array.CreateInstance(f.FieldType.GetElementType(),2);int k=0;
+  foreach(string key in new[]{"Combat_Text","Combat_Crit","Mouse_Text"}){var d=data[key];var pages=Array.CreateInstance(pageType,d["pages"].Count());int n=0;foreach(var p in d["pages"]){var texture=(Texture2D)FormatterServices.GetUninitializedObject(typeof(Texture2D));GC.SuppressFinalize(texture);Field(typeof(Texture2D),"<Width>k__BackingField").SetValue(texture,(int)p["texture"]["width"]);Field(typeof(Texture2D),"<Height>k__BackingField").SetValue(texture,(int)p["texture"]["height"]);pages.SetValue(Construct(pageType,texture,p["glyphs"].Select(R).ToList(),p["padding"].Select(R).ToList(),p["chars"].Select(c=>((string)c)[0]).ToList(),p["kerning"].Select(v=>new Vector3(B(v[0]),B(v[1]),B(v[2]))).ToList()),n++);}var font=Construct(type,B(d["spacing_bits"]),(int)d["line_spacing"],((string)d["default"])[0]);type.GetMethod("SetPages",F).Invoke(font,new object[]{pages});var asset=Construct(array.GetType().GetElementType(),"Fonts/"+key);asset.GetType().GetProperty("Value",F).SetValue(asset,font,null);var state=asset.GetType().GetProperty("State",F);state.SetValue(asset,Enum.Parse(state.PropertyType,"Loaded"),null);if(k<2)array.SetValue(asset,k);else Field(typeof(Terraria.GameContent.FontAssets),"MouseText").SetValue(null,asset);k++;}f.SetValue(null,array);
+ }
+
+ static object TextEntry(CombatText t){return new{t.active,t.text,position=V(t.position),velocity=V(t.velocity),alpha=U(t.alpha),t.alphaDir,scale=U(t.scale),rotation=U(t.rotation),color=t.color.PackedValue,t.lifeTime,t.crit,t.dot};}
+ public static void TextFixture(string config,string fontPath){
+  Fonts(fontPath);var d=JObject.Parse(config);var p=Main.player[Main.myPlayer];p.statLife=(int)d["life"];p.statMana=(int)d["mana"];Main.NoPooling=(bool)d["noPooling"];
+  foreach(var row in d["items"]){int slot=(int)row[0];var item=new Item();item.SetDefaults((int)row[1]);item.stack=(int)row[2];var w=new WorldItem(item);w.whoAmI=slot;w.position=p.position;w.playerIndexTheItemIsReservedFor=p.whoAmI;w.grabDelayPlayer=p.whoAmI;Main.item[slot]=w;}
+  for(int i=0;i<100;i++){var t=new CombatText();if(i<(int)d["busy"]){t.active=true;t.lifeTime=(int)d["busyLife"];}Main.combatText[i]=t;}
+  if(d["actors"]!=null){for(int i=0;i<200;i++)Main.npc[i]=new NPC();foreach(var row in d["actors"]){int slot=(int)row[0];int actual=NPC.NewNPC(NPC.GetSpawnSourceForNaturalSpawn(),(int)row[2],(int)row[3],(int)row[1],slot);if(actual!=slot)throw new Exception("fixture NPC slot mismatch");}}
+  Write(new{kind="textFixture",config=d,initial=Main.combatText.Select(TextEntry).ToArray()});
+ }
+}

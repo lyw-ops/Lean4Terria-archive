@@ -1,0 +1,41 @@
+scoop_water          PASS   42 frames  uses at [3, 13, 23]  sounds 3  dropped items 0
+scoop_lava           PASS   32 frames  uses at [3, 15]  sounds 2  dropped items 0
+scoop_honey          PASS   32 frames  uses at [3, 25]  sounds 2  dropped items 0
+scoop_shimmer        PASS   26 frames  uses at []  sounds 0  dropped items 0
+scoop_stack          PASS   42 frames  uses at [3, 13, 23]  sounds 3  dropped items 0
+threshold_low        PASS   22 frames  uses at []  sounds 0  dropped items 0
+threshold_high       PASS   22 frames  uses at [3, 19]  sounds 2  dropped items 0
+pickup_lava_mixed    PASS   22 frames  uses at [3, 13]  sounds 2  dropped items 0
+pour_water           PASS   42 frames  uses at [3, 13, 23]  sounds 3  dropped items 0
+pour_lava            PASS   42 frames  uses at [3, 15, 27]  sounds 3  dropped items 0
+pour_honey           PASS   42 frames  uses at [3, 25]  sounds 2  dropped items 0
+pour_partial         PASS   50 frames  uses at [3, 13]  sounds 2  dropped items 0
+pour_tiles           PASS   70 frames  uses at [15, 27, 63]  sounds 3  dropped items 0
+contact_lava_water   PASS   42 frames  uses at [3, 13, 23, 33]  sounds 4  dropped items 0
+contact_water_lava   PASS   42 frames  uses at [3, 13, 23, 33]  sounds 4  dropped items 0
+contact_honey_lava   PASS   42 frames  uses at [3, 13, 23, 33]  sounds 4  dropped items 0
+contact_honey_water  PASS   42 frames  uses at [3, 13, 23, 33]  sounds 4  dropped items 0
+range                PASS   94 frames  uses at [3, 27, 51, 75]  sounds 4  dropped items 0
+mouse_item           PASS   32 frames  uses at [3]  sounds 1  dropped items 0
+mouse_stack          PASS   42 frames  uses at [3, 13, 23]  sounds 3  dropped items 0
+ground_drop          PASS   32 frames  uses at [3, 13, 23]  sounds 3  dropped items 3
+mouse_right          PASS   22 frames  uses at []  sounds 0  dropped items 0
+hold_release         PASS   50 frames  uses at [3, 21, 31, 42]  sounds 4  dropped items 0
+real_meadow_lava     PASS  100 frames  uses at [41, 51, 61, 71, 81, 91]  sounds 6  dropped items 0
+real_pond_a          PASS  125 frames  uses at [106, 116]  sounds 2  dropped items 0
+bottomless_water     PASS   42 frames  uses at [3, 8, 13, 18]  sounds 4  dropped items 0
+bottomless_lava      PASS   42 frames  uses at [3, 15, 27, 39]  sounds 4  dropped items 0
+bottomless_honey     PASS   42 frames  uses at [3, 25]  sounds 2  dropped items 0
+bottomless_shimmer   PASS   42 frames  uses at [3, 8, 13, 18]  sounds 4  dropped items 0
+bottomless_refuse    PASS   46 frames  uses at [27, 32, 39, 44]  sounds 4  dropped items 0
+shimmer_contact      PASS   32 frames  uses at [3, 8, 13, 21, 26, 31]  sounds 6  dropped items 0
+bottomless_range     PASS   58 frames  uses at [3, 8, 23, 28, 43, 48]  sounds 6  dropped items 0
+sponge_water         PASS   42 frames  uses at [3, 8, 13, 18, 23, 28]  sounds 6  dropped items 0
+sponge_low           PASS   22 frames  uses at [3]  sounds 1  dropped items 0
+sponge_kinds         PASS   46 frames  uses at [3, 8, 39, 44]  sounds 4  dropped items 0
+sponge_lava          PASS   34 frames  uses at [15]  sounds 1  dropped items 0
+sponge_honey         PASS   34 frames  uses at [15]  sounds 1  dropped items 0
+sponge_ultra         PASS   48 frames  uses at [3, 6, 13, 23, 33, 36]  sounds 6  dropped items 0
+sponge_range         PASS   38 frames  uses at [3, 6, 23, 26]  sounds 4  dropped items 0
+sponge_mouse         PASS   32 frames  uses at [3, 8, 13, 18, 23, 28]  sounds 6  dropped items 0
+40/40 scenarios match

@@ -1,0 +1,1 @@
+{"kind": "scan", "seedFrom": 1, "seedTo": 400, "net": 189, "x": 200, "playerX": 3840, "fireFlyChance": 400, "fireFlyMultiple": 400, "debug": true}

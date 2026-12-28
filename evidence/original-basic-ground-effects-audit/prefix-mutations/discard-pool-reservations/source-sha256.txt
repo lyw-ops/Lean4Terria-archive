@@ -1,0 +1,4 @@
+c907307c177633d367eded547f58469e4b58d0798ea33c4165be7bd1d76c9f29  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/discard-pool-reservations/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+f34d814bc262c38c3598677f882a41c0d3ace1ecd16fc164c39da73bac866387  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/discard-pool-reservations/OriginalTileHitEffects.olean
+06fabbce84df7320f10c29a9f1121b7ece86c57fb756fc7bbddd0ee932a713d8  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/discard-pool-reservations/prefixreplay

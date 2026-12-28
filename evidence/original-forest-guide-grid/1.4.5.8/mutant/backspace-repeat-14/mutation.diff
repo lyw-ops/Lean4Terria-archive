@@ -1,0 +1,4 @@
+720c720
+<     st := { st with backSpaceRate := 7, backSpaceCount := 15 }
+---
+>     st := { st with backSpaceRate := 7, backSpaceCount := 14 }

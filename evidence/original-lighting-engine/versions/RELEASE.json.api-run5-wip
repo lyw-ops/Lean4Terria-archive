@@ -1,0 +1,27 @@
+{
+  "module": "Lean4Terria.OriginalLightingEngine",
+  "status": "WIP - not released",
+  "formalSource": {
+    "path": "Lean4Terria/OriginalLightingEngine.lean",
+    "sha256": "458c752c09f0e25308b13ee3a6370cb89d1ea8c4230da886b83b0a6d7a3e0132"
+  },
+  "pinnedDependency": {
+    "module": "Lean4Terria.OriginalLightMap",
+    "sourceSha256": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0"
+  },
+  "build": {
+    "receipt": "build-run7/receipt.json",
+    "receiptSha256": "cbcfd8efcb59a438b26d622e56ed9edd8b728a2cc40677081761104b7264b852",
+    "result": "private compile succeeded; no executable"
+  },
+  "nativeValidation": {
+    "status": "not run",
+    "reason": "no owned native-comparison driver supplied in this bounded attempt"
+  },
+  "pending": [
+    "native phase/caching/map-swap/per-frame/decay/RNG validation",
+    "real ExportToMiniMap and UpdateSceneMetrics providers",
+    "real TileLightScanner provider and source/mask population",
+    "Root review and acceptance"
+  ]
+}

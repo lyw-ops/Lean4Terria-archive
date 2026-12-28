@@ -1,0 +1,21 @@
+{
+  "Lean4Terria/OriginalLightMap.lean": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+  ".lake/original-lightmap/ReplayLightMap.lean": "b7907378b17f2564deec5d8c9d71a493affd61789d28387d340bd49116180663",
+  ".lake/original-lightmap/LightProbe.cs": "5a3fe1066e1a48c5f2843fb189c3f78e7427c2cbbec3ed1dfb34fd0e960b0e41",
+  ".lake/original-lightmap/Dump.cs": "92d472869292a71ed3508022913c10fdae23fb1f89f247e34ed057a6308359af",
+  ".lake/original-lightmap/DumpSel.cs": "f266f5b6cc4fdecdd1d6cdb28ec963667d7fb4a9c335546e3e81e80fcb8154ca",
+  ".lake/original-lightmap/Consts.cs": "8c377e14d2a52d069969f2db5ad305d08989aa73e74f9b4c883bfbe2f14437bc",
+  ".lake/original-lightmap/Parity.cs": "2ed29de4db29628acafa47b7b890e91dc3113aef7facbcc3d4003ea5274577d4",
+  ".lake/original-lightmap/build.py": "e1244dd51aa63bc0378ab6b37c1690195ae007b532c32a40ef79d05337036344",
+  ".lake/original-lightmap/negatives.py": "c0ef9e844d62b9df8983f46df1d6ad1960891cb1f76a8c63a0de510675823f34",
+  ".lake/original-lightmap/release.py": "ebe0f3d12e166b44b95ce0623bbe5a7ead587d521eeb0727759eb790a35e7a88",
+  ".lake/original-lightmap/capture.py": "6de9d7f955e09bd3c8690ebd96966213e32e6d6301a28e92f5a784da9b09fc77",
+  ".lake/original-lightmap/dump.py": "af03b7eb7abf0bd74333ba7674d755af1de19f1f6a994f9738335a256b93bc2d",
+  ".lake/original-lightmap/dumpsel.py": "b68ede815e9c87c72366782f713e01516fd531eb8d929912a23707223fc190f2",
+  ".lake/original-lightmap/consts.py": "e202f30576ef08b38b4a37c63d3c77aac1b32638aa482913c4b1c444a2c95e46",
+  ".lake/original-lightmap/parity.py": "d7e661cafa48017f68ca3b9c81e77acfb078b2289e2d99e7190393ff37de9a46",
+  ".lake/original-lightmap/safeio.py": "da9d11a41f7e20554c69a227fc9a4e6050249d58b55f9e21489f2aa270ced6b9",
+  ".lake/original-lightmap/mono_float_sensitivity.py": "3fdd8dd754559a587ff0aa48fcfa4edcf94e47554a25b823062184377772beff",
+  ".lake/original-lightmap/INTERFACE.md": "b4412e52cf3e8addae51887ca76f8ce05f130371d30b43b872c740c3456243d0",
+  ".lake/original-lightmap/REPORT.md": "fe1c0d83096e5bf5757ab1551fbc034f4fd11235db4169d2733e8bf71352b0b1"
+}

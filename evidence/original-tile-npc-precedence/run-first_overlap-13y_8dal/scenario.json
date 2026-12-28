@@ -1,0 +1,69 @@
+{
+  "name": "first_overlap",
+  "target": [
+    3243,
+    564
+  ],
+  "guide": [
+    51888,
+    9000
+  ],
+  "tile": 49,
+  "fullWorld": true,
+  "frames": [
+    {
+      "right": false,
+      "mouse": [
+        52100,
+        8960
+      ],
+      "updates": 0,
+      "updateRights": null
+    },
+    {
+      "right": true,
+      "mouse": [
+        51896,
+        9032
+      ],
+      "updates": 1,
+      "updateRights": null
+    },
+    {
+      "right": true,
+      "mouse": [
+        51896,
+        9032
+      ],
+      "updates": 1,
+      "updateRights": null
+    },
+    {
+      "right": false,
+      "mouse": [
+        51896,
+        9032
+      ],
+      "updates": 1,
+      "updateRights": null
+    },
+    {
+      "right": false,
+      "mouse": [
+        51896,
+        9032
+      ],
+      "updates": 1,
+      "updateRights": null
+    },
+    {
+      "right": true,
+      "mouse": [
+        51896,
+        9032
+      ],
+      "updates": 1,
+      "updateRights": null
+    }
+  ]
+}

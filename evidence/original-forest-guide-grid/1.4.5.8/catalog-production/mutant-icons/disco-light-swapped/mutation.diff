@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/disco-light-swapped/src.lean	2026-11-18 01:33:08
+@@ -166,7 +166,7 @@
+ 
+ /-- The light colour and the icon scale factor. -/
+ def itemLight (rt : IconRuntime) (type : Nat) (iconPulse : Bool) (c : Color) : Color × Float32 := Id.run do
+-  let disco : Color := Color.mk' (u8 rt.discoR) (u8 rt.discoG) (u8 rt.discoB) 255
++  let disco : Color := Color.mk' (u8 rt.discoR) (u8 rt.discoB) (u8 rt.discoG) 255
+   let pulse (c : Color) (s : Float32) : Color :=
+     let ch (x : Nat) : Nat := u8 (truncI (natF x * s))
+     ⟨ch c.r, ch c.g, ch c.b, ch c.a⟩

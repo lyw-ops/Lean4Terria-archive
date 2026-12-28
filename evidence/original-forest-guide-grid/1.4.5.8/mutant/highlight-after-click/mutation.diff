@@ -1,0 +1,4 @@
+1106c1106
+<         (if avail then white else disabledSlotColor) gridScale inventoryBack selectedHere)
+---
+>         (if avail then white else disabledSlotColor) gridScale inventoryBack (st.selected == some e.index))

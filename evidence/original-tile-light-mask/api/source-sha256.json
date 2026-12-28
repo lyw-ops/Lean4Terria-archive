@@ -1,0 +1,10 @@
+{
+  ".lake/original-lightmap/dump-e07x7182/il/TileLightScanner.GetTileMask-100672129.il": "d3fcd6eef8ea531ab332cf2ffb39b79eada8a12e8050079c36f41c873c88cc50",
+  ".lake/original-lightmap/dump-e07x7182/il/TileLightScanner.GetMaskMode-100672128.il": "b5620b38e9b5f8347cce9c7e8b2536da7c007c72fff1e0aa7ee096156e5022e4",
+  ".lake/original-lightmap/dump-e07x7182/il/TileLightScanner.LightIsBlocked-100672132.il": "4abf493ee5db8be2d7dfa66164f46747c24634877e07daae6e7a42487820161e",
+  ".lake/original-lightmap/build.py": "e1244dd51aa63bc0378ab6b37c1690195ae007b532c32a40ef79d05337036344",
+  ".lake/original-lightmap/safeio.py": "da9d11a41f7e20554c69a227fc9a4e6050249d58b55f9e21489f2aa270ced6b9",
+  ".lake/original-lightmap/capture.py": "6de9d7f955e09bd3c8690ebd96966213e32e6d6301a28e92f5a784da9b09fc77",
+  ".lake/original-player-equipment/EquipProbe.cs": "6432e7e9bba5ab81c8017efff4cea0b5f8f3bf4fd4840a57c76ae67b803c8573",
+  ".lake/original-spawn-luck/ReplayUnits.lean": "43502488e5d5ad20c1a71783ad460247fd825c7922b6cf54876cc77107d4d47a"
+}

@@ -1,0 +1,428 @@
+{
+ "leaf": ".lake/original-bow-arrow-audio",
+ "time": "2026-11-20T23:33:22",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 2 (e.g. Lean4Terria/OriginalPlayerArrows.lean:19: player.luck)`, strikes with `fromPlayer = owner`, and still ignores `npc.immun)",
+  "scan empty-def: 2 (e.g. Lean4Terria/OriginalPlayerArrows.lean:139: def flags : Flags := {})"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 83,
+  "unbound": 870,
+  "manifests": [
+   "RELEASE.json",
+   ".lake/original-bow-arrow-audio/builds/rel-arrows/receipt.json",
+   ".lake/original-bow-arrow-audio/builds/rel-audio/receipt.json",
+   ".lake/original-bow-arrow-audio/builds/rel-bow/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 44,
+   "evidence/ok": 37,
+   "formal/ok": 1,
+   "toolchain/ok": 1
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.previousRelease.v1.formalSourceSha256",
+    "sha256": "81105bb4658c866c915c8914d8783f6c69b4d9e91e3db93c7e3a97140c0e8fa9"
+   },
+   {
+    "json": "RELEASE.json.formalSource.oleanSha256",
+    "sha256": "baf5953d863c257e7a4454f798d1ca933bf8b0a6ce17b48b43fd776d92bf97d5"
+   },
+   {
+    "json": "RELEASE.json.formalSource.cSha256",
+    "sha256": "5c94e57f72b948368a9740f6c37db55396dbca83e514df234ba8f59cda8c6ad8"
+   },
+   {
+    "json": "RELEASE.json.formalSource.objectSha256",
+    "sha256": "0e41aa6edf737056e70b90fc966a623c659d807099c79f6edd16af83c0fc3152"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[0].oleanSha256",
+    "sha256": "298acd39603d13ef3aec3a3d22ccc0c4de9b70e82820174694f6b72c216f9b7a"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[0].cSha256",
+    "sha256": "ee68a6e58cb7b39ba7c6f025c37a1d5eb746ccf91ca45c5e22f79d745f6a5460"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[0].objectSha256",
+    "sha256": "f5e58935ec66aa61cbd1fe8aa10e04d754c17246e909802e31bd720d33f06f5c"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[1].oleanSha256",
+    "sha256": "17cfe5cf9947213edf72af460976e0db56269363cb20d11b90107d0ca7c4669e"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[1].cSha256",
+    "sha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[1].objectSha256",
+    "sha256": "18f1b941d628ce401f63f22ec7070ef24307d8a85c006e87e9fb40da36c3236d"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[2].oleanSha256",
+    "sha256": "7e1dd5b5c03a3e2742a4b2d12af9092cb55719c637ef8b663d3fb23505897071"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[2].cSha256",
+    "sha256": "108f355606dfc6098a1c9f103fc51bdfa3198a52c11ff7d6ef223f54fb6d67b1"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[2].objectSha256",
+    "sha256": "7b7f276575f1c0ce30fb64a60491179cdea3ab752b461ba5e14dec80ded1add9"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[3].oleanSha256",
+    "sha256": "eaa521355e00e775a78661573cd6bf3a7f2744d7a0b91ac879a1a2870806fc9c"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[3].cSha256",
+    "sha256": "af353aabe5b379ec99c2210a20e45cbe602373f1dc08b9198bd6f8bd2569a767"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[3].objectSha256",
+    "sha256": "00bc0a938358b93bbad49249a99f899b733069d49310d8637f6db8aaae1e261a"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[4].oleanSha256",
+    "sha256": "858e2d298051eda3653f938fad09e5dd5a018a5f18e9951c08cd2cf546bf2038"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[4].cSha256",
+    "sha256": "a48921bea3a92fd67c3a78f3c319ce685cf2a3af53956478dec58778fd473181"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[4].objectSha256",
+    "sha256": "88d46a55465eae0cdb2d859b32ff1eeee595ae467e911d8cc3c97352cf76ca6c"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-arrows.units[5].oleanSha256",
+    "sha256": "d3af0f87720c07f432c08019aa24fc3c2d77ab4343d877aa691b54265e091a8a"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-bow-arrow-audio/gc/GC-20261120-232827.json",
+   "archive": "14 chunk(s)",
+   "members": 7515,
+   "archived": 0
+  }
+ ],
+ "replay": [
+  {
+   "name": "silent-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 39 cases, 39 launches, 1648 projectile ticks, 14 NPC hits, 7 loot items, 1183 dust, 7265 raw samples, 115006 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "silent-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-arrows/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 39 cases, 39 launches, 1648 projectile ticks, 14 NPC hits, 7 loot items, 1183 dust, 7265 raw samples, 115006 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "audio-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 14 cases, 999 ItemCheck frames, 18 shots, 15 audible use sounds, 3 silent use sounds, 13 projectile-phase voices, 1036 raw samples, 285 end-to-end projectile ticks, 26329 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "audio-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 14 cases, 999 ItemCheck frames, 18 shots, 15 audible use sounds, 3 silent use sounds, 13 projectile-phase voices, 1036 raw samples, 285 end-to-end projectile ticks, 26329 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-bow-arrow-audio/controls/arrows/results.json",
+  "total": 31,
+  "counts": {
+   "DETECTED": 31
+  },
+  "reruns": [
+   {
+    "name": "hit-sound-missing",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-bow-arrow-audio/gc-post/rebuild/gc-extract/builds/ctl-r1-hit-sound-missing/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: Item.base 39 type/useAmmo/ranged: Lean (39, 40, true), native (0, 0, false)",
+    "status": "SAME"
+   },
+   {
+    "name": "penetrate-not-spent",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-bow-arrow-audio/gc-post/rebuild/gc-extract/builds/ctl-g1-OriginalPlayerArrows-penetrate-not-spent/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: hit-green-right tick 6 modeled RNG equals raw samples: Lean (#[0, 1168964052, 107764555, 2250901, 1398028270, 202121544, 1139006075, 1689466",
+    "status": "SAME"
+   },
+   {
+    "name": "world-edge-inclusive",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-bow-arrow-audio/gc-post/rebuild/gc-extract/builds/ctl-g1-OriginalPlayerArrows-world-edge-inclusive/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: outside-left tick 4 after position: Lean #[1089889892, 1158627328], native #[3216192320, 1158623232]",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "hit-sound-missing",
+    "callee sound call removed",
+    "DETECTED"
+   ],
+   [
+    "death-sound-missing",
+    "branch guard callee sound call dropped",
+    "DETECTED"
+   ],
+   [
+    "death-sound-after-loot",
+    "order of sound and loot call",
+    "DETECTED"
+   ],
+   [
+    "kill-sound-missing",
+    "callee sound call removed",
+    "DETECTED"
+   ],
+   [
+    "kill-sound-after-dust",
+    "order of sound and dust",
+    "DETECTED"
+   ],
+   [
+    "dig-variation-not-drawn",
+    "callee random draw removed",
+    "DETECTED"
+   ],
+   [
+    "dig-pitch-range-6",
+    "constant boundary range -10..11 -> -6..7",
+    "DETECTED"
+   ],
+   [
+    "dig-position-not-truncated",
+    "float arith truncation dropped",
+    "DETECTED"
+   ],
+   [
+    "no-hit-particle-draws",
+    "callee random draw count changed",
+    "DETECTED"
+   ],
+   [
+    "crit-strict-less",
+    "compare constant offset on crit chance",
+    "DETECTED"
+   ],
+   [
+    "luck-ignored",
+    "callee random luck argument dropped",
+    "DETECTED"
+   ],
+   [
+    "crit-roll-shifted",
+    "callee order random draw shifted",
+    "DETECTED"
+   ],
+   [
+    "immune-respected",
+    "branch flag guard added",
+    "DETECTED"
+   ],
+   [
+    "features-not-marked",
+    "state flag not set",
+    "DETECTED"
+   ],
+   [
+    "npcProj-sentinel-owner",
+    "constant flag owner 255",
+    "DETECTED"
+   ],
+   [
+    "penetrate-not-spent",
+    "state counter not decremented",
+    "DETECTED"
+   ],
+   [
+    "targets-high-slot-first",
+    "order scan direction of targets",
+    "DETECTED"
+   ],
+   [
+    "allocate-last-free",
+    "order scan direction of free slot",
+    "DETECTED"
+   ],
+   [
+    "oldest-takes-last-tie",
+    "compare boundary < vs <=",
+    "DETECTED"
+   ],
+   [
+    "oldest-ignores-netImportant",
+    "branch flag guard removed",
+    "DETECTED"
+   ],
+   [
+    "oldest-none-999",
+    "constant boundary off by one",
+    "DETECTED"
+   ],
+   [
+    "generation-not-incremented",
+    "state counter not incremented",
+    "DETECTED"
+   ],
+   [
+    "clamp-vy-symmetric",
+    "float compare boundary < vs <=",
+    "DETECTED"
+   ],
+   [
+    "clamp-none",
+    "float boundary clamp removed",
+    "DETECTED"
+   ],
+   [
+    "gravity-from-14",
+    "constant boundary 15 -> 14",
+    "DETECTED"
+   ],
+   [
+    "tile-roll-missing",
+    "callee random draw removed",
+    "DETECTED"
+   ],
+   [
+    "kill-dust-9",
+    "constant 10 -> 9",
+    "DETECTED"
+   ],
+   [
+    "recovery-wooden-arrow",
+    "branch constant recovery dropped",
+    "DETECTED"
+   ],
+   [
+    "expiry-before-hit",
+    "order of expiry and hit",
+    "DETECTED"
+   ],
+   [
+    "slime-dust-floor",
+    "float rounding ceil -> floor",
+    "DETECTED"
+   ],
+   [
+    "world-edge-inclusive",
+    "compare boundary edge inclusive",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalPlayerArrows.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalPlayerArrows.lean:19: player.luck)`, strikes with `fromPlayer = owner`, and still ignores `npc.immune[owner]` (single-penetrate",
+     "Lean4Terria/OriginalPlayerArrows.lean:304: hittable and intersecting. `npc.immune[owner]` is ignored (maxPenetrate 1, no local/static immunity)."
+    ]
+   },
+   "empty-def": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalPlayerArrows.lean:139: def flags : Flags := {}",
+     "Lean4Terria/OriginalPlayerArrows.lean:211: def recoveryRequests (_ : Step) : Array OriginalItems.Drop := #[]"
+    ]
+   }
+  },
+  "allowed": 0
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 31,
+  "categories": {
+   "arith": 1,
+   "boundary": 7,
+   "branch": 4,
+   "callee": 9,
+   "compare": 4,
+   "constant": 7,
+   "flag": 4,
+   "float": 4,
+   "order": 6,
+   "state": 3
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 6
+}

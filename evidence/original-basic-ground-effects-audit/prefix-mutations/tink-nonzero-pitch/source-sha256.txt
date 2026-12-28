@@ -1,0 +1,4 @@
+fe6fd485aeb9a3fa1715326351c26936ee6c98efa3cb75f626cb63a9f4b27167  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/tink-nonzero-pitch/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+5754bdffcfafdf9f644b5230b76cd0585b698f6add102f7dce352e46e0aa0fb8  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/tink-nonzero-pitch/OriginalTileHitEffects.olean
+cbc0fcc42880019f47e5c0b6a5f141145d833cefe181c6d95102dddf808c9479  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/tink-nonzero-pitch/prefixreplay

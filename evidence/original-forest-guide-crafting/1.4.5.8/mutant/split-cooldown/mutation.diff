@@ -1,0 +1,4 @@
+264c264
+<   if m.right && st.stackSplit ≤ 1 && st.guideItem.isSome then
+---
+>   if m.right && st.stackSplit ≤ 30 && st.guideItem.isSome then

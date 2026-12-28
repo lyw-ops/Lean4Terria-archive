@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/gfade-ignored/src.lean	2026-11-18 01:33:00
+@@ -140,7 +140,7 @@
+   else if type == 1508 then rgba 200 200 200 0
+   else if type == 502 || type == 4988 then rgba 255 255 255 150
+   else if type == 51 then rgba 255 255 255 0
+-  else if type == 1446 || inRange 1506 1507 || inRange 1543 1545 then rgba c.r c.g c.b rt.gFade
++  else if type == 1446 || inRange 1506 1507 || inRange 1543 1545 then rgba c.r c.g c.b c.a
+   else if inRange 198 203 || inRange 3764 3769 || inRange 4258 4259 || inRange 5535 5536 || inRange 5670 5671 then white
+   else if inRange 2763 2765 || inRange 2782 2786 || type == 3522 then rgba 250 250 250 (255 - alpha)
+   else if type == 3191 then rgba 250 250 250 200

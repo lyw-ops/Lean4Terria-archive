@@ -1,0 +1,662 @@
+[
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 1,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 1,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 1,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 1,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 1,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 0,
+    "alpha": 1,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 1,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 1,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 1,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 1,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 1,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 1,
+    "alpha": 1,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 1,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 1,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 1,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 1,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 1,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 2,
+    "alpha": 1,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0.5,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 0.5,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 1,
+    "selected": false,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 1,
+    "selected": false,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 1,
+    "selected": false,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 1,
+    "selected": true,
+    "net": 0,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 1,
+    "selected": true,
+    "net": 1,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "dayRate": 60,
+    "alpha": 1,
+    "selected": true,
+    "net": 2,
+    "width": 640,
+    "height": 1080
+  },
+  {
+    "action": "WeatherPrefix",
+    "menu": true
+  },
+  {
+    "action": "WeatherPrefix",
+    "canUpdate": false
+  },
+  {
+    "action": "WeatherPrefix",
+    "canPause": true
+  }
+]

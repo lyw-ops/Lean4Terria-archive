@@ -1,0 +1,4 @@
+9b96a9533d498a0246658f8993cbefe393518297dfa609622f4815e3a5ff593c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/dust-edit-order/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+8150d056f0e6c044adc7df279181f00b6825370a4861b307baf02e58fdd34dca  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/dust-edit-order/OriginalHeldItemLight.olean
+42ebaa780b66984aa5af99ecaf3d7f3373e153d03c80b535412e57a39717e906  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/dust-edit-order/replay

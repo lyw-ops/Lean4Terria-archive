@@ -1,0 +1,4 @@
+362c362
+<     n := { n with ai2 := 2, directionY := 1, rotation := 0 }
+---
+>     n := { n with directionY := 1, rotation := 0 }

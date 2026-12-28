@@ -1,0 +1,466 @@
+{
+ "leaf": ".lake/original-bow-use",
+ "time": "2026-11-20T16:14:57",
+ "format": "legacy+adapter",
+ "defects": [
+  "evidence hash mismatch: .lake/original-bow-use/REPORT.md (RELEASE.json.audioDocuments.REPORT.md)",
+  "evidence hash mismatch: .lake/original-bow-use/FAILURES.md (RELEASE.json.audioDocuments.FAILURES.md)",
+  "evidence hash mismatch: .lake/original-bow-use/safeio.py (RELEASE.json.evidenceFiles.safeio.py)",
+  "evidence hash mismatch: .lake/original-bow-use/private_build.py (RELEASE.json.evidenceFiles.private_build.py)",
+  "evidence hash mismatch: .lake/original-bow-use/controls.py (RELEASE.json.evidenceFiles.controls.py)",
+  "adapter replay arm64: expectRelease `runs.arm64.stdoutTail` is not in RELEASE.json (re-released in a new layout? update leafkit/legacy/<leaf>.json or rerun `leafkit adapt --force`)",
+  "adapter replay x86_64: expectRelease `runs.x86_64.stdoutTail` is not in RELEASE.json (re-released in a new layout? update leafkit/legacy/<leaf>.json or rerun `leafkit adapt --force`)"
+ ],
+ "notes": [
+  "10 legacy hash key(s) not mappable to a file (add 'bind' to the adapter): RELEASE.json.boundBuilds.rel-bow.receiptSha256, RELEASE.json.boundBuilds.rel-audio.receiptSha256, RELEASE.json.audioDocuments.COORDINATION.md, RELEASE.json.evidenceFiles.AudioProbe.cs",
+  "1 dependency file(s) changed since release (re-verify on integration): Lean4Terria/OriginalPlayerArrows.lean",
+  "replay arm64: no claimed output to compare with (rc only)",
+  "replay arm64 reports refusals/skips: skip-empty-ammo-slot: 32 frames",
+  "replay x86_64: no claimed output to compare with (rc only)",
+  "replay x86_64 reports refusals/skips: skip-empty-ammo-slot: 32 frames"
+ ],
+ "reject": [
+  "formal source changed: Lean4Terria/OriginalBowUse.lean"
+ ],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 106,
+  "unbound": 485,
+  "manifests": [
+   "RELEASE.json",
+   ".lake/original-bow-use/builds/b07/receipt.json"
+  ],
+  "summary": {
+   "dependency/MISMATCH": 1,
+   "dependency/ok": 44,
+   "evidence/MISMATCH": 5,
+   "evidence/missing": 10,
+   "evidence/ok": 43,
+   "formal/MISMATCH": 1,
+   "formal/ok": 1,
+   "toolchain/ok": 1
+  },
+  "problems": [
+   {
+    "where": "RELEASE.json.boundBuilds.rel-bow.receiptSha256",
+    "path": ".lake/original-bow-use/original-bow-arrow-audio/builds/rel-bow/receipt.json",
+    "expected": "d4f34867f03e638ed6b3e5612c966e2bc291042dff147f1041db693c818cfcf1",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.boundBuilds.rel-audio.receiptSha256",
+    "path": ".lake/original-bow-use/original-bow-arrow-audio/builds/rel-audio/receipt.json",
+    "expected": "59786722a12fbf7a1df97847bd7fa96a312a2f69d26605d7e9c8695cee3f7638",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.audioDocuments.REPORT.md",
+    "path": ".lake/original-bow-use/REPORT.md",
+    "expected": "fd8f4e5e7ad9b7d560545f5bd135c877c25979c156740d28fefebd744fab5841",
+    "category": "evidence",
+    "guessed": true,
+    "status": "MISMATCH",
+    "actual": "53c4a5bb646685fdcd90dd36bdcdc5303b3dc95af208f84004022e3c63b11a3e"
+   },
+   {
+    "where": "RELEASE.json.audioDocuments.FAILURES.md",
+    "path": ".lake/original-bow-use/FAILURES.md",
+    "expected": "1ea9b452b5876e8dacf910b444d5df4aa4f457e1fa41624f50949f1cef3d9e58",
+    "category": "evidence",
+    "guessed": true,
+    "status": "MISMATCH",
+    "actual": "bfa0efc5442d387db3f4d42595516fc74d784c1ccef171b17a15681b9b3032ec"
+   },
+   {
+    "where": "RELEASE.json.audioDocuments.COORDINATION.md",
+    "path": ".lake/original-bow-use/COORDINATION.md",
+    "expected": "c62e0e3d06dd171e848c03601c592ecabc9cca1330da6f348bbef504f0e8a668",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.AudioProbe.cs",
+    "path": ".lake/original-bow-use/AudioProbe.cs",
+    "expected": "50ba129a553c29c2511985946c56b043ca18702b99efa8a6fcaa6ff185306e6d",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.AudioPatch.cs",
+    "path": ".lake/original-bow-use/AudioPatch.cs",
+    "expected": "a2bbbfaa211f6b4bbafd417467a30f4c9556e08f82e2cc70656fab86c70b62cd",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.capture_audio.py",
+    "path": ".lake/original-bow-use/capture_audio.py",
+    "expected": "7b67d41bf3be567dff86ad2e56ef695b18b1612bcb753a91d47e82440bd75196",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.safeio.py",
+    "path": ".lake/original-bow-use/safeio.py",
+    "expected": "ec36aa6e41d485af0c163488d62aaf99da44a49171a8e6c222ecb3b32904bff5",
+    "category": "evidence",
+    "guessed": true,
+    "status": "MISMATCH",
+    "actual": "f1290b957b1be4dd97970bc569664646acfde1861054d063b025888fd0a7aaf4"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.ReplayAudio.lean",
+    "path": ".lake/original-bow-use/ReplayAudio.lean",
+    "expected": "88465bddbb0e4d35a957f03ea98100c18d249824f1fe98d3eb4bd3fe10a21a34",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.ReplayPlayerArrows.lean",
+    "path": ".lake/original-bow-use/ReplayPlayerArrows.lean",
+    "expected": "9fce7b70986878efd2f16ef1027a7b579d8382b9a39c0ff336b6c54f67e2dc99",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.private_build.py",
+    "path": ".lake/original-bow-use/private_build.py",
+    "expected": "d880d5cc1dd3ec73493424808743534dd3dbc331f3dc29c7dffb2e18ddbaf6b5",
+    "category": "evidence",
+    "guessed": true,
+    "status": "MISMATCH",
+    "actual": "46526243aaa69467ef02a48d501cec909f7c9b905d9512f78de17d2ebbbc5f4b"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.controls.py",
+    "path": ".lake/original-bow-use/controls.py",
+    "expected": "f910002b4618dc1c416bb4326ae00f295628b977795805ed6615f9004916b1ec",
+    "category": "evidence",
+    "guessed": true,
+    "status": "MISMATCH",
+    "actual": "e56190fb18f217fd8a0351870d11b3012e4ef20fd1007e3b2a6f825e4d74922d"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.controls_regress.py",
+    "path": ".lake/original-bow-use/controls_regress.py",
+    "expected": "ff20693b9e4daa1e8c809e9eb864d932eab71ab086a117d37d0500442f1a1417",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": "RELEASE.json.evidenceFiles.release_v2.py",
+    "path": ".lake/original-bow-use/release_v2.py",
+    "expected": "83615f0e595c923d532e49e74fe5038a01d9cb0f2328157435297ded085298e5",
+    "category": "evidence",
+    "guessed": true,
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-bow-use/builds/b07/receipt.json.units[32].sourceSha256",
+    "path": "Lean4Terria/OriginalPlayerArrows.lean",
+    "expected": "81105bb4658c866c915c8914d8783f6c69b4d9e91e3db93c7e3a97140c0e8fa9",
+    "category": "dependency",
+    "guessed": false,
+    "status": "MISMATCH",
+    "actual": "9b5e869c208e9c2c395af3a0417c1a197b81c4c51bfb230216a30f58db8333e4"
+   },
+   {
+    "where": ".lake/original-bow-use/builds/b07/receipt.json.units[33].sourceSha256",
+    "path": "Lean4Terria/OriginalBowUse.lean",
+    "expected": "a8cad82587a05e36785ff43e3dc8c32abfc38d0d4a9ecc87c07ecf8e00b09cf2",
+    "category": "formal",
+    "guessed": false,
+    "status": "MISMATCH",
+    "actual": "9df165227fef216119286db185254ba2ed3d65e68ba274e3be265ab92c33d489"
+   }
+  ],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.previousRelease.formalSourceSha256",
+    "sha256": "a8cad82587a05e36785ff43e3dc8c32abfc38d0d4a9ecc87c07ecf8e00b09cf2"
+   },
+   {
+    "json": "RELEASE.json.formalSource.oleanSha256",
+    "sha256": "85a037d57a9c827a084f66c0a6adcdf567741ac9664cecd4dfe8cf7f051b26bf"
+   },
+   {
+    "json": "RELEASE.json.formalSource.cSha256",
+    "sha256": "4bd1865cea087b2247f42b1a2f9e9f6bbedef8c86ada6c579a12a9fa890d8d24"
+   },
+   {
+    "json": "RELEASE.json.formalSource.objectSha256",
+    "sha256": "803206bd788ae77f249a3560b58dfbc362e69b512a8700ca95183988842f1e07"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.executableSha256",
+    "sha256": "d42d94b7bd76a6b47bbc8e4d9daf641db2902439cbc09379a7492e7054fbeddc"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[0].oleanSha256",
+    "sha256": "11cd51bc6dbd649c92228678dd899e95ba1ca422690ae1ea9ade5cc7cd88658d"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[0].cSha256",
+    "sha256": "76acde391825a3ec019566e4c7934895600d97b5bb1980782f8a029afca9d0c8"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[0].objectSha256",
+    "sha256": "0243b1731cf087aab92e0d8813bebe660eb0b23f148eb334f779191542bceb1b"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[1].oleanSha256",
+    "sha256": "d29455ed87d6a3dbb82b4d51151392a76ddfa6004990210b1853509be822c987"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[1].cSha256",
+    "sha256": "1896427110705395a79fd468bd9d84371b8abee1b234a22d398c112271d3bf61"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[1].objectSha256",
+    "sha256": "0755d64377b3949b3967893a864a2e937422720046e896df219e76ae1f0be7c2"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[2].oleanSha256",
+    "sha256": "c6dede7c77fae937be643843b5d27fff4012bb0614112f4a0606f09f4efe8ae1"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[2].cSha256",
+    "sha256": "e70ef3977c6405809c841ef69ade7217b5c47b87b3905e744e9fdfd8b5a47db3"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[2].objectSha256",
+    "sha256": "69a3dccc4422127409e69ad096515dff92861e628b5f0b26e357c9dc2cc2d12a"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[3].oleanSha256",
+    "sha256": "f8a04552e91125a8ff3575d35932b06e70543527adae0848f5135b515735a882"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[3].cSha256",
+    "sha256": "85f1b1e67e3fc40b138c9c6c2bc7f8243626d04b0d605a07db691d52180177a4"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[3].objectSha256",
+    "sha256": "72a5cfdc477ebd36d1a333e389090088219629ad97c94106693404f566a1a5e3"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[4].oleanSha256",
+    "sha256": "95eb0126127ed95e9d73f1adf8472345070523b18eaa3f5be04d88177ebc3a1e"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[4].cSha256",
+    "sha256": "fdd79119a2cbe50bccdc13af70bf7c52f75e0b4dd700ecb20ba857814cad3c17"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[4].objectSha256",
+    "sha256": "76519394544a0b3045e47b6de96e17fbc56aa8cb98dd8297ffc206430fb8cbe4"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-bow-use/builds/b07/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 27 cases, 2674 ItemCheck frames, 78 shots, 4 blocked starts, 2765 raw samples, 144 end-to-end projectile ticks, 55826 field checks",
+   "expected": 0,
+   "missingExpected": [],
+   "refusals": [
+    "skip-empty-ammo-slot: 32 frames"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-bow-use/builds/b07/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 27 cases, 2674 ItemCheck frames, 78 shots, 4 blocked starts, 2765 raw samples, 144 end-to-end projectile ticks, 55826 field checks",
+   "expected": 0,
+   "missingExpected": [],
+   "refusals": [
+    "skip-empty-ammo-slot: 32 frames"
+   ],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-bow-use/controls/r2/results.json",
+  "total": 23,
+  "counts": {
+   "DETECTED": 23
+  },
+  "reruns": [
+   {
+    "name": "per-frame-roll-missing",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-bow-use/builds/ctl-r2-per-frame-roll-missing/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: no-ammo frame 1 modeled RNG equals raw samples: Lean (#[0, 307240031, 39964631, 249683386, 811556705, 1804884275, 1593753640, 142793481, 148",
+    "status": "SAME"
+   },
+   {
+    "name": "release-not-required",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-bow-use/builds/ctl-r2-release-not-required/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: hold-no-autoreuse frame 32 after item timing: Lean (29, 30, 30, 30, 0), native (0, 0, 0, 30, 0)",
+    "status": "SAME"
+   },
+   {
+    "name": "ammo-cost-75-as-5",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-bow-use/builds/ctl-r2-ammo-cost-75-as-5/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: ammo-cost-75 frame 1022 after inventory: Lean #[(39, 1), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0,",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "per-frame-roll-missing",
+    null,
+    "DETECTED"
+   ],
+   [
+    "revolver-bonus-ignored",
+    null,
+    "DETECTED"
+   ],
+   [
+    "hasAmmo-includes-cursor",
+    null,
+    "DETECTED"
+   ],
+   [
+    "ammo-order-inventory-first",
+    null,
+    "DETECTED"
+   ],
+   [
+    "conservation-short-circuit",
+    null,
+    "DETECTED"
+   ],
+   [
+    "consume-even-if-saved",
+    null,
+    "DETECTED"
+   ],
+   [
+    "last-stack-keeps-type",
+    null,
+    "DETECTED"
+   ],
+   [
+    "quiver-speed-missing",
+    null,
+    "DETECTED"
+   ],
+   [
+    "archery-ignored",
+    null,
+    "DETECTED"
+   ],
+   [
+    "item-time-not-applied",
+    null,
+    "DETECTED"
+   ],
+   [
+    "animation-plus-one",
+    null,
+    "DETECTED"
+   ],
+   [
+    "release-not-required",
+    null,
+    "DETECTED"
+   ],
+   [
+    "zero-aim-faces-right",
+    null,
+    "DETECTED"
+   ],
+   [
+    "gravity-flip-ignored",
+    null,
+    "DETECTED"
+   ],
+   [
+    "gfx-offset-ignored",
+    null,
+    "DETECTED"
+   ],
+   [
+    "projectile-from-bow",
+    null,
+    "DETECTED"
+   ],
+   [
+    "ccd-not-blocking",
+    null,
+    "DETECTED"
+   ],
+   [
+    "rotation-without-direction",
+    null,
+    "DETECTED"
+   ],
+   [
+    "time-decrement-after-shoot",
+    null,
+    "DETECTED"
+   ],
+   [
+    "point-uses-bottom-only",
+    null,
+    "DETECTED"
+   ],
+   [
+    "ammo-damage-dropped",
+    null,
+    "DETECTED"
+   ],
+   [
+    "magic-quiver-roll-missing",
+    null,
+    "DETECTED"
+   ],
+   [
+    "ammo-cost-75-as-5",
+    null,
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalBowUse.lean"
+  ],
+  "hard": [],
+  "notes": {},
+  "allowed": 1
+ },
+ "verdict": "REJECT",
+ "seconds": 1
+}

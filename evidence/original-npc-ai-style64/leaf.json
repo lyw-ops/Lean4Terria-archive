@@ -1,0 +1,138 @@
+{
+ "leaf": "npc-aistyle:64",
+ "family": "npc-aistyle",
+ "familyArg": "64",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalNpcAiStyle64"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s1",
+   "cases": "cases-s1.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s2",
+   "cases": "cases-s2.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "x",
+   "cases": "cases-x.ndjson",
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "main-arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "main-x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  },
+  {
+   "name": "s1-arm64",
+   "args": [
+    "{corpus:s1-arm64}"
+   ]
+  },
+  {
+   "name": "s1-x86_64",
+   "args": [
+    "{corpus:s1-x86_64}"
+   ]
+  },
+  {
+   "name": "s2-arm64",
+   "args": [
+    "{corpus:s2-arm64}"
+   ]
+  },
+  {
+   "name": "s2-x86_64",
+   "args": [
+    "{corpus:s2-x86_64}"
+   ]
+  },
+  {
+   "name": "x-arm64",
+   "args": [
+    "{corpus:x-arm64}"
+   ]
+  },
+  {
+   "name": "x-x86_64",
+   "args": [
+    "{corpus:x-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {
+  "float-sqrt-single": {
+   "why": "(float)Math.Sqrt((double)x) equals the correctly rounded float square root for every binary32 x (53 >= 2*24+2), so Float32.sqrt gives identical bits; checks/sqrt_equiv.c verifies it exhaustively over all 2^32 patterns",
+   "check": "sh checks/run.sh sqrt_equiv"
+  },
+  "arith-shr-vs-div": {
+   "why": "the Faeling only compares its centre tile with 40 and maxTiles-40 (>= 40 in any world); (int)v >> 4 and (int)v / 16 differ only for negative v, where both are below every such threshold; checks/shr_equiv.c verifies it exhaustively over all int32 for the thresholds 40, 160, 4160, 8360",
+   "check": "sh checks/run.sh shr_equiv"
+  }
+ },
+ "holes": {},
+ "scanAllow": {},
+ "originalMethods": [
+  "Terraria.NPC::AI (aiStyle 64 branch, IL_31fd6..IL_32c25)",
+  "Terraria.Utils::Distance(Rectangle,Vector2)",
+  "Terraria.Entity::DirectionFrom",
+  "Terraria.Utils::SafeNormalize",
+  "Terraria.Utils::ToTileCoordinates",
+  "Terraria.WorldGen::InWorld(int,int,int)",
+  "Terraria.Utils::FloatIntersect"
+ ],
+ "types": [
+  355,
+  358,
+  654,
+  677
+ ],
+ "typesFrom": ".lake/leafkit/exports/NPC-1.4.5.8/receipt.json",
+ "scope": "NPC.AI() on aiStyle 64: Firefly 355, Lightning Bug 358, Lavafly 654, Faeling 677 (inline branch, no AI_064 method), with the pure helpers Utils.Distance(Rectangle,Vector2), Entity.DirectionFrom, Vector2.Normalize/Distance/Length, Utils.SafeNormalize, Utils.ToTileCoordinates, WorldGen.InWorld ported in the module; NetMode/dayTime/worldSurface/maxTiles/maxNPCs/tile/tileSolid/TargetClosest/player/npc/AddLight are Callees",
+ "limits": [
+  "Patch.cs replaces the bodies of NPC.FindFrame, CombatText.NewText(string) and Dust.NewDust by no-ops (sprite frame, damage-number fonts and the client dust pool are absent headless; none is read by the branch) and Lighting.AddLight by a recorder (the light engine is client-only): the branch's own light requests are compared, the engine is not modelled",
+  "Mono quirk: the probe runs the TownNPCProfiles static constructor once with Main.dedServ = true before the first NewNPC (the default-constructed headless host cannot load it otherwise)",
+  "Main.tileSolid is set by the probe for the fixture's tile types (dirt, stone, grass, wood = 0, 1, 2, 30); the headless host does not run the tile-property initialiser. Other tile types are not exercised",
+  "scripted hits unprotect the critter (dontTakeDamage) only for the hit; hostile NPCs the script spawns would otherwise kill it on contact (NPCLoot needs a client player)",
+  "arm64 and x86_64 corpora differ only in the sign of NaN results (CPU default NaN: 0x7FC00000 vs 0xFFC00000) in a handful of single calls built with NaN inputs; the replay compares NaN = NaN",
+  "positions are kept finite (float to int conversion of NaN/inf differs between architectures); NaN appears only in velocity, ai[], localAI[] and scale inputs",
+  "netMode 0 is the captured mode; netMode 1 single calls skip the wander block, netMode 2 is not captured (same code path as 0)",
+  "players are the standard player plus an optional second player (slot 1 or 254); hostile NPCs are type 1 (damage 7, hostile) and 22 (friendly, damage 10) in slots from NewNPC, 199, 150 or 5"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "cases.ndjson",
+  "cases-s1.ndjson",
+  "cases-s2.ndjson",
+  "cases-x.ndjson",
+  "make_negatives.py"
+ ],
+ "generated": {
+  "by": "leafkit new",
+  "time": "2026-11-21T02:04:51"
+ }
+}

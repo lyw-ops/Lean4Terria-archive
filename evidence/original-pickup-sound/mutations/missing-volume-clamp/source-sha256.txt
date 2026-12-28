@@ -1,0 +1,4 @@
+c252421e07e77a806a4101598e335721e0a9dc643acb09088a1833552924f6a3  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/missing-volume-clamp/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+8e0dac53f20138a79fadef9e1954ad3711ed7f38185d85a8087eb6bee766ae9f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/missing-volume-clamp/OriginalPickupSound.olean
+63eb6ad8383a4d270e37221b18acf96802708e7447e2402feb42bbbe91613cb9  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/missing-volume-clamp/replay

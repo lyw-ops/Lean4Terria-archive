@@ -1,0 +1,162 @@
+{
+ "leaf": ".lake/original-mining-tools",
+ "time": "2026-11-20T11:00:22",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalMiningTools.lean:28: multiplayer client, dungeon/special tiles, axes and hammers) is reported in `Ou)",
+  "scan default-value: 1 (e.g. Lean4Terria/OriginalMiningTools.lean:128: if x < 0 || y < 0 then default else (terrain.tile? x.toNat y.toNat).getD defau)",
+  "scan Float64: 2 (e.g. Lean4Terria/OriginalMiningTools.lean:232: let yF := Float.ofInt y)",
+  "leaf safeio.py refuses aliased paths and `.lake` is now a symlink/missing: rerun its scripts via ~/Documents/ChatGPT/Lean4Terria/.lake.nosync/original-mining-tools"
+ ],
+ "reject": [],
+ "holes": {
+  "sort-no-buffer-clear": "{'label': 'untestable', 'reason': \"Not equivalent: SortSlots' buffer branch clears the new buffer slot order[500] only when all 501 HitTile slots hold entries. No capture reaches 501 live slots (at most 3 cells inside the 60-frame life), so this branch is unreached and the mutant cannot be detected "
+ },
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 62,
+  "unbound": 2,
+  "manifests": [
+   "RELEASE.json",
+   "evidence-sha256.json",
+   "source-sha256.json",
+   "SHA256SUMS-release-v2.txt",
+   ".lake/original-mining-tools/build/build-receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 29,
+   "evidence/ok": 31,
+   "formal/ok": 2
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.desktopSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.replayBinarySha256",
+    "sha256": "4499fd79575a41b2e1ba800fb8ccf5db8dc57ca2c49ab96943f17288995eda2b"
+   }
+  ]
+ },
+ "replay": [
+  {
+   "name": "main",
+   "exe": ".lake/original-mining-tools/build/miningreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "total 4544/4544 frames; frames whose entry RNG differs from the previous Lean exit (draws outside the module, injected): 4520",
+   "expected": 25,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "goodworld",
+   "exe": ".lake/original-mining-tools/build/miningreplay",
+   "bound": true,
+   "rc": 0,
+   "summary": "total 680/680 frames; frames whose entry RNG differs from the previous Lean exit (draws outside the module, injected): 676",
+   "expected": 5,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-mining-tools/controls/results.json",
+  "total": 15,
+  "counts": {
+   "DETECTED": 13,
+   "SURVIVED": 1,
+   "HOLE": 1
+  },
+  "reruns": [
+   {
+    "name": "single-hitobject",
+    "recorded": "SURVIVED",
+    "exe": "controls/single-hitobject/build/miningreplay",
+    "rebuilt": "kit-scratch",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "sort-no-buffer-clear",
+    "recorded": "HOLE",
+    "exe": "controls/sort-no-buffer-clear/build/miningreplay",
+    "rebuilt": "kit-scratch",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "no-adddamage-draw",
+    "recorded": "DETECTED",
+    "exe": "controls/no-adddamage-draw/build/miningreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL copper_reach_hold_copper_ore 16/85 first t3: [event 9: Lean (some (dust slot0 type9 p#[1162563584, 1159680000] v#[3184315597, 1036831949] s1064178811 r0 a0",
+    "status": "SAME"
+   },
+   {
+    "name": "reach-no-minus-one",
+    "recorded": "DETECTED",
+    "exe": "controls/reach-no-minus-one/build/miningreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL copper_reach_boundary_iron_ore 98/120 first t99: [event 0: Lean (some (actual 206,157)) native none (Lean 1, native 0), player Lean (22, 0, 0, false, true)",
+    "status": "SAME"
+   },
+   {
+    "name": "no-cursor-icon",
+    "recorded": "DETECTED",
+    "exe": "controls/no-cursor-icon/build/miningreplay",
+    "rebuilt": "kit-scratch",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FAIL copper_reach_hold_copper_ore 0/85 first t1: [player Lean (0, 0, 0, true, false) native (0, 0, 0, true, true)]",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {
+   "single-hitobject": "ActuallyUseMiningTool's HitObject(x,y,1) and PickTile_DetermineDamage's HitObject(x,y,1) are the same call with no change in between; HitObject is idempotent (find or Prepare the same buffer). The fir"
+  },
+  "rerunCount": 5
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalMiningTools.lean",
+   "Lean4Terria/OriginalMiningTools/Tables.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMiningTools.lean:28: multiplayer client, dungeon/special tiles, axes and hammers) is reported in `Outcome.unsupported`"
+    ]
+   },
+   "default-value": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalMiningTools.lean:128: if x < 0 || y < 0 then default else (terrain.tile? x.toNat y.toNat).getD default"
+    ]
+   },
+   "Float64": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalMiningTools.lean:232: let yF := Float.ofInt y",
+     "Lean4Terria/OriginalMiningTools.lean:245: let xF := Float.ofInt x"
+    ]
+   }
+  },
+  "allowed": 1
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 87
+}

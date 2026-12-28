@@ -1,0 +1,156 @@
+{
+ "leaf": "projectile-ai:14",
+ "family": "projectile-ai",
+ "familyArg": "14",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalProjAiStyle14"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s2",
+   "cases": "cases-s2.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s3",
+   "cases": "cases-s3.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s4",
+   "cases": "cases-s4.ndjson",
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "main-arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "main-x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  },
+  {
+   "name": "s2-arm64",
+   "args": [
+    "{corpus:s2-arm64}"
+   ]
+  },
+  {
+   "name": "s2-x86_64",
+   "args": [
+    "{corpus:s2-x86_64}"
+   ]
+  },
+  {
+   "name": "s3-arm64",
+   "args": [
+    "{corpus:s3-arm64}"
+   ]
+  },
+  {
+   "name": "s3-x86_64",
+   "args": [
+    "{corpus:s3-x86_64}"
+   ]
+  },
+  {
+   "name": "s4-arm64",
+   "args": [
+    "{corpus:s4-arm64}"
+   ]
+  },
+  {
+   "name": "s4-x86_64",
+   "args": [
+    "{corpus:s4-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "holes": {},
+ "scanAllow": {},
+ "originalMethods": [
+  "Terraria.Projectile::AI (aiStyle 14 branch, IL_59b2..IL_7449; Glowstick shared block IL_68d4..IL_69b8 + cap IL_7424..IL_7444)"
+ ],
+ "types": [
+  24,
+  50,
+  53,
+  183,
+  185,
+  196,
+  261,
+  277,
+  326,
+  327,
+  328,
+  346,
+  352,
+  378,
+  400,
+  401,
+  402,
+  450,
+  473,
+  480,
+  483,
+  515,
+  538,
+  870,
+  928,
+  1089,
+  1107,
+  1108,
+  1109
+ ],
+ "typesFrom": ".lake/leafkit/exports/Projectile-1.4.5.8/receipt.json",
+ "scope": "Projectile.AI() aiStyle-14 branch for the Glowstick (proj:50): ai[0] counter, rolling friction with the double-literal +-0.01 stop seam, gravity 0.2, spin, fall-speed cap 16. No callees, no random draws. Other types of the branch and other aiStyles: step returns none.",
+ "limits": [
+  "only type 50 with aiStyle 14: every other type of the branch (870, 473, 352, 346, 196, 53, 277, 261, 378, 483, 538, 450, 480, 326-328, 400-402, 1107-1109) runs its own block and 24, 183, 185, 515, 928, 1089 run the same shared block but are not members: step returns none (17 refusal records require it)",
+  "Patch.cs replaces the body of Lighting.AddLight(int,int,float,float,float) by a no-op (lighting engine absent headless; light is visual only, no modeled field reads it); all other hooks are recording hooks (Projectile.AI entry/exit with every ret redirected, UnifiedRandom.InternalSample counter)",
+  "fixture solid tiles (dirt, stone, grass, wood) are set by the probe: the headless host does not run the tile-property initialiser; the scene is rebuilt after every trajectory and reused only across consecutive single/refusal cases on the same fixture (a direct AI() call writes no tile)",
+  "the code around AI() in Projectile.Update (collision, water, wind, light) is not ported here; trajectories use it only as the original driver",
+  "NaN payload/sign is not compared (NaN = NaN), as in the example leaf",
+  "the Glowstick path reads no hit state, direction or spriteDirection: 'hit' and 'turn' branches do not exist in this path; impulses are scripted velocity kicks and bounces come from the real Update collision code"
+ ],
+ "evidence": [
+  "INTERFACE.md",
+  "Patch.cs",
+  "Probe.cs",
+  "REPORT.md",
+  "Replay.lean",
+  "cases.ndjson",
+  "cases-s2.ndjson",
+  "cases-s3.ndjson",
+  "cases-s4.ndjson",
+  "gen_cases.py",
+  "il/il-Terraria.Projectile.AI.txt",
+  "il/aistyle14.txt",
+  "il/il-Terraria.Projectile.Update.txt"
+ ],
+ "generated": {
+  "by": "leafkit new",
+  "time": "2026-11-21T02:05:11"
+ },
+ "members": [
+  "proj:50"
+ ]
+}

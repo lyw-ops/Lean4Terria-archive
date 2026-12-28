@@ -1,0 +1,60 @@
+{
+ "_comment": "leafkit verify adapter (hand-checked; replay/args from the leaf's controls.py and REVIEW.md)",
+ "formal": [
+  "Lean4Terria/OriginalTownNpcSpawn.lean"
+ ],
+ "module": "Lean4Terria.OriginalTownNpcSpawn",
+ "driver": "TownReplay.lean",
+ "receipts": [
+  "build-replay/build-receipt.json"
+ ],
+ "sums": [
+  "SHA256SUMS"
+ ],
+ "replay": [
+  {
+   "name": "all",
+   "exe": "build-replay/townreplay",
+   "args": [
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/survey-x5t84m3l/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-g0s_bhz9/hand-scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-g0s_bhz9/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-2qmhd2bd/extra-scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-2qmhd2bd/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-4ycajcpg/scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-4ycajcpg/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-wwfg0ikm/extra2-scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-wwfg0ikm/native.json"
+   ],
+   "expectFrom": "replay 2.log",
+   "timeout": 1800
+  }
+ ],
+ "negatives": {
+  "results": "controls/results.json",
+  "exe": "controls/{name}/replay/townreplay",
+  "exeSha": "binarySha256",
+  "mutantSource": "controls/{name}/src/Lean4Terria/OriginalTownNpcSpawn.lean",
+  "argsList": [
+   [
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/survey-x5t84m3l/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-g0s_bhz9/hand-scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-g0s_bhz9/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-2qmhd2bd/extra-scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-2qmhd2bd/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-4ycajcpg/scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-4ycajcpg/native.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-wwfg0ikm/extra2-scenarios.json",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/original-town-npc-spawn/cases-wwfg0ikm/native.json"
+   ]
+  ],
+  "driver": "TownReplay.lean",
+  "module": "Lean4Terria.OriginalTownNpcSpawn",
+  "timeout": 1800,
+  "claims": {
+   "total": 65,
+   "DETECTED": 64,
+   "SURVIVED": 1
+  }
+ }
+}

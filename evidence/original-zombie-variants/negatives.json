@@ -1,0 +1,334 @@
+{
+ "mutants": [
+  {
+   "name": "speed-186-unscaled",
+   "kind": "constant",
+   "why": "Pincushion's 1.1 speed factor forgotten",
+   "old": "if npcType == 186 then 1.1 else",
+   "new": "if npcType == 186 then 1 else"
+  },
+  {
+   "name": "speed-187-unscaled",
+   "kind": "constant",
+   "why": "Slimed's 0.9 speed factor forgotten",
+   "old": "else if npcType == 187 then 0.9 else",
+   "new": "else if npcType == 187 then 1 else"
+  },
+  {
+   "name": "speed-188-as-186",
+   "kind": "constant",
+   "why": "Swamp's 1.2 factor copied from Pincushion",
+   "old": "else if npcType == 188 then 1.2",
+   "new": "else if npcType == 188 then 1.1"
+  },
+  {
+   "name": "speed-189-unscaled",
+   "kind": "constant",
+   "why": "Twiggy's 0.8 factor forgotten (the G02 natural NPC)",
+   "old": "  else if npcType == 189 then 0.8 else 1",
+   "new": "  else if npcType == 189 then 1 else 1"
+  },
+  {
+   "name": "armed-groans",
+   "kind": "flag",
+   "why": "armed zombies also draw the groan Next(1000)",
+   "old": "let groans := kind == .walker && n.ai3 < 60",
+   "new": "let groans := n.ai3 < 60"
+  },
+  {
+   "name": "armed-knocks-doors",
+   "kind": "flag",
+   "why": "V_5 door permission ignored for armed zombies",
+   "old": "  let knocks := kind == .walker\n",
+   "new": "  let knocks := true\n"
+  },
+  {
+   "name": "armed-jump-resets-ai",
+   "kind": "flag",
+   "why": "failed-jump ai[1]/ai[2] reset not gated by V_5",
+   "old": "  return if knocks then { n with ai1 := 0, ai2 := 0 } else n",
+   "new": "  return { n with ai1 := 0, ai2 := 0 }"
+  },
+  {
+   "name": "armed-air-resets-ai",
+   "kind": "flag",
+   "why": "not-grounded ai[1]/ai[2] reset not gated by V_5",
+   "old": "else pure (if knocks then { n with ai1 := 0, ai2 := 0 } else n, #[])",
+   "new": "else pure ({ n with ai1 := 0, ai2 := 0 }, #[])"
+  },
+  {
+   "name": "armed-walk-factor",
+   "kind": "constant",
+   "why": "armed zombies given a walker speed factor",
+   "old": "let n := acceleration 1 { n with damage := n.defDamage }",
+   "new": "let n := acceleration 1.1 { n with damage := n.defDamage }"
+  },
+  {
+   "name": "lunge-range-42",
+   "kind": "constant",
+   "why": "the 42 px range of types 494/495 used for armed zombies",
+   "old": "if !(length ⟨own.x - theirs.x, own.y - theirs.y⟩ < 50) then n",
+   "new": "if !(length ⟨own.x - theirs.x, own.y - theirs.y⟩ < 42) then n"
+  },
+  {
+   "name": "lunge-ignores-canhit",
+   "kind": "flag",
+   "why": "line-of-sight test dropped",
+   "old": "else if !canHitPoints world.grid own theirs then n",
+   "new": "else if false then n"
+  },
+  {
+   "name": "lunge-ignores-dead",
+   "kind": "flag",
+   "why": "dead target not checked",
+   "old": "if p.dead then n",
+   "new": "if false then n"
+  },
+  {
+   "name": "lunge-start-anytime",
+   "kind": "flag",
+   "why": "night/underground condition of the lunge start dropped",
+   "old": "else if day && !(n.position.y.toFloat > surface) then n",
+   "new": "else if false then n"
+  },
+  {
+   "name": "lunge-start-airborne",
+   "kind": "flag",
+   "why": "the vy == 0 start condition dropped",
+   "old": "    if n.velocity.y != 0 then n\n    else if day",
+   "new": "    if false then n\n    else if day"
+  },
+  {
+   "name": "lunge-start-damping",
+   "kind": "constant",
+   "why": "start damping 0.7 written as 0.8",
+   "old": "else { n with velocity.x := n.velocity.x * 0.7, ai2 := 1 }",
+   "new": "else { n with velocity.x := n.velocity.x * 0.8, ai2 := 1 }"
+  },
+  {
+   "name": "lunge-damage-rounded",
+   "kind": "rounding",
+   "why": "(int)(defDamage * 1.5) rounded instead of truncated (13 -> 20, not 19)",
+   "old": "let damage := (Float.ofInt n.defDamage * 1.5).toInt64.toInt",
+   "new": "let damage := (Float.ofInt n.defDamage * 1.5).round.toInt64.toInt"
+  },
+  {
+   "name": "lunge-no-ai3",
+   "kind": "flag",
+   "why": "ai[3] = 1 during the lunge omitted",
+   "old": "let n := { n with damage, ai3 := 1, velocity.x := vx, ai2 := n.ai2 + 1 }",
+   "new": "let n := { n with damage, velocity.x := vx, ai2 := n.ai2 + 1 }"
+  },
+  {
+   "name": "lunge-damping-095",
+   "kind": "constant",
+   "why": "lunge damping 0.9 written as 0.95",
+   "old": "let vx := n.velocity.x * 0.9",
+   "new": "let vx := n.velocity.x * 0.95"
+  },
+  {
+   "name": "lunge-stop-threshold",
+   "kind": "boundary",
+   "why": "stop threshold 0.1 written as 0.05",
+   "old": "let vx := if vx.abs.toFloat < 0.1 then 0 else vx",
+   "new": "let vx := if vx.abs.toFloat < 0.05 then 0 else vx"
+  },
+  {
+   "name": "lunge-length-15",
+   "kind": "constant",
+   "why": "lunge length 20 written as 15",
+   "old": "let reset := n.ai2 ≥ 20 ||",
+   "new": "let reset := n.ai2 ≥ 15 ||"
+  },
+  {
+   "name": "lunge-no-air-reset",
+   "kind": "flag",
+   "why": "airborne lunge reset dropped",
+   "old": "let reset := n.ai2 ≥ 20 || n.velocity.y != 0 ||",
+   "new": "let reset := n.ai2 ≥ 20 ||"
+  },
+  {
+   "name": "lunge-no-day-reset",
+   "kind": "flag",
+   "why": "daytime surface lunge reset dropped",
+   "old": "|| (day && n.position.y.toFloat < surface)",
+   "new": "|| false"
+  },
+  {
+   "name": "armed-frame-row-boundary",
+   "kind": "boundary",
+   "why": "lunge frame row 3 ends at ai[2] 4",
+   "old": "(if n.ai2 < 5 then 3 else",
+   "new": "(if n.ai2 < 4 then 3 else"
+  },
+  {
+   "name": "armed-frame-rows-shift",
+   "kind": "constant",
+   "why": "lunge rows counted from 2",
+   "old": "h * (if n.ai2 < 5 then 3 else if n.ai2 < 10 then 4 else if n.ai2 < 15 then 5 else 6)",
+   "new": "h * (if n.ai2 < 5 then 2 else if n.ai2 < 10 then 3 else if n.ai2 < 15 then 4 else 5)"
+  },
+  {
+   "name": "walk-frame-boundary",
+   "kind": "boundary",
+   "why": "walk frame threshold 8 written as 9",
+   "old": "let row := if counter < 8 then 0 else",
+   "new": "let row := if counter < 9 then 0 else"
+  },
+  {
+   "name": "walk-acceleration",
+   "kind": "constant",
+   "why": "walk acceleration 0.07 written as 0.06",
+   "old": "{ n with velocity.x := min cap (vx + 0.07) }",
+   "new": "{ n with velocity.x := min cap (vx + 0.06) }"
+  },
+  {
+   "name": "spawn-integer-half",
+   "kind": "rounding",
+   "why": "NewNPC's Bottom setter halves the width in integers",
+   "old": "⟨single x - single d.width / 2, single (y - d.height)⟩",
+   "new": "⟨single (x - (d.width / 2 : Nat)), single (y - d.height)⟩"
+  },
+  {
+   "name": "door-knock-50",
+   "kind": "constant",
+   "why": "door knock period 60 written as 50",
+   "old": "  if n.ai2 < 60 then return (n,#[])",
+   "new": "  if n.ai2 < 50 then return (n,#[])"
+  },
+  {
+   "name": "armed-frame-walker-height",
+   "kind": "constant",
+   "why": "armed frames use the 48 px walker row",
+   "old": "  let h : Int := (frameSize npcType).2\n",
+   "new": "  let h : Int := if kind? npcType == some .armed then 48 else (frameSize npcType).2\n"
+  },
+  {
+   "name": "table-189-defense",
+   "kind": "constant",
+   "why": "Twiggy's defense typed as 5",
+   "old": "(189, 189, 18, 40, 45, 16, 4,",
+   "new": "(189, 189, 18, 40, 45, 16, 5,",
+   "module": "Lean4Terria.OriginalZombieVariants.Tables"
+  },
+  {
+   "name": "gore-186-second-always",
+   "kind": "branch",
+   "why": "the second loose 186 gore ignores its Next(2) roll",
+   "old": "if roll == 0 then out := goreAt out extra 0 1",
+   "new": "out := goreAt out extra 0 1"
+  },
+  {
+   "name": "gore-alive-432-also",
+   "kind": "flag",
+   "why": "432 gets the live 242 gore roll like 186",
+   "old": "else if enemy.npcType == 186 then   -- 432 has no live gore",
+   "new": "else if enemy.npcType == 186 || enemy.npcType == 432 then"
+  },
+  {
+   "name": "slime-alive-433",
+   "kind": "branch",
+   "why": "433 gets the live slime dust of 187",
+   "old": "if enemy.npcType == 187 then   -- 433 only has the death splash",
+   "new": "if slime then"
+  },
+  {
+   "name": "slime-dust-height",
+   "kind": "constant",
+   "why": "slime dust uses the NPC height instead of the literal 24",
+   "old": "width := n.width, height := 24, typeId := 4",
+   "new": "width := n.width, height := n.height, typeId := 4"
+  },
+  {
+   "name": "slime-dust-alpha",
+   "kind": "constant",
+   "why": "slime dust alpha 125 forgotten",
+   "old": "alpha := 125, color := slimeBlue",
+   "new": "alpha := 0, color := slimeBlue"
+  },
+  {
+   "name": "dead-dust-speed",
+   "kind": "constant",
+   "why": "death dust speed of a zombie as a demon eye",
+   "old": "⟨2.5 * single direction, -2.5⟩",
+   "new": "⟨2 * single direction, -2⟩"
+  },
+  {
+   "name": "dust-count-floor",
+   "kind": "float rounding",
+   "why": "alive dust count rounds down instead of up",
+   "old": "((dealt / Float.ofInt n.lifeMax * 100).ceil)",
+   "new": "((dealt / Float.ofInt n.lifeMax * 100).floor)"
+  },
+  {
+   "name": "gore-scale-always-npc",
+   "kind": "flag",
+   "why": "every gore uses NPC.scale (only 188/434/431/436 do)",
+   "old": "let scale : Float32 := if set.ownScale then n.scale else 1",
+   "new": "let scale : Float32 := n.scale"
+  },
+  {
+   "name": "gore-head-last",
+   "kind": "order",
+   "why": "head gore allocated after the limbs",
+   "old": "  if let some head := set.head then out := goreAt out head 0 scale\n  for (typeId, offset) in #[(set.arm, 20), (set.arm, 20), (set.leg, 34), (set.leg, 34)] do\n    out := goreAt out typeId offset scale",
+   "new": "  for (typeId, offset) in #[(set.arm, 20), (set.arm, 20), (set.leg, 34), (set.leg, 34)] do\n    out := goreAt out typeId offset scale\n  if let some head := set.head then out := goreAt out head 0 scale"
+  },
+  {
+   "name": "loot-arrow-amount",
+   "kind": "boundary",
+   "why": "arrow stack 1..8 instead of 1..9",
+   "old": "commonDrop env position 40 1 1 9 out",
+   "new": "commonDrop env position 40 1 1 8 out"
+  },
+  {
+   "name": "loot-rare-500",
+   "kind": "constant",
+   "why": "the 1/1500 Zombie rare drop at 1/500",
+   "old": "commonDrop env position 5332 1500 1 1 out",
+   "new": "commonDrop env position 5332 500 1 1 out"
+  },
+  {
+   "name": "loot-staff-before-gel",
+   "kind": "order",
+   "why": "Slime Staff rolled before the gel",
+   "old": "      out := commonDrop env position 23 1 1 2 out\n      out := commonDrop env position 1309 10000 1 1 out",
+   "new": "      out := commonDrop env position 1309 10000 1 1 out\n      out := commonDrop env position 23 1 1 2 out"
+  },
+  {
+   "name": "loot-hat-pick-two",
+   "kind": "callee rng",
+   "why": "431's hat index drawn from two options",
+   "old": "let (which, random) := out.random.next 0 3",
+   "new": "let (which, random) := out.random.next 0 2"
+  },
+  {
+   "name": "loot-lens-always",
+   "kind": "branch",
+   "why": "190 rolls the Lens even after a Black Lens",
+   "old": "if out.drops.size == before.drops.size then out := commonDrop env position 38 3 1 1 out",
+   "new": "out := commonDrop env position 38 3 1 1 out"
+  },
+  {
+   "name": "strike-no-write-back",
+   "kind": "state",
+   "why": "the struck NPC state is not written back",
+   "old": "let enemy := enemy.applyHit hit\n",
+   "new": "let enemy := enemy\n"
+  },
+  {
+   "name": "strike-death-stays-active",
+   "kind": "state",
+   "why": "a killed NPC stays active after loot",
+   "old": "let enemy := if enemy.body.life ≤ 0 then { enemy with body := { enemy.body with active := false } } else enemy",
+   "new": "let enemy := enemy"
+  },
+  {
+   "name": "strike-loot-alive",
+   "kind": "branch",
+   "why": "an alive struck NPC drops loot",
+   "old": "if enemy.body.life ≤ 0 then dropLoot env enemy effects.random else { random := effects.random }",
+   "new": "dropLoot env enemy effects.random"
+  }
+ ]
+}

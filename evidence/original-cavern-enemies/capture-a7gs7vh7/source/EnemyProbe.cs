@@ -1,0 +1,100 @@
+using System;using System.IO;using System.Linq;using System.Collections.Generic;using System.Reflection;using System.Runtime.CompilerServices;using System.Runtime.Loader;using System.Text.Json;using Microsoft.Xna.Framework;
+// Real, unmodified desktop 1.4.5.8 methods on a physical private copy, called by reflection, client mode (not dedServ):
+//  - a cave arena world (declared tiles), one active player (declared position each frame);
+//  - an NPC born through the real Spawner.SpawnNPC (after SetSpawnFlags for the player), then NPC.UpdateNPC(i) per frame;
+//  - declared hit events: life -= damage, then the real HitEffect(direction, damage) and, when life <= 0, the real checkDead()
+//    (NPCLoot and its item drops);
+//  - every frame: the NPC's fields, NPC.gravity, the player's nearbyActiveNPCs, Main.rand (table + cursor); per event: the new
+//    dust, gore and items (slot order) and Main.rand.
+// Textures: FindFrame / NewGore read TextureAssets sizes; unloaded assets are replaced by objects that report the declared
+// width / height of the real XNB files (args NAME=WxH). Nothing of Terraria.exe is modified.
+static class UndergroundProbe{
+ const BindingFlags F=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
+ static Assembly game,relogic,fna;static Type main,playerT,spawnerT,npcT,tileT;
+ static Type T(string n)=>game.GetType(n,true);static FieldInfo Field(Type t,string n){for(var c=t;c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f;}throw new MissingFieldException(t.FullName,n);}
+ static object G(Type t,string n)=>Field(t,n).GetValue(null);static object G(object o,string n){for(var c=o.GetType();c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f.GetValue(o);var pr=c.GetProperty(n,F|BindingFlags.DeclaredOnly);if(pr!=null&&pr.GetIndexParameters().Length==0)return pr.GetValue(o);}throw new MissingFieldException(o.GetType().FullName,n);}static void S(Type t,string n,object v)=>Field(t,n).SetValue(null,v);static void S(object o,string n,object v)=>Field(o.GetType(),n).SetValue(o,v);
+ static object N(Type t,params object[] a)=>a.Length==0?Activator.CreateInstance(t,true):Activator.CreateInstance(t,F,null,a,null);static object C(Type t,object o,string n,params object[] a)=>t.InvokeMember(n,F|BindingFlags.InvokeMethod|BindingFlags.OptionalParamBinding,null,o,a);
+ static uint U(float v)=>BitConverter.SingleToUInt32Bits(v);static ulong UD(double v)=>BitConverter.DoubleToUInt64Bits(v);
+ static object Rng(){var r=G(main,"rand");return new{table=((int[])G(r,"SeedArray")).Clone(),index=Convert.ToInt32(G(r,"inext"))};}
+ const int W=400,H=600;const double Surface=150,Rock=250;static Array tiles;
+ static object Tile(int x,int y)=>tiles.GetValue(x,y);
+ static void Put(int x,int y,int type,bool active=true,int slope=0,bool half=false){var t=Tile(x,y);C(tileT,t,"active",active);S(t,"type",(ushort)type);C(tileT,t,"slope",(byte)slope);C(tileT,t,"halfBrick",half);}
+ static void Clear(int x,int y){var t=Tile(x,y);C(tileT,t,"active",false);S(t,"type",(ushort)0);C(tileT,t,"slope",(byte)0);C(tileT,t,"halfBrick",false);S(t,"wall",(ushort)0);S(t,"liquid",(byte)0);}
+ static void FakeAsset(Array arr,int index,int w,int h){var at=arr.GetType().GetElementType();var tt=fna.GetType("Microsoft.Xna.Framework.Graphics.Texture2D");
+  var tex=RuntimeHelpers.GetUninitializedObject(tt);GC.SuppressFinalize(tex);S(tex,"<Width>k__BackingField",w);S(tex,"<Height>k__BackingField",h);
+  var a=RuntimeHelpers.GetUninitializedObject(at);GC.SuppressFinalize(a);S(a,"<Value>k__BackingField",tex);var st=Field(at,"<State>k__BackingField");st.SetValue(a,Enum.Parse(st.FieldType,"Loaded"));S(a,"<Name>k__BackingField","fake");arr.SetValue(a,index);}
+ // ---- fields recorded per frame
+ static object NpcState(object n){var p=(Vector2)G(n,"position");var v=(Vector2)G(n,"velocity");var ai=(float[])G(n,"ai");var la=(float[])G(n,"localAI");var fr=(Rectangle)G(n,"frame");
+  return new{active=(bool)G(n,"active"),type=(int)G(n,"type"),netID=(int)G(n,"netID"),position=new[]{U(p.X),U(p.Y)},velocity=new[]{U(v.X),U(v.Y)},width=(int)G(n,"width"),height=(int)G(n,"height"),
+   direction=(int)G(n,"direction"),directionY=(int)G(n,"directionY"),spriteDirection=(int)G(n,"spriteDirection"),target=(int)G(n,"target"),
+   ai=ai.Select(U).ToArray(),localAI=la.Select(U).ToArray(),frameY=fr.Y,frameH=fr.Height,frameCounter=UD((double)G(n,"frameCounter")),rotation=U((float)G(n,"rotation")),
+   collideX=(bool)G(n,"collideX"),collideY=(bool)G(n,"collideY"),timeLeft=(int)G(n,"timeLeft"),life=(int)G(n,"life"),noGravity=(bool)G(n,"noGravity"),wet=(bool)G(n,"wet"),
+   gfxOffY=U((float)G(n,"gfxOffY")),stepSpeed=U((float)G(n,"stepSpeed")),stairFall=(bool)G(n,"stairFall"),netUpdate=(bool)G(n,"netUpdate"),soundDelay=(int)G(n,"soundDelay"),
+   alpha=(int)G(n,"alpha"),damage=(int)G(n,"damage"),defense=(int)G(n,"defense"),lifeMax=(int)G(n,"lifeMax"),knockBackResist=U((float)G(n,"knockBackResist")),value=U((float)G(n,"value")),
+   scale=U((float)G(n,"scale")),npcSlots=U((float)G(n,"npcSlots")),aiStyle=(int)G(n,"aiStyle"),aiAction=(int)G(n,"aiAction"),justHit=(bool)G(n,"justHit"),
+   oldVelocity=new[]{U(((Vector2)G(n,"oldVelocity")).X),U(((Vector2)G(n,"oldVelocity")).Y)},immune0=((int[])G(n,"immune"))[0],color=((Color)G(n,"color")).PackedValue,
+   lavaImmune=(bool)G(n,"lavaImmune"),noTileCollide=(bool)G(n,"noTileCollide"),knockBack0=0};}
+ static List<object> NewDust(HashSet<int> before){var d=(Array)G(main,"dust");var l=new List<object>();for(int i=0;i<d.Length;i++){var x=d.GetValue(i);if(x==null||!(bool)G(x,"active")||before.Contains(i))continue;var p=(Vector2)G(x,"position");var v=(Vector2)G(x,"velocity");var fr=(Rectangle)G(x,"frame");
+  l.Add(new{slot=i,type=(int)G(x,"type"),position=new[]{U(p.X),U(p.Y)},velocity=new[]{U(v.X),U(v.Y)},scale=U((float)G(x,"scale")),alpha=(int)G(x,"alpha"),rotation=U((float)G(x,"rotation")),noGravity=(bool)G(x,"noGravity"),color=((Color)G(x,"color")).PackedValue,frame=new[]{fr.X,fr.Y,fr.Width,fr.Height}});}return l;}
+ static HashSet<int> ActiveSlots(string arr){var d=(Array)G(main,arr);var s=new HashSet<int>();for(int i=0;i<d.Length;i++){var x=d.GetValue(i);if(x!=null&&(bool)G(x,"active"))s.Add(i);}return s;}
+ static List<object> NewGore(HashSet<int> before){var d=(Array)G(main,"gore");var l=new List<object>();for(int i=0;i<d.Length;i++){var x=d.GetValue(i);if(x==null||!(bool)G(x,"active")||before.Contains(i))continue;var p=(Vector2)G(x,"position");var v=(Vector2)G(x,"velocity");
+  l.Add(new{slot=i,type=(int)G(x,"type"),position=new[]{U(p.X),U(p.Y)},velocity=new[]{U(v.X),U(v.Y)},scale=U((float)G(x,"scale")),rotation=U((float)G(x,"rotation")),timeLeft=(int)G(x,"timeLeft"),sticky=(bool)G(x,"sticky")});}return l;}
+ static List<object> NewItems(HashSet<int> before){var d=(Array)G(main,"item");var l=new List<object>();for(int i=0;i<d.Length;i++){var x=d.GetValue(i);if(x==null||!(bool)G(x,"active")||before.Contains(i))continue;var p=(Vector2)G(x,"position");var v=(Vector2)G(x,"velocity");
+  l.Add(new{slot=i,type=(int)G(x,"type"),stack=(int)G(x,"stack"),prefix=Convert.ToInt32(G(x,"prefix")),position=new[]{U(p.X),U(p.Y)},velocity=new[]{U(v.X),U(v.Y)}});}return l;}
+ static void ResetPools(){foreach(var (arr,tn) in new[]{("dust","Terraria.Dust"),("gore","Terraria.Gore"),("item","Terraria.Item")}){var a=(Array)G(main,arr);var et=a.GetType().GetElementType();for(int i=0;i<a.Length;i++){var o=N(et);a.SetValue(o,i);}}}
+ static void ClearNpcs(){Array.Clear((int[])G(npcT,"spawnSlotProtected"));var a=(Array)G(main,"npc");for(int i=0;i<a.Length;i++){var n=N(npcT);S(n,"whoAmI",i);a.SetValue(n,i);}}
+ // ---- arena: stone block x0-30..x1+30, y0-20..y1+20; air room x0..x1, y0..y1; platforms, floor bumps, slopes and pillars
+ static List<int[]> Arena(Random r,int x0,int x1,int y0,int y1){var cells=new List<int[]>();
+  for(int x=x0-30;x<=x1+30;x++)for(int y=y0-20;y<=y1+20;y++){bool air=x>=x0&&x<=x1&&y>=y0&&y<=y1;if(air)Clear(x,y);else{Put(x,y,1);cells.Add(new[]{x,y,1,0,0});}}
+  int plats=r.Next(0,3);for(int k=0;k<plats;k++){int py=r.Next(y0+4,y1-2),px=r.Next(x0+2,x1-12),len=r.Next(4,12);for(int x=px;x<px+len;x++){Put(x,py,19);cells.Add(new[]{x,py,19,0,0});}}
+  int bumps=r.Next(0,6);for(int k=0;k<bumps;k++){int bx=r.Next(x0,x1+1);int kind=r.Next(4);if(kind==0){Put(bx,y1,1,true,0,true);cells.Add(new[]{bx,y1,1,0,1});}else if(kind<3){int s=r.Next(1,5);Put(bx,y1,1,true,s,false);cells.Add(new[]{bx,y1,1,s,0});}else{int h=r.Next(1,4);for(int y=y1-h+1;y<=y1;y++){Put(bx,y,1);cells.Add(new[]{bx,y,1,0,0});}}}
+  return cells;}
+ static void ClearArena(int x0,int x1,int y0,int y1){for(int x=x0-30;x<=x1+30;x++)for(int y=y0-20;y<=y1+20;y++)Clear(x,y);}
+ static object Case(int id,Random r,int type,int frames,int seed,int burn,float luck,bool dayTime){
+  ClearNpcs();ResetPools();S(main,"dayTime",dayTime);S(main,"time",dayTime?20000d:10000d);
+  int x0=r.Next(80,200),w=r.Next(18,80),y0=r.Next(320,480),h=r.Next(8,30);int x1=x0+w,y1=y0+h;var cells=Arena(r,x0,x1,y0,y1);
+  // player (20x42) standing at a floor point or floating inside, moving by a declared step every few frames
+  float px=(r.Next(x0+1,x1-1))*16,py=(y1+1)*16-42;if(r.Next(3)==0)py=r.Next(y0*16,(y1-2)*16);
+  var plr=N(playerT);S(plr,"active",true);S(plr,"whoAmI",0);S(plr,"position",new Vector2(px,py));S(plr,"luck",luck);S(plr,"statLifeMax",100);S(plr,"statLifeMax2",100);S(plr,"statLife",100);((Array)G(main,"player")).SetValue(plr,0);
+  var rng=N(T("Terraria.Utilities.UnifiedRandom"),seed);for(int k=0;k<burn;k++)C(rng.GetType(),rng,"Next");S(main,"rand",rng);
+  var sp=N(spawnerT);C(spawnerT,sp,"SetSpawnFlags",plr);
+  int bx=r.Next(x0+1,x1),by=r.Next(y0+2,y1+2);var birthRng=Rng();
+  var born=C(spawnerT,sp,"SpawnNPC",bx*16+8,by*16,type,0,0f,0f,0f,0f,255);int slot=(int)G(born,"whoAmI");var afterBirth=Rng();var birthState=NpcState(born);
+  var list=new List<object>();var events=new List<object>();var moves=new List<object>();string fail=null;
+  float vx=0,vy=0;
+  try{
+   for(int f=0;f<frames;f++){
+    if(r.Next(40)==0){vx=(float)(r.NextDouble()*6-3);vy=r.Next(3)==0?(float)(r.NextDouble()*4-2):0;}
+    if(vx!=0||vy!=0){var pp=(Vector2)G(plr,"position");var np=new Vector2(Math.Clamp(pp.X+vx,(x0+1)*16,(x1-1)*16),Math.Clamp(pp.Y+vy,y0*16,(y1+1)*16-42));S(plr,"position",np);}
+    var ppos=(Vector2)G(plr,"position");moves.Add(new[]{U(ppos.X),U(ppos.Y)});
+    S(main,"screenPosition",new Vector2(ppos.X+10-960,ppos.Y+21-540));S(plr,"nearbyActiveNPCs",0f);
+    var npc=((Array)G(main,"npc")).GetValue(slot);
+    if(!(bool)G(npc,"active"))break;
+    C(npcT,npc,"UpdateNPC",slot);
+    list.Add(new{frame=f,npc=NpcState(npc),gravity=U((float)G(npcT,"gravity")),nearby=U((float)G(plr,"nearbyActiveNPCs")),rng=Rng()});
+    if((bool)G(npc,"active")&&r.Next(60)==0){
+     int dmg=r.Next(1,(int)G(npc,"lifeMax")+12);int dir=r.Next(2)==0?-1:1;var d0=ActiveSlots("dust");var g0=ActiveSlots("gore");var i0=ActiveSlots("item");var before=Rng();
+     S(npc,"life",(int)G(npc,"life")-dmg);C(npcT,npc,"HitEffect",dir,(double)dmg);var afterHit=Rng();var dust=NewDust(d0);var gore=NewGore(g0);
+     object loot=null;bool dead=(int)G(npc,"life")<=0;var npcAtDeath=NpcState(npc);if(dead){var i1=ActiveSlots("item");C(npcT,npc,"checkDead");loot=new{items=NewItems(i1),rng=Rng(),active=(bool)G(npc,"active")};}
+     events.Add(new{frame=f,damage=dmg,direction=dir,before,afterHit,dust,gore,dead,npcAtDeath,loot});
+     if(dead)break;}
+   }}catch(Exception e){fail=(e.InnerException??e).ToString();}
+  ClearArena(x0,x1,y0,y1);
+  return new{id,type,seed,burn,luck=U(luck),dayTime,room=new[]{x0,x1,y0,y1},cells,player=new[]{U(px),U(py)},birthTile=new[]{bx,by},birthRng,afterBirth,slot,birth=birthState,moves,frames=list,events,failure=fail};}
+ static void Main(string[] args){
+  var root=AppContext.BaseDirectory;AssemblyLoadContext.Default.Resolving+=(c,a)=>{var p=Path.Combine(root,a.Name+".dll");return File.Exists(p)?c.LoadFromAssemblyPath(p):null;};game=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(root,"Terraria.exe"));
+  relogic=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(root,"ReLogic.dll"));fna=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(root,"FNA.dll"));
+  main=T("Terraria.Main");playerT=T("Terraria.Player");spawnerT=T("Terraria.NPC+Spawner");npcT=T("Terraria.NPC");tileT=T("Terraria.Tile");S(T("Terraria.Program"),"SavePath",Path.Combine(root,"save"));
+  var instance=RuntimeHelpers.GetUninitializedObject(main);GC.SuppressFinalize(instance);S(main,"instance",instance);S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),42));C(main,null,"Initialize_TileAndNPCData1");C(main,null,"Initialize_TileAndNPCData2");S(main,"myPlayer",0);S(main,"netMode",0);S(main,"dedServ",true);C(T("Terraria.Lighting"),null,"Initialize");RuntimeHelpers.RunClassConstructor(T("Terraria.GameContent.TownNPCProfiles").TypeHandle);S(main,"dedServ",false);S(main,"gameMenu",false);
+  S(npcT,"savedBartender",true);S(npcT,"savedAngler",true);S(npcT,"downedBoss3",false);S(main,"screenWidth",1920);S(main,"screenHeight",1080);
+  // declared texture sizes (real XNB headers)
+  var ta=T("Terraria.GameContent.TextureAssets");
+  for(int k=4;k<args.Length;k++){var kv=args[k].Split('=');var wh=kv[1].Split('x');var nm=kv[0].Split('_');var arr=(Array)G(ta,nm[0]=="NPC"?"Npc":nm[0]);FakeAsset(arr,int.Parse(nm[1]),int.Parse(wh[0]),int.Parse(wh[1]));}
+  S(main,"maxTilesX",W);S(main,"maxTilesY",H);S(main,"worldSurface",Surface);S(main,"rockLayer",Rock);tiles=Array.CreateInstance(tileT,W,H);for(int x=0;x<W;x++)for(int y=0;y<H;y++)tiles.SetValue(N(tileT),x,y);S(main,"tile",tiles);
+  ClearNpcs();var projs=(Array)G(main,"projectile");for(int i=0;i<projs.Length;i++){var q=N(T("Terraria.Projectile"));S(q,"whoAmI",i);projs.SetValue(q,i);}var pls=(Array)G(main,"player");for(int i=0;i<pls.Length;i++){var q=N(playerT);S(q,"whoAmI",i);pls.SetValue(q,i);}
+  var types=args[2].Split(',').Select(int.Parse).ToArray();int count=int.Parse(args[3]);
+  var cases=new List<object>();var fx=new Random(20261120+types[0]);float[] lucks={0f,0f,0f,0.3f,-0.3f,1f,-1f};
+  for(int k=0;k<count;k++){int type=types[k%types.Length];cases.Add(Case(k,fx,type,fx.Next(300,900),fx.Next(1,1000000),fx.Next(0,60),lucks[fx.Next(lucks.Length)],fx.Next(2)==0));}
+  var frameCount=((int[])G(main,"npcFrameCount"));
+  using var o=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(o,new{desktopSha256=args[1],types,surface=Surface,rock=Rock,npcFrameCount=types.ToDictionary(t=>t.ToString(),t=>frameCount[t]),textures=args.Skip(4).ToArray(),cases});Console.WriteLine("captured "+cases.Count);}
+}

@@ -1,0 +1,31 @@
+--- a/Lean4Terria/OriginalPlayerLiquidHealth.lean
++++ b/Lean4Terria/OriginalPlayerLiquidHealth.lean
+@@ -290,7 +290,8 @@
+ 
+ /-- Ordinary `UpdateManaRegen` with no equipment bonus or spell-use delay.
+ The five refill dust-scale rolls occur before movement and NPC contact. -/
+-def Health.advanceMana (h : Health) (stillOrGrappling regenBuff : Bool) (rng : Rng) : Health × Rng :=
++def Health.advanceMana (h : Health) (stillOrGrappling regenBuff : Bool) (rng : Rng)
++    (isUsingItem : Bool := false) : Health × Rng :=
+   if h.dead || h.statManaMax ≤ 0 then (h, rng) else
+   let rate := h.statManaMax / 3 + 1
+   let standingBonus := if stillOrGrappling || regenBuff then rate else 0
+@@ -303,7 +304,7 @@
+   let mana := min h.statManaMax (h.statMana + restored)
+   let full := h.statMana < h.statManaMax && mana == h.statManaMax
+   ({ h with statMana := mana, manaRegen := regen, manaRegenCount := count % 120 },
+-    if full then rng.skip 5 else rng)
++    if full then (if isUsingItem then rng else rng.skip 5) else rng)
+ 
+ /-- `CheckDrowning` and the lava block: after horizontal movement, before `WetCollision`. -/
+ def Health.liquidChecks (h : Health) (drowning lava : Bool) (statDefense : Int) (rng : Rng) :
+--- a/Lean4Terria/OriginalSession.lean
++++ b/Lean4Terria/OriginalSession.lean
+@@ -1289,6 +1289,7 @@
+   let body := state.player.body
+   let manaBuff := activeBuffs.any fun (id, time) => id == 6 && time > 0
+   let (health, rng) := health.advanceMana (body.isConsideredStandingStill || body.hasGrapple) manaBuff rng
++    (isUsingItem := state.itemUse.itemAnimation > 0)
+   let state := { state with health, itemRandom := rng.stream, healthEvents := regenEvent.toArray }
+   let state := if regenEvent.isSome then state.registerDeath grid else state
+   let state := (state.refreshInventory.beginMove input).grabItems selected

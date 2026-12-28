@@ -1,0 +1,4 @@
+c642a7b40611a565928937f3c2daf7b56a8b1270512c33abaf9d9366a08a1413  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-dust-light-style/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+5dfd4da51fbf24cab43357f35f0ad8f0656f22727f31159fce6890f1d0202d6e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-dust-light-style/OriginalHeldItemLight.olean
+ff9b617bfbc1781adccf72e9206997c07e229f304c0fb84509bbfa5211067dfd  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-dust-light-style/replay

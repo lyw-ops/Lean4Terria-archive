@@ -1,0 +1,4 @@
+a0552993390c83251428abcf899508669b7d2e064eab1aea226039bafa66cced  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-keeps-item-location/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+aea6b737134d329f5a2902efd135cb66bf3477f7b570112be52b4bb3a367f1cc  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-keeps-item-location/OriginalHeldItemLight.olean
+173b7d73c056669024022330c7c088b45cd516475fc4677e0bb718887e2ca837  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/peace-keeps-item-location/replay

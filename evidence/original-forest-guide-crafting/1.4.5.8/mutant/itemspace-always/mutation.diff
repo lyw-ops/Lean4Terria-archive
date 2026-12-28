@@ -1,0 +1,4 @@
+221c221
+< def itemSpace (inv : Inventory) (s : Stack) : Bool := Id.run do
+---
+> def itemSpace (inv : Inventory) (s : Stack) : Bool := true || Id.run do

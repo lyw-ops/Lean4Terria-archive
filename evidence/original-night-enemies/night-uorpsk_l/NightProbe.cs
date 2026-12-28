@@ -1,0 +1,132 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.Loader;
+using System.Text.Json;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+
+// All game methods run intact. Only resource initial state is projected: loaded
+// texture metadata, inactive offscreen actors and no audio device / GPU renderer.
+public static class NightProbe {
+ const BindingFlags F=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Static|BindingFlags.Instance;
+ static Assembly game; static Type main,npc,random; static object instance;
+ static Type T(string n)=>game.GetType(n,true);
+ static FieldInfo Field(Type t,string n){for(;t!=null;t=t.BaseType){var f=t.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f;}throw new MissingFieldException(n);}
+ static object G(object o,string n)=>Field(o.GetType(),n).GetValue(o);
+ static object G(Type t,string n)=>Field(t,n).GetValue(null);
+ static void S(object o,string n,object v)=>Field(o.GetType(),n).SetValue(o,v);
+ static void S(Type t,string n,object v)=>Field(t,n).SetValue(null,v);
+ static object New(Type t,params object[] a)=>Activator.CreateInstance(t,BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic,null,a,null);
+ static object Call(Type t,object o,string n,params object[] a){try{return t.InvokeMember(n,F|BindingFlags.InvokeMethod,null,o,a);}catch(TargetInvocationException e)when(e.InnerException!=null){System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(e.InnerException).Throw();throw;}}
+ static uint B(float x)=>BitConverter.SingleToUInt32Bits(x);
+ static object V(Vector2 v)=>new[]{B(v.X),B(v.Y)};
+ static object R()=>new{index=G(G(main,"rand"),"inext"),table=((int[])G(G(main,"rand"),"SeedArray")).ToArray()};
+ static Array A(string n)=>(Array)G(main,n);
+ static void Fill(string n){var a=A(n);for(int i=0;i<a.Length;i++)a.SetValue(New(a.GetType().GetElementType()),i);}
+ static object Body(object n){var d=new Dictionary<string,object>();
+  foreach(var f in n.GetType().GetFields(F).Where(f=>!f.IsStatic)){
+   object v=f.GetValue(n); if(v is float x)d[f.Name]=B(x);else if(v is double y)d[f.Name]=BitConverter.DoubleToUInt64Bits(y);else if(v is Vector2 p)d[f.Name]=V(p);else if(v is Rectangle z)d[f.Name]=new[]{z.X,z.Y,z.Width,z.Height};else if(v is Color c)d[f.Name]=new[]{(int)c.R,c.G,c.B,c.A};else if(v is float[] af)d[f.Name]=af.Select(B).ToArray();else if(v is Vector2[] av)d[f.Name]=av.Select(V).ToArray();else if(v is Array ar)d[f.Name]=ar.Clone();else if(v is int || v is bool || v is byte || v is short || v is ushort || v is string)d[f.Name]=v;
+  }return d;
+ }
+ static void Assets(string path){
+  var rf=Field(main,"Assets");var rt=rf.FieldType.Assembly.GetType("ReLogic.Content.AssetRepository",true);var repo=New(rt,null,null,false);
+  var request=rt.GetMethods(F).Single(m=>m.Name=="Request"&&m.IsGenericMethodDefinition&&m.GetParameters().Length==2).MakeGenericMethod(typeof(Texture2D));
+  var mode=Enum.ToObject(request.GetParameters()[1].ParameterType,0);
+  var npcs=AStatic(T("Terraria.GameContent.TextureAssets"),"Npc");
+  foreach(var p in JsonDocument.Parse(File.ReadAllText(path)).RootElement.EnumerateObject()){
+   var asset=request.Invoke(repo,new[]{(object)p.Name,mode});var tex=(Texture2D)RuntimeHelpers.GetUninitializedObject(typeof(Texture2D));GC.SuppressFinalize(tex);
+   S(tex,"<Width>k__BackingField",p.Value.GetProperty("width").GetInt32());S(tex,"<Height>k__BackingField",p.Value.GetProperty("height").GetInt32());
+   asset.GetType().GetProperty("Value",F).SetValue(asset,tex);var state=asset.GetType().GetProperty("State",F);state.SetValue(asset,Enum.Parse(state.PropertyType,"Loaded"));
+   if(p.Name.StartsWith("Images/NPC_")&&int.TryParse(p.Name.Substring(11),out int id))npcs.SetValue(asset,id);
+   if(p.Name.StartsWith("Images/Gore_")&&int.TryParse(p.Name.Substring(12),out int gore))AStatic(T("Terraria.GameContent.TextureAssets"),"Gore").SetValue(asset,gore);
+  }rf.SetValue(null,repo);
+ }
+ static Array AStatic(Type t,string n)=>(Array)G(t,n);
+ const int W=512,H=600,Floor=150;
+ static void Init(string metadata){
+  Directory.CreateDirectory(Path.Combine(AppContext.BaseDirectory,"save"));S(T("Terraria.Program"),"SavePath",Path.Combine(AppContext.BaseDirectory,"save"));
+  main=T("Terraria.Main");npc=T("Terraria.NPC");random=T("Terraria.Utilities.UnifiedRandom");instance=RuntimeHelpers.GetUninitializedObject(main);GC.SuppressFinalize(instance);S(main,"instance",instance);
+  S(main,"dedServ",true);S(main,"rand",New(random,42));Call(main,null,"Initialize_TileAndNPCData1");Call(main,null,"Initialize_TileAndNPCData2");Assets(metadata);
+  S(main,"maxTilesX",W);S(main,"maxTilesY",H);S(main,"leftWorld",0f);S(main,"rightWorld",W*16f);S(main,"topWorld",0f);S(main,"bottomWorld",H*16f);S(main,"worldSurface",150d);S(main,"rockLayer",300d);S(main,"netMode",0);S(main,"gameMenu",false);S(main,"ignoreErrors",false);S(main,"myPlayer",0);S(main,"screenPosition",new Vector2(3400,1900));S(main,"screenWidth",1120);S(main,"screenHeight",704);S(main,"dayTime",false);S(main,"time",10000d);S(main,"hardMode",false);S(main,"halloween",false);S(main,"xMas",false);
+  var tt=T("Terraria.Tile");var tiles=Array.CreateInstance(tt,W,H);var active=tt.GetMethod("active",F,null,new[]{typeof(bool)},null);
+  for(int x=0;x<W;x++)for(int y=0;y<H;y++){var tile=New(tt);if(y>=Floor){active.Invoke(tile,new object[]{true});S(tile,"type",(ushort)0);}tiles.SetValue(tile,x,y);}S(main,"tile",tiles);
+  foreach(var name in new[]{"player","npc","projectile","dust","item"})Fill(name);
+  for(int i=0;i<A("dust").Length;i++)S(A("dust").GetValue(i),"dustIndex",i);
+  var p=A("player").GetValue(0);S(p,"whoAmI",0);S(p,"active",true);S(p,"position",new Vector2(4020,Floor*16-42));S(p,"width",20);S(p,"height",42);S(p,"statLife",100);S(p,"statLifeMax",100);S(p,"statLifeMax2",100);
+  S(main,"dedServ",false);
+ }
+ static object Scenario(int netId,string name,int count,int seed){
+  S(main,"rand",New(random,seed));foreach(var n in A("npc"))S(n,"active",false);foreach(var d in A("dust"))S(d,"active",false);
+  S(main,"dayTime",false);var p=A("player").GetValue(0);S(p,"dead",false);S(p,"active",true);S(p,"position",new Vector2(4020,Floor*16-42));
+  var tiles=(Array)G(main,"tile");var tt=T("Terraria.Tile");
+  for(int x=230;x<280;x++)for(int y=130;y<180;y++){
+   var t=tiles.GetValue(x,y);Call(tt,t,"active",y>=Floor);S(t,"liquid",(byte)0);Call(tt,t,"halfBrick",false);Call(tt,t,"slope",(byte)0);
+   if(name=="wall"&&x==248&&y>=142&&y<150)Call(tt,t,"active",true);
+   if(name=="step"&&x>=248&&x<250&&y==149)Call(tt,t,"active",true);
+   if(name=="cliff"&&x>=247&&x<260&&y>=150)Call(tt,t,"active",false);
+   if(name=="water"&&x>=244&&x<251&&y>=145&&y<150)S(t,"liquid",(byte)255);
+  }
+  int slot=(int)Call(npc,null,"NewNPC",null,3920,Floor*16,netId,0,0f,0f,0f,0f,255);var enemy=A("npc").GetValue(slot);
+  if(name=="air")S(enemy,"position",new Vector2(3920,2200));
+  object secondary=null;int secondarySlot=-1;
+  if(name=="multi"){secondarySlot=(int)Call(npc,null,"NewNPC",null,3980,2300,2,0,0f,0f,0f,0f,255);secondary=A("npc").GetValue(secondarySlot);}
+  var secondaryBirth=secondary==null?null:Body(secondary);
+  var birth=Body(enemy);var before=R();var rows=new List<object>();
+  for(int tick=0;tick<count;tick++){
+   if(name=="day"&&tick==40)S(main,"dayTime",true);
+   if(name=="dead"&&tick==40)S(p,"dead",true);
+   if(name=="far"&&tick==40)S(p,"position",new Vector2(500,500));
+   if(name=="hit"&&tick==40){S(enemy,"justHit",true);S(enemy,"velocity",new Vector2(-3,-2));S(enemy,"life",30);}
+   Call(npc,enemy,"UpdateNPC",slot);
+   if(secondary!=null)Call(npc,secondary,"UpdateNPC",secondarySlot);
+   rows.Add(new{tick,body=Body(enemy),secondary=secondary==null?null:Body(secondary),rng=R(),dust=A("dust").Cast<object>().Where(d=>(bool)G(d,"active")).Select(Body).ToArray()});
+  }
+  return new{netId,name,count,seed,birth,secondaryBirth,before,rows};
+ }
+ static object P(object o,string n)=>o.GetType().GetProperty(n,F).GetValue(o);
+ static void Font(){
+  var ft=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(AppContext.BaseDirectory,"ReLogic.dll")).GetType("ReLogic.Graphics.DynamicSpriteFont",true);
+  var font=New(ft,0f,18,'x');var glyphType=Field(ft,"_defaultCharacterData").FieldType;var glyph=RuntimeHelpers.GetUninitializedObject(glyphType);
+  foreach(var f in glyphType.GetFields(F).Where(f=>!f.IsStatic)){if(f.FieldType==typeof(Rectangle))f.SetValue(glyph,new Rectangle(0,0,8,16));if(f.FieldType==typeof(Vector3))f.SetValue(glyph,new Vector3(0,8,0));}
+  S(font,"_defaultCharacterData",glyph);S(font,"_spriteCharacters",Array.CreateInstance(glyphType,0));
+  var fonts=T("Terraria.GameContent.FontAssets");var af=Field(fonts,"MouseText");var asset=New(af.FieldType,"Declared/MonospaceFixture");asset.GetType().GetProperty("Value",F).SetValue(asset,font);var state=asset.GetType().GetProperty("State",F);state.SetValue(asset,Enum.Parse(state.PropertyType,"Loaded"));af.SetValue(null,asset);S(fonts,"ItemStack",asset);var texts=Array.CreateInstance(af.FieldType,2);texts.SetValue(asset,0);texts.SetValue(asset,1);S(fonts,"CombatText",texts);
+ }
+ static object Shape(object o,int depth=0){if(o==null||depth>12)return null;if(o is string||o.GetType().IsPrimitive)return o;if(o is IEnumerable es)return es.Cast<object>().Select(x=>Shape(x,depth+1)).ToArray();return new{type=o.GetType().FullName,fields=o.GetType().GetFields(F).Where(f=>!f.IsStatic).ToDictionary(f=>f.Name,f=>Shape(f.GetValue(o),depth+1)),chains=o.GetType().GetProperty("ChainedRules",F)?.GetValue(o) is IEnumerable cs?cs.Cast<object>().Select(x=>Shape(x,depth+1)).ToArray():null};}
+ static object Items()=>A("item").Cast<object>().Where(o=>(bool)P(o,"active")).Select(o=>new{type=P(o,"type"),count=P(o,"stack"),prefix=P(o,"prefix"),position=V((Vector2)G(o,"position")),velocity=V((Vector2)G(o,"velocity")),width=G(o,"width"),height=G(o,"height")}).ToArray();
+ static object Combat(string mode){
+  Font();S(main,"BestiaryTracker",New(T("Terraria.GameContent.Bestiary.BestiaryUnlocksTracker")));S(main,"ShopHelper",New(T("Terraria.GameContent.ShopHelper")));
+  Call(T("Terraria.ID.ContentSamples"),null,"Initialize");var lm=T("Terraria.Localization.LanguageManager");Call(lm,G(lm,"Instance"),"SetLanguage",1);Call(T("Terraria.Lang"),null,"InitializeLegacyLocalization");
+  var db=New(T("Terraria.GameContent.ItemDropRules.ItemDropDatabase"));S(main,"ItemDropsDB",db);S(main,"ItemDropSolver",New(T("Terraria.GameContent.ItemDropRules.ItemDropResolver"),db));Call(db.GetType(),db,"Populate");
+  var bestiary=New(T("Terraria.GameContent.Bestiary.BestiaryDatabase"));S(main,"BestiaryDB",bestiary);var populator=New(T("Terraria.GameContent.Bestiary.BestiaryDatabaseNPCsPopulator"));Call(populator.GetType(),populator,"Populate",bestiary);
+  var rules=new List<object>();foreach(int id in new[]{3,2})rules.Add(new{id,specific=Shape(Call(db.GetType(),db,"GetRulesForNPCID",id,false)),full=Shape(Call(db.GetType(),db,"GetRulesForNPCID",id,true))});
+  var rows=new List<object>();var player=A("player").GetValue(0);
+  foreach(int id in new[]{3,2})foreach(int seed in Enumerable.Range(0,mode=="loot"?128:24)){
+   foreach(var actor in A("npc"))S(actor,"active",false);foreach(var name in new[]{"dust","gore","item","combatText"})Fill(name);
+   for(int i=0;i<A("dust").Length;i++)S(A("dust").GetValue(i),"dustIndex",i);
+   int slot=(int)Call(npc,null,"NewNPC",null,3920,2400,id,0,0f,0f,0f,0f,255);var n=A("npc").GetValue(slot);S(n,"target",0);S(n,"position",new Vector2(3910.75f,2360.25f));S(n,"velocity",new Vector2(1.25f,-2));
+   S(player,"statManaMax",20);S(player,"statManaMax2",20);S(player,"statLife",seed%3==1?60:100);S(player,"statMana",seed%3==2?10:20);S(main,"rand",New(random,seed));
+   if(mode=="loot"||mode=="effects"&&seed%2==1)S(n,"life",0);
+   object playerBefore=null,playerAfter=null;
+   if(mode=="contact"){
+    player=New(T("Terraria.Player"));A("player").SetValue(player,0);S(player,"whoAmI",0);S(player,"active",true);S(player,"width",20);S(player,"height",42);S(player,"position",(Vector2)G(n,"position")+new Vector2(seed%2==0?6:-11,1));
+    S(player,"statLife",100);S(player,"statLifeMax",100);S(player,"statLifeMax2",100);S(player,"statDefense",new[]{0,14,28,100}[seed%4]);S(player,"immune",seed%5==0);S(player,"immuneTime",seed%5==0?1:0);S(player,"lifeRegenTime",55f);playerBefore=Body(player);
+   }
+   var before=Body(n);var rngBefore=R();object dealt=null;
+   if(mode=="loot")Call(npc,n,"NPCLoot");
+   else if(mode=="effects")Call(npc,n,"HitEffect",seed%3-1,(double)(seed%5*7));
+   else if(mode=="contact"){Call(player.GetType(),player,"Update_NPCCollision");playerAfter=Body(player);}
+   else dealt=Call(npc,n,"StrikeNPC_Inner",seed%8*7,3.75f,seed%3-1,seed%4==3,false,0);
+   rows.Add(new{id,seed,before,rngBefore,after=Body(n),rngAfter=R(),dealt,playerBefore,playerAfter,items=Items(),dust=A("dust").Cast<object>().Where(d=>(bool)G(d,"active")).Select(Body).ToArray(),gore=A("gore").Cast<object>().Where(d=>(bool)G(d,"active")).Select(Body).ToArray()});
+  }return new{mode,rules,rows};
+ }
+ public static void Main(string[] args){var dir=AppContext.BaseDirectory;AssemblyLoadContext.Default.Resolving+=(c,a)=>{var p=Path.Combine(dir,a.Name+".dll");return File.Exists(p)?c.LoadFromAssemblyPath(p):null;};game=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(dir,"Terraria.exe"));Init(args[1]);
+  var cases=new List<object>();object combat=null;string mode=args.Length>3?args[3]:"update";
+  if(mode=="update")foreach(int id in new[]{3,2})foreach(string name in new[]{"flat","air","day","dead","far","hit","wall","step","cliff","water"})cases.Add(Scenario(id,name,name=="wall"?1000:400,4242));else if(mode=="multi")cases.Add(Scenario(3,"multi",1200,24121));else combat=Combat(mode);
+  using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,new{desktopSha256=args[2],projection="Uninitialized Main and Texture2D metadata only; no GPU/audio; original NPC methods intact; ignoreErrors=false; combat text font is a declared monospace fixture",cases,combat});Console.WriteLine("captured "+mode+" "+cases.Count+" complete-method scenarios");
+ }
+}

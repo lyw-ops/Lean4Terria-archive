@@ -1,0 +1,56 @@
+[
+  {
+    "name": "mechanic-regenerates-six",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 0 (31 walks through) tick 73 life, friendlyRegen, immune[255], active: Lean (230, 6, 29, true), original (230, 1, 29, true)"
+  },
+  {
+    "name": "guide-regenerates-one",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 12 (Guide hit and regen) tick 94 life, friendlyRegen, immune[255], active: Lean (240, 1, 29, true), original (240, 6, 29, true)"
+  },
+  {
+    "name": "ignore-hostile-immunity",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 0 (31 walks through) tick 74 life, friendlyRegen, immune[255], active: Lean (215, 2, 30, true), original (230, 2, 28, true)"
+  },
+  {
+    "name": "omit-panic-random",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 0 (31 walks through) tick 72 panic ai[0], ai[1]: Lean (1065353216, 1133903872), original (1065353216, 1137836032)"
+  },
+  {
+    "name": "omit-wrench-prefix",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 9 (rescue-tick death) tick 1 rescue random table at UpdateCollision: Lean (#[0, 307637390, 1563447633, 1136465, 464682175, 898128470, 1365337962, 1222880926, 1046557091, 1699670203, 1788184881,"
+  },
+  {
+    "name": "swap-prefix-pool-order",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: item 4818 seed 0: Lean (36, 1991482103), original (37, 1991482103)"
+  },
+  {
+    "name": "omit-reduced-prefix-roll",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: item 4818 seed 2: Lean (41, 698645367), original (41, 2126412610)"
+  },
+  {
+    "name": "stop-collision-after-death",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 6 (-14 and 296 crowd until death) tick 86 after death: position: Lean (1157753782, 1158971392), original (1157747638, 1158966784)"
+  },
+  {
+    "name": "omit-hardcore-tombstone",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 10 (rescue-tick death, hardcore) tick 1 rescue random table at UpdateCollision: Lean (#[0, 1571648992, 1771584619, 1949199537, 790404410, 453602615, 887559135, 1838489218, 1790877066, 1275212449,"
+  }
+]

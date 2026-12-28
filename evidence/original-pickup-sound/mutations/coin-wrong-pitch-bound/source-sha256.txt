@@ -1,0 +1,4 @@
+f1724678e78b780a36ccbc036bf7a54b86e58bdc16597ea08d7b47b6aa624beb  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-wrong-pitch-bound/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+e0278fbaabb6d280352ae46db4a3d71047c7dd98fd02a881c7d4bf6d45b5e813  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-wrong-pitch-bound/OriginalPickupSound.olean
+dfdffdf8e02f9ada9ec2b32b1a23ebcac477a29e41fdbc6fd6bf9e951b4e83c8  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-wrong-pitch-bound/replay

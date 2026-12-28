@@ -1,0 +1,4 @@
+439c439
+<   let aggressive := !(world.dayTime && n.life == n.lifeMax &&
+---
+>   let aggressive := !(world.dayTime &&

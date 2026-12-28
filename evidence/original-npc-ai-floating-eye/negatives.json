@@ -1,0 +1,180 @@
+{
+ "_plan": "tier float: >=15 controls over >=5 categories incl. float>=2",
+ "mutants": [
+  {
+   "name": "nan-gt-unordered",
+   "kind": "NaN compare float",
+   "why": "C# `a > b` is false on NaN; treating the unordered case as true (the IL .un skip sense taken as the body sense)",
+   "old": "def gt (a b : Float32) : Bool := Float32.lt b a",
+   "new": "def gt (a b : Float32) : Bool := !(Float32.le a b)"
+  },
+  {
+   "name": "nan-lt-unordered",
+   "kind": "NaN compare float",
+   "why": "same for `a < b`",
+   "old": "def lt (a b : Float32) : Bool := Float32.lt a b",
+   "new": "def lt (a b : Float32) : Bool := !(Float32.le b a)"
+  },
+  {
+   "name": "const-k01-ulp",
+   "kind": "float constant",
+   "why": "0.1f off by one ulp (0.1 written as a double or a nearby literal)",
+   "old": "def k01 : Float32 := Float32.ofBits 0x3DCCCCCD",
+   "new": "def k01 : Float32 := Float32.ofBits 0x3DCCCCCC"
+  },
+  {
+   "name": "const-k095-ulp",
+   "kind": "float constant",
+   "why": "0.95f (swim damping) off by one ulp",
+   "old": "def k095 : Float32 := Float32.ofBits 0x3F733333",
+   "new": "def k095 : Float32 := Float32.ofBits 0x3F733334"
+  },
+  {
+   "name": "const-k003-ulp",
+   "kind": "float constant",
+   "why": "0.03f (vertical settle) off by one ulp",
+   "old": "def k003 : Float32 := Float32.ofBits 0x3CF5C28F",
+   "new": "def k003 : Float32 := Float32.ofBits 0x3CF5C290"
+  },
+  {
+   "name": "arith-scale-cap",
+   "kind": "arith float",
+   "why": "the speed cap `max * (1 + (1 - scale))` simplified to `max * scale`",
+   "old": "let maxX := kFour * (kOne + (kOne - s.scale))",
+   "new": "let maxX := kFour * s.scale"
+  },
+  {
+   "name": "arith-maxy-base",
+   "kind": "constant arith",
+   "why": "vertical cap base 1.5 replaced by 2",
+   "old": "let maxY := kOneHalf * (kOne + (kOne - s.scale))",
+   "new": "let maxY := kTwo * (kOne + (kOne - s.scale))"
+  },
+  {
+   "name": "boundary-timeleft",
+   "kind": "boundary",
+   "why": "EncourageDespawn compares `timeLeft > 10`; off by one",
+   "old": "timeLeft := if s.timeLeft > 10 then 10 else s.timeLeft",
+   "new": "timeLeft := if s.timeLeft > 11 then 10 else s.timeLeft"
+  },
+  {
+   "name": "boundary-bounce-min",
+   "kind": "boundary constant",
+   "why": "horizontal bounce floor 2 replaced by 1",
+   "old": "gt s.velX kZero && lt s.velX kTwo then",
+   "new": "gt s.velX kZero && lt s.velX kOne then"
+  },
+  {
+   "name": "branch-notilecollide",
+   "kind": "branch",
+   "why": "the noTileCollide guard in front of the bounce removed",
+   "old": "  if s.noTileCollide then return s\n",
+   "new": ""
+  },
+  {
+   "name": "flag-encouraged",
+   "kind": "flag",
+   "why": "EncourageDespawn forgets to set despawnEncouraged",
+   "old": "despawnEncouraged := true }",
+   "new": "despawnEncouraged := s.despawnEncouraged }"
+  },
+  {
+   "name": "state-nogravity",
+   "kind": "state flag",
+   "why": "AI_002 stops forcing noGravity := true",
+   "old": "let mut s := { s with noGravity := true }",
+   "new": "let mut s := s"
+  },
+  {
+   "name": "callee-tc-else",
+   "kind": "callee",
+   "why": "the first TargetClosest(true) call dropped",
+   "old": "  else\n    s ← c.targetClosest true s\n",
+   "new": "  else\n    pure ()\n"
+  },
+  {
+   "name": "callee-tc-wet",
+   "kind": "callee",
+   "why": "the TargetClosest(true) call after swimming dropped",
+   "old": "    if lt s.velY kNegFour then s := { s with velY := kNegFour }\n    s ← c.targetClosest true s\n",
+   "new": "    if lt s.velY kNegFour then s := { s with velY := kNegFour }\n"
+  },
+  {
+   "name": "order-direction",
+   "kind": "order",
+   "why": "the dead `direction := 1` before the unconditional `direction := -1` moved after it (it is live then)",
+   "old": "    if gt s.velY kZero then s := { s with direction := 1 }\n    s := { s with direction := -1 }\n",
+   "new": "    s := { s with direction := -1 }\n    if gt s.velY kZero then s := { s with direction := 1 }\n"
+  },
+  {
+   "name": "callee-dust-netoffset",
+   "kind": "state arith",
+   "why": "the position += netOffset around the dust request dropped",
+   "old": "      s := { s with posX := s.posX + s.netOffsetX, posY := s.posY + s.netOffsetY }\n",
+   "new": ""
+  },
+  {
+   "name": "float-dust-height",
+   "kind": "float constant",
+   "why": "dust height uses height*0.25 instead of height*0.5",
+   "old": "height := (s.height.toFloat32 * kHalf).toInt32",
+   "new": "height := (s.height.toFloat32 * kQuarter).toInt32"
+  },
+  {
+   "name": "constant-dust-speedy",
+   "kind": "constant",
+   "why": "dust speedY 2 replaced by 1",
+   "old": "speedY := kTwo,",
+   "new": "speedY := kOne,"
+  },
+  {
+   "name": "callee-rng-dust-draw",
+   "kind": "callee",
+   "why": "the Next(40) draw skipped",
+   "old": "let (r, rng') := rng.next 0 40",
+   "new": "let (r, rng') := (0, rng)"
+  },
+  {
+   "name": "constant-rng-bound",
+   "kind": "constant boundary",
+   "why": "Next(40) written as Next(20)",
+   "old": "let (r, rng') := rng.next 0 40",
+   "new": "let (r, rng') := rng.next 0 20"
+  },
+  {
+   "name": "branch-dusttype-190",
+   "kind": "branch",
+   "why": "type 190 missing from the dust types",
+   "old": "t == 2 || t == 133 || t == 190 || t == 191 || t == 192 || t == 193 || t == 194\n\n/--",
+   "new": "t == 2 || t == 133 || t == 191 || t == 192 || t == 193 || t == 194\n\n/--"
+  },
+  {
+   "name": "branch-discouraged-317",
+   "kind": "branch",
+   "why": "type 317 missing from the daytime-despawn list",
+   "old": "s.type == 194 || s.type == 317 || s.type == 318",
+   "new": "s.type == 194 || s.type == 318"
+  },
+  {
+   "name": "boundary-worldsurface",
+   "kind": "boundary compare",
+   "why": "`Y <= worldSurface*16` written as `<`",
+   "old": "if !(Float.le s.posY.toFloat (ws * 16.0)) then return false",
+   "new": "if !(Float.lt s.posY.toFloat (ws * 16.0)) then return false"
+  },
+  {
+   "name": "constant-worldsurface-16",
+   "kind": "constant",
+   "why": "tile size 16 replaced by 15 in the surface test",
+   "old": "(ws * 16.0)) then return false",
+   "new": "(ws * 15.0)) then return false"
+  },
+  {
+   "name": "arith-bounce-coef",
+   "kind": "arith constant",
+   "why": "bounce coefficient -0.5 replaced by -1 (horizontal)",
+   "old": "velX := s.oldVelX * kNegHalf",
+   "new": "velX := s.oldVelX * kNegOne"
+  }
+ ]
+}

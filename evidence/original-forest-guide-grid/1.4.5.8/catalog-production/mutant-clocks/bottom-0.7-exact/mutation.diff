@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 02:03:47
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-clocks/bottom-0.7-exact/src.lean	2026-11-18 02:06:08
+@@ -105,7 +105,7 @@
+   if gamePaused then return r
+   let mut r := { r with essScale := r.essScale + single r.essDir * 0.01 }
+   if r.essScale > 1 then r := { r with essDir := -1, essScale := 1 }
+-  if r.essScale.toFloat < 0.7 then r := { r with essDir := 1, essScale := 0.699999988079071 }
++  if r.essScale.toFloat < 0.7 then r := { r with essDir := 1, essScale := 0.7000001 }
+   return r
+ 
+ /-- `Main.DoUpdate` IL_0066 … IL_0087: unless `Main.GlobalTimerPaused` (false in 1.4.5.8: only `Main..cctor` writes

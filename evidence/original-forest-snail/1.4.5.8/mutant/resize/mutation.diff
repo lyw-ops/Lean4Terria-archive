@@ -1,0 +1,4 @@
+250c250
+<       n := { n with position.x := n.position.x + single (n.width.tdiv 2) - single w - 2, width := w }
+---
+>       n := { n with position.x := n.position.x + single (n.width.tdiv 2) - single w, width := w }

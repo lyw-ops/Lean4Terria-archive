@@ -1,0 +1,164 @@
+[
+  {
+    "name": "omit-workbench-hover",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: workbench-hover-0 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "92b7f30a29db4c115736ff7de84a377b7ef99c247f993f211ad28f8b8b1e691f"
+  },
+  {
+    "name": "omit-left-cell",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: workbench-hover-0 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "027d4a2387abacd11c30bae0df0ede9f393905509000784e194cebb8b82f85ec"
+  },
+  {
+    "name": "omit-right-cell",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: workbench-hover-18 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "95b243beabb6e0dc6bddd6f7c6fab48da625421d99c28437e4eabcb9839f492b"
+  },
+  {
+    "name": "wrong-workbench-item",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: workbench-hover-0 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "7a2dc3fd0f8f019dbb82e51f07962c922b015273afcdab57bfa7990fce2ccd47"
+  },
+  {
+    "name": "workbench-toggles-like-candle",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: workbench-click-hold-0 tick 2 after LookFor all interaction state: reference { releaseUseTile := true,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "0b6354100a90e0e73f37d387c32647d35637edff468ef3d5e45f9cb7fb1792e8"
+  },
+  {
+    "name": "hover-requires-click",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "ad1d7ae7f67bf62202d4c6b1b334c1c258e8cada09e5b967e7e3c7bb4b107eda"
+  },
+  {
+    "name": "smart-target-always-hovers",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: smart-empty-pointer tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "8928a4d85dce69665124b1dc01afb3e7292cea79d073600f66ba767352eb3b8a"
+  },
+  {
+    "name": "noThrow-one",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: press-hold-release-49 tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "06ce184ad92f69945b020fa4ea12bb730ba345f5472f4b31917f9e06f717529e"
+  },
+  {
+    "name": "hover-clears-text",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: gamepad-nonempty-text tick 1 after LookFor all interaction state: reference { releaseUseTile := false,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "b7f0c33444aa03035f21a285d1eec9051f575a82408cabe181f03a8ab63ad69a"
+  },
+  {
+    "name": "hover-clears-push",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: workbench-preserve-text-push-0 tick 1 after LookFor all interaction state: reference { releaseUseTile := true,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "bbf6915bed0e2f2f90238f49da88f9512382cc184dcfc76e45f830adf14d234a"
+  },
+  {
+    "name": "wires-block-hover",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: wire-blocks-use-not-hover tick 2 after LookFor all interaction state: reference { releaseUseTile := true,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "fe7cbc5a2676d0e3d81c5381735686d7880e6658578310bb9fd6bf556cfc8e7e"
+  },
+  {
+    "name": "gamepad-keeps-empty-icon",
+    "module": "OriginalCandleInteraction",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: gamepad-npc tick 2 after LookFor all interaction state: reference { releaseUseTile := true,",
+    "productionSHA256": "e2d63becd7d466829151e9e6a56db8f923530067e377d6c415acd877ea3cc7f0",
+    "mutantSHA256": "31575c4a7964ad84d3416ccfede0c8160e06e7e1ea6659f4a8758dd88bca51f5"
+  },
+  {
+    "name": "reject-workbench-icon",
+    "module": "OriginalCursorItemIcon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: interaction icon item 36 is outside the checked candle/workbench path",
+    "productionSHA256": "577cdbc9f77881b54023e59367d09793acf98ca4cbab4d2ab1c63516284f1467",
+    "mutantSHA256": "4bda066987bb1cb09f85b3d5df53ceb53b8d2cb3b2ea505dc599435ba74066f3"
+  },
+  {
+    "name": "workbench-fitted-to-sixteen",
+    "module": "OriginalCursorItemIcon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix576 sprite0 destinationW: Lean 1098572104, original 1106960712",
+    "productionSHA256": "577cdbc9f77881b54023e59367d09793acf98ca4cbab4d2ab1c63516284f1467",
+    "mutantSHA256": "6a6ec5864cdc4359a549072633e621ed0953734e5a70c2b8d780c9d346fd8626"
+  },
+  {
+    "name": "workbench-width-twenty",
+    "module": "OriginalCursorItemIcon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix576 sprite0 destinationX: Lean 1098697933, original 1101885604",
+    "productionSHA256": "577cdbc9f77881b54023e59367d09793acf98ca4cbab4d2ab1c63516284f1467",
+    "mutantSHA256": "8253ac5371fc1af2aed306bbdc39e4a794f1eb3d3acb90ec5415d96a3a3c4509"
+  },
+  {
+    "name": "workbench-height-twenty",
+    "module": "OriginalCursorItemIcon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix576 sprite0 destinationY: Lean 1098697933, original 1097670328",
+    "productionSHA256": "577cdbc9f77881b54023e59367d09793acf98ca4cbab4d2ab1c63516284f1467",
+    "mutantSHA256": "981b635fe24957153c2a39de2253389441398c99d29f568486b09aa70e97cd8a"
+  },
+  {
+    "name": "workbench-offset-sixteen",
+    "module": "OriginalCursorItemIcon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix576 sprite0 destinationX: Lean 1105031332, original 1101885604",
+    "productionSHA256": "577cdbc9f77881b54023e59367d09793acf98ca4cbab4d2ab1c63516284f1467",
+    "mutantSHA256": "0568e90107a13c49da8638ee46ff9b6aa5c81beb9742740992dbffb109c35350"
+  },
+  {
+    "name": "workbench-fixed-scale",
+    "module": "OriginalCursorItemIcon",
+    "compiled": true,
+    "detected": true,
+    "firstFailure": "uncaught exception: matrix576 sprite0 destinationW: Lean 1107296256, original 1106960712",
+    "productionSHA256": "577cdbc9f77881b54023e59367d09793acf98ca4cbab4d2ab1c63516284f1467",
+    "mutantSHA256": "aacd66017f09aba36fb07d2f1e715f95bb5bc1157c48190a3bc3711bc5a82c33"
+  }
+]

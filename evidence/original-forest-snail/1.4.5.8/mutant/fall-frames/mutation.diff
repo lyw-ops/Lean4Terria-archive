@@ -1,0 +1,4 @@
+371c371
+<     if n.frameCounter < 6 then n := { n with frameY := frameHeight * 4 }
+---
+>     if n.frameCounter < 7 then n := { n with frameY := frameHeight * 4 }

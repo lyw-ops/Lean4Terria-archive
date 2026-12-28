@@ -1,0 +1,6 @@
+769,770c769,770
+<   if st.gridHeightPx != -130 then
+<     st := { st with gridHeightPx := -130 }
+---
+>   if st.gridHeightPx != -77 then
+>     st := { st with gridHeightPx := -77 }

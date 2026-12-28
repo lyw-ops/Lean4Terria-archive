@@ -1,0 +1,4 @@
+4ab5b4421b3c4e3fa0159f6635b886c5b79da91c3ca81d0bd14d0e97a4187005  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalNightEnemies.lean
+775d1cf30ef938a88d60efa075c29b2e0e18f19aca24ea7e880ef755c913220f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/Replay.lean
+c32ab74322565cfd204aeaa90703a1a40f735837068a820798d78e496638b942  .lake/original-night-enemies/build-audio5/OriginalNightEnemies.olean
+9ccdd4624159c501fce6ac5189dd0ab107c5e60290959515a5804dd9ec671e82  .lake/original-night-enemies/build-audio5/replay

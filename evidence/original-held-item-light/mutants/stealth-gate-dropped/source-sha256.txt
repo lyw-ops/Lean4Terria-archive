@@ -1,0 +1,4 @@
+3e026ad2fc0e892ec3b8d10e67aeaac56f320b04e16f4344dcc41988f6fab558  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/stealth-gate-dropped/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+9e90f5531910ea19a303c40da883520f0a2ad17e112f3c414f3ca62b3207aaa2  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/stealth-gate-dropped/OriginalHeldItemLight.olean
+4e3a31dd1b7fab954f0ed3571f33552cf862372026c667e4318b9254534e1f16  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/stealth-gate-dropped/replay

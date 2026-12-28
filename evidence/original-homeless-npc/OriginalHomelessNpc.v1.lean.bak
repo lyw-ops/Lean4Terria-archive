@@ -1,0 +1,214 @@
+import Lean4Terria.OriginalTravelMerchant
+import Lean4Terria.UnifiedRandom
+
+/-!
+# Homeless town NPCs (desktop 1.4.5.8): `WorldGen.SpawnHomelessNPC` / `UnspawnHomelessNPC`
+
+As `Main.UpdateTime` calls them. The spot search is the one of `SpawnTravelNPC` (same tile queries, same screen test); it is
+re-stated here so that `OriginalTravelMerchant` stays as released.
+
+Typed boundaries (declared, not modelled):
+* `WorldGen.SpawnTownNPC(LastFoundHouse)`: either it did not spawn anything and drew nothing from `Main.rand`
+  (measured natively for a house-less `LastFoundHouse`), or it spawned: the caller supplies the stream after it and the module
+  sets `homelessSpawnTimeout = 54000` and returns (`TownSpawn`).
+* `WorldGen.QuickFindHome(npc)`: assumed to leave the new NPC's home tile unchanged (measured natively in worlds where no valid
+  room exists around the home); a world with a valid room there is outside this module.
+* `NPC.NewNPC` internals as in `OriginalTravelMerchant` (two draws, three in a `getGoodWorld` world), the announcement text and
+  the broadcast.
+-/
+
+namespace Lean4Terria.OriginalHomelessNpc
+
+open Lean4Terria Lean4Terria.OriginalTravelMerchant
+
+/-- The `NPC` fields the two callees read. -/
+structure HNpc where
+  type : Nat
+  active : Bool := true
+  townNPC : Bool := true
+  homeless : Bool := false
+  homelessDespawn : Bool := false
+  homeX : Int := 0
+  homeY : Int := 0
+  cx : Float32 := 0
+  cy : Float32 := 0
+  deriving Inhabited
+
+structure HWorld where
+  eclipse : Bool := false
+  dayTime : Bool := true
+  invasionType : Int := 0
+  invasionDelay : Int := 0
+  invasionSize : Int := 0
+  worldSurface : Float := 0
+  maxTilesX : Int := 4200
+  maxTilesY : Int := 1200
+  getGoodWorld : Bool := false
+  /-- `WorldGen.prioritizedTownNPCType`. -/
+  prioritizedTownNPCType : Nat := 0
+  /-- `WorldGen.homelessSpawnTimeout`. -/
+  homelessSpawnTimeout : Int := 0
+
+/-- The stream after a `SpawnTownNPC` call that spawned an NPC (the caller ran it). -/
+inductive TownSpawn where
+  | notSpawned
+  | spawned (rngAfter : UnifiedRandom)
+
+private def sWidth : Int := 1920
+private def sHeight : Int := 1200
+private def safeRangeX : Int := 62
+private def safeRangeY : Int := 39
+
+private structure Rect where
+  x : Int
+  y : Int
+  w : Int
+  h : Int
+
+private def Rect.intersects (a b : Rect) : Bool :=
+  a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h
+
+private def screenRect (x y : Int) : Rect :=
+  { x := x * 16 + 8 - sWidth / 2 - safeRangeX, y := y * 16 + 8 - sHeight / 2 - safeRangeY,
+    w := sWidth + safeRangeX * 2, h := sHeight + safeRangeY * 2 }
+
+private def playerSees (players : Array PlayerBox) (r : Rect) : Bool :=
+  players.any fun p => p.active && (Rect.intersects { x := p.x.toInt32.toInt, y := p.y.toInt32.toInt, w := p.width, h := p.height } r)
+
+/-! ## UnspawnHomelessNPC -/
+
+structure UnspawnResult where
+  /-- The NPC whose `homelessDespawn` was cleared because it is not an active homeless town NPC. -/
+  cleared : Option Nat := none
+  /-- The NPC removed (`active = false`, `life = 0`, broadcast). -/
+  removed : Option Nat := none
+
+/-- `WorldGen.UnspawnHomelessNPC`: no random numbers. -/
+def unspawnHomelessNPC (npcs : Array HNpc) (players : Array PlayerBox) : UnspawnResult := Id.run do
+  let some index := (List.range npcs.size).find? fun i => npcs[i]!.active && npcs[i]!.homelessDespawn | return {}
+  let n := npcs[index]!
+  if !(n.homeless && n.active && n.townNPC) then return { cleared := some index }
+  let tx := (n.cx / 16).toInt32.toInt
+  let ty := (n.cy / 16).toInt32.toInt
+  if playerSees players (screenRect tx ty) then return {}
+  return { removed := some index }
+
+/-! ## SpawnHomelessNPC -/
+
+structure Birth where
+  type : Nat
+  x : Int
+  y : Int
+  homeTileX : Int
+  homeTileY : Int
+  direction : Int
+  /-- `homeless = true`, `homelessDespawn = true`, `netUpdate = true`. -/
+  announcement : Nat
+  deriving Repr
+
+structure SpawnResult where
+  rng : UnifiedRandom
+  /-- `WorldGen.homelessSpawnTimeout` after the call. -/
+  timeout : Int
+  birth : Option Birth := none
+
+private def isHomedTown (n : HNpc) : Bool :=
+  n.active && n.townNPC && !n.homeless && n.type != 37 && n.type != 453 && n.type != 368
+
+/-- `WorldGen.FindAnyHomelessTownNPC(true)`. -/
+def anyHomeless (npcs : Array HNpc) : Bool :=
+  npcs.any fun n => n.active && n.townNPC && n.homeless && n.type != 37 && n.type != 453 && n.type != 368 && n.type != 160
+
+def spawnHomelessNPC (w : HWorld) (npcs : Array HNpc) (players : Array PlayerBox) (tiles : TileMap)
+    (townSpawn : TownSpawn) (rng : UnifiedRandom) : SpawnResult := Id.run do
+  let unchanged : SpawnResult := { rng, timeout := w.homelessSpawnTimeout }
+  if w.eclipse || !w.dayTime then return unchanged
+  if w.invasionType > 0 && w.invasionDelay == 0 && w.invasionSize > 0 then return unchanged
+  if w.prioritizedTownNPCType == 0 then return unchanged
+  if w.homelessSpawnTimeout > 0 then return unchanged
+  if !(npcs.any isHomedTown) then return unchanged
+  if anyHomeless npcs then return unchanged
+  if npcs.any fun n => n.active && n.type == w.prioritizedTownNPCType then return unchanged
+  let mut rng := rng
+  match townSpawn with
+  | .spawned after => return { rng := after, timeout := 54000 }
+  | .notSpawned => pure ()
+  let mut cands : Array (Int × Int) := #[]
+  for n in npcs do
+    if n.active && n.townNPC && n.type != 37 && !n.homeless then cands := cands.push (n.homeX, n.homeY)
+  if cands.isEmpty then return { unchanged with rng }
+  let (pick, r) := rng.next 0 cands.size
+  rng := r
+  let (hx, hy) := cands[pick.toNat]!
+  let mut bestX := hx
+  let bestY := hy
+  let columnOk (x : Int) : Bool :=
+    (solidTile tiles x bestY || (match tiles.get? x bestY with | some t => TileTables.solidTopTypes.contains t.type | none => false)) &&
+    [1, 2, 3].all fun k => match tiles.get? x (bestY - k) with
+      | some t => !(t.active && TileTables.solidTypes.contains t.type && !TileTables.solidTopTypes.contains t.type)
+      | none => true
+  let mut left := hx
+  let mut x := hx
+  while x > hx - 10 do
+    if columnOk x then
+      left := x
+      x := x - 1
+    else break
+  let mut right := hx
+  x := hx
+  while x < hx + 10 do
+    if columnOk x then
+      right := x
+      x := x + 1
+    else break
+  for attempt in [:30] do
+    let (n, r) := rng.next left (right + 1)
+    rng := r
+    if attempt < 20 then
+      if n < bestX - 1 || n > bestX + 1 then
+        bestX := n
+        break
+    else if n != bestX then
+      bestX := n
+      break
+  let mut spawnX := bestX
+  let mut spawnY := bestY
+  let mut found := false
+  if (Float.ofInt spawnY) ≤ w.worldSurface then
+    for ring in [20:500] do
+      if !found then
+        for side in [:2] do
+          if !found then
+            spawnX := if side == 0 then bestX + (ring : Int) * 2 else bestX - (ring : Int) * 2
+            if spawnX > 10 && spawnX < w.maxTilesX - 10 then
+              let mut top := bestY - (ring : Int)
+              let mut bottom : Float := Float.ofInt (bestY + (ring : Int))
+              if top < 10 then top := 10
+              if bottom > w.worldSurface then bottom := w.worldSurface
+              let mut y := top
+              while Float.ofInt y < bottom do
+                spawnY := y
+                match tiles.get? spawnX y with
+                | some t =>
+                  if t.active && !t.inactive && TileTables.solidTypes.contains t.type then
+                    let liquidAbove := [3, 2, 1].any fun k => match tiles.get? spawnX (y - k) with
+                      | some a => a.liquid != 0
+                      | none => false
+                    if !liquidAbove && !solidTiles tiles w.maxTilesX w.maxTilesY (spawnX - 1) (spawnX + 1) (y - 3) (y - 1) then
+                      found := !playerSees players (screenRect spawnX y)
+                    break
+                | none => pure ()
+                y := y + 1
+  for _ in [:(if w.getGoodWorld then 3 else 2)] do
+    let (_, r) := rng.next 0 1
+    rng := r
+  -- QuickFindHome leaves the home as it is (boundary), then the announcement variant
+  let (variant, r) := rng.next 0 6
+  rng := r
+  let direction : Int := if spawnX < bestX then 1 else if spawnX > bestX then -1 else 0
+  let birth : Birth := {
+    type := w.prioritizedTownNPCType, x := spawnX * 16, y := spawnY * 16, homeTileX := bestX, homeTileY := bestY,
+    direction, announcement := variant.toNat }
+  return { rng, timeout := w.homelessSpawnTimeout, birth := some birth }
+
+end Lean4Terria.OriginalHomelessNpc

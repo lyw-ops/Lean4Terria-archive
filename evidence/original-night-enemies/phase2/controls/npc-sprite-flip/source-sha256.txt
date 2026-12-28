@@ -1,0 +1,4 @@
+79be09bcc6ea5c030a299dbe5abfa2198ddbfcf67adb85715efe3cffd60a38e0  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/npc-sprite-flip/OriginalNightEnemies.lean
+7545cf7f7453e3bc9f167337a16bd49aecb72640aa8fe68de81ac7ed32a21d74  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/DrawReplay.lean
+141d694681bda0898bc968455160993730d6087132c8ef62d0c87b6d6b9f9b9d  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/npc-sprite-flip/OriginalNightEnemies.olean
+884759e40faa7ab949edba7b76244e35387a7fb552eefbac6fd0de1dab25a9d5  ~/Documents/ChatGPT/Lean4Terria/.lake/original-night-enemies/phase2/controls/npc-sprite-flip/drawreplay

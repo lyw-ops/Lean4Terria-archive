@@ -1,0 +1,4 @@
+42da47eef0975f56425944ec91e61130e40231fd2993add55cc948fc18d047b3  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/iron-wrong-dust/OriginalTileHitEffects.lean
+041a6bdddcfad1333c9e21d07f19e0bd91404b2189ad90b214ddc0c20f4d8491  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/PrefixReplay.lean
+569ee9ed5cc2cd6957835334740e8a077f454715b2c780531a8a65cedf4b9e30  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/iron-wrong-dust/OriginalTileHitEffects.olean
+16fac0563669f129501b7ec5db8b2d8d6ccdba693a07cece7d21746996f94768  ~/Documents/ChatGPT/Lean4Terria/.lake/original-basic-ground-effects-audit/prefix-mutations/iron-wrong-dust/prefixreplay

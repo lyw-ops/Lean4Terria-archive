@@ -1,0 +1,1638 @@
+[
+  {
+    "label": "duplicate-clock",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "let state := {state with normalEventsBlocked:=normalEventsBlocked state context}",
+      "let state := {state with world.clock.time:=state.world.clock.time+1,normalEventsBlocked:=normalEventsBlocked state context}"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp100/0 after clock bits: Lean (4677654379631738880, true, 0), original (4677654242192785408, true, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/duplicate-clock/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "9b9635bd2e721973492f9ba9179485aa33edd237e9e02bf474f936e0083e8ff3"
+  },
+  {
+    "label": "dusk-inclusive",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "state.world.clock.time > 54000",
+      "state.world.clock.time \u2265 54000"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp100/2 after clock bits: Lean (0, false, 0), original (4677654517070692352, true, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dusk-inclusive/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "53c2a94e814d1a6bdcb56fa22a234e5c976b7fc8b7df3eb64c3c0ea5b8911168"
+  },
+  {
+    "label": "dawn-inclusive",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "state.world.clock.time > 32400",
+      "state.world.clock.time \u2265 32400"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dawn-hp100/2 after clock bits: Lean (0, true, 1), original (4674635258140819456, false, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/dawn-inclusive/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "ad4ead5f0bec7bdf195b36ff040b82d68828a0648cdf13f09e6fb060f5641133"
+  },
+  {
+    "label": "skip-post-dusk-census",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "startNight state context entryTime .nightToTown) context entryTime .nightToTown",
+      "startNight state context entryTime .finish) context entryTime .finish"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp100/3 after flags/cooldowns: Lean (0, false, false, 0, 0), original (1, false, false, 0, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/skip-post-dusk-census/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "1f44d7ef7668e679c0025fdf933185734e226a25b90efaab690ed29306d5296c"
+  },
+  {
+    "label": "deer-old-roll-direction",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "if context.progress.deerclops then",
+      "if !context.progress.deerclops then"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: deer_actor/0: missing real callee for Lean4Terria.OriginalWorldTimePhase.Call.spawnOnPlayer 1 668",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/deer-old-roll-direction/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "938e8ecc302f8e7034c3e6b3fcc0546f9bb70af47d8406ffea15d2acaaa33f54"
+  },
+  {
+    "label": "twins-drop-second",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "return suspend state (.spawnOnPlayer player 126) .afterMech entryTime .finish",
+      "deerclops {state with spawnHardBoss:=0} context entryTime"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: twins_actor/1 all boundary callees consumed: Lean 2, original 4",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/twins-drop-second/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "b51384975f314d0cdec9fd29cb5d3ff93b2c14e23f73240a0a1cc89b542fca05"
+  },
+  {
+    "label": "eye-keeps-flag",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "mech {state with spawnEye:=false} context entryTime",
+      "mech state context entryTime"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: eye_actor/1 after scheduled flags: Lean (true, 0, false, 0, 0, 0), original (false, 0, false, 0, 0, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-keeps-flag/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "4d7080395f6a65fd2e27893a53b99798a5a547df8f2b208972731701608afd4c"
+  },
+  {
+    "label": "meteor-drops-prefix-clear",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "let state := {state with spawnMeteor:=false}",
+      "let state := {state with spawnMeteor:=true}"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: meteor_drop_empty/0 callee prefix scheduled flags: Lean (false, 0, true, 0, 0, 0), original (false, 0, false, 0, 0, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-drops-prefix-clear/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "471a8d31b29efe0dd84f43b3b7ae2b2995a1f594e3e39db4eda69f782bc01c04"
+  },
+  {
+    "label": "meteor-inverts-return",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "if success then return finish state",
+      "if !success then return finish state"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: meteor_drop_empty/0 after RNG index: Lean 44, original 46",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-inverts-return/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "16d35b70c83eb636dac129f039f9dfc40b64bc465657b4c315f1a5e6c7933f9f"
+  },
+  {
+    "label": "invert-blocked",
+    "module": "OriginalWorldTimePhase",
+    "mutation": [
+      "normalEventsBlocked:=normalEventsBlocked state context",
+      "normalEventsBlocked:=!(normalEventsBlocked state context)"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp100/3 after RNG index: Lean 9, original 10",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/invert-blocked/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "02a59aa5886f0f7a17b56625c37b684b589dc59493d11fa9d21966dc2ceb016e"
+  },
+  {
+    "label": "census-offbyone",
+    "module": "OriginalWorldTimePhase/Town",
+    "mutation": [
+      "(7200 : Int).tdiv",
+      "(7199 : Int).tdiv"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: town7200-hp400/7198: missing real callee for Lean4Terria.OriginalWorldTimePhase.Call.bestiaryReport",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-offbyone/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "3645715edfae6f2baa39fe1b4e123db37298557bda3df011cfc10c5663daa86c"
+  },
+  {
+    "label": "census-counter-two",
+    "module": "OriginalWorldTimePhase/Town",
+    "mutation": [
+      "state.checkForSpawns+1",
+      "state.checkForSpawns+2"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp100/0 after flags/cooldowns: Lean (2, false, false, 0, 0), original (1, false, false, 0, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/census-counter-two/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "2cd586d1f908e413d2dc5828778b4ec07f7a5da2372574a72dc18a8b702e9dc8"
+  },
+  {
+    "label": "nurse-gate-six",
+    "module": "OriginalWorldTimePhase/Town",
+    "mutation": [
+      "p.lifeMax.tdiv 20 > 5",
+      "p.lifeMax.tdiv 20 > 6"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: census-hp120/0 after scheduled flags: Lean (false, 0, false, 0, 0, 0), original (false, 0, false, 18, 0, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/nurse-gate-six/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "3611651c33381c8ede218f987bc14f8de1ef79f8a903c04392bc3ed7173f28c7"
+  },
+  {
+    "label": "drop-census-sample",
+    "module": "OriginalWorldTimePhase/Town",
+    "mutation": [
+      "let (roll,rng) := state.world.random.next 0 40",
+      "let (roll,rng) := (1,state.world.random)"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: town7200-hp400/7199 after RNG index: Lean 0, original 1",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/drop-census-sample/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "3dc97201f2b058b77fb42e3446696b98d91132b008d4b6e5de6749152a291a35"
+  },
+  {
+    "label": "blood-gate-inclusive",
+    "module": "OriginalWorldTimePhase/Transitions",
+    "mutation": [
+      "p.lifeMax > 120",
+      "p.lifeMax \u2265 120"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: blood-boundary120/1 after flags/cooldowns: Lean (1, true, false, 0, 0), original (1, false, false, 0, 0)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/lib/Lean4Terria/OriginalWorldTimePhase/Transitions.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Transitions.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/Lean4Terria/OriginalWorldTimePhase/Transitions.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Transitions.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Transitions.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/blood-gate-inclusive/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "68159a07e28870b55f381c9de42bceaa0afbd2a84359584e90389f115364cdd2"
+  },
+  {
+    "label": "eye-def-ten",
+    "module": "OriginalWorldTimePhase/Transitions",
+    "mutation": [
+      "p.defense > 10",
+      "p.defense > 12"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp400/3 after RNG index: Lean 10, original 11",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/lib/Lean4Terria/OriginalWorldTimePhase/Transitions.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Transitions.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/Lean4Terria/OriginalWorldTimePhase/Transitions.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Transitions.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Transitions.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/eye-def-ten/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "978d484bb81ebe476ab12da44bcae6430ff1fec6d8dfebb17e48a7580ff81037"
+  },
+  {
+    "label": "star-extra-sample",
+    "module": "OriginalWorldTimePhase/Events",
+    "mutation": [
+      "let (high,rng) := state.world.random.next",
+      "let (_,rng) := state.world.random.nextInt\n  let (high,rng) := rng.next"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: dusk-hp100/3 after RNG index: Lean 11, original 10",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/lib/Lean4Terria/OriginalWorldTimePhase/Events.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Events.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/Lean4Terria/OriginalWorldTimePhase/Events.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Events.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Events.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/lib/Lean4Terria/OriginalWorldTimePhase/Transitions.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Transitions.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/Lean4Terria/OriginalWorldTimePhase/Transitions.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Transitions.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Transitions.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/star-extra-sample/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "9d3773424264395dd2bb02b7589aaed991e0ec3462a6f30484711d184f820045"
+  },
+  {
+    "label": "meteor-shower-wrong-count",
+    "module": "OriginalWorldTimePhase/Events",
+    "mutation": [
+      "meteorShowerCount:=count*4",
+      "meteorShowerCount:=count"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: meteor_drop_empty/0 after scheduled flags: Lean (false, 0, false, 0, 0, 652), original (false, 0, false, 0, 0, 2608)",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/lib/Lean4Terria/OriginalWorldTimePhase/Events.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Events.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/Lean4Terria/OriginalWorldTimePhase/Events.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Events.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Events.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/lib/Lean4Terria/OriginalWorldTimePhase/Transitions.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Transitions.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/Lean4Terria/OriginalWorldTimePhase/Transitions.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Transitions.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Transitions.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/meteor-shower-wrong-count/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "ff9ae8e8450cd303d583ac3f03cd91052f1c2c33501599a329559d70abaae8d2"
+  },
+  {
+    "label": "angler-wrong-filter",
+    "module": "OriginalWorldTimePhase/Events",
+    "mutation": [
+      "2454,2462,2463,2465,2468,2471,2473,2480,2483,2484",
+      "2454,2462,2463,2465,2468,2471,2473,2480,2483,2484,2478"
+    ],
+    "compiled": true,
+    "linked": true,
+    "runtimeExit": 1,
+    "runtimeRejected": true,
+    "firstDifference": "uncaught exception: party-seed3/1 after RNG index: Lean 4, original 3",
+    "commands": [
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/lib/Lean4Terria/OriginalWorldTimePhase/Events.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Events.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/Lean4Terria/OriginalWorldTimePhase/Events.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Events.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Events.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/lib/Lean4Terria/OriginalWorldTimePhase/Transitions.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Transitions.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/Lean4Terria/OriginalWorldTimePhase/Transitions.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Transitions.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Transitions.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/lib/Lean4Terria/OriginalWorldTimePhase/Town.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Town.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/Lean4Terria/OriginalWorldTimePhase/Town.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Town.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Town.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "--root=~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/lib/Lean4Terria/OriginalWorldTimePhase.olean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/Lean4Terria/OriginalWorldTimePhase.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/Replay.c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/Replay.lean"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-O3",
+        "-c",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/Replay.c",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/Replay.o",
+        "-mmacosx-version-min=15.0"
+      ],
+      [
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+        "-leanshared",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalSlimeRain.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/UnifiedRandom.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalForestClock.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorld.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldWeather.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Transitions.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Town.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/build-final/ir/OriginalWorldTimePhase/Types.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/OriginalWorldTimePhase/Events.o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/ir/Replay.o",
+        "-L",
+        "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib",
+        "-Wl,-rpath,~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean",
+        "-o",
+        "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-time-phase/controls/angler-wrong-filter/Replay",
+        "-mmacosx-version-min=15.0"
+      ]
+    ],
+    "binarySha256": "fc47061e120988f44a9aee54ff6d9f9c461bf389a4f085330f0911cdc04c0d11"
+  }
+]

@@ -1,0 +1,4 @@
+1047c1047
+<     let fc := (st.tickerFrame + 1) % 40
+---
+>     let fc := (st.tickerFrame + 1) % 30

@@ -1,0 +1,1625 @@
+{
+  "rows": [],
+  "traces": [
+    {
+      "name": "Weather-net0-rate1-alpha0-focusTrue",
+      "input": {
+        "action": "WeatherPrefix",
+        "net": 0,
+        "dayRate": 1,
+        "alpha": 0,
+        "selected": true,
+        "width": 640,
+        "ambienceDelay": 6000
+      },
+      "steps": [
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        }
+      ]
+    },
+    {
+      "name": "Weather-net0-rate2-alpha0.5-focusTrue",
+      "input": {
+        "action": "WeatherPrefix",
+        "net": 0,
+        "dayRate": 2,
+        "alpha": 0.5,
+        "selected": true,
+        "width": 640,
+        "ambienceDelay": 6000
+      },
+      "steps": [
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        }
+      ]
+    },
+    {
+      "name": "Weather-net0-rate60-alpha1-focusTrue",
+      "input": {
+        "action": "WeatherPrefix",
+        "net": 0,
+        "dayRate": 60,
+        "alpha": 1,
+        "selected": true,
+        "width": 640,
+        "ambienceDelay": 6000
+      },
+      "steps": [
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        }
+      ]
+    },
+    {
+      "name": "Weather-net1-rate2-alpha0.5-focusTrue",
+      "input": {
+        "action": "WeatherPrefix",
+        "net": 1,
+        "dayRate": 2,
+        "alpha": 0.5,
+        "selected": true,
+        "width": 640,
+        "ambienceDelay": 6000
+      },
+      "steps": [
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        }
+      ]
+    },
+    {
+      "name": "Weather-net2-rate60-alpha1-focusTrue",
+      "input": {
+        "action": "WeatherPrefix",
+        "net": 2,
+        "dayRate": 60,
+        "alpha": 1,
+        "selected": true,
+        "width": 640,
+        "ambienceDelay": 6000
+      },
+      "steps": [
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        }
+      ]
+    },
+    {
+      "name": "Weather-net0-rate60-alpha0.5-focusFalse",
+      "input": {
+        "action": "WeatherPrefix",
+        "net": 0,
+        "dayRate": 60,
+        "alpha": 0.5,
+        "selected": false,
+        "width": 640,
+        "ambienceDelay": 6000
+      },
+      "steps": [
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        },
+        {
+          "action": "WeatherPrefix",
+          "tickStep": 1
+        }
+      ]
+    }
+  ]
+}

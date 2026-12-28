@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 02:03:47
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-clocks/net-divide-1e7/src.lean	2026-11-18 02:05:48
+@@ -114,7 +114,7 @@
+ result is rounded to float (so 35,999,999,999 ticks give 3600.0). -/
+ def globalTimeOfTicks (totalGameTimeTicks : Nat) : Float32 :=
+   let secondsPerTick := Float.ofBits 0x3e7ad7f29abcaf48       -- the double 1e-07 of the IL's ldc.r8
+-  let x := Float.ofNat totalGameTimeTicks * secondsPerTick
++  let x := Float.ofNat totalGameTimeTicks / 10000000
+   -- fmod(x, 3600) for x ≥ 0: x − n·3600 with n = ⌊x / 3600⌋ is exact (Sterbenz), corrected if the quotient rounded
+   let n := (x / 3600).floor
+   let r := x - n * 3600

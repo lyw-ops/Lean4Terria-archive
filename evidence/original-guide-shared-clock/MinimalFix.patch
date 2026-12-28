@@ -1,0 +1,42 @@
+--- a/Lean4Terria/OriginalDesktop.lean
++++ b/Lean4Terria/OriginalDesktop.lean
+@@ -454,7 +454,7 @@
+           return { scene with state := { scene.state with
+             coinAndAmmo := result.inventory, mouseItem := result.mouseItem } }
+         return scene
+-    if (pressed keys 3 || pressed keys 4) && x ≥ inventoryInset && y ≥ inventoryInset then
++    if (pressed keys 3 || pressed keys rightMouseHeld) && x ≥ inventoryInset && y ≥ inventoryInset then
+       let col := (x - inventoryInset) / slotStride
+       let row := (y - inventoryInset) / slotStride
+       if col < hotbarSize && row < 5 && (x - inventoryInset) % slotStride < slotSize &&
+@@ -471,8 +471,13 @@
+           let result := OriginalCrafting.clickSlot scene.state.inventory scene.state.mouseItem slot
+           return scene.withInventoryResult result
+         if let some stack := toggleBagIn scene scene.state.inventory[slot]?.join then
++          if !pressed keys 4 then return scene
+           let inventory := scene.state.inventory.set! slot (some stack)
+           return { scene with state := { scene.state with inventory } }
++        if let some (splitClock, item, mouseItem) := scene.splitClock.take
++            scene.state.inventory[slot]?.join scene.state.mouseItem then
++          let inventory := scene.state.inventory.set! slot item
++          return { scene with splitClock, state := { scene.state with inventory, mouseItem } }
+         return scene
+     return scene
+   if pressed keys 3 && y ≥ inventoryInset &&
+@@ -1727,7 +1732,7 @@
+     let drawSeconds ← frameTime
+     let focused ← OriginalDesktopLiquid.windowFocused
+     let mouseHeld := pressed keys rightMouseHeld || pressed keys 57
+-    scene := { scene with splitClock := scene.splitClock.beginDraw.endDraw mouseHeld }
++    scene := { scene with splitClock := scene.splitClock.beginDraw }
+     if !mouseHeld then scene := { scene with activeCraft := none, focusedOnMouseDown := false }
+     let signPanel ← scene.signPanel
+     let pointerInSign := signPanel.any (fun panel => panel.contains mouseX mouseY)
+@@ -1895,6 +1900,7 @@
+     dungeonMusic (mix.dungeon.fade > 0) mix.dungeon.gain
+       (mix.skeletron.fade > 0) mix.skeletron.gain
+     draw scene patch camera exportStatus mouseX mouseY recipes waterfalls time sky residentPanel localize
+       (residentResources.map (·.fonts.itemStack))
+       (residentResources.bind fun r => r.guideGrid.map (·.catalog))
++    scene := { scene with splitClock := scene.splitClock.endDraw mouseHeld }
+     if residentResources.isSome then

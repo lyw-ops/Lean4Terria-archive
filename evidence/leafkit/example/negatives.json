@@ -1,0 +1,103 @@
+{
+ "mutants": [
+  {
+   "name": "clamp-min-first",
+   "kind": "order",
+   "why": "min > max must return max",
+   "old": "  if value > max then max\n  else if value < min then min\n  else value",
+   "new": "  if value < min then min\n  else if value > max then max\n  else value"
+  },
+  {
+   "name": "clamp-ge-max",
+   "kind": "boundary",
+   "old": "  if value > max then max\n",
+   "new": "  if value ≥ max then max\n"
+  },
+  {
+   "name": "single-plain-compare",
+   "kind": "NaN order",
+   "why": "CompareTo puts NaN below everything",
+   "old": "  if compareSingle value max > 0 then max\n  else if compareSingle value min < 0 then min",
+   "new": "  if max < value then max\n  else if value < min then min"
+  },
+  {
+   "name": "single-nan-equal-wrong",
+   "kind": "NaN",
+   "old": "else if a.isNaN then (if b.isNaN then 0 else -1)",
+   "new": "else if a.isNaN then 0"
+  },
+  {
+   "name": "lerp-le-branch",
+   "kind": "boundary",
+   "why": "from == to takes the descending branch",
+   "old": "clamped && start < stop && t < start",
+   "new": "clamped && start ≤ stop && t < start"
+  },
+  {
+   "name": "lerp-ignore-clamped",
+   "kind": "flag",
+   "old": "  if clamped && start < stop && t < start then 0",
+   "new": "  if start < stop && t < start then 0"
+  },
+  {
+   "name": "lerp-desc-swapped",
+   "kind": "constant",
+   "old": "!(start < stop) && t < stop then 1",
+   "new": "!(start < stop) && t < stop then 0"
+  },
+  {
+   "name": "lerp-reciprocal",
+   "kind": "rounding",
+   "old": "else (t - start) / (stop - start)",
+   "new": "else (t - start) * (1 / (stop - start))"
+  },
+  {
+   "name": "lerp-in-double",
+   "kind": "precision (expected equivalent)",
+   "old": "else (t - start) / (stop - start)",
+   "new": "else ((t - start).toFloat / (stop - start).toFloat).toFloat32"
+  },
+  {
+   "name": "compare-nan-above",
+   "kind": "float NaN",
+   "why": "NaN sorted above numbers (CompareTo puts it below)",
+   "old": "else if a.isNaN then (if b.isNaN then 0 else -1)",
+   "new": "else if a.isNaN then (if b.isNaN then 0 else 1)"
+  },
+  {
+   "name": "compare-signed-zero",
+   "kind": "float compare",
+   "why": "-0 and +0 compared by bits instead of IEEE equality",
+   "old": "else if a == b then 0",
+   "new": "else if a.toBits == b.toBits then 0"
+  },
+  {
+   "name": "clamp-int-unsigned",
+   "kind": "arith",
+   "why": "unsigned comparison of Int32 (wrong IL opcode cgt.un)",
+   "old": "if value > max then max",
+   "new": "if value.toUInt32 > max.toUInt32 then max"
+  },
+  {
+   "name": "lerp-no-first-guard",
+   "kind": "branch",
+   "why": "early return for t < from dropped",
+   "old": "if clamped && start < stop && t < start then 0",
+   "new": "if false then 0"
+  },
+  {
+   "name": "clamp-int-min-plus-one",
+   "kind": "constant",
+   "why": "off-by-one constant on the min return",
+   "old": "else if value < min then min",
+   "new": "else if value < min then min + 1"
+  },
+  {
+   "name": "lerp-split-division",
+   "kind": "arith float rounding",
+   "why": "distributes the division: two roundings instead of one",
+   "old": "else (t - start) / (stop - start)",
+   "new": "else t / (stop - start) - start / (stop - start)"
+  }
+ ]
+}

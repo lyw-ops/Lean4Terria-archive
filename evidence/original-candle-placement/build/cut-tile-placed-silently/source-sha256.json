@@ -1,0 +1,8 @@
+{
+ "Lean4Terria/OriginalCandlePlacement.lean": "1f2d19017e06376a16bde37ee793bdd576d4242fddcf1277d9f765f05e8c048a",
+ "Lean4Terria/OriginalSession.lean": "a119895fa5e072618c82689547c22328459450fbff475e6ad5226ac52447dd34",
+ "Sweep.lean": "c92f146342c02d35265cd85af97ebd6b81f9ba60cf808df7f5c02c12abca7bb1",
+ "Replay.lean": "2fa5bb0bc657142b1835fb6928e2a25a4668df8f5bd348a06268e2a913ac654f",
+ "build.py": "c608092b9ca32b26afe1570299a148371327e53416a600ca297d0847bac28b76",
+ "private/OriginalCandlePlacement.lean": "2a414e8a4e24b518bb3b09ec0d0de1c691392e9c1ba760205ff271e47b9d1bb8"
+}

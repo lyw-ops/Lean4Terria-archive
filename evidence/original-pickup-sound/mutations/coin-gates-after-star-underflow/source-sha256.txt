@@ -1,0 +1,4 @@
+45cadb7b23e22425198fa2ba02fb5c424649fb9020916e78fd578ac0ffbc9334  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-gates-after-star-underflow/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+1acfac465af3a7d0717f36263986d8b7a3621536925f74ad2af0641d8314104e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-gates-after-star-underflow/OriginalPickupSound.olean
+dba82f2776ab7b5bc8b8474584b4fd67e3b8cbdb7a57f1411ae6a842c299f05f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-gates-after-star-underflow/replay

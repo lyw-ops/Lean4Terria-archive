@@ -1,0 +1,38 @@
+[
+  {
+    "name": "missing-production-registration",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: production priorityBuffs has no native Buff 396"
+  },
+  {
+    "name": "no-time-for-396",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: mana396-hover/0: sprite count: Lean 1, native 4"
+  },
+  {
+    "name": "deny-cancel-for-396",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: mana396-cancel-first/97: buff slots: Lean (#[396, 23, 24, 48, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  {
+    "name": "static-tooltip-for-396",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: mana396-hover/3: sprite count: Lean 184, native 199"
+  },
+  {
+    "name": "floor-percentage",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: mana396-hover/3: sprite 31: sourceX: Lean 1043070976, native 1045954560"
+  },
+  {
+    "name": "multiply-after-float64-promotion",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: mana396-changing-heat/78: sprite 48: sourceX: Lean 1045954560, native 1043070976"
+  }
+]

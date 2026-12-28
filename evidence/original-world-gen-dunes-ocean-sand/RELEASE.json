@@ -1,0 +1,171 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-world-gen-dunes-ocean-sand",
+ "module": "Lean4Terria.OriginalWorldGenDunesOceanSand",
+ "time": "2026-11-20T22:42:12",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_1 (0x0600401c, pass 001 Dunes)",
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_2 (0x0600401d, pass 002 Ocean Sand)",
+  "DunesBiome.Place/PlaceSingle/PlaceHill/PlaceCurvedLine, DunesDescription.CreateFromPlacement, SurfaceMap.FromArea, StructureMap.AddStructure, WorldGenRange.GetRandom/ScaleValue, WorldGen.RandomWorldPoint"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalWorldGenDunesOceanSand",
+   "path": "Lean4Terria/OriginalWorldGenDunesOceanSand.lean",
+   "sha256": "b35160784e2ba9081b1c987ad394fe76794d96fa38d5fa08d1568b5352cbee8a",
+   "oleanSha256": "5fb9cc7ae1d5309fd7fde286e2e2833ae40009543181f2b3f502c5efbdb0bb9e",
+   "cSha256": "2ffcc8839dd82bb01ea3ccead0cd60bba72a7266e9c048d4bef4b47e432520d6",
+   "objectSha256": "f56a74bee001143c29b2d3716c51fb282d4a76067b8e85c63a0d659c11d76809"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-world-gen-dunes-ocean-sand/builds/b3",
+  "receiptSha256": "ae9c5c9d33ba64103502f7385f30441824cbc5ab5eaf66f2595218e5323b9ef1",
+  "executableSha256": "d0bf0c147ab7eb82c1e9cb97dc2c09aaad43138fb227113bdeed60bd7ba00674",
+  "linkRspSha256": "600b89121010ac2ce803193346df8a6cad6f40e00014e103fdc054d08a978510",
+  "units": 4,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 464880,
+  "linkcheck": {
+   "path": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/linkcheck.json",
+   "sha256": "9ab35ebdd3434f681119164a0e74a4dc00f6fd57c220edf13af47f6ce8830a3e"
+  }
+ },
+ "captures": {
+  ".lake/original-world-gen-dunes-ocean-sand/captures/main-arm64-20261120-223557": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "1269e171d4da23335242f896c46f4523bc9be641a737933a8a57328d3c71ef3a",
+   "records": 60,
+   "probeSourceSha256": "d44d3cd3714f1774f110bd6d71ecacb27f5ccc166d4e57a50d3b475c39b0ab4a",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-world-gen-dunes-ocean-sand/captures/main-x86_64-20261120-223713": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "57fa0d29a90e02f28fc6830949fa999f241f429b932d02652e625625719f9dc0",
+   "records": 60,
+   "probeSourceSha256": "d44d3cd3714f1774f110bd6d71ecacb27f5ccc166d4e57a50d3b475c39b0ab4a",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": false
+ },
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/replay",
+   "args": [
+    ".lake/original-world-gen-dunes-ocean-sand/captures/main-arm64-20261120-223557/corpus.ndjson.gz"
+   ],
+   "expect": "PASS cases 60 lerp 24000",
+   "stdoutLines": [
+    "PASS cases 60 lerp 24000"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/replay",
+   "args": [
+    ".lake/original-world-gen-dunes-ocean-sand/captures/main-x86_64-20261120-223713/corpus.ndjson.gz"
+   ],
+   "expect": "PASS cases 60 lerp 24000",
+   "stdoutLines": [
+    "PASS cases 60 lerp 24000"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3",
+  "resultsSha256": "299d2081d16b93bf0c45ce4ffddcea6597bffe0615075671cfb0ebe6de15dec5",
+  "total": 21,
+  "DETECTED": 18,
+  "SURVIVED": 3,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "equivalent": {
+   "ocean-scale-const": {
+    "why": "in Ocean Sand pass i == 1 the extended width V2 (the only user of maxTilesX/4200) is overwritten by the second Next(35,90) draw and the pass then continues to the next i, so the value never reaches a tile or GenVars; the draw count is unchanged",
+    "check": "grep -q 'else if i == 1 then' ~/Lean4Terria/Lean4Terria/OriginalWorldGenDunesOceanSand.lean"
+   },
+   "ocean-width-bound": {
+    "why": "the first Next(35,90) of each Ocean Sand iteration only feeds V3 = V1 - V2, which is overwritten in every reachable branch (i == 0: 0, i == 2: rightBeachStart, i == 1: skipped); the upper bound changes the drawn value but not the number of draws",
+    "check": "grep -q 'v3 := e.rightBeachStart' ~/Lean4Terria/Lean4Terria/OriginalWorldGenDunesOceanSand.lean"
+   }
+  },
+  "holes": {
+   "surface-margin": "SurfaceMap width 40 vs 41: the extra column is never indexed by any native run (hills reach at most 14 tiles outside the dune rectangle); an index beyond the map would be an IndexOutOfRange natively and a Fault in Lean, but the original never does it for these seeds. Also the TileID.Sets.Clouds branch of FromArea is never taken: Terrain-stage worlds contain no cloud tiles."
+  }
+ },
+ "scanNotes": {
+  "Float64": {
+   "count": 25,
+   "first": [
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:67: chanceOfPyramid : Float",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:69: heightScale : Float",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:94: def conv (e : Env) (v : Float) : M Int32 := if v.isNaN then pure e.nanToInt else convI4 v",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:105: def drawD (s : State) : Float × State :=",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:134: let scale : Float :=",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:138: conv e (scale * Float.ofInt v.toInt)",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:188: def lerpD (a b t : Float) : Float := a + (b - a) * t",
+    "Lean4Terria/OriginalWorldGenDunesOceanSand.lean:193: let v1 : Float × Float := (Float.ofInt a.1.toInt, Float.ofInt a.2.toInt)"
+   ]
+  }
+ },
+ "scope": "ordinary Classic world generation passes 001 Dunes and 002 Ocean Sand on small (4200x1200) and medium (6400x1800) worlds; flags drunk, surfaceIsDesert, noSurface, dualDungeons, skyblock; whole-map tile/wall/liquid bits, GenVars Pyr arrays, structure list and RNG state after each pass",
+ "limits": [
+  "SetupDungeonGenVarVariables is a callee: only its genRand draw count (measured natively, 4 per call) is replayed; no tile effect",
+  "(int)NaN of PlaceCurvedLine edge columns is CPU dependent (arm64 0, x86_64 int.MinValue): the probe measures it as Env.nanToInt; the two corpora differ in those edge tiles",
+  "input of pass 001 is the native Terrain snapshot, input of pass 002 the native Dunes snapshot (the closure criterion), not a Lean-generated world",
+  "large worlds (8400x2400) and remix/getGood/notTheBees seeds are not covered; TileID.Sets.Clouds is all-false in Terrain-stage worlds"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "arm64",
+    "exe": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/replay",
+    "args": [
+     ".lake/original-world-gen-dunes-ocean-sand/captures/main-arm64-20261120-223557/corpus.ndjson.gz"
+    ],
+    "expect": "PASS cases 60 lerp 24000"
+   },
+   {
+    "name": "x86_64",
+    "exe": ".lake/original-world-gen-dunes-ocean-sand/builds/b3/replay",
+    "args": [
+     ".lake/original-world-gen-dunes-ocean-sand/captures/main-x86_64-20261120-223713/corpus.ndjson.gz"
+    ],
+    "expect": "PASS cases 60 lerp 24000"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-world-gen-dunes-ocean-sand/negatives/n3/results.json"
+  }
+ }
+}

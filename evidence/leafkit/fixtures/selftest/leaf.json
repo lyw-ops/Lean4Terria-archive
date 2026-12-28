@@ -1,0 +1,3 @@
+{"leaf": "leafkit fixtures self-test: Fixtures.cs vs LeafkitFixtures/World.lean", "tier": "int", "formal": ["LeafkitFixtures.World"],
+ "sources": {"LeafkitFixtures.World": "../LeafkitFixtures/World.lean"}, "driver": "SelfTest.lean", "probe": "Probe.cs",
+ "captures": [{"name": "scenes", "timeout": 600}], "replay": [{"name": "arm64", "args": ["{corpus:scenes-arm64}"]}]}

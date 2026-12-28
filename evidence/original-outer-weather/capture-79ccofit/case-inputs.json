@@ -1,0 +1,7202 @@
+[
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 0,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 1,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 2,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": -0.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 0.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 15.999,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 16.0,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": -16.001,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 0.0,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 1,
+    "cameraHeight": 1,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 16,
+    "cameraHeight": 16,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 320,
+    "cameraHeight": 240,
+    "translationX": 80.0,
+    "translationY": 60.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.0,
+    "translationY": 0.0
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 0.125,
+    "translationY": 0.25
+  },
+  {
+    "action": "GetAreaToLight",
+    "lightingMode": 3,
+    "cameraX": 1600.125,
+    "cameraY": 1599.99,
+    "cameraWidth": 641,
+    "cameraHeight": 479,
+    "translationX": 80.0,
+    "translationY": 60.0
+  }
+]

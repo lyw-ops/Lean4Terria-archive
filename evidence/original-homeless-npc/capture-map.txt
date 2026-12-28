@@ -1,0 +1,1 @@
+SPAWN=hspawn-5spk5spk SPAWN2=hspawn-c39z1rdy SPAWN3=hspawn-j0trr096 SPAWN4=hspawn-l_33i38r UNSPAWN=hunspawn-urr0n0rl SPAWN5=hspawn-_vg4co82

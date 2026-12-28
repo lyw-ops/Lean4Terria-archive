@@ -1,0 +1,4 @@
+659c659
+<       if input.mouseLeft && release then
+---
+>       if input.mouseLeft then

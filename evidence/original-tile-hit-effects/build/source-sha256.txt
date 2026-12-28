@@ -1,0 +1,4 @@
+7f231f7f7f08ebde0b4235993ef889c02a990667a9d53d0b5f1bef007a87b74f  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalTileHitEffects.lean
+294f71eafb60ca2057706b234e1b9c8f1158fafb32ca4a7eb7b878bbe6fe393e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-tile-hit-effects/Replay.lean
+a0330b152d82c4432c0579eae5ee9fdb5754677cc4b692e69016b49b737836c5  ~/Documents/ChatGPT/Lean4Terria/.lake/original-tile-hit-effects/build/OriginalTileHitEffects.olean
+17a520fc46bea57b0074ec8d06a62b82c4470af7d24ae32cacef3d9d1550c9a1  ~/Documents/ChatGPT/Lean4Terria/.lake/original-tile-hit-effects/build/replay

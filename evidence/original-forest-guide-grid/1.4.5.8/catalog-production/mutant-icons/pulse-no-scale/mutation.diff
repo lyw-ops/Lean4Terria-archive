@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/pulse-no-scale/src.lean	2026-11-18 01:32:44
+@@ -173,7 +173,7 @@
+   let mut c := c
+   if [662, 663, 5444, 5450, 5643].contains type then c := scale disco 1
+   if type == 5128 then return (scale disco 1, 1)
+-  if iconPulse then return (scale (pulse c rt.essScale) 1, rt.essScale)
++  if iconPulse then return (scale (pulse c rt.essScale) 1, 1)
+   if type == 58 || type == 184 || type == 4143 then
+     let s := rt.essScale * 0.25 + 0.75
+     return (scale (pulse c s) 1, s)

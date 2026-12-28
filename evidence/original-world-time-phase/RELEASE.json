@@ -1,0 +1,25 @@
+{
+  "status": "RELEASED",
+  "scope": "WorldTimePhase stage2 helper + private original contracts; Root integration still required",
+  "manifest": "source-sha256.json",
+  "manifestSha256": "6350dceec1fac3f2b6c447b57e7a77e0af71730f85d233d5cbfa7d54edfd0150",
+  "formalSha256": {
+    "Lean4Terria/OriginalWorldTimePhase.lean": "6f4168acd7de6078aadd614212412f5c6a566482909d6f11efb04662de416f61",
+    "Lean4Terria/OriginalWorldTimePhase/Events.lean": "e1bef4d58caa2a6bf54b757652ed1393f4dd3890e6b912ff386793b1c86853a6",
+    "Lean4Terria/OriginalWorldTimePhase/Town.lean": "236b5b6c26b4c3a3eb552e03f1e2961d4cb27363193c84e940f77d8cd3395238",
+    "Lean4Terria/OriginalWorldTimePhase/Transitions.lean": "384636a2568e7626800085c28ed6fc46813bcbbb3fac168035caa64b8b72792f",
+    "Lean4Terria/OriginalWorldTimePhase/Types.lean": "8866fb6a191735495da16f72eb4aee804bcfe48977ca85677cf50291d5e9cd3e"
+  },
+  "nativeDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "positiveSteps": 7443,
+  "compiledRuntimeNegatives": "19/19",
+  "ownersReleased": [
+    "Lean4Terria/OriginalWorldTimePhase.lean",
+    "Lean4Terria/OriginalWorldTimePhase/Events.lean",
+    "Lean4Terria/OriginalWorldTimePhase/Town.lean",
+    "Lean4Terria/OriginalWorldTimePhase/Transitions.lean",
+    "Lean4Terria/OriginalWorldTimePhase/Types.lean",
+    ".lake/original-world-time-phase"
+  ],
+  "noFurtherCodexSubtask": true
+}

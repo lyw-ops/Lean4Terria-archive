@@ -1,0 +1,18 @@
+{
+  "bound": "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/pickup-dust-client/death-frozen-build",
+  "frozenReceiptSha256": "025117112bfb55aa36bb92c5bdce7b53be1387e681080929b85fe71ce8ce40a5",
+  "frozenInputCount": 1199,
+  "frozenBeforeAfterMismatches": [],
+  "bindings": {
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/FlatSave.lean": "d0e5d3ba9921f947a5e0c52e2523498453730158a8f99a76728b25d3f8f092b2",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/FlatSave.olean": "b4e241a029c2946f04ac0230fd14a0eff8dbe1c4bd1c005dffdcca5fd65e334d",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/FlatSave.ilean": "385f91cb3ebe54670e69c68dfa5c17e59da29f58012fd889bc3ace187803d4fa",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/FlatSave.c": "cba07abbd090d33e60f522200de5c1a19f30ed7f1af4fc6116396324628cca42",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/FlatSave.o": "ba7b97d45bf59bf4805d11bbd3b13855fa335f4896baf62468acc8ba8993be00",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/FlatSave.rsp": "820cbc4b265ae0a865ca896b9d62cb2f5545ca1720e0ec386b49c3ccf4fcdd7a",
+    "~/Documents/ChatGPT/Lean4Terria/.lake/forest-desktop-integration/root-review/death-flat-save/build2/flat-save": "a0d9623e3e12c50d657540e6be64daad44e0d821a0ac35fca05f14d7686d0ffe",
+    "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+    "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "scope": "new headless acceptance driver linked only to verified frozen game objects, not current shared workspace"
+}

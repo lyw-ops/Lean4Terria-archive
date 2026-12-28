@@ -1,0 +1,86 @@
+{
+ "leaf": "OriginalWorldGenTerrain: WorldGen.TileRunner (all branches), PlaceWall/SquareWallFrame/Framing.WallFrame, TerrainPass.ApplyPass + GenerateWorldSurfaceOffset",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalWorldGenTerrain"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases-main.ndjson",
+   "args": [],
+   "timeout": 7200
+  },
+  {
+   "name": "tenth",
+   "cases": "cases-tenth.ndjson",
+   "args": [],
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64-main",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64-main",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  },
+  {
+   "name": "arm64-tenth",
+   "args": [
+    "{corpus:tenth-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64-tenth",
+   "args": [
+    "{corpus:tenth-x86_64}"
+   ]
+  }
+ ],
+ "replayTimeout": 3600,
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "holes": {},
+ "scanAllow": {
+  "Float64": [
+   "Float"
+  ]
+ },
+ "originalMethods": [
+  "Terraria.WorldGen::TileRunner",
+  "Terraria.WorldGen::PlaceWall",
+  "Terraria.WorldGen::SquareWallFrame",
+  "Terraria.Framing::WallFrame",
+  "Terraria.WorldGen::CanBeClearedDuringGeneration",
+  "Terraria.GameContent.Biomes.TerrainPass::ApplyPass",
+  "Terraria.GameContent.Biomes.TerrainPass::GenerateWorldSurfaceOffset"
+ ],
+ "scope": "TileRunner every branch on 18 sessions (2800 calls) incl. 400 direct Framing.WallFrame calls; 480 GenerateWorldSurfaceOffset calls; 13 Terrain passes on 4200x1200 comparing the whole tile array, every Main/GenVars output, progress and RNG state; tenth-anniversary band supplement (200 calls)",
+ "limits": [
+  "WorldGen.Reset/clearWorld and every other pass are not covered",
+  "DungeonUtils (dual-dungeon seeds): typed callees, not provided",
+  "Framing.Initialize lookups are an input with native values in the corpus",
+  "localized progress message not compared",
+  "out-of-range world index faults are representable but not exercised natively (TileRunner clamps to [1, max-1))"
+ ],
+ "evidence": [
+  "cases-main.ndjson",
+  "cases-tenth.ndjson",
+  "Replay.lean",
+  "REPORT.md",
+  "INTERFACE.md",
+  "harness/SearchSeeds.lean"
+ ]
+}

@@ -1,0 +1,8 @@
+217c217
+<       let kx := if first then fmax g.kx 0 else g.kx
+---
+>       let kx := g.kx
+372c372
+<       let kx := if first then fmax g.kx 0 else g.kx
+---
+>       let kx := g.kx

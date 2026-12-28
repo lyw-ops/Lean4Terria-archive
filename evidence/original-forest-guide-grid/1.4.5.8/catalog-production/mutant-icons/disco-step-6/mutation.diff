@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 01:25:32
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/disco-step-6/src.lean	2026-11-18 01:33:31
+@@ -64,7 +64,7 @@
+ 
+ /-- `Main.DoUpdate_AnimateDiscoRGB` (step 7). -/
+ def IconRuntime.animateDisco (r : IconRuntime) : IconRuntime := Id.run do
+-  let k := 7
++  let k := 6
+   let mut r := r
+   if r.discoStyle == 0 then
+     r := { r with discoG := r.discoG + k }

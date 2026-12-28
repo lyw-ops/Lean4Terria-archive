@@ -1,0 +1,171 @@
+{
+ "leaf": "npc-ai-floating-eye",
+ "family": "npc-aistyle",
+ "familyArg": "2",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalNpcAiFloatingEye"
+ ],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": "Patch.cs",
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s2",
+   "cases": "cases-s2.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "s3",
+   "cases": "cases-s3.ndjson",
+   "timeout": 3600
+  },
+  {
+   "name": "extra",
+   "cases": "cases-extra.ndjson",
+   "timeout": 3600
+  }
+ ],
+ "replay": [
+  {
+   "name": "main-arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "main-x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  },
+  {
+   "name": "s2-arm64",
+   "args": [
+    "{corpus:s2-arm64}"
+   ]
+  },
+  {
+   "name": "s2-x86_64",
+   "args": [
+    "{corpus:s2-x86_64}"
+   ]
+  },
+  {
+   "name": "s3-arm64",
+   "args": [
+    "{corpus:s3-arm64}"
+   ]
+  },
+  {
+   "name": "s3-x86_64",
+   "args": [
+    "{corpus:s3-x86_64}"
+   ]
+  },
+  {
+   "name": "extra-arm64",
+   "args": [
+    "{corpus:extra-arm64}"
+   ]
+  },
+  {
+   "name": "extra-x86_64",
+   "args": [
+    "{corpus:extra-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "holes": {},
+ "scanAllow": {},
+ "originalMethods": [
+  "Terraria.NPC::AI_002_FloatingEye",
+  "Terraria.NPC::DespawnEncouragement_AIStyle2_FloatingEye_IsDiscouraged",
+  "Terraria.NPC::EncourageDespawn"
+ ],
+ "types": [
+  -43,
+  -42,
+  -41,
+  -40,
+  -39,
+  -38,
+  2,
+  116,
+  133,
+  170,
+  171,
+  180,
+  190,
+  191,
+  192,
+  193,
+  194,
+  317,
+  318
+ ],
+ "typesFrom": ".lake/leafkit/exports/NPC-1.4.5.8/receipt.json",
+ "scope": "NPC.AI_002_FloatingEye on the Demon Eye path (types 2,190-194,317,318 and netIDs -43..-38, i.e. every type except 116/133/170/171/180), with DespawnEncouragement_AIStyle2_FloatingEye_IsDiscouraged and EncourageDespawn; TargetClosest, IsItDay, worldSurface, ZoneGraveyard and Dust.NewDust are Callees",
+ "limits": [
+  "types 116, 133, 170, 171, 180 take other branches of AI_002_FloatingEye: step returns none for them (not ported, not tested)",
+  "Dust.NewDust is a recorded request (nine arguments); the client dust pool and its Main.rand draws are not modelled: the capture host replaces the body by the dedicated-server 'no slot' return 6000",
+  "Patch.cs also replaces the bodies of NPC.FindFrame, NPC.GiveTownUniqueDataToNPCsThatNeedIt and CombatText.NewText(string) by no-ops (sprite frame, town profile assets and damage-number fonts are absent headless); none touches modeled state",
+  "AI_002_FloatingEye never reads life/justHit: hits reach it only through knockback velocity, which the trajectories include via real NPC.StrikeNPCNoInteraction calls",
+  "fixture solid tiles (dirt, stone, grass, wood) are set by the probe: the headless host does not run the tile-property initialiser",
+  "NaN payload/sign is not compared (NaN = NaN), as in the example leaf"
+ ],
+ "evidence": [
+  "INTERFACE.md",
+  "Patch.cs",
+  "Probe.cs",
+  "REPORT.md",
+  "Replay.lean",
+  "cases-extra.ndjson",
+  "cases-s2.ndjson",
+  "cases-s3.ndjson",
+  "cases.ndjson",
+  "gen_cases.py",
+  "il/il-Terraria.Dust.NewDust.txt",
+  "il/il-Terraria.NPC.AI_002_FloatingEye.txt",
+  "il/il-Terraria.NPC.DespawnEncouragement_AIStyle2_FloatingEye_IsDiscouraged.txt",
+  "il/il-Terraria.NPC.EncourageDespawn.txt",
+  "il/il-Terraria.NPC.NewNPC.txt",
+  "il/il-Terraria.NPC.SetTargetTrackingValues.txt",
+  "il/il-Terraria.NPC.TargetClosest.txt",
+  "il/il-Terraria.NPC.UpdateNPC.txt",
+  "stats.py"
+ ],
+ "generated": {
+  "by": "leafkit new",
+  "time": "2026-11-20T22:12:41"
+ },
+ "members": {
+  "registry": [
+   -43,
+   -42,
+   -41,
+   -40,
+   -39,
+   -38,
+   190,
+   191,
+   192,
+   193,
+   317,
+   318
+  ],
+  "extra": [
+   2,
+   194
+  ]
+ }
+}

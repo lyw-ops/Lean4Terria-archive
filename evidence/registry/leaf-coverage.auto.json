@@ -1,0 +1,2018 @@
+{
+ "angry-bones": {
+  "status": "module delivered (REPORT, no RELEASE.json)",
+  "npcs": [
+   31,
+   -13,
+   -14,
+   294,
+   295,
+   296
+  ],
+  "methods": [
+   "NPC::NewNPC",
+   "NPC::UpdateNPC",
+   "Spawner::SpawnNPC",
+   "Player::Update_NPCCollision"
+  ],
+  "partial": true,
+  "partialNote": "Dry underground Classic dungeon only: no liquid, real door open/close, terrain edits, surface behaviour, hard mode, festival; natural spawns recorded for 31 and 294-296, -13/-14 verified only by controlled NewNPC + whole updates.",
+  "source": [
+   ".lake/original-angry-bones/REPORT.md:3",
+   ".lake/original-angry-bones/REPORT.md:40",
+   ".lake/original-angry-bones/REPORT.md:79"
+  ]
+ },
+ "cavern-enemies": {
+  "status": "stage 1 RELEASE (Cave Bat); stage 2 Granite Elemental compared but NOT released",
+  "npcs": [
+   49
+  ],
+  "npcsUnreleased": [
+   483
+  ],
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::AI (aiStyle 14 bat)",
+   "NPC::UpdateCollision",
+   "NPC::Collision_DecideFallThroughPlatforms",
+   "NPC::FindFrame",
+   "NPC::CheckActive",
+   "NPC::HitEffect",
+   "NPC::NPCLoot",
+   "NPC::SetDefaults",
+   "NPC::NewNPC"
+  ],
+  "aiStyles": {
+   "npc": [
+    14
+   ]
+  },
+  "aiStylesUnreleased": {
+   "npc": [
+    91
+   ]
+  },
+  "partial": true,
+  "partialNote": "Dry Cave Bat only (wet bat returns unsupported); black/mother slimes, skeletons, giant worm are later stages; Granite Elemental 483 (aiStyle 91) stage 2 not released.",
+  "source": [
+   ".lake/original-cavern-enemies/RELEASE.json:3",
+   ".lake/original-cavern-enemies/REPORT.md:143",
+   ".lake/original-cavern-enemies/INTERFACE.md:54"
+  ]
+ },
+ "cursed-skull": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   34
+  ],
+  "aiStyles": {
+   "npc": [
+    10
+   ]
+  },
+  "methods": [
+   "NPC::NewNPC",
+   "NPC::SetDefaults",
+   "NPC::UpdateNPC",
+   "NPC::FindFrame",
+   "NPC::HitEffect",
+   "NPC::NPCLoot",
+   "NPC::SpawnNPC (spawn phase RNG)",
+   "Player::Update_NPCCollision"
+  ],
+  "partial": true,
+  "partialNote": "Plain style-10 flight only; special style-10 states (non-zero ai[2]/ai[3]) return an explicit error; no hardmode large cursed skull / special seeds.",
+  "source": [
+   ".lake/original-cursed-skull/REPORT.md:3",
+   ".lake/original-cursed-skull/REPORT.md:98"
+  ]
+ },
+ "dark-caster": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   32,
+   33
+  ],
+  "methods": [
+   "NPC::NewNPC",
+   "NPC::AI (teleport, charge, water sphere)",
+   "NPC::StrikeNPC_Inner",
+   "NPC::HitEffect",
+   "NPC::NPCLoot",
+   "NPC::checkDead"
+  ],
+  "partial": true,
+  "partialNote": "Ordinary dry NPC update only; water sphere 33 occupies an NPC slot.",
+  "source": [
+   ".lake/original-dark-caster/REPORT.md:3",
+   ".lake/original-dark-caster/REPORT.md:87"
+  ]
+ },
+ "dungeon-slime": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   71
+  ],
+  "aiStyles": {
+   "npc": [
+    1
+   ]
+  },
+  "methods": [
+   "NPC::SetDefaults",
+   "NPC::AI_001_Slimes",
+   "NPC::HitEffect",
+   "NPC::NPCLoot",
+   "NPC::CheckActive",
+   "NPC::NewNPC",
+   "Spawner::SpawnAnNPC (natural births observed)"
+  ],
+  "items": [
+   327
+  ],
+  "itemsNote": "Golden Key 327 100% drop (CommonDrop(327,1,1,1))",
+  "partial": true,
+  "partialNote": "Dry-land update only.",
+  "source": [
+   ".lake/original-dungeon-slime/REPORT.md:3",
+   ".lake/original-dungeon-slime/REPORT.md:12"
+  ]
+ },
+ "dungeon-spike-ball": {
+  "status": "released 2026-11-18",
+  "npcs": [
+   70
+  ],
+  "aiStyles": {
+   "npc": [
+    20
+   ]
+  },
+  "methods": [
+   "NPC::NewNPC",
+   "NPC::UpdateNPC",
+   "Player::Update_NPCCollision",
+   "Damage_PVE (attack filter)",
+   "NPC::FindFrame",
+   "Main::DrawNPCDirect"
+  ],
+  "partial": true,
+  "partialNote": "Ordinary Classic dry AI20; forced death/drops, liquid, special modes are explicit boundaries.",
+  "source": [
+   ".lake/original-dungeon-spike-ball/INTERFACE.md:3",
+   ".lake/original-dungeon-spike-ball/REPORT.md:3"
+  ]
+ },
+ "eye-of-cthulhu": {
+  "status": "RELEASE (RELEASE.json)",
+  "npcs": [
+   4,
+   5
+  ],
+  "aiStyles": {
+   "npc": [
+    4
+   ]
+  },
+  "methods": [
+   "Player::SummonItemCheck",
+   "Player::ItemCheck_UseBossSpawners",
+   "NPC::SpawnOnPlayer",
+   "NPC::SpawnBoss",
+   "NPC::NewNPC",
+   "NPC::UpdateNPC",
+   "NPC::AI (aiStyle 4)",
+   "NPC::AI_005_EaterOfSouls (type 5 servant)",
+   "NPC::TargetClosest",
+   "NPC::FindFrame",
+   "NPC::UpdateNPC_UpdateTrails",
+   "NPC::CheckActive",
+   "NPC::checkDead",
+   "NPC::NPCLoot",
+   "NPC::DoDeathEvents",
+   "NPC::DoDeathEvents_DropBossPotionsAndHearts",
+   "NPC::DoDeathEvents_CelebrateBossDeath",
+   "Main::UpdateTime (IL0758..end slice)"
+  ],
+  "items": [
+   43
+  ],
+  "itemsNote": "Suspicious Looking Eye summon",
+  "partial": true,
+  "partialNote": "Classic single player only; NPCLoot supports only quiet state (pre-hardmode, no festival/slime rain).",
+  "source": [
+   ".lake/original-eye-of-cthulhu/leaf.json:2",
+   ".lake/original-eye-of-cthulhu/INTERFACE.md:28",
+   ".lake/original-eye-of-cthulhu/REPORT.md:6"
+  ]
+ },
+ "king-slime": {
+  "status": "RELEASE (RELEASE.json)",
+  "npcs": [
+   50
+  ],
+  "npcsMentioned": [
+   1,
+   670
+  ],
+  "npcsMentionedNote": "Blue Slime (netID 1) births from AI and their updates run via OriginalGreenSlime; 670 town slime born on first defeat",
+  "aiStyles": {
+   "npc": [
+    15
+   ]
+  },
+  "methods": [
+   "Player::SummonItemCheck",
+   "Player::ItemCheck_UseBossSpawners",
+   "NPC::DoDeathEvents_AdvanceSlimeRain",
+   "NPC::SpawnOnPlayer",
+   "NPC::SpawnBoss",
+   "NPC::NewNPC",
+   "NPC::UpdateNPC",
+   "NPC::AI_015_KingSlime",
+   "NPC::AI_015_KingSlime_FindTeleportSpot",
+   "NPC::BuildKingSlimeTeleportCache",
+   "NPC::FindFrame",
+   "NPC::CheckActive",
+   "NPC::checkDead",
+   "NPC::NPCLoot",
+   "NPC::DoDeathEvents",
+   "NPC::ViolentlySpawnNerdySlime",
+   "Spawner::SpawnAnNPC IL_a3cc (surfaceRoll)"
+  ],
+  "items": [
+   560
+  ],
+  "itemsNote": "Slime Crown summon",
+  "source": [
+   ".lake/original-king-slime/leaf.json:2",
+   ".lake/original-king-slime/INTERFACE.md:28",
+   ".lake/original-king-slime/INTERFACE.md:19"
+  ]
+ },
+ "forest-bird": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   74,
+   297
+  ],
+  "projectilesMentioned": [
+   1080
+  ],
+  "projectilesMentionedNote": "module only returns the launch origin of projectile 1080",
+  "methods": [
+   "NPC::UpdateWorld_SpawnNPCs (natural pick)",
+   "NPC::UpdateNPCs",
+   "NPC::FindFrame",
+   "NPC::UpdateNPC_CritterSounds",
+   "LegacySoundPlayer::PlaySound (draw order via IL)"
+  ],
+  "partial": true,
+  "partialNote": "Morning idle/takeoff trajectories; flight into walls/ceiling pending; liquid, hit, capture elsewhere.",
+  "source": [
+   ".lake/original-forest-bird/REPORT.md:1",
+   ".lake/original-forest-bird/REPORT.md:17",
+   ".lake/original-forest-bird/REPORT.md:21"
+  ]
+ },
+ "forest-critter": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   46
+  ],
+  "npcsSpawnOnly": [
+   74,
+   297
+  ],
+  "npcsMentioned": [
+   298
+  ],
+  "npcsMentionedNote": "298 only in spawnCritter defaults/critterTexture",
+  "aiStyles": {
+   "npc": [
+    7
+   ]
+  },
+  "aiStylesNote": "ai007 piece named in Lean API (critter AI_007 branch); number 7 inferred from name",
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::NewNPC",
+   "NPC::AI_007 (ai007)",
+   "NPC::UpdateCollision",
+   "NPC::FindFrame",
+   "NPC::CheckActive",
+   "Collision::StepUp",
+   "TargetClosest"
+  ],
+  "partial": true,
+  "partialNote": "Bunny 46 on Guide-path run + dry edge sample + danger-scan samples; birds only birth-checked (5/5) not updated here; some paths return unsupported.",
+  "source": [
+   ".lake/original-forest-critter/1.4.5.8/REPORT.md:1",
+   ".lake/original-forest-critter/1.4.5.8/REPORT.md:16",
+   ".lake/original-forest-critter/1.4.5.8/REPORT.md:35"
+  ]
+ },
+ "forest-snail": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   359
+  ],
+  "aiStyles": {
+   "npc": [
+    67
+   ]
+  },
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::NewNPC"
+  ],
+  "partial": true,
+  "partialNote": "Natural snail run frames 3832-3980 plus two arena samples (box, drop).",
+  "source": [
+   ".lake/original-forest-snail/1.4.5.8/REPORT.md:1",
+   ".lake/original-forest-snail/1.4.5.8/REPORT.md:16"
+  ]
+ },
+ "green-slime": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   -3
+  ],
+  "npcTypes": [
+   1
+  ],
+  "aiStyles": {
+   "npc": [
+    1
+   ]
+  },
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::AI_001_Slimes",
+   "NPC::NewNPC"
+  ],
+  "partial": true,
+  "partialNote": "88 scenarios; web-in-body path unsupported (stopped after frame 1).",
+  "source": [
+   ".lake/original-green-slime/1.4.5.8/REPORT.md:3",
+   ".lake/original-green-slime/1.4.5.8/REPORT.md:7"
+  ]
+ },
+ "forest-spawn": {
+  "status": "module delivered (REPORT)",
+  "role": "spawner",
+  "npcsSpawnOnly": [
+   -3
+  ],
+  "npcsSpawnOnlyNote": "Docs name green slime (netID -3, first Guide-run birth), pink slime, stinkbug swarm, bunny, squirrel, bird, underground critters, red/yellow/blue slimes without IDs",
+  "methods": [
+   "NPC::SpawnNPC",
+   "Spawner::SpawnNPC",
+   "Spawner::TrySpawnAnNPC",
+   "Spawner::SpawnAnNPC",
+   "Spawner::GetBasicSlimeToSpawn",
+   "Main::UpdateWorld_SpawnNPCs"
+  ],
+  "partial": true,
+  "partialNote": "Daytime forest surface, single player; 7 of 226 attempts (water/underground branches) reported unsupported.",
+  "source": [
+   ".lake/original-forest-spawn/1.4.5.8/REPORT.md:3",
+   ".lake/original-forest-spawn/1.4.5.8/REPORT.md:20"
+  ]
+ },
+ "forest-night-spawn": {
+  "status": "module delivered (REPORT); superseded in part by surface-night-spawn",
+  "role": "spawner",
+  "npcsSpawnOnly": [
+   189,
+   132,
+   -28,
+   -41,
+   193,
+   186,
+   194,
+   2
+  ],
+  "npcsSpawnOnlyNote": "IDs observed in continuous traces; docs state coverage of 22 Classic zombie netIDs, 12 Demon Eye netIDs and ordinary fireflies (IDs not listed)",
+  "methods": [
+   "Spawner::SpawnAnNPC (IL_aa39 surface night selection)",
+   "Spawner::GetZombieSettings",
+   "NPC::SpawnNPC"
+  ],
+  "partial": true,
+  "partialNote": "Zero-luck ordinary forest only; no event/special biome.",
+  "source": [
+   ".lake/original-forest-night-spawn/REPORT.md:3",
+   ".lake/original-forest-night-spawn/REPORT.md:18"
+  ]
+ },
+ "forest-night-enemies": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   189,
+   -28,
+   194,
+   3,
+   2
+  ],
+  "aiStyles": {
+   "npc": [
+    3
+   ]
+  },
+  "aiStylesNote": "AI_003_Fighters named for zombies; eye aiStyle not stated",
+  "methods": [
+   "NPC::UpdateNPCs",
+   "NPC::NewNPC",
+   "NPC::AI_003_Fighters",
+   "Main::UpdateWorld_NPCs"
+  ],
+  "partial": true,
+  "partialNote": "Ordinary difficulty, single player, dry-land night zombies and demon eyes only.",
+  "source": [
+   ".lake/original-forest-night-enemies/REPORT.md:3",
+   ".lake/original-forest-night-enemies/REPORT.md:17"
+  ]
+ },
+ "forest-guide": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   22,
+   37
+  ],
+  "aiStyles": {
+   "npc": [
+    7
+   ]
+  },
+  "aiStylesNote": "AI_007_TownEntities named in forest-guide-bow/forest-resident-night reports for the same Guide 22",
+  "npcsMentioned": [
+   46,
+   1
+  ],
+  "npcsMentionedNote": "bunny and green slime (-3) only as RNG-stream neighbours (draws replayed, not transcribed here)",
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::AI_007_TownEntities",
+   "NPC::CheckActive",
+   "Player::UpdateSceneMetrics (host stand-in)"
+  ],
+  "partial": true,
+  "partialNote": "Resident updates through frame 534 of seed-42 daytime run; attack states in guide-bow.",
+  "source": [
+   ".lake/original-forest-guide/REPORT.md:1",
+   ".lake/original-forest-guide/REPORT.md:12"
+  ]
+ },
+ "forest-guide-arrow": {
+  "status": "module delivered (REPORT)",
+  "projectiles": [
+   1
+  ],
+  "aiStyles": {
+   "proj": [
+    1
+   ]
+  },
+  "methods": [
+   "Projectile::NewProjectile",
+   "Main::UpdateWorld_Projectiles",
+   "NPC::UpdateNPC"
+  ],
+  "npcsMentioned": [
+   1,
+   -3
+  ],
+  "npcsMentionedNote": "Blue/green slimes are targets only",
+  "partial": true,
+  "partialNote": "Friendly non-hostile Guide wooden arrow, dry terrain.",
+  "source": [
+   ".lake/original-forest-guide-arrow/REPORT.md:1",
+   ".lake/original-forest-guide-arrow/REPORT.md:21"
+  ]
+ },
+ "forest-guide-bow": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   22
+  ],
+  "projectilesMentioned": [
+   1
+  ],
+  "methods": [
+   "NPC::UpdateNPC (AI_007 attack state ai[0]=12)",
+   "NPC::FindFrame",
+   "NPC::GetShootingFrame",
+   "Projectile::NewProjectile"
+  ],
+  "aiStyles": {
+   "npc": [
+    7
+   ]
+  },
+  "partial": true,
+  "partialNote": "First-shot bow attack state of the Guide only; arrow flight in forest-guide-arrow.",
+  "source": [
+   ".lake/original-forest-guide-bow/REPORT.md:5",
+   ".lake/original-forest-guide-bow/REPORT.md:16"
+  ]
+ },
+ "gnome": {
+  "status": "stage 1 RELEASE (spawn selection + defaults); stage 2 (AI) not started",
+  "role": "spawner",
+  "npcsSpawnOnly": [
+   624
+  ],
+  "methods": [
+   "Spawner::SpawnAnNPC (IL_74f1..75e3)",
+   "Spawner::CheckToSpawnUndergroundGnomes",
+   "NPC::NewNPC(624) defaults"
+  ],
+  "partial": true,
+  "partialNote": "Gnome AI (AI_003_Fighters 624 branches, turn to stone), FindFrame, contact, hit, death, drops NOT covered.",
+  "source": [
+   ".lake/original-gnome/RELEASE.json:99",
+   ".lake/original-gnome/STATUS.md:4",
+   ".lake/original-gnome/INTERFACE.md:18"
+  ]
+ },
+ "night-enemies": {
+  "status": "RELEASED_SCOPED_MODULE_FOR_ROOT_INTEGRATION",
+  "npcs": [
+   3,
+   2
+  ],
+  "methods": [
+   "NPC::SetDefaults",
+   "NPC::UpdateNPC",
+   "NPC::StrikeNPC_Inner",
+   "NPC::HitEffect",
+   "NPC::NPCLoot",
+   "Player::Update_NPCCollision",
+   "Gore::NewGore",
+   "Gore::Update",
+   "Main::DrawNPCDirect",
+   "Main::DrawGore"
+  ],
+  "partial": true,
+  "partialNote": "Base Zombie 3 and Demon Eye 2 only; not whole family.",
+  "source": [
+   ".lake/original-night-enemies/INTERFACE.md:3",
+   ".lake/original-night-enemies/RELEASE.json:14",
+   ".lake/original-night-enemies/REPORT.md:29"
+  ]
+ },
+ "old-slime": {
+  "status": "module delivered (REPORT)",
+  "npcs": [
+   685
+  ],
+  "npcsMentioned": [
+   679,
+   71
+  ],
+  "npcsMentionedNote": "679 (Elder Slime) and 71 only as contrast",
+  "aiStyles": {
+   "npc": [
+    1
+   ]
+  },
+  "methods": [
+   "NPC::NewNPC",
+   "NPC::UpdateNPC",
+   "NPC::AI_001_Slimes",
+   "NPC::FindFrame",
+   "NPC::CheckActive",
+   "Spawner::SpawnAnNPC IL_252f-25a1 (eligibleAfterRoll)"
+  ],
+  "partial": true,
+  "partialNote": "Dry, unlocked-flag-false NPC685 only; hostile NPC contact not implemented.",
+  "source": [
+   ".lake/original-old-slime/INTERFACE.md:1",
+   ".lake/original-old-slime/REPORT.md:5",
+   ".lake/original-old-slime/INTERFACE.md:22"
+  ]
+ },
+ "rain-npcs": {
+  "status": "RELEASED (COORDINATION/RELEASE.json)",
+  "npcs": [
+   223,
+   -54,
+   -55,
+   224,
+   225
+  ],
+  "aiStyles": {
+   "npc": [
+    3,
+    44,
+    1
+   ]
+  },
+  "methods": [
+   "NPC::NewNPC",
+   "NPC::SetDefaults",
+   "NPC::SetDefaultsFromNetId",
+   "NPC::UpdateNPC",
+   "NPC::AI_003_Fighters",
+   "NPC::AI (aiStyle 44)",
+   "NPC::AI_001_Slimes",
+   "NPC::FindFrame",
+   "NPC::CheckActive",
+   "NPC::StrikeNPC",
+   "NPC::HitEffect",
+   "NPC::NPCLoot",
+   "Main::UpdateWorld_SpawnNPCs"
+  ],
+  "partial": true,
+  "partialNote": "Dry terrain; spawn selection itself lives in OriginalSurfaceNightSpawn/OriginalForestSpawn (integration gap on raining flag noted).",
+  "source": [
+   ".lake/original-rain-npcs/RELEASE.json:603",
+   ".lake/original-rain-npcs/INTERFACE.md:3",
+   ".lake/original-rain-npcs/COORDINATION.md:22"
+  ]
+ },
+ "zombie-variants": {
+  "status": "WIP, not released (x86_64 capture, negatives, REPORT missing)",
+  "npcs": [
+   3,
+   -26,
+   -27,
+   186,
+   187,
+   188,
+   189,
+   -30,
+   -31,
+   -32,
+   -33,
+   -34,
+   -35,
+   -36,
+   -37,
+   430,
+   431,
+   432,
+   433,
+   434,
+   435,
+   436
+  ],
+  "npcsDefaultsOnly": [
+   190
+  ],
+  "aiStyles": {
+   "npc": [
+    3
+   ]
+  },
+  "methods": [
+   "NPC::SetDefaults",
+   "NPC::SetDefaultsFromNetId",
+   "NPC::AI_003_Fighters",
+   "NPC::FindFrame",
+   "NPC::UpdateNPC",
+   "NPC+Spawner::SpawnAnNPC (net 189 natural birth)"
+  ],
+  "partial": true,
+  "partialNote": "Stage A only (defaults, birth, AI, frames); stage B (contact, StrikeNPC/HitEffect, checkDead, NPCLoot) not done; 190 defaults only (refused by update). Small/big ID range -30..-37 inferred from INTERFACE '-30...-37'.",
+  "source": [
+   ".lake/original-zombie-variants/INTERFACE.md:11",
+   ".lake/original-zombie-variants/WIP.md:1",
+   ".lake/original-zombie-variants/WIP.md:44"
+  ]
+ },
+ "town-npc-ai": {
+  "status": "WIP checkpoint (negatives n1 aborted by ENOSPC; not released)",
+  "npcs": [
+   17,
+   18,
+   19,
+   20,
+   22,
+   38,
+   207
+  ],
+  "npcsRule": "plus every other non-special town type (unsupportedType excludes town pets, slimes, critters and special types)",
+  "aiStyles": {
+   "npc": [
+    7
+   ]
+  },
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::AI_007_TownEntities",
+   "NPC::FindFrame",
+   "NPC::UpdateCollision",
+   "WorldGen::OpenDoor",
+   "WorldGen::CloseDoor",
+   "Main::GetNurseHealCost",
+   "Main::NPCChatText_DoNurseHeal",
+   "Player::HealEffect",
+   "Player::BuyItem"
+  ],
+  "partial": true,
+  "partialNote": "AI_007 non-attack/non-shimmer states only; attack states 10/12/13/14/15/24, emote picks, party dance are typed boundaries.",
+  "source": [
+   ".lake/original-town-npc-ai/REPORT.md:5",
+   ".lake/original-town-npc-ai/WIP-CHECKPOINT.md:15",
+   ".lake/original-town-npc-ai/leaf.json:49"
+  ]
+ },
+ "travel-merchant": {
+  "status": "RELEASED",
+  "role": "spawner+shop",
+  "npcsSpawnOnly": [
+   368
+  ],
+  "methods": [
+   "WorldGen::SpawnTravelNPC",
+   "WorldGen::UnspawnTravelNPC",
+   "Chest::SetupTravelShop",
+   "Chest::AdjustSlotRarities",
+   "Chest::AddToShop",
+   "Chest::CanAddItemToShop",
+   "Player::GetPlayerWithHighestLuck",
+   "Luck::RollLuck"
+  ],
+  "itemsRule": "Travel merchant shop stock programs generated from IL (GetItem/GetPainting), 40-slot Main.travelShop; no explicit item list in docs",
+  "partial": true,
+  "partialNote": "NewNPC(368) internals modelled only as RNG draws/position; name and broadcast are typed boundaries.",
+  "source": [
+   ".lake/original-travel-merchant/INTERFACE.md:6",
+   ".lake/original-travel-merchant/COORDINATION.md:1"
+  ]
+ },
+ "homeless-npc": {
+  "status": "RELEASED (revision 2)",
+  "role": "spawner",
+  "npcsMentioned": [
+   637,
+   638,
+   656,
+   160,
+   37,
+   142
+  ],
+  "npcsMentionedNote": "637/638/656 pets (3 NewNPC draws); 160 Truffle excluded; 37/142 not exercised; births use type from town-survey (IDs not listed)",
+  "methods": [
+   "WorldGen::SpawnHomelessNPC",
+   "WorldGen::UnspawnHomelessNPC",
+   "WorldGen::FindAnyHomelessTownNPC",
+   "WorldGen::QuickFindHome (via OriginalHousing)",
+   "WorldGen::SpawnTownNPC (callee, result 0/1 only)"
+  ],
+  "partial": true,
+  "partialNote": "SpawnTownNPC results 2-5 unsupported; QuickFindHome via OriginalHousing.",
+  "source": [
+   ".lake/original-homeless-npc/INTERFACE.md:9",
+   ".lake/original-homeless-npc/INTERFACE.md:19"
+  ]
+ },
+ "merchant-shop": {
+  "status": "RELEASED",
+  "npcsMentioned": [
+   17
+  ],
+  "npcsMentionedNote": "Merchant shop (Chest.SetupShop(1)) and price adjustment only, no NPC AI",
+  "methods": [
+   "Chest::SetupShop(1)",
+   "Chest::AddItemToShop",
+   "Player::GetItemExpectedPrice",
+   "Player::BuyItem",
+   "Player::SellItem",
+   "ShopHelper::GetShoppingSettings (PriceAdjustment)"
+  ],
+  "itemsRule": "Item table of 6187 items compared natively (Item.SetDefaults for shop price) ; Merchant (NPC 17) shop stock only",
+  "partial": true,
+  "partialNote": "Merchant only; no other shops, happiness text, or special currencies; 8 item ids cannot be built headless.",
+  "source": [
+   ".lake/original-merchant-shop/INTERFACE.md:9",
+   ".lake/original-merchant-shop/COORDINATION.md:3"
+  ]
+ },
+ "surface-night-spawn": {
+  "status": "RELEASE",
+  "role": "spawner",
+  "npcsSpawnOnly": [
+   355,
+   358,
+   301,
+   624,
+   161,
+   431,
+   223,
+   -54,
+   -55,
+   590,
+   591,
+   430,
+   432,
+   433,
+   434,
+   435,
+   436,
+   189
+  ],
+  "npcsSpawnOnlyNote": "Partial list of IDs named in docs; native births cover 57 distinct netIDs (fireflies 355/358, all eye variants incl. small+base pairs -38..-42 / 190..194, every zombie family with small/big/armed/torch/rain/ice/holiday variants, 301, 624) - full list only in capture data",
+  "methods": [
+   "Spawner::SpawnAnNPC (IL_45d5..end)",
+   "Spawner::GetZombieSettings",
+   "Spawner::SpawnNPC",
+   "NPC::NewNPC",
+   "NPC::CountNPCS",
+   "NPC::AnyHelpfulFairies"
+  ],
+  "partial": true,
+  "partialNote": "Non-friendly night, surface, ordinary dry inland forest; offFlags (hardmode, blood moon, events, snow, jungle, graveyard etc.) are boundaries.",
+  "source": [
+   ".lake/original-surface-night-spawn/RELEASE.json:3",
+   ".lake/original-surface-night-spawn/INTERFACE.md:8",
+   ".lake/original-surface-night-spawn/REPORT.md:48"
+  ]
+ },
+ "underground-spawn": {
+  "status": "RELEASE",
+  "role": "spawner",
+  "npcsSpawnOnly": [
+   217,
+   10,
+   16,
+   -6,
+   184,
+   49,
+   150,
+   453,
+   195,
+   45,
+   481,
+   482,
+   483,
+   316,
+   322,
+   323,
+   324,
+   44,
+   185,
+   167,
+   21,
+   201,
+   202,
+   203,
+   583,
+   584,
+   585,
+   624,
+   354,
+   164
+  ],
+  "npcsSpawnOnlyNote": "IDs named in docs; corpus births cover 62 distinct netIDs incl. cavern monsters 494..506 and 449/452, skeleton small/big forms; dirt-layer slimes (1,-3.. -9 family) also selected",
+  "methods": [
+   "Spawner::SpawnAnNPC (IL_45d5..end, below surface)",
+   "Spawner::SetSpawnFlagsForChosenTile (IL_0312..IL_03f2 spiderScan)",
+   "Spawner::SpawnAnNPC IL_107e..IL_11c9 (spiderBranch)",
+   "Spawner::CheckToSpawnUndergroundFairy",
+   "Spawner::CheckToSpawnUndergroundGnomes",
+   "Spawner::CheckToSpawnSpider",
+   "Spawner::CheckToSpawnRockGolem",
+   "Spawner::SpawnNPC",
+   "Spawner::GetBasicSlimeToSpawn"
+  ],
+  "partial": true,
+  "partialNote": "Ordinary pre-hardmode forest underground with typed boundaries (underworld, zones).",
+  "source": [
+   ".lake/original-underground-spawn/RELEASE.json:3",
+   ".lake/original-underground-spawn/REPORT.md:41",
+   ".lake/original-underground-spawn/REPORT.md:67"
+  ]
+ },
+ "town-npc-spawn": {
+  "status": "released (RELEASE.json present, no status key)",
+  "role": "spawner",
+  "npcsSpawnOnly": [
+   17,
+   18,
+   19,
+   20,
+   22,
+   37,
+   38,
+   207,
+   637,
+   638,
+   656,
+   670,
+   678
+  ],
+  "methods": [
+   "WorldGen::SpawnTownNPC",
+   "WorldGen::TrySpawningTownNPC",
+   "WorldGen::UpdatePrioritizedTownNPC",
+   "WorldGen::FindNPCLookingForHomeThatCanMoveIn",
+   "WorldGen::IsThereASpawnablePrioritizedTownNPC",
+   "WorldGen::CheckSpecialTownNPCSpawningConditions",
+   "Main::UpdateTime_SpawnTownNPCs",
+   "NPC::NewNPC",
+   "NPC::GetAvailableNPCSlot",
+   "NPC::SpawnAllowed_Merchant/Nurse/ArmsDealer/DyeTrader/Demolitionist"
+  ],
+  "partial": false,
+  "source": [
+   ".lake/original-town-npc-spawn/RELEASE.json:136",
+   ".lake/original-town-npc-spawn/INTERFACE.md:17"
+  ]
+ },
+ "player-arrows": {
+  "status": "released (v2, RELEASE.json)",
+  "projectiles": [
+   1
+  ],
+  "aiStyles": {
+   "proj": [
+    1
+   ]
+  },
+  "methods": [
+   "Projectile::NewProjectile",
+   "Main::UpdateWorld_Projectiles",
+   "Projectile::Update (aiStyle 1)",
+   "Projectile::HandleMovement",
+   "Projectile::Damage_PVE_Inner",
+   "NPC::StrikeNPC",
+   "NPC::StrikeNPC_Inner",
+   "Projectile::Kill"
+  ],
+  "items": [
+   40,
+   39
+  ],
+  "itemsNote": "Wooden Arrow 40 fired from Wooden Bow 39 (launch fixture); arrow = projectile type 1 only",
+  "partial": true,
+  "partialNote": "Local-player wooden arrow (type 1), dry terrain, owner == myPlayer.",
+  "source": [
+   ".lake/original-player-arrows/INTERFACE.md:3",
+   ".lake/original-player-arrows/REPORT.md:21"
+  ]
+ },
+ "bow-use": {
+  "status": "released (v2, RELEASE.json)",
+  "items": [
+   39
+  ],
+  "itemsNote": "Wooden Bow; ammo wooden arrow (ammo==40); prefixed bows via OriginalWeaponStats",
+  "projectilesMentioned": [
+   1
+  ],
+  "methods": [
+   "Player::ItemCheck",
+   "Player::ItemCheck_Shoot",
+   "Player::PickAmmo",
+   "Player::HasAmmo",
+   "Player::ApplyItemTime",
+   "Player::GetWeaponKnockback",
+   "ItemCheck_StartActualUse"
+  ],
+  "partial": true,
+  "partialNote": "Wooden Bow only; spawn request feeds OriginalPlayerArrows.",
+  "source": [
+   ".lake/original-bow-use/INTERFACE.md:3",
+   ".lake/original-bow-use/INTERFACE.md:33"
+  ]
+ },
+ "bow-arrow-audio": {
+  "status": "evidence leaf for audio of bow-use / player-arrows v2",
+  "items": [
+   39
+  ],
+  "projectilesMentioned": [
+   1
+  ],
+  "methods": [
+   "Player::ItemCheck_StartActualUse (use sound)",
+   "SoundEngine::PlaySound",
+   "LegacySoundPlayer::PlaySound"
+  ],
+  "partial": true,
+  "partialNote": "Audible sound path only.",
+  "source": [
+   ".lake/original-bow-arrow-audio/REPORT.md:1",
+   ".lake/original-bow-arrow-audio/REPORT.md:7"
+  ]
+ },
+ "weapon-stats": {
+  "status": "RELEASED",
+  "methods": [
+   "Item::SetDefaults(id) (modelled fields)",
+   "Item::TryGetPrefixStatMultipliersForItem",
+   "Item::Prefix(int)",
+   "Player::GetWeaponDamage",
+   "Player::GetWeaponCrit",
+   "Player::GetWeaponKnockback"
+  ],
+  "itemsFile": ".lake/original-weapon-stats/supported-items.json",
+  "itemsFileCount": 533,
+  "itemsRule": "Item.base/stats for the 533 ids in supported-items.json (file name implies 'supported'; semantic not spelled in INTERFACE.md); prefixes >0, 0, -3 only",
+  "partial": true,
+  "partialNote": "Natural Prefix(-1/-2) not modelled; class-specific crit gear only checked indirectly.",
+  "source": [
+   ".lake/original-weapon-stats/RELEASE.json:33",
+   ".lake/original-weapon-stats/INTERFACE.md:5",
+   ".lake/original-weapon-stats/RELEASE.json:26"
+  ],
+  "items": [
+   49,
+   53,
+   54,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   88,
+   89,
+   90,
+   91,
+   92,
+   111,
+   128,
+   156,
+   158,
+   159,
+   187,
+   193,
+   205,
+   208,
+   211,
+   212,
+   216,
+   223,
+   237,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   260,
+   262,
+   263,
+   264,
+   268,
+   269,
+   270,
+   271,
+   285,
+   322,
+   325,
+   326,
+   405,
+   503,
+   504,
+   505,
+   588,
+   589,
+   590,
+   666,
+   667,
+   687,
+   688,
+   689,
+   690,
+   691,
+   692,
+   693,
+   694,
+   695,
+   696,
+   697,
+   698,
+   715,
+   727,
+   728,
+   729,
+   730,
+   731,
+   732,
+   733,
+   734,
+   735,
+   736,
+   737,
+   738,
+   754,
+   755,
+   803,
+   804,
+   805,
+   839,
+   840,
+   841,
+   842,
+   843,
+   844,
+   848,
+   857,
+   864,
+   865,
+   866,
+   867,
+   868,
+   869,
+   870,
+   871,
+   872,
+   873,
+   874,
+   875,
+   876,
+   877,
+   878,
+   879,
+   894,
+   895,
+   896,
+   924,
+   925,
+   926,
+   953,
+   954,
+   955,
+   975,
+   978,
+   979,
+   980,
+   987,
+   1135,
+   1136,
+   1243,
+   1274,
+   1275,
+   1276,
+   1277,
+   1278,
+   1279,
+   1280,
+   1281,
+   1288,
+   1289,
+   1429,
+   1503,
+   1514,
+   1554,
+   1555,
+   1556,
+   1557,
+   1558,
+   1559,
+   1560,
+   1561,
+   1562,
+   1563,
+   1564,
+   1565,
+   1566,
+   1567,
+   1568,
+   1580,
+   1581,
+   1582,
+   1587,
+   1588,
+   1731,
+   1732,
+   1733,
+   1736,
+   1737,
+   1738,
+   1739,
+   1740,
+   1741,
+   1742,
+   1743,
+   1744,
+   1745,
+   1746,
+   1747,
+   1748,
+   1749,
+   1750,
+   1751,
+   1752,
+   1753,
+   1754,
+   1755,
+   1756,
+   1757,
+   1758,
+   1759,
+   1760,
+   1761,
+   1762,
+   1763,
+   1764,
+   1765,
+   1766,
+   1767,
+   1768,
+   1769,
+   1770,
+   1771,
+   1772,
+   1773,
+   1775,
+   1776,
+   1777,
+   1778,
+   1779,
+   1780,
+   1781,
+   1788,
+   1789,
+   1790,
+   1819,
+   1820,
+   1821,
+   1822,
+   1823,
+   1824,
+   1838,
+   1839,
+   1840,
+   1841,
+   1842,
+   1843,
+   1851,
+   1852,
+   1853,
+   1854,
+   1857,
+   1906,
+   1907,
+   1932,
+   1933,
+   1934,
+   1935,
+   1936,
+   1937,
+   1938,
+   1939,
+   1940,
+   1941,
+   1942,
+   1943,
+   1944,
+   1945,
+   1987,
+   1988,
+   2104,
+   2105,
+   2106,
+   2107,
+   2108,
+   2109,
+   2110,
+   2111,
+   2112,
+   2113,
+   2222,
+   2276,
+   2278,
+   2284,
+   2285,
+   2286,
+   2287,
+   2417,
+   2418,
+   2419,
+   2423,
+   2493,
+   2498,
+   2499,
+   2500,
+   2501,
+   2509,
+   2510,
+   2511,
+   2512,
+   2513,
+   2514,
+   2588,
+   2801,
+   2802,
+   2803,
+   2804,
+   2805,
+   2806,
+   2807,
+   2808,
+   2856,
+   2857,
+   2858,
+   2859,
+   2862,
+   3187,
+   3188,
+   3189,
+   3226,
+   3227,
+   3242,
+   3243,
+   3244,
+   3246,
+   3247,
+   3248,
+   3263,
+   3264,
+   3265,
+   3362,
+   3363,
+   3372,
+   3373,
+   3478,
+   3479,
+   3578,
+   3579,
+   3581,
+   3583,
+   3585,
+   3586,
+   3587,
+   3589,
+   3590,
+   3591,
+   3627,
+   3730,
+   3731,
+   3732,
+   3733,
+   3734,
+   3735,
+   3757,
+   3758,
+   3759,
+   3763,
+   3773,
+   3774,
+   3775,
+   3784,
+   3785,
+   3786,
+   3863,
+   3864,
+   3865,
+   3921,
+   3922,
+   3923,
+   3925,
+   3926,
+   3927,
+   3929,
+   3989,
+   4128,
+   4129,
+   4130,
+   4132,
+   4133,
+   4134,
+   4135,
+   4136,
+   4137,
+   4138,
+   4242,
+   4243,
+   4244,
+   4245,
+   4246,
+   4247,
+   4248,
+   4249,
+   4250,
+   4251,
+   4252,
+   4253,
+   4254,
+   4255,
+   4275,
+   4321,
+   4322,
+   4323,
+   4324,
+   4549,
+   4555,
+   4556,
+   4557,
+   4558,
+   4559,
+   4560,
+   4561,
+   4562,
+   4563,
+   4652,
+   4653,
+   4654,
+   4664,
+   4665,
+   4666,
+   4685,
+   4686,
+   4704,
+   4705,
+   4706,
+   4708,
+   4709,
+   4732,
+   4733,
+   4734,
+   4738,
+   4739,
+   4740,
+   4741,
+   4742,
+   4744,
+   4747,
+   4748,
+   4749,
+   4751,
+   4752,
+   4753,
+   4755,
+   4756,
+   4757,
+   4761,
+   4762,
+   4768,
+   4769,
+   4770,
+   4771,
+   4772,
+   4773,
+   4774,
+   4775,
+   4779,
+   4780,
+   4781,
+   4784,
+   4955,
+   4959,
+   4994,
+   4995,
+   4996,
+   4997,
+   4998,
+   4999,
+   5004,
+   5045,
+   5046,
+   5047,
+   5048,
+   5049,
+   5050,
+   5051,
+   5052,
+   5053,
+   5054,
+   5055,
+   5056,
+   5057,
+   5058,
+   5059,
+   5060,
+   5061,
+   5062,
+   5063,
+   5071,
+   5072,
+   5073,
+   5075,
+   5076,
+   5078,
+   5079,
+   5080,
+   5099,
+   5102,
+   5103,
+   5106,
+   5109,
+   5115,
+   5116,
+   5136,
+   5279,
+   5280,
+   5281,
+   5290,
+   5305,
+   5345,
+   5385,
+   5386,
+   5387,
+   5390,
+   5457,
+   5458,
+   5459,
+   5515,
+   5583,
+   5584,
+   5585,
+   5587,
+   5588,
+   5596,
+   5624,
+   5625,
+   5626,
+   5628,
+   5646,
+   5647,
+   5648,
+   5649,
+   5650,
+   5656,
+   5657,
+   5658,
+   5660,
+   5680,
+   5681,
+   5682,
+   5683,
+   5684,
+   5685,
+   5735,
+   5736,
+   6137,
+   6138,
+   6139,
+   6141
+  ]
+ },
+ "healing-potions": {
+  "status": "RELEASED (Root review accepted with notes)",
+  "methods": [
+   "Player::QuickHeal",
+   "Player::QuickMana",
+   "Player::QuickHeal_GetItemToUse",
+   "Player::QuickMana_GetItemToUse",
+   "Player::QuickHeal_TryChoosingItem",
+   "Player::ApplyPotionDelay",
+   "Player::ApplyLifeAndOrMana",
+   "Player::ApplyManaPotionManaHeat",
+   "Player::UpdateBuffs (potion-relevant slice)",
+   "Player::ResetEffects (slice)",
+   "Player::AddBuff"
+  ],
+  "itemsRule": "17-entry healing/mana potion item table (replay line 'item table (17 items)'); IDs not listed in docs",
+  "buffsCovered": [
+   21,
+   48,
+   94,
+   396
+  ],
+  "partial": true,
+  "partialNote": "No mounts, multiplayer, expert debuff scaling, buffImmune, audible pitch draws; tick uses verified-inert buffs only.",
+  "source": [
+   ".lake/original-healing-potions/RELEASE.json:37",
+   ".lake/original-healing-potions/INTERFACE.md:9",
+   ".lake/original-healing-potions/INTERFACE.md:25"
+  ]
+ },
+ "potion-buffs": {
+  "status": "leaf, NOT integrated (RELEASE.json present)",
+  "methods": [
+   "Player::AddBuff",
+   "Player::AddBuff_DetermineBuffTimeToAdd",
+   "Player::UpdateBuffs (22 buff branches)",
+   "Player::ResetEffects (buff fields + ResizeHitbox)",
+   "Player::DelBuff",
+   "Player::ItemCheck (buff-potion use)",
+   "Player::Update (buffImmune clear, expiry/immunity loops)"
+  ],
+  "items": [
+   288,
+   289,
+   290,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   2322,
+   2327
+  ],
+  "itemsNote": "buff potions 288-305, 2322, 2327 (range expansion of '288–305'); selected slot may also be air",
+  "buffsCovered": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   23,
+   24,
+   104,
+   109
+  ],
+  "partial": true,
+  "partialNote": "22 buffs only; anything else is explicit OutOfScope.",
+  "source": [
+   ".lake/original-potion-buffs/INTERFACE.md:24",
+   ".lake/original-potion-buffs/REPORT.md:6"
+  ]
+ },
+ "mining-tools": {
+  "status": "RELEASED",
+  "items": [
+   3509,
+   1,
+   3521,
+   103
+  ],
+  "itemsNote": "Copper 3509, Iron 1, Gold 3521, Nightmare 103 pickaxes (pick-only; axe/hammer items reported unsupported)",
+  "methods": [
+   "Player::ItemCheck_UseMiningTools",
+   "Player::ItemCheck_UseMiningTools_ActuallyUseMiningTool",
+   "Player::PickTile_DetermineDamage (PickTile)",
+   "WorldGen::KillTile",
+   "HitTile::SortSlots"
+  ],
+  "partial": true,
+  "partialNote": "Pickaxes only; tile types 504 and axe/hammer targets unsupported.",
+  "source": [
+   ".lake/original-mining-tools/INTERFACE.md:13",
+   ".lake/original-mining-tools/REPORT.md:20"
+  ]
+ },
+ "starter-melee": {
+  "status": "done (HANDOFF)",
+  "items": [
+   3507,
+   24
+  ],
+  "itemsNote": "Copper Shortsword 3507, Wooden Sword 24",
+  "projectiles": [
+   938
+  ],
+  "methods": [
+   "Player::ItemCheck",
+   "Player::ItemCheck_ApplyUseStyle",
+   "Player::ItemCheck_GetMeleeHitbox",
+   "Collision::CanHit",
+   "Collision::CanHitLine",
+   "Player::CanHit",
+   "Projectile::CanHitWithMeleeWeapon",
+   "NPC::StrikeNPC (crit, DamageVar, defense, knockback)"
+  ],
+  "partial": true,
+  "partialNote": "Not ported: tile cutting (ItemCheck_CutTiles, Projectile.CutTiles), swing contact damage/PvP, projectile ProjLight/wet code; projectile 938 = shortsword stab.",
+  "source": [
+   ".lake/original-starter-melee/1.4.5.8/HANDOFF.md:1",
+   ".lake/original-starter-melee/1.4.5.8/HANDOFF.md:64",
+   ".lake/original-starter-melee/1.4.5.8/HANDOFF.md:102"
+  ]
+ },
+ "items": {
+  "status": "native traces + Lean replay (native-report.md)",
+  "items": [
+   3509,
+   2,
+   3
+  ],
+  "itemsNote": "Copper Pickaxe 3509 digging dirt/grass 2 and stone 3; placed dirt; title also says ore",
+  "methods": [
+   "Item::UpdateItem (WorldItem.UpdateItem)",
+   "Player::GrabItems",
+   "Player::PullItem_Common",
+   "Player::PickupItem",
+   "Item::NewItem",
+   "Player::PickTile",
+   "Main::UpdateWorld_Items"
+  ],
+  "partial": true,
+  "partialNote": "11 scenarios of block drop/pickup.",
+  "source": [
+   ".lake/original-items/1.4.5.8/native-report.md:3",
+   ".lake/original-items/1.4.5.8/native-report.md:27"
+  ]
+ },
+ "item-throw": {
+  "status": "done (report.md)",
+  "methods": [
+   "Player::dropItemCheck",
+   "Player::DropSelectedItem",
+   "Item::NewItem",
+   "Item::NewItemCore",
+   "Player::GetOrDropItem",
+   "Player::PickItemSelectionOverride"
+  ],
+  "itemsRule": "Any inventory item (Q/cursor drop); specials: Guide Voodoo Doll 267 (ownership 3), 5095 Lucy the Axe chat bubble",
+  "partial": false,
+  "source": [
+   ".lake/original-item-throw/1.4.5.8/report.md:1",
+   ".lake/original-item-throw/1.4.5.8/report.md:37"
+  ]
+ },
+ "tree": {
+  "status": "native traces + Lean replay (native-report.md)",
+  "items": [
+   3506
+  ],
+  "itemsNote": "Copper Axe 3506; drops acorn 27, wood 9; also recipes for work bench / wood platform (item 94)",
+  "methods": [
+   "Player::ItemCheck_UseMiningTools_ActuallyUseMiningTool (axe branch)",
+   "WorldGen::KillTile",
+   "WorldGen::KillTile_GetTreeDrops",
+   "WorldGen::KillTile_DropItems",
+   "WorldGen::CheckTree",
+   "WorldGen::ShakeTree",
+   "Recipe::SetupRecipes"
+  ],
+  "partial": true,
+  "partialNote": "Forest tree A (and others), unprefixed copper axe only.",
+  "source": [
+   ".lake/original-tree/1.4.5.8/native-report.md:1",
+   ".lake/original-tree/1.4.5.8/native-report.md:57"
+  ]
+ },
+ "world-gen-plan": {
+  "status": "RELEASED leaf (not integrated)",
+  "passes": [],
+  "methods": [
+   "WorldGen::AddPasses",
+   "WorldGen::AddGenerationPass",
+   "WorldGenerator::Append",
+   "WorldGenerator::GenerateWorld",
+   "WorldGenerator::RunPass",
+   "PassLegacy::GetWeight",
+   "WorldGen::DisablePassesForSpecialSeeds",
+   "UnifiedRandom::SetSeed",
+   "UnifiedRandom::InternalSample"
+  ],
+  "passesRegistryOnly": "106 ordinary-world passes listed with weights in PASSES.md (Terrain, Dunes, Ocean Sand, ... ) - names/weights/order only; no pass body transcribed",
+  "partial": true,
+  "partialNote": "Pass plan and driver only; every pass body is a typed callee.",
+  "source": [
+   ".lake/original-world-gen-plan/INTERFACE.md:4",
+   ".lake/original-world-gen-plan/INTERFACE.md:25",
+   ".lake/original-world-gen-plan/PASSES.md:3"
+  ]
+ },
+ "world-gen-terrain": {
+  "status": "RELEASED leaf (not integrated)",
+  "passes": [
+   "Terrain"
+  ],
+  "methods": [
+   "WorldGen::TileRunner",
+   "WorldGen::PlaceWall",
+   "WorldGen::SquareWallFrame",
+   "Framing::WallFrame",
+   "WorldGen::CanBeClearedDuringGeneration",
+   "WorldGen::oceanDepths",
+   "WorldGen::oceanLevel",
+   "WorldGen::GetWorldSize",
+   "TerrainPass::ApplyPass",
+   "TerrainPass::GenerateWorldSurfaceOffset",
+   "TerrainPass::FillColumn",
+   "TerrainPass::RetargetColumn",
+   "TerrainPass::RetargetSurfaceHistory",
+   "UnifiedRandom::GetSampleForLargeRange"
+  ],
+  "partial": true,
+  "partialNote": "Terrain pass only (plus TileRunner/wall helpers); other passes, WorldGen.Reset/clearWorld, DungeonUtils (dual dungeons) not done.",
+  "source": [
+   ".lake/original-world-gen-terrain/INTERFACE.md:3",
+   ".lake/original-world-gen-terrain/REPORT.md:15",
+   ".lake/original-world-gen-terrain/COORDINATION.md:28"
+  ]
+ },
+ "world-grass-growth": {
+  "status": "implemented per INTERFACE/RELEASE (SCOPING.md predates it)",
+  "methods": [
+   "WorldGen::SpreadGrass",
+   "WorldGen::UpdateWorld_GrassGrowth",
+   "WorldGen::SpreadGrassWalls"
+  ],
+  "partial": true,
+  "partialNote": "Grass block 2 and tile types with no branch; infectious grass 23/661/199/662/109/492, other growth branches (23,32,109,199,352,477,492,661,662,70,60,226,633,Halloween) and Convert in SpreadGrassWalls are boundaries (error); SquareTileFrame/PlaceTile are request-emitting adapters.",
+  "source": [
+   ".lake/original-world-grass-growth/INTERFACE.md:11",
+   ".lake/original-world-grass-growth/RELEASE.json:70",
+   ".lake/original-world-grass-growth/SCOPING.md:1"
+  ]
+ },
+ "liquid-buckets": {
+  "status": "done (REPORT)",
+  "items": [
+   205,
+   206,
+   207,
+   1128,
+   3031,
+   3032,
+   4820,
+   4872,
+   5302,
+   5303,
+   5304,
+   5364
+  ],
+  "itemsNote": "Items exercised in the 40 scenarios (empty/water/lava/honey buckets, bottomless, sponges)",
+  "methods": [
+   "Player::ItemCheck_UseBuckets",
+   "Player::PutItemInInventoryFromItemUsage",
+   "Player::GetOrDropItem",
+   "Item::RequestNewItem",
+   "Player::ApplyItemTime",
+   "Player::IsInTileInteractionRange",
+   "SoundEngine::PlaySound / LegacySoundPlayer::PlaySound (pitch draw)"
+  ],
+  "partial": false,
+  "source": [
+   ".lake/original-liquid-buckets/REPORT.md:7",
+   ".lake/original-liquid-buckets/REPORT.md:28"
+  ]
+ },
+ "gore": {
+  "status": "module delivered (REPORT)",
+  "gores": [
+   151,
+   152,
+   153
+  ],
+  "goresNote": "NPC death gore types (resident death), not NPC/projectile",
+  "methods": [
+   "Gore::NewGore",
+   "Gore::Update",
+   "Gore::GetAlpha",
+   "Main::DrawGore"
+  ],
+  "partial": true,
+  "partialNote": "Types 151/152/153 only, ChildSafety disabled, goreTime 600, gfxQuality 1.",
+  "source": [
+   ".lake/original-gore/REPORT.md:1",
+   ".lake/original-gore/REPORT.md:3"
+  ]
+ },
+ "bank-projectiles": {
+  "status": "done (REPORT; M3 update implements Chester)",
+  "projectiles": [
+   734,
+   525,
+   960
+  ],
+  "aiStyles": {
+   "proj": [
+    154,
+    97,
+    26
+   ]
+  },
+  "methods": [
+   "Projectile::AI_154_VoidLens",
+   "Projectile::Update",
+   "Projectile::HandleMovement",
+   "Projectile::AutomaticallyChangesDirection",
+   "Player::ItemCheck_Shoot",
+   "Projectile::NewProjectile",
+   "Recipe::_recipeChests (bank visibility)"
+  ],
+  "items": [
+   4131,
+   5325,
+   3213,
+   5098
+  ],
+  "itemsNote": "Void Bag open/closed, Money Trough, Eye Bone (buff 331)",
+  "partial": false,
+  "partialNote": null,
+  "source": [
+   ".lake/original-bank-projectiles/REPORT.md:28",
+   ".lake/original-bank-projectiles/REPORT.md:65",
+   ".lake/original-bank-projectiles/REPORT.md:38"
+  ]
+ },
+ "spawn-luck": {
+  "status": "RELEASE",
+  "role": "spawner-support",
+  "npcsMentioned": [
+   32
+  ],
+  "npcsMentionedNote": "Dark Caster 32 spawn near marble/granite as an unblocked example",
+  "methods": [
+   "Spawner::SpawnAnNPC (marble/granite flags IL_006f..02d1)",
+   "Spawner::SetSpawnFlagsForChosenTile",
+   "Luck::RollLuck family (RollBadLuck, RollBadLuckExtreme, RollOnlyBadLuck, RollOnlyBadLuckExtreme)",
+   "Player::RecalculateLuck",
+   "Player::UpdateEquips (luck bonus)"
+  ],
+  "partial": false,
+  "source": [
+   ".lake/original-spawn-luck/RELEASE.json:3",
+   ".lake/original-spawn-luck/INTERFACE.md:7"
+  ]
+ },
+ "forest-resident-night": {
+  "status": "done (REPORT)",
+  "npcs": [
+   22,
+   37
+  ],
+  "aiStyles": {
+   "npc": [
+    7
+   ]
+  },
+  "methods": [
+   "NPC::UpdateNPC",
+   "NPC::AI_007_TownEntities"
+  ],
+  "npcsNote": "Guide 22 and Old Man 37 (names; type IDs from forest-guide)",
+  "partial": true,
+  "partialNote": "Dusk, night and dawn window; time is an input.",
+  "source": [
+   ".lake/original-forest-resident-night/REPORT.md:1"
+  ]
+ },
+ "forest-old-man-curse": {
+  "status": "done (REPORT)",
+  "npcs": [
+   37,
+   35,
+   36,
+   68
+  ],
+  "aiStyles": {
+   "npc": [
+    11
+   ]
+  },
+  "aiStylesNote": "style 11 stated for Dungeon Guardian 68",
+  "methods": [
+   "Main::HoverOverNPCs",
+   "NPCChatPanel::PrepareInteractions",
+   "OldManCurse::Interact",
+   "NPC::SpawnSkeletron",
+   "NPC::NewNPC",
+   "NPC::UpdateNPC",
+   "Spawner::SpawnAnNPC (guardian selection)"
+  ],
+  "partial": true,
+  "partialNote": "Skeletron head 35 / hands 36 only first-frame birth + hand model; later combat is existing model; Guardian 68 stage+520-frame chase; UI look not accepted.",
+  "source": [
+   ".lake/original-forest-old-man-curse/REPORT.md:3",
+   ".lake/original-forest-old-man-curse/REPORT.md:24",
+   ".lake/original-forest-old-man-curse/REPORT.md:60"
+  ]
+ },
+ "dungeon-mechanic": {
+  "status": "done (REPORT)",
+  "npcs": [
+   123,
+   124
+  ],
+  "methods": [
+   "Spawner::SpawnAnNPC (selection)",
+   "NPC::NewNPC",
+   "Main::HoverOverNPCs",
+   "NPC::AI_000_TransformBoundNPC"
+  ],
+  "partial": true,
+  "partialNote": "Bound Mechanic 123 -> Mechanic 124 rescue only.",
+  "source": [
+   ".lake/original-dungeon-mechanic/REPORT.md:1",
+   ".lake/original-dungeon-mechanic/REPORT.md:7"
+  ]
+ }
+}

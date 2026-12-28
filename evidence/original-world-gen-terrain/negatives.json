@@ -1,0 +1,284 @@
+{
+ "mutants": [
+  {
+   "name": "tr-drunk-strength-scale",
+   "kind": "float constant",
+   "why": "textual edit of the formal Terrain source: float constant mistake",
+   "old": "strength := strength * (1 + Float.ofInt n.toInt * 0.01)\n      let (n2, r3) ← nextRange r2 (-80) 81",
+   "new": "strength := strength * (1 + Float.ofInt n.toInt * 0.015)\n      let (n2, r3) ← nextRange r2 (-80) 81"
+  },
+  {
+   "name": "tr-getgood-steps-not-added",
+   "kind": "state arith",
+   "why": "textual edit of the formal Terrain source: state arith mistake",
+   "old": "      steps := steps + n2\n",
+   "new": ""
+  },
+  {
+   "name": "tr-speed-override-and",
+   "kind": "branch flag",
+   "why": "textual edit of the formal Terrain source: branch flag mistake",
+   "old": "  if a.speedX != 0 || a.speedY != 0 then",
+   "new": "  if a.speedX != 0 && a.speedY != 0 then"
+  },
+  {
+   "name": "tr-num3-roll-5",
+   "kind": "constant rng",
+   "why": "textual edit of the formal Terrain source: constant rng mistake",
+   "old": "    let (n, r4) ← nextMax r 4\n    r := r4\n    if n == 0 then\n      if env.drunkWorldGen",
+   "new": "    let (n, r4) ← nextMax r 5\n    r := r4\n    if n == 0 then\n      if env.drunkWorldGen"
+  },
+  {
+   "name": "tr-bees-num3-3",
+   "kind": "constant",
+   "why": "textual edit of the formal Terrain source: constant mistake",
+   "old": "      num3 := 2\n      decided := true",
+   "new": "      num3 := 3\n      decided := true"
+  },
+  {
+   "name": "tr-tenth-reset-removed",
+   "kind": "state branch",
+   "why": "textual edit of the formal Terrain source: state branch mistake",
+   "old": "&& py < gv.worldSurface then num3 := 0",
+   "new": "&& py < gv.worldSurface then num3 := num3"
+  },
+  {
+   "name": "tr-bounds-x0-zero",
+   "kind": "boundary",
+   "why": "textual edit of the formal Terrain source: boundary mistake",
+   "old": "    if x0 < 1 then x0 := 1\n",
+   "new": "    if x0 < 0 then x0 := 0\n"
+  },
+  {
+   "name": "tr-beach-reset-removed",
+   "kind": "state",
+   "why": "textual edit of the formal Terrain source: state mistake",
+   "old": "let num3 := if k < b.env.beachDistance + 50 || !(k < maxX - b.env.beachDistance - 50) then 0 else num3",
+   "new": "let num3 := num3"
+  },
+  {
+   "name": "tr-distance-factor",
+   "kind": "float constant",
+   "why": "textual edit of the formal Terrain source: float constant mistake",
+   "old": "within r k l b.px b.py b.strength 0.5 0.015",
+   "new": "within r k l b.px b.py b.strength 0.45 0.015"
+  },
+  {
+   "name": "tr-frameimportant-ignores-cut",
+   "kind": "branch",
+   "why": "textual edit of the formal Terrain source: branch mistake",
+   "old": "        return !(← flag \"tileCut\" sets.tileCut tile.type.toNat)",
+   "new": "        return true"
+  },
+  {
+   "name": "tr-ignore-type-removed",
+   "kind": "branch",
+   "why": "textual edit of the formal Terrain source: branch mistake",
+   "old": "  if a.ignoreTileType ≥ 0 && tile.active && tile.type.toNat.toInt32 == a.ignoreTileType then return (w, r)\n",
+   "new": ""
+  },
+  {
+   "name": "tr-negative-sand-cleared",
+   "kind": "branch",
+   "why": "textual edit of the formal Terrain source: branch mistake",
+   "old": "    if t.active && t.type == 53 then return (w, r)\n",
+   "new": ""
+  },
+  {
+   "name": "tr-liquid-lava-ge",
+   "kind": "boundary compare",
+   "why": "textual edit of the formal Terrain source: boundary compare mistake",
+   "old": "      else if l > gv.lavaLine then",
+   "new": "      else if l ≥ gv.lavaLine then"
+  },
+  {
+   "name": "tr-ocean-depths-inverted",
+   "kind": "compare branch float",
+   "why": "textual edit of the formal Terrain source: compare branch float mistake",
+   "old": "  if Float.ofInt y.toInt > oceanLevel gv then false",
+   "new": "  if !(Float.ofInt y.toInt > oceanLevel gv) then false"
+  },
+  {
+   "name": "tr-overRide-stone-ignored",
+   "kind": "branch flag",
+   "why": "textual edit of the formal Terrain source: branch flag mistake",
+   "old": "    keep := if ← flag \"tileStone\" sets.tileStone ty.toInt then tile.type != 1 else false",
+   "new": "    keep := false"
+  },
+  {
+   "name": "tr-canBeCleared-ignored",
+   "kind": "branch callee",
+   "why": "textual edit of the formal Terrain source: branch callee mistake",
+   "old": "    if !(← canBeClearedDuringGeneration c env sets tile.type.toNat.toInt32 k l false) then keep := true\n",
+   "new": ""
+  },
+  {
+   "name": "tr-keep-147-dropped",
+   "kind": "constant table",
+   "why": "textual edit of the formal Terrain source: constant table mistake",
+   "old": "t == 45 || t == 147 || t == 189",
+   "new": "t == 45 || t == 189"
+  },
+  {
+   "name": "tr-sand-40-dropped",
+   "kind": "branch constant",
+   "why": "textual edit of the formal Terrain source: branch constant mistake",
+   "old": "      if ty == 40 then keep := true\n",
+   "new": ""
+  },
+  {
+   "name": "tr-ore-inverted",
+   "kind": "branch flag",
+   "why": "textual edit of the formal Terrain source: branch flag mistake",
+   "old": "      keep := !(← flag \"Ore\" sets.ore ty.toInt)",
+   "new": "      keep := (← flag \"Ore\" sets.ore ty.toInt)"
+  },
+  {
+   "name": "tr-clearSlope-never",
+   "kind": "state",
+   "why": "textual edit of the formal Terrain source: state mistake",
+   "old": "    if clearSlope then tile := tile.clearSlope\n",
+   "new": ""
+  },
+  {
+   "name": "tr-addTile-keeps-liquid",
+   "kind": "state",
+   "why": "textual edit of the formal Terrain source: state mistake",
+   "old": "    tile := ({ tile.setActive true with liquid := 0 }).setLava false",
+   "new": "    tile := tile.setActive true"
+  },
+  {
+   "name": "tr-noYChange-wall-removed",
+   "kind": "branch state",
+   "why": "textual edit of the formal Terrain source: branch state mistake",
+   "old": "  if a.noYChange && Float.ofInt l.toInt < gv.worldSurface && ty != 59 then tile := { tile with wall := 2 }\n",
+   "new": ""
+  },
+  {
+   "name": "tr-jungle-water-kept",
+   "kind": "branch",
+   "why": "textual edit of the formal Terrain source: branch mistake",
+   "old": "  if ty == 59 && l > gv.waterLine && tile.liquid > 0 then",
+   "new": "  if false then"
+  },
+  {
+   "name": "tr-chain-threshold-350",
+   "kind": "constant boundary",
+   "why": "textual edit of the formal Terrain source: constant boundary mistake",
+   "old": "[50, 100, 150, 200, 250, 300, 400, 500",
+   "new": "[50, 100, 150, 200, 250, 300, 350, 500"
+  },
+  {
+   "name": "tr-vx-clamp-1_5",
+   "kind": "float boundary",
+   "why": "textual edit of the formal Terrain source: float boundary mistake",
+   "old": "    if vx > 1 then vx := 1\n",
+   "new": "    if vx > 1.5 then vx := 1.5\n"
+  },
+  {
+   "name": "tr-jungle-vy-0_6",
+   "kind": "float boundary",
+   "why": "textual edit of the formal Terrain source: float boundary mistake",
+   "old": "      if vy > 0.5 then vy := 0.5\n",
+   "new": "      if vy > 0.6 then vy := 0.6\n"
+  },
+  {
+   "name": "tr-mudwall-15-64-swapped",
+   "kind": "constant order",
+   "why": "textual edit of the formal Terrain source: constant order mistake",
+   "old": "            (w, r) ← placeWall c w r k l 15\n",
+   "new": "            (w, r) ← placeWall c w r k l 64\n"
+  },
+  {
+   "name": "tr-wall-368-as-178",
+   "kind": "constant",
+   "why": "textual edit of the formal Terrain source: constant mistake",
+   "old": "if ins3 then (w, r) ← placeWall c w r k l 180",
+   "new": "if ins3 then (w, r) ← placeWall c w r k l 178"
+  },
+  {
+   "name": "pw-bounds-x0",
+   "kind": "boundary",
+   "why": "textual edit of the formal Terrain source: boundary mistake",
+   "old": "  if x ≤ 1 || y ≤ 1 || x ≥ w.maxTilesX - 2",
+   "new": "  if x ≤ 0 || y ≤ 1 || x ≥ w.maxTilesX - 2"
+  },
+  {
+   "name": "wf-wall21-extra-roll-removed",
+   "kind": "branch rng",
+   "why": "textual edit of the formal Terrain source: branch rng mistake",
+   "old": "    if t.wall == 21 then\n      let (m, r3) ← nextMax r 2",
+   "new": "    if false then\n      let (m, r3) ← nextMax r 2"
+  },
+  {
+   "name": "wf-center-lookup-removed",
+   "kind": "branch arith",
+   "why": "textual edit of the formal Terrain source: branch arith mistake",
+   "old": "  if num == 15 then num := num + (← at2 \"centerWallFrameLookup\" tb.center (i % 3) (j % 3))\n",
+   "new": ""
+  },
+  {
+   "name": "te-ws-factor",
+   "kind": "float constant",
+   "why": "textual edit of the formal Terrain source: float constant mistake",
+   "old": "  ws := ws * (Float.ofInt n.toInt * 0.005)",
+   "new": "  ws := ws * (Float.ofInt n.toInt * 0.0051)"
+  },
+  {
+   "name": "te-feature-count-41",
+   "kind": "boundary rng",
+   "why": "textual edit of the formal Terrain source: boundary rng mistake",
+   "old": "      let (c, r5) ← nextRange r4 5 40",
+   "new": "      let (c, r5) ← nextRange r4 5 41"
+  },
+  {
+   "name": "te-center-band-047",
+   "kind": "float boundary",
+   "why": "textual edit of the formal Terrain source: float boundary mistake",
+   "old": "    if fx > fX * 0.48 && fx < fX * 0.52 then feature := 0",
+   "new": "    if fx > fX * 0.47 && fx < fX * 0.52 then feature := 0"
+  },
+  {
+   "name": "te-offset-tables-swapped",
+   "kind": "flag",
+   "why": "textual edit of the formal Terrain source: flag mistake",
+   "old": "    alt := n == 0",
+   "new": "    alt := n != 0"
+  },
+  {
+   "name": "te-small-world-bonus-removed",
+   "kind": "branch float",
+   "why": "textual edit of the formal Terrain source: branch float mistake",
+   "old": "    if maxX ≤ 4200 then lo := lo + 0.02\n",
+   "new": ""
+  },
+  {
+   "name": "te-fill-stone-le",
+   "kind": "compare float boundary",
+   "why": "textual edit of the formal Terrain source: compare float boundary mistake",
+   "old": "    let ty : UInt16 := if Float.ofInt y.toInt < rl then 0 else 1",
+   "new": "    let ty : UInt16 := if Float.ofInt y.toInt ≤ rl then 0 else 1"
+  },
+  {
+   "name": "te-retarget-skipped",
+   "kind": "state callee",
+   "why": "textual edit of the formal Terrain source: state callee mistake",
+   "old": "          (w, hist) ← retargetSurfaceHistory w hist x cap\n",
+   "new": "          pure ()\n"
+  },
+  {
+   "name": "te-rock-step-5",
+   "kind": "arith constant",
+   "why": "textual edit of the formal Terrain source: arith constant mistake",
+   "old": "  let step := Float.ofInt ((← convI4 ((mainRl0 - mainWs) / 6)) * 6).toInt",
+   "new": "  let step := Float.ofInt ((← convI4 ((mainRl0 - mainWs) / 5)) * 5).toInt"
+  },
+  {
+   "name": "te-gap-21",
+   "kind": "boundary constant",
+   "why": "textual edit of the formal Terrain source: boundary constant mistake",
+   "old": "    if gap < 20 then gap := 20",
+   "new": "    if gap < 21 then gap := 21"
+  }
+ ]
+}

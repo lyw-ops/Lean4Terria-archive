@@ -1,0 +1,4 @@
+aec7389f0049fd14e1bb1db28ecc64ea4eafe01fba6db90d4f56f73ddd8532c2  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-only-three-assets/OriginalPickupSound.lean
+de1da32163125b353725cf6c6d8637cd62630736d8d9cf40c63e475f43f89709  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/Replay.lean
+60d4ab0360c3e6fde3090c2c02817cc62cb6d7a06cb0afab89cf5ff585ada916  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-only-three-assets/OriginalPickupSound.olean
+5371b846e122fa003e06fba10d5377a2e2346348749ae1a9975cf6665cacda90  ~/Documents/ChatGPT/Lean4Terria/.lake/original-pickup-sound/mutations/coin-only-three-assets/replay

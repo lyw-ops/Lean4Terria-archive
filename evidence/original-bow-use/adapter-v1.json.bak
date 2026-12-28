@@ -1,0 +1,41 @@
+{
+ "_comment": "leafkit verify adapter for a pre-leafkit leaf",
+ "formal": [
+  "Lean4Terria/OriginalBowUse.lean"
+ ],
+ "manifests": [
+  "RELEASE.json"
+ ],
+ "receipts": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": "builds/b07/replay",
+   "args": [
+    "mono-arm64-2yowc7nq/native.json"
+   ],
+   "expectRelease": "runs.arm64.stdoutTail"
+  },
+  {
+   "name": "x86_64",
+   "exe": "builds/b07/replay",
+   "args": [
+    "mono-x86_64-_4dijmjp/native.json"
+   ],
+   "expectRelease": "runs.x86_64.stdoutTail"
+  }
+ ],
+ "negatives": {
+  "results": "controls/r2/results.json",
+  "exe": "builds/ctl-r2-{name}/replay",
+  "exeSha": "executableSha256",
+  "args": [
+   "mono-arm64-2yowc7nq/native.json"
+  ],
+  "equivalent": {},
+  "claims": {
+   "total": 23,
+   "DETECTED": 23
+  }
+ }
+}

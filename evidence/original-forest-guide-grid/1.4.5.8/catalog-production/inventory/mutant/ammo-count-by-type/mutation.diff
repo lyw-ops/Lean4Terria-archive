@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/ammo-count-by-type/src.lean	2026-11-18 03:01:20
+@@ -248,7 +248,7 @@
+   if dd2SummonTypes.contains item.type then
+     let n ← sumWhere fun s => pure (s.type == 3822)
+     count := if (-1 : Int) + n ≥ 0 then n else -1
+-  if item.useAmmo > 0 then count ← sumWhere fun s => do return (← defOf s.type).ammo == item.useAmmo
++  if item.useAmmo > 0 then count ← sumWhere fun s => pure ((s.type : Int) == item.useAmmo)
+   if item.fishingPole > 0 then count ← sumWhere fun s => do return (← defOf s.type).bait > 0
+   if item.tileWand > 0 then count ← sumWhere fun s => pure ((s.type : Int) == item.tileWand)
+   if let some n := p.flexibleWandCount then

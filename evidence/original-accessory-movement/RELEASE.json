@@ -1,0 +1,467 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-accessory-movement",
+ "module": "Lean4Terria.OriginalAccessoryMovement",
+ "time": "2026-11-20T22:33:31",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.Player::Update(int)",
+  "Terraria.Player::ResizeHitbox",
+  "Terraria.Player::UpdateJumpHeight",
+  "Terraria.Player::RefreshDoubleJumps",
+  "Terraria.Player::JumpMovement",
+  "Terraria.Player::CancelAllJumpVisualEffects",
+  "Terraria.Player::DashMovement",
+  "Terraria.Player::DoCommonDashHandle",
+  "Terraria.Player::WallslideMovement",
+  "Terraria.Player::DoubleJumpVisuals",
+  "Terraria.Player::BordersMovement",
+  "Terraria.Player::UpdateMiscCounter",
+  "Terraria.Player::ApplyEquipFunctional",
+  "Terraria.Collision::StepConveyorBelt"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalAccessoryMovement",
+   "path": "Lean4Terria/OriginalAccessoryMovement.lean",
+   "sha256": "ecdb1819d680128a7ac1c99668dbb849d810a3621ec5295b78fc94045ca9ed97",
+   "oleanSha256": "7f10e4204708835f4ca8e6e718d76a15d46aa1263bf648259ae09d57323aaea4",
+   "cSha256": "2eaa2ef6d64abb017f16f5d5dfd82202c19f0ddb61b9929d70006ffcbafac179",
+   "objectSha256": "653fc66a73c0a264ebf074821eb4c7f9a6465d6d27fa270da3388fe70ef1ecfa"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-accessory-movement/builds/b1",
+  "receiptSha256": "e98901384ec078534fdf25ac2d664d1e95182571684328950532202849d6fba5",
+  "executableSha256": "200be67e62abeab1f6fd07b5d3bac12e0d225a522e043b3838cf3dc9dad603eb",
+  "linkRspSha256": "8b15c0d71bde358c9894adb6b4d1cafe506248655b2a7cc91d84b5b5e3e41b33",
+  "units": 10,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 2961616,
+  "linkcheck": {
+   "path": ".lake/original-accessory-movement/builds/b1/linkcheck.json",
+   "sha256": "19a47c555184668b293e8ba95588f86d115ad31d4614d61e802d95052ca3ea5a"
+  }
+ },
+ "captures": {
+  ".lake/original-accessory-movement/captures/traj-arm64-dyscbm8j": {
+   "capture": "traj-20261127",
+   "arch": "arm64",
+   "corpusSha256": "aa3201ba15b2a4d6c424c0a0211aa999ee3957493f57d445351f197277a3e203",
+   "records": null,
+   "probeSourceSha256": "b6b12529875269343a38d82c9c4c4ec5a39be2cc51b7cd303e2fc9097d63edb1",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-x86_64-sn0l3bti": {
+   "capture": "traj-20261127",
+   "arch": "x86_64",
+   "corpusSha256": "aa3201ba15b2a4d6c424c0a0211aa999ee3957493f57d445351f197277a3e203",
+   "records": null,
+   "probeSourceSha256": "b6b12529875269343a38d82c9c4c4ec5a39be2cc51b7cd303e2fc9097d63edb1",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-arm64-pn0majn3": {
+   "capture": "traj-20261126",
+   "arch": "arm64",
+   "corpusSha256": "1b7c196f7a13d48ca2a6364a4aa81e7af742d79e715ae42563f07c9100ce98f7",
+   "records": null,
+   "probeSourceSha256": "1e25c08f7b2f743663524a7549b9d0c2e40e12e1f0ec4bc021b02165ff7241de",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-x86_64-zf_3gjw1": {
+   "capture": "traj-20261126",
+   "arch": "x86_64",
+   "corpusSha256": "1b7c196f7a13d48ca2a6364a4aa81e7af742d79e715ae42563f07c9100ce98f7",
+   "records": null,
+   "probeSourceSha256": "1e25c08f7b2f743663524a7549b9d0c2e40e12e1f0ec4bc021b02165ff7241de",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-arm64-bi0woftv": {
+   "capture": "traj-20261124",
+   "arch": "arm64",
+   "corpusSha256": "a536885a0ed5a64fff466e9e7ae12d124a51ae9b2d5fbd310873929dfe0c7e28",
+   "records": null,
+   "probeSourceSha256": "c19a4b4ded45adad57abb3643a6c510dec49d9d6a87a4147a33f322d1e2f1a92",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-x86_64-xi6qv38l": {
+   "capture": "traj-20261124",
+   "arch": "x86_64",
+   "corpusSha256": "a536885a0ed5a64fff466e9e7ae12d124a51ae9b2d5fbd310873929dfe0c7e28",
+   "records": null,
+   "probeSourceSha256": "c19a4b4ded45adad57abb3643a6c510dec49d9d6a87a4147a33f322d1e2f1a92",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-arm64-9q1wdh1n": {
+   "capture": "traj-20261123",
+   "arch": "arm64",
+   "corpusSha256": "f9c288d079b60a37ee7bdb6452d0f697ce22827ac5e48db6d5ec1f0b5e515232",
+   "records": null,
+   "probeSourceSha256": "285c1e245403db2f2f4e69f9c97b9e047ec53e1eca7040579a7daf18ec5ab440",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-x86_64-47rxab0r": {
+   "capture": "traj-20261123",
+   "arch": "x86_64",
+   "corpusSha256": "f9c288d079b60a37ee7bdb6452d0f697ce22827ac5e48db6d5ec1f0b5e515232",
+   "records": null,
+   "probeSourceSha256": "285c1e245403db2f2f4e69f9c97b9e047ec53e1eca7040579a7daf18ec5ab440",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-arm64-a84mwq6_": {
+   "capture": "traj-20261121",
+   "arch": "arm64",
+   "corpusSha256": "a903f50e1aefcdacf997c22c1b2820cf8553b4d9b658223f99af821ad2a9d932",
+   "records": null,
+   "probeSourceSha256": "4a5e7d4d3ef1ee0852a4351606ec60296c5981a642cfbdba3580e34b20198f8b",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  },
+  ".lake/original-accessory-movement/captures/traj-x86_64-t44t1fdg": {
+   "capture": "traj-20261121",
+   "arch": "x86_64",
+   "corpusSha256": "a903f50e1aefcdacf997c22c1b2820cf8553b4d9b658223f99af821ad2a9d932",
+   "records": null,
+   "probeSourceSha256": "4a5e7d4d3ef1ee0852a4351606ec60296c5981a642cfbdba3580e34b20198f8b",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": null,
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "traj-20261127": true,
+  "traj-20261126": true,
+  "traj-20261124": true,
+  "traj-20261123": true,
+  "traj-20261121": true
+ },
+ "replay": [
+  {
+   "name": "traj-20261127-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-arm64-dyscbm8j/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 260, frames compared 60439, failed cases 0, native errors 0",
+    "  fall-hurt checks 16, mismatched 0",
+    "  coverage [(|gfxOffY|>30 frames, 14), (dashing frames, 1736), (accessory swaps, 62), (sliding frames, 689), (step-offset frames, 1290), (fall hurts, 16), (extra-jump frames, 3927)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261127-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-x86_64-sn0l3bti/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 260, frames compared 60439, failed cases 0, native errors 0",
+    "  fall-hurt checks 16, mismatched 0",
+    "  coverage [(|gfxOffY|>30 frames, 14), (dashing frames, 1736), (accessory swaps, 62), (sliding frames, 689), (step-offset frames, 1290), (fall hurts, 16), (extra-jump frames, 3927)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261126-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-arm64-pn0majn3/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 220, frames compared 51884, failed cases 0, native errors 0",
+    "  fall-hurt checks 12, mismatched 0",
+    "  coverage [(|gfxOffY|>30 frames, 1), (dashing frames, 1802), (accessory swaps, 50), (sliding frames, 372), (step-offset frames, 706), (fall hurts, 12), (extra-jump frames, 3246)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261126-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-x86_64-zf_3gjw1/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 220, frames compared 51884, failed cases 0, native errors 0",
+    "  fall-hurt checks 12, mismatched 0",
+    "  coverage [(|gfxOffY|>30 frames, 1), (dashing frames, 1802), (accessory swaps, 50), (sliding frames, 372), (step-offset frames, 706), (fall hurts, 12), (extra-jump frames, 3246)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261124-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-arm64-bi0woftv/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 200, frames compared 47727, failed cases 0, native errors 0",
+    "  fall-hurt checks 22, mismatched 0",
+    "  coverage [(dashing frames, 826), (accessory swaps, 36), (sliding frames, 178), (step-offset frames, 63), (fall hurts, 22), (extra-jump frames, 3101)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261124-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-x86_64-xi6qv38l/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 200, frames compared 47727, failed cases 0, native errors 0",
+    "  fall-hurt checks 22, mismatched 0",
+    "  coverage [(dashing frames, 826), (accessory swaps, 36), (sliding frames, 178), (step-offset frames, 63), (fall hurts, 22), (extra-jump frames, 3101)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261123-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-arm64-9q1wdh1n/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 160, frames compared 38046, failed cases 0, native errors 0",
+    "  fall-hurt checks 22, mismatched 0",
+    "  coverage [(dashing frames, 861), (sliding frames, 78), (fall hurts, 22), (extra-jump frames, 3161)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261123-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-x86_64-47rxab0r/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 160, frames compared 38046, failed cases 0, native errors 0",
+    "  fall-hurt checks 22, mismatched 0",
+    "  coverage [(dashing frames, 861), (sliding frames, 78), (fall hurts, 22), (extra-jump frames, 3161)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261121-arm64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-arm64-a84mwq6_/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 150, frames compared 34818, failed cases 0, native errors 0",
+    "  fall-hurt checks 0, mismatched 0",
+    "  coverage [(dashing frames, 976), (sliding frames, 70), (extra-jump frames, 2526)]",
+    "TOTAL failures 0"
+   ]
+  },
+  {
+   "name": "traj-20261121-x86_64",
+   "exe": ".lake/original-accessory-movement/builds/b1/replay",
+   "args": [
+    ".lake/original-accessory-movement/captures/traj-x86_64-t44t1fdg/corpus.txt",
+    "3"
+   ],
+   "expect": "TOTAL failures 0",
+   "stdoutLines": [
+    "cases 150, frames compared 34818, failed cases 0, native errors 0",
+    "  fall-hurt checks 0, mismatched 0",
+    "  coverage [(dashing frames, 976), (sliding frames, 70), (extra-jump frames, 2526)]",
+    "TOTAL failures 0"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-accessory-movement/negatives/n1",
+  "resultsSha256": "bb1c24e95dad0a89cb295ec4a0e96162e1edb643069800dd47871a051308ae40",
+  "total": 42,
+  "DETECTED": 39,
+  "SURVIVED": 3,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "equivalent": {
+   "refresh-autojump-dropped": {
+    "why": "ResetEffects clears justJumped and the start-jump block of JumpMovement sets it only under sliding || vy == 0, which already refreshes the double jumps, so (autoJump && justJumped) adds nothing (Root review 2026-11-20 accepted)"
+   },
+   "wallslide-epsilon": {
+    "why": "-g + 1E-05f and -g + nextafter(1E-05f) are bit-identical for every float32 g in [0.0625, 1) (exhaustive, checks/wallslide_epsilon.py)",
+    "check": "/usr/bin/python3 -I checks/wallslide_epsilon.py"
+   }
+  },
+  "holes": {
+   "ceiling-stop-0.02": "UNREACHABLE in scope (Root decision 2026-11-20: accepted, not extended to slopes). Update IL_8d5d reads Collision.up and then stores velocity.Y = 0.01 (IL_8d6a). Between Player.SlopingCollision (IL_8c6b) and IL_8d5d only StepConveyorBelt runs and nothing stores Collision.up. Player.SlopingCollision -> Collision.SlopeCollision always ends with TileCollision(position, V_4 - position) (IL_067c) whose first instruction clears Collision.up (IL_0001) and which sets it only on an upward-moving scan (IL_0619); without slope tiles V_4 == position, so that velocity is 0 and up stays false (SlopeCollision itself clears it again at IL_0706). Native ceiling hits (scenario 5, y = tile bottom + 0.01, jump 0) are reproduced; the 0.01 stop needs slope tiles. Evidence: checks/ceiling_stop_unreachable.py (+ .out)."
+  }
+ },
+ "scanNotes": {
+  "comment-marker": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalAccessoryMovement.lean:26: `runSoundDelay`) are not modelled; they draw `Main.rand` and do not feed back into movement."
+   ]
+  },
+  "catch-all-constant": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalAccessoryMovement.lean:82: | _ => none"
+   ]
+  }
+ },
+ "scope": "local player, dry ground, gravity direction 1, controls given, no mount/wings/rocket boots/carpet/grapple/liquid/ice/sand/sticky tiles/NPC contact, Main.windPhysics off; 31 movement accessories (jumps: Cloud/Sandstorm/Blizzard/Fart/Sail, balloons, horseshoe, boots, claws/spikes/tiger gear, frog leg, Tabi/Master Ninja Gear/Shield of Cthulhu dashes); full blocks only (no slopes, platforms, conveyors); every frame compares the whole movement state bit for bit incl. the float round trips of ResizeHitbox and StepConveyorBelt (no refusal of any frame)",
+ "limits": [
+  "slope tiles are out of scope: the 0.01 ceiling stop of Update IL_8d5d is only reachable there (hole ceiling-stop-0.02)",
+  "Shield of Cthulhu NPC bounce, dash types other than 0/1/2, rocket boots, items outside the 31 are an explicit OutOfScope",
+  "visual-only effects (dust, gore, sounds, runSoundDelay) are not modelled",
+  "start-9 cases inject gfxOffY and a hitbox height just above the 2^10 binade as the probe's initial state (recorded in the C line); the other scenarios reach their states by play",
+  "the corpora are byte-identical across arm64 and x86_64 (Rosetta) for every seed"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "traj-20261127-arm64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-arm64-dyscbm8j/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261127-x86_64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-x86_64-sn0l3bti/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261126-arm64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-arm64-pn0majn3/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261126-x86_64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-x86_64-zf_3gjw1/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261124-arm64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-arm64-bi0woftv/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261124-x86_64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-x86_64-xi6qv38l/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261123-arm64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-arm64-9q1wdh1n/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261123-x86_64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-x86_64-47rxab0r/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261121-arm64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-arm64-a84mwq6_/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   },
+   {
+    "name": "traj-20261121-x86_64",
+    "exe": ".lake/original-accessory-movement/builds/b1/replay",
+    "args": [
+     ".lake/original-accessory-movement/captures/traj-x86_64-t44t1fdg/corpus.txt",
+     "3"
+    ],
+    "expect": "TOTAL failures 0"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-accessory-movement/negatives/n1/results.json"
+  }
+ }
+}

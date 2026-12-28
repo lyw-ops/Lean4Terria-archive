@@ -1,0 +1,108 @@
+--- reviewed/native/desktop.c
++++ candidate/native/desktop.c
+@@ -14,6 +14,7 @@
+ enum { asset_capacity = 2048, asset_name_capacity = 96, asset_byte_limit = 32 * 1024 * 1024 };
+ static char original_content[PATH_MAX];
+ static Texture2D original_cursor;
++static bool original_cursor_layer_drawn;
+ static RenderTexture2D original_liquid_layers[2];
+ static Shader magic_missile_shader;
+ static bool magic_missile_shader_tried;
+@@ -602,6 +603,9 @@
+        sound_count };
+ 
+ static Sound sounds[sound_count];
++static Sound original_mana_refill;
++static Sound *mana_refill_instances;
++static size_t mana_refill_instance_count;
+ 
+ static Sound tone(double frequency, double seconds, double glide) {
+     enum { rate = 22050, capacity = 4096 };
+@@ -712,6 +716,7 @@
+         sounds[player_hit_sound] = load_original_sound("Player_Hit_0");
+         sounds[player_death_sound] = load_original_sound("Player_Killed");
+         sounds[chat_open_sound] = load_original_sound("Chat");
++        original_mana_refill = load_original_sound("MaxMana");
+     }
+     return lean_io_result_mk_ok(lean_box(0));
+ }
+@@ -733,6 +738,13 @@
+     unload_boss_music(&skeletron_music);
+     close_originals();
+     if (IsAudioDeviceReady()) {
++        for (size_t i = 0; i < mana_refill_instance_count; ++i)
++            UnloadSoundAlias(mana_refill_instances[i]);
++        free(mana_refill_instances);
++        mana_refill_instances = NULL;
++        mana_refill_instance_count = 0;
++        if (IsSoundValid(original_mana_refill)) UnloadSound(original_mana_refill);
++        original_mana_refill = (Sound){0};
+         for (int i = 0; i < sound_count; ++i) {
+             if (IsSoundValid(sounds[i])) UnloadSound(sounds[i]);
+         }
+@@ -882,6 +894,7 @@
+ 
+ lean_obj_res terria_begin(uint32_t color) {
+     BeginDrawing();
++    original_cursor_layer_drawn = false;
+     ClearBackground(GetColor(color));
+     return lean_io_result_mk_ok(lean_box(0));
+ }
+@@ -909,12 +922,22 @@
+     unlink(request);
+ }
+ 
+-lean_obj_res terria_end(void) {
++/* Explicit UI layer for the original-world client. Legacy callers retain their
++   EndDrawing fallback. The pointer palette/border still uses the existing backend. */
++lean_obj_res terria_original_cursor_layer(float scale) {
++    original_cursor_layer_drawn = true;
+     if (IsCursorOnScreen()) {
+         Vector2 mouse = GetMousePosition();
+         Vector2 shadow = {mouse.x + 1, mouse.y + 1};
+-        DrawTextureEx(original_cursor, shadow, 0, 1.1f, (Color){50, 50, 50, 128});
+-        DrawTextureEx(original_cursor, mouse, 0, 1.0f, WHITE);
++        DrawTextureEx(original_cursor, shadow, 0, scale * 1.1f, (Color){50, 50, 50, 128});
++        DrawTextureEx(original_cursor, mouse, 0, scale, WHITE);
++    }
++    return lean_io_result_mk_ok(lean_box(0));
++}
++
++lean_obj_res terria_end(void) {
++    if (!original_cursor_layer_drawn) {
++        lean_dec(terria_original_cursor_layer(1.0f));
+     }
+     terria_capture_frame();
+     EndDrawing();
+@@ -1425,6 +1448,31 @@
+     return lean_io_result_mk_ok(lean_box(0));
+ }
+ 
++/* Vanilla event25 creates a fresh MaxMana instance. Do not pass25 to the
++   project's unrelated numbered sound table or restart an older instance. */
++lean_obj_res terria_original_mana_refill_sound(void) {
++    if (!IsAudioDeviceReady() || !IsSoundValid(original_mana_refill))
++        return lean_io_result_mk_ok(lean_box(0));
++    for (size_t i = 0; i < mana_refill_instance_count;) {
++        if (IsSoundPlaying(mana_refill_instances[i])) { ++i; continue; }
++        UnloadSoundAlias(mana_refill_instances[i]);
++        mana_refill_instances[i] = mana_refill_instances[--mana_refill_instance_count];
++    }
++    Sound *grown = realloc(mana_refill_instances,
++        (mana_refill_instance_count + 1) * sizeof *grown);
++    if (!grown) return lean_io_result_mk_ok(lean_box(0));
++    mana_refill_instances = grown;
++    Sound instance = LoadSoundAlias(original_mana_refill);
++    if (IsSoundValid(instance)) {
++        SetSoundVolume(instance, 1.0f);
++        SetSoundPan(instance, 0.0f);
++        SetSoundPitch(instance, 1.0f);
++        PlaySound(instance);
++        mana_refill_instances[mana_refill_instance_count++] = instance;
++    }
++    return lean_io_result_mk_ok(lean_box(0));
++}
++
+ static bool bucket_splash_ready(void) {
+     return IsAudioDeviceReady() && IsSoundValid(sounds[bucket_splash_sound]) &&
+         GetMasterVolume() > 0.0f && !IsSoundPlaying(sounds[bucket_splash_sound]);

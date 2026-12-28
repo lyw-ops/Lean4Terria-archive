@@ -1,0 +1,14 @@
+[
+  {
+    "name": "discard-npc-drops",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: tick 1 world item slots/type/count: Lean #[], original #[(0, 184, 1)]"
+  },
+  {
+    "name": "discard-regen-counter",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: tick 710 slot 1 life regeneration and immunity: Lean (0, 29), original (1, 29)"
+  }
+]

@@ -1,0 +1,4 @@
+88c88
+<   let y0 := trunc (p.y / 16) - ry
+---
+>   let y0 := trunc (p.y / 16) - ry + 1

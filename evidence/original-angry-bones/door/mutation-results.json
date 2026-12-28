@@ -1,0 +1,50 @@
+[
+  {
+    "name": "knock-one-tick-early",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 0 netID 31 tick 59: position: Lean ((52816.500000, 1196314752), 9560.000000, 1175805952); original ((52816.000000, 1196314624), 9560.000000, 1175805952)"
+  },
+  {
+    "name": "wrong-knock-strength",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 0 netID 31 tick 60: AI timers: Lean (0, 1084227584, 0, 0); original (0, 1092616192, 0, 0)"
+  },
+  {
+    "name": "no-turn-after-blocked-opening",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 1 netID 31 tick 60: AI timers: Lean (0, 1092616192, 0, 0); original (0, 1092616192, 0, 1114636288)"
+  },
+  {
+    "name": "keep-old-door-timer",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: scenario 0 netID 31 tick 68: AI timers: Lean (0, 1092616192, 0, 1090519040); original (0, 0, 0, 1090519040)"
+  },
+  {
+    "name": "check-wrong-swing-side",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: OpenDoor 72: open result: Lean true; original false"
+  },
+  {
+    "name": "wrong-style-column",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: OpenDoor 54: door tile 3299,597 frame: Lean some (90, 0); original some (108, 0)"
+  },
+  {
+    "name": "omit-door-publication",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: OpenDoor 0: tile 3299,597 flags: Lean { id := none,"
+  },
+  {
+    "name": "make-locked-door-knock",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: client knock 33: Lean #[#[0, 52800, 9552, 1, 1065353216, 0]]; original #[]"
+  }
+]

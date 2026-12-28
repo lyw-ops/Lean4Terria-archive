@@ -1,0 +1,113 @@
+#!/bin/bash
+# Disassemble (read-only) the methods of the installed 1.4.5.8 Terraria.exe used by the candle placement port.
+cd "$(dirname "$0")"
+export TERRARIA_EXE="$HOME/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe"
+ILP=../../original-item-sorting/1.4.5.8/harness/ilp.sh
+while read -r t m; do
+  [ -z "$t" ] && continue
+  bash $ILP il "$t" "$m" > "Terraria.$t.$m.il" 2>&1
+  echo "$t.$m $(wc -l < "Terraria.$t.$m.il")"
+done <<'LIST'
+Player ItemCheck
+Player ItemCheck_StartActualUse
+Player PlaceThing
+Player PlaceThing_Tiles
+Player PlaceThing_Tiles_PlaceIt
+Player PlaceThing_Tiles_BlockPlacementForAssortedThings
+Player PlaceThing_TryReplacingTiles
+Player PlaceThing_Tiles_CheckLavaBlocking
+Player PlaceThing_Tiles_BlockPlacementIfOverPlayers
+Player PlaceThing_Tiles_BlockPlacementForRepeatedPigronatas
+Player PlaceThing_Tiles_PlaceIt_GetLegacyTileStyle
+Player PlaceThing_Tiles_CheckGemCorruptionAndPotterySwaps
+Player PlaceThing_Tiles_PlaceIt_KillGrassForSolids
+Player PlaceThing_Tiles_PlaceIt_AutoPaintAndActuate
+Player PlaceThing_Tiles_PlaceIt_ConsumeFlexibleWandMaterial
+Player PlaceThing_Tiles_PlaceIt_SpinChairs
+Player PlaceThing_Tiles_PlaceIt_AdjustPlacementForCandle
+Player PlaceThing_Tiles_GetAutoAccessoryCache
+Player PlaceThing_Tiles_CheckFlexibleWand
+Player PlaceThing_Tiles_CheckWandUsability
+Player PlaceThing_Tiles_CheckRopeUsability
+Player PlaceThing_Tiles_CheckFailsafe
+Player ItemCheck_TryStartUse
+Player ItemCheck_AutoReuseLogic
+Player ItemCheck_EmitHeldItemLight
+Player ItemCheck_CheckCanUse
+Player ItemCheck_ApplyUseStyle
+Player ItemCheck_ApplyHoldStyle
+Player ItemCheck_HandleMount
+Player ItemCheck_HandleMPItemAnimation
+Player ItemCheck_HackHoldStyles
+Player ItemCheckWrapped
+Player ApplyItemTime
+Player SetItemTime
+Player ApplyItemAnimation
+Player SetItemAnimation
+Player ApplyReuseDelay
+Player get_ItemTimeIsZero
+Player get_ItemAnimationJustStarted
+Player get_ItemAnimationActive
+Player get_ItemUsesThisAnimation
+Player CanAutoReuseItem
+Player TryAllowingItemReuse
+Player IsInTileInteractionRange
+Player IsTargetTileInItemRange
+Player PlaceThing_ValidTileForReplacement
+Player PlaceThing_ItemInExtractinator
+Player PlaceThing_Walls
+Player PlaceThing_XMasTreeTops
+Player PlaceThing_LockChest
+Player PlaceThing_PaintScrapper
+Player PlaceThing_CannonBall
+Player PlaceThing_Paintbrush
+Player PlaceThing_PaintRoller
+Player PlaceThing_PaintScrapper_TryScrapping
+Player ItemCheck_UseMiningTools
+Player ItemCheck_UseMiningTools_ActuallyUseMiningTool
+Player ItemCheck_UseMiningTools_TryHittingWall
+Player PickTile
+Player GetPickaxeDamage
+Player TileInteractionsCheck
+Player TileInteractionsUse
+Player TileInteractionsMouseOver
+Player TileInteractionsMouseOver_Containers
+Player ResetEffects
+Player UpdateBlockRange
+Player GetItemGrabRange
+TileObject CanPlace
+TileObject Place
+TileObject DrawPreview
+WorldGen PlaceObject
+WorldGen PlaceTile
+WorldGen Check1x1
+WorldGen CheckOnTable1x1
+WorldGen TileFrame
+WorldGen KillTile
+WorldGen KillTile_GetItemDrops
+WorldGen KillTile_PlaySounds
+WorldGen KillTile_MakeTileDust
+WorldGen CanKillTile
+WorldGen CheckTileBreakability
+WorldGen SquareTileFrame
+WorldGen SolidTileAllowBottomSlope
+WorldGen SolidTile2
+WorldGen ReplaceTile
+WorldGen WouldTileReplacementWork
+WorldGen IsTileReplacable
+WorldGen PlaceOnTable1x1
+WorldGen CheckTorch
+WorldGen CanCutTile
+WorldGen KillTile_GetTileDustAmount
+WorldGen KillTile_DropItems
+WorldGen PlaceCan
+Item SetDefaults
+Item SetDefaults1
+Item SetDefaults4
+Item SetDefaults5
+Item DefaultToPlaceableTile
+Item DefaultToTorch
+Wiring HitSwitch
+Wiring ToggleCandle
+Main DoUpdate_HandleInput
+LIST

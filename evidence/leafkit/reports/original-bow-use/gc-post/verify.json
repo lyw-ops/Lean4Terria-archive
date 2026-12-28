@@ -1,0 +1,398 @@
+{
+ "leaf": ".lake/original-bow-use",
+ "time": "2026-11-20T22:26:41",
+ "format": "legacy+adapter",
+ "defects": [],
+ "notes": [
+  "replay silent-arm64 reports refusals/skips: skip-empty-ammo-slot: 32 frames",
+  "replay silent-x86_64 reports refusals/skips: skip-empty-ammo-slot: 32 frames"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 166,
+  "unbound": 692,
+  "manifests": [
+   "RELEASE.json",
+   ".lake/original-bow-arrow-audio/builds/rel-audio/receipt.json",
+   ".lake/original-bow-arrow-audio/builds/rel-bow/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 44,
+   "evidence/ok": 120,
+   "formal/ok": 1,
+   "toolchain/ok": 1
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.previousRelease.v1.formalSourceSha256",
+    "sha256": "a8cad82587a05e36785ff43e3dc8c32abfc38d0d4a9ecc87c07ecf8e00b09cf2"
+   },
+   {
+    "json": "RELEASE.json.formalSource.oleanSha256",
+    "sha256": "85a037d57a9c827a084f66c0a6adcdf567741ac9664cecd4dfe8cf7f051b26bf"
+   },
+   {
+    "json": "RELEASE.json.formalSource.cSha256",
+    "sha256": "4bd1865cea087b2247f42b1a2f9e9f6bbedef8c86ada6c579a12a9fa890d8d24"
+   },
+   {
+    "json": "RELEASE.json.formalSource.objectSha256",
+    "sha256": "803206bd788ae77f249a3560b58dfbc362e69b512a8700ca95183988842f1e07"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[0].oleanSha256",
+    "sha256": "11cd51bc6dbd649c92228678dd899e95ba1ca422690ae1ea9ade5cc7cd88658d"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[0].cSha256",
+    "sha256": "76acde391825a3ec019566e4c7934895600d97b5bb1980782f8a029afca9d0c8"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[0].objectSha256",
+    "sha256": "0243b1731cf087aab92e0d8813bebe660eb0b23f148eb334f779191542bceb1b"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[1].oleanSha256",
+    "sha256": "d29455ed87d6a3dbb82b4d51151392a76ddfa6004990210b1853509be822c987"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[1].cSha256",
+    "sha256": "1896427110705395a79fd468bd9d84371b8abee1b234a22d398c112271d3bf61"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[1].objectSha256",
+    "sha256": "0755d64377b3949b3967893a864a2e937422720046e896df219e76ae1f0be7c2"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[2].oleanSha256",
+    "sha256": "c6dede7c77fae937be643843b5d27fff4012bb0614112f4a0606f09f4efe8ae1"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[2].cSha256",
+    "sha256": "e70ef3977c6405809c841ef69ade7217b5c47b87b3905e744e9fdfd8b5a47db3"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[2].objectSha256",
+    "sha256": "69a3dccc4422127409e69ad096515dff92861e628b5f0b26e357c9dc2cc2d12a"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[3].oleanSha256",
+    "sha256": "f8a04552e91125a8ff3575d35932b06e70543527adae0848f5135b515735a882"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[3].cSha256",
+    "sha256": "85f1b1e67e3fc40b138c9c6c2bc7f8243626d04b0d605a07db691d52180177a4"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[3].objectSha256",
+    "sha256": "72a5cfdc477ebd36d1a333e389090088219629ad97c94106693404f566a1a5e3"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[4].oleanSha256",
+    "sha256": "95eb0126127ed95e9d73f1adf8472345070523b18eaa3f5be04d88177ebc3a1e"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[4].cSha256",
+    "sha256": "fdd79119a2cbe50bccdc13af70bf7c52f75e0b4dd700ecb20ba857814cad3c17"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[4].objectSha256",
+    "sha256": "76519394544a0b3045e47b6de96e17fbc56aa8cb98dd8297ffc206430fb8cbe4"
+   },
+   {
+    "json": "RELEASE.json.boundBuilds.rel-bow.units[5].oleanSha256",
+    "sha256": "b757a3a70d5639f0bd9da7bb42871604e155a8f606df2725a9beab0b2b00ae0c"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-bow-use/gc/GC-20261120-221941.json",
+   "archive": "20 chunk(s)",
+   "members": 9309,
+   "archived": 0
+  }
+ ],
+ "replay": [
+  {
+   "name": "silent-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-bow/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 27 cases, 2674 ItemCheck frames, 78 shots, 4 blocked starts, 2765 raw samples, 144 end-to-end projectile ticks, 55826 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "skip-empty-ammo-slot: 32 frames"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "silent-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-bow/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 27 cases, 2674 ItemCheck frames, 78 shots, 4 blocked starts, 2765 raw samples, 144 end-to-end projectile ticks, 55826 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [
+    "skip-empty-ammo-slot: 32 frames"
+   ],
+   "status": "PASS"
+  },
+  {
+   "name": "audio-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 14 cases, 999 ItemCheck frames, 18 shots, 15 audible use sounds, 3 silent use sounds, 13 projectile-phase voices, 1036 raw samples, 285 end-to-end projectile ticks, 26329 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "audio-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 14 cases, 999 ItemCheck frames, 18 shots, 15 audible use sounds, 3 silent use sounds, 13 projectile-phase voices, 1036 raw samples, 285 end-to-end projectile ticks, 26329 field checks",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-bow-use/controls/v2/results.json",
+  "total": 29,
+  "counts": {
+   "DETECTED": 29
+  },
+  "reruns": [
+   {
+    "name": "use-sound-not-played",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-bow-arrow-audio/builds/ctl-r1-use-sound-not-played/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: audio-click-ammo-potion frame 2 ItemCheck played voices: Lean #[], native #[\"Sounds/Item_5\"]",
+    "status": "SAME"
+   },
+   {
+    "name": "archery-ignored",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-bow-arrow-audio/builds/ctl-g1-OriginalBowUse-archery-ignored/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: archery frame 2 spawn arrow position/velocity: Lean (#[1158238208, 1158963200], #[1090850863, 3228331201]), native (#[1158238208, 1158963200",
+    "status": "SAME"
+   },
+   {
+    "name": "ammo-cost-75-as-5",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-bow-arrow-audio/builds/ctl-g1-OriginalBowUse-ammo-cost-75-as-5/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "uncaught exception: ammo-cost-75 frame 1022 after inventory: Lean #[(39, 1), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0,",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "use-sound-not-played",
+    "branch guard disabled",
+    "DETECTED"
+   ],
+   [
+    "use-sound-pitch-range-10",
+    "constant boundary range -6..7 -> -10..11",
+    "DETECTED"
+   ],
+   [
+    "use-sound-at-feet",
+    "float arith position",
+    "DETECTED"
+   ],
+   [
+    "use-sound-pan-unclamped",
+    "float boundary clamp removed",
+    "DETECTED"
+   ],
+   [
+    "use-sound-volume-unscaled",
+    "float arith factor dropped",
+    "DETECTED"
+   ],
+   [
+    "use-sound-after-shoot",
+    "order of sound and shot",
+    "DETECTED"
+   ],
+   [
+    "per-frame-roll-missing",
+    "callee random draw removed",
+    "DETECTED"
+   ],
+   [
+    "revolver-bonus-ignored",
+    "state counter not updated",
+    "DETECTED"
+   ],
+   [
+    "hasAmmo-includes-cursor",
+    "boundary range 58 -> 59",
+    "DETECTED"
+   ],
+   [
+    "ammo-order-inventory-first",
+    "order of the ammo slot scan",
+    "DETECTED"
+   ],
+   [
+    "conservation-short-circuit",
+    "branch guard skips the roll",
+    "DETECTED"
+   ],
+   [
+    "consume-even-if-saved",
+    "branch guard missing",
+    "DETECTED"
+   ],
+   [
+    "last-stack-keeps-type",
+    "compare boundary <= vs <",
+    "DETECTED"
+   ],
+   [
+    "quiver-speed-missing",
+    "float multiplication missing",
+    "DETECTED"
+   ],
+   [
+    "archery-ignored",
+    "float multiplication missing",
+    "DETECTED"
+   ],
+   [
+    "item-time-not-applied",
+    "state field not set",
+    "DETECTED"
+   ],
+   [
+    "animation-plus-one",
+    "flag negated",
+    "DETECTED"
+   ],
+   [
+    "release-not-required",
+    "branch guard missing",
+    "DETECTED"
+   ],
+   [
+    "zero-aim-faces-right",
+    "compare boundary >= vs >",
+    "DETECTED"
+   ],
+   [
+    "gravity-flip-ignored",
+    "branch guard disabled",
+    "DETECTED"
+   ],
+   [
+    "gfx-offset-ignored",
+    "float arith offset dropped",
+    "DETECTED"
+   ],
+   [
+    "projectile-from-bow",
+    "branch picks the wrong value",
+    "DETECTED"
+   ],
+   [
+    "ccd-not-blocking",
+    "flag branch disabled",
+    "DETECTED"
+   ],
+   [
+    "rotation-without-direction",
+    "float sign of atan2 arguments",
+    "DETECTED"
+   ],
+   [
+    "time-decrement-after-shoot",
+    "order state update moved",
+    "DETECTED"
+   ],
+   [
+    "point-uses-bottom-only",
+    "float arith coordinate",
+    "DETECTED"
+   ],
+   [
+    "ammo-damage-dropped",
+    "compare branch inverted",
+    "DETECTED"
+   ],
+   [
+    "magic-quiver-roll-missing",
+    "callee random draw removed",
+    "DETECTED"
+   ],
+   [
+    "ammo-cost-75-as-5",
+    "constant 4 -> 5",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalBowUse.lean"
+  ],
+  "hard": [],
+  "notes": {},
+  "allowed": 1
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 29,
+  "categories": {
+   "arith": 4,
+   "boundary": 5,
+   "branch": 10,
+   "callee": 2,
+   "compare": 4,
+   "constant": 3,
+   "flag": 2,
+   "float": 8,
+   "order": 3,
+   "state": 3
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 3
+}

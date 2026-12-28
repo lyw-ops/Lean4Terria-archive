@@ -1,0 +1,11 @@
+# Root review: OriginalMapExploration -> ACCEPT-WITH-NOTES
+
+1. Hashes: every RELEASE.json artifact recomputed (hashes.txt): source (repo == build-r5/src == 7652513e...), ReplayMap.lean, olean/ilean/c/o of both modules, replay exe 73ff215a..., receipt 234e1395..., link.rsp e454584a... (equals responseFileText). Mismatches: none. Corpus fbfc0d12... identical in arm64 and x86_64 captures.
+2. Replay (`HOME=root-review/home build-r5/replay harness/mono-{arm64-b60skg2u,x86_64-1drrmi23}/corpus.txt`, rc 0 both): ops=11520 mismatches=0 nativeFaultsMatched=2 digests=8 baseOptionDefaultSweep=2076 baseSamples=26 lookups(tile=754,wall=367,color=2195). Matches the claim. Native Mono not re-run.
+3. Negatives: run3 mutant source hashes (40) match results.json and the mutant build src; run4 = 37 detected / 3 SURVIVED (results.json). Re-ran update-conditional (86 mismatches), tile-cobweb-parity-flipped (33), paint-29-factor (2): detected, rc 1. Survivors re-run, rc 0:
+   - color-light-255-shortcut-removed: the original CIL (IL_0031-0039) has the shortcut; removing it gives x*1f, exact, then conv.u1. Truly equivalent.
+   - wall-21-color-kept: unobservable only because the shipped wallLookup[21] is 0 (falls to background, resets colour). Relabel "unreachable under shipped tables", not semantics-preserving. Walls 168/241 cover the branch. Low risk.
+   - tile-torch-default-option: removes tile 4 from the special-type list; original's case 4 always ends with option 0, so equivalent output. Relabel "equivalent given provider returns 0 for torch". Low risk. (Sweep count rises to 2079, as expected.)
+   No real coverage hole found.
+4. Source scan (472 lines, imports Lean core only): no sorry/axiom/opaque/unsafe/partial/extern. Float32 is used for the float32 paths (paint, light scale), Float only for double worldSurface/rockLayer. Lookups and providers are explicit inputs ("never defaulted"). Out-of-range lookups raise a modelled fault, 2 native faults matched. Spot check: GetMapTileXnaColor matches the CIL (ble.s color>0, light==255 early return, conv.r4/div/mul/conv.u1).
+Notes: GetTileBaseOption, GetTreeType and MapHelper.Initialize tables are external inputs and must be supplied by Main. Partial-state-after-fault in UpdateType is not representable. Render, IO and frame drivers are out of scope (documented).

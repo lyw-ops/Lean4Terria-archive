@@ -1,0 +1,50 @@
+[
+  {
+    "name": "larger-collision-square",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: type 151 seed 9100 tick 21 position: Lean (1195117312, 1175609958), original (1195117743, 1175609958)"
+  },
+  {
+    "name": "omit-ground-friction",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: type 151 seed 9101 tick 68 position: Lean (1194975512, 1175827456), original (1194975559, 1175827456)"
+  },
+  {
+    "name": "swap-newgore-roll-order",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: type 151 initial velocity: Lean (1086744166, 3233598669), original (1087792742, 3232969524)"
+  },
+  {
+    "name": "draw-when-pool-full",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: type 151 allocation random cursor: Lean 2, original 0"
+  },
+  {
+    "name": "wrong-nonsticky-fade",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: type 151 seed 14100 tick 1 flags: Lean (151, true, false, false, 0), original (151, false, false, false, 0)"
+  },
+  {
+    "name": "ignore-unloaded-fallback",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: type 151 seed 14102 tick 2 position: Lean (1195081932, 1175820903), original (1195081932, 1175818240)"
+  },
+  {
+    "name": "subtract-multiframe-offset",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: 13 Single sprite fields: Lean #[0, 0, 1065353216, 1065353216, 1195084544, 1175693312, 1093664768, 1094713344, 1056964608, 1056964608, 0, 1065353216,"
+  },
+  {
+    "name": "ignore-alpha-rgb",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: color/effects: Lean (4278190079, 0), original (4278124286, 0)"
+  }
+]

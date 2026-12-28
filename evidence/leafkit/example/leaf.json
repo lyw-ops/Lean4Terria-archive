@@ -1,0 +1,22 @@
+{
+ "leaf": "leafkit example: Utils.Clamp<int>, Utils.Clamp<float>, Utils.GetLerpValue(float)",
+ "tier": "float",
+ "formal": ["LeafkitExample.Utils"],
+ "sources": {"LeafkitExample.Utils": "LeafkitExample/Utils.lean"},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [{"name": "utils", "cases": "cases.ndjson", "timeout": 600}],
+ "replay": [
+  {"name": "arm64", "args": ["{corpus:utils-arm64}"]},
+  {"name": "x86_64", "args": ["{corpus:utils-x86_64}"]}
+ ],
+ "negatives": "negatives.json",
+ "equivalent": {
+  "lerp-in-double": "the float32 differences divided in double and rounded once to float32 equal the float32 quotient: double rounding is innocuous for / since 53 >= 2*24+2"
+ },
+ "originalMethods": ["Terraria.Utils::Clamp<int>", "Terraria.Utils::Clamp<float>", "Terraria.Utils::GetLerpValue(float,float,float,bool)"],
+ "scope": "the three static helpers, all inputs incl. NaN/inf/-0/denormals and min > max",
+ "limits": ["NaN payload/sign not compared (CPU default NaN differs arm64 vs x86_64)"],
+ "evidence": ["gen_cases.py", "il/il-Terraria.Utils.Clamp.txt", "il/il-Terraria.Utils.GetLerpValue.txt"]
+}

@@ -1,0 +1,108 @@
+{
+  "module": "Lean4Terria/OriginalPotionBuffs.lean",
+  "moduleSha256": "fe544dcc5553517e5c59aa0e6804b264ff0bab0e78b3eed5dea7468dec52030d",
+  "originalExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "pins": {
+    "Lean4Terria.OriginalCandleBuffs": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1",
+    "Lean4Terria.UnifiedRandom": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+    "Lean4Terria.OriginalWorld": "eddd402b8da01762672564fdcdecb9bfab6fa54548d7e80ea84b39eb20043b10",
+    "Lean4Terria.OriginalCollision": "30fa72c643516d00547e005b6c2608654fa096bac710b17c8fd5a4007748c466",
+    "Lean4Terria.OriginalPlayerCollision": "8a649d0a8d117e1f110676f2d9b9444efb6cd05889a5b17326369a91fd223834",
+    "Lean4Terria.OriginalPlayerMovement": "75bb008cd650e2ef60f72e23ba7daae5c53f900a0f17f7875671e999a6614595",
+    "Lean4Terria.OriginalPlayerWet": "d64e85b8d7e5475d00270bed4595cd6f7be80033ada2fb20852341df2bba86a7",
+    "Lean4Terria.OriginalTileRules": "5275ee20302daad1c80ef328ffa741c5c558df731c360ec7612c15e9644906a5",
+    "Lean4Terria.OriginalForestChatLayout": "7ca668dbc24e8e5e7d4a843f054fc1e518e08ccb3fa68c05d1dc660d5118fcde",
+    "Lean4Terria.OriginalCombatText": "4394727de94e100779357ed22cc93ef20d040be94bf4df6932397ccc35ef157d",
+    "Lean4Terria.OriginalCombatTextChannel": "311120a84ca637146498b7dc6a60461d3732feb4e6dd7f5f3e5f16e6c120bf4f",
+    "Lean4Terria.OriginalCombat.Dust": "c7bb7a310232c0d43dba38b1141fc9e8c5eaa324fe06209f34c85d0a3840714d",
+    "Lean4Terria.OriginalPlayerHurtText": "6b7fe450fe750501c912a39edf4f3586198add6dab71eacf35ca2d5c58de61e1",
+    "Lean4Terria.OriginalHeldItemLight": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+    "Lean4Terria.OriginalTileHitEffects": "362208869e3d7cef302df15f2484cd197cf5eac9f962db43d52b74019be4ef8e",
+    "Lean4Terria.OriginalPlayerHurtEffects": "dafd3cd1e19bb1d7ef7bd7d5d5914046811303c2910ff7bae0fc75672a6f2d7f",
+    "Lean4Terria.OriginalPlayerHurt": "7256e1276f15b42c815427b78ce65a2db4b38a11000f6fb97c4e1644f4f773d9",
+    "Lean4Terria.OriginalPlayerLiquidHealth": "98defee43b09ddb40d01ec70b0bd80b3f40b58dd9c4e1aa9e0a307a1eea8b1e6",
+    "Lean4Terria.OriginalManaHeat": "4a3ecdaaad50591c0e929134c1c24ffb1052f0b072d545d8c27777fce8190dcf",
+    "Lean4Terria.OriginalHealingPotions": "165e5dbd101cd469815786a24bc213b58daa76e7f5c4974a7981a51bb7a91b28"
+  },
+  "evidenceBuild": {
+    "dir": "build-r9",
+    "receiptSha256": "f8f1f8ec9bb8d89624ca54a58130c7ec788177b100210bf0aa0e8aa36ab9e431",
+    "executableSha256": "14c146fd9078c9b2a98a4c663118f574e0810c7e334800d1d4b172ec5b0a7a88",
+    "mirroredDataless": null,
+    "sameExecutableAs": {
+      "build-r8": {
+        "dir": "build-r8",
+        "receiptSha256": "2391613c421826280723f112a71141c1fb1e0c4f8eca581163e29cd14850abcf",
+        "executableSha256": "14c146fd9078c9b2a98a4c663118f574e0810c7e334800d1d4b172ec5b0a7a88",
+        "mirroredDataless": {
+          "Lean4Terria.OriginalPlayerHurtText": "~/Documents/ChatGPT/Lean4Terria/.lake/original-potion-buffs/build-r1/src/Lean4Terria/OriginalPlayerHurtText.lean",
+          "Lean4Terria.OriginalPlayerHurtEffects": "~/Documents/ChatGPT/Lean4Terria/.lake/original-potion-buffs/build-r1/src/Lean4Terria/OriginalPlayerHurtEffects.lean"
+        }
+      }
+    }
+  },
+  "replaySha256": "13371f3ae1f81932b8835de7095f60849994b26cee816618744fed95cb9f9aea",
+  "probeSha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f",
+  "captureSha256": "dd3a7d31bee26d07707fba5b8ca7d8fe1fd80919ff2c3e33617294beb1f39497",
+  "buildScriptSha256": "3f4db08bb965ccd418037979f3f3208f4fac2ee968dca5cafb1fe29d7118ec7b",
+  "negativesScriptSha256": "0064689dbfdc5d5b7f2da50b3fa5ae7637a38511291682cff207128bc8001c3e",
+  "corpora": {
+    "mono-arm64-ysjavfb4": {
+      "arch": "arm64",
+      "seed": "20261120",
+      "corpusSha256": "11037ae87253a138fb015f571f7e86d3c80238ab8df71b4e51d4910990166252",
+      "probeSourceSha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f",
+      "replay": "replay-r9.txt",
+      "replaySha256": "b2544a671faa56c4b46e67bd35fbac42fcab46d6fc66381a27c68e669d01032a",
+      "result": "TOTAL failures 0",
+      "installAndSavesUnchanged": true,
+      "runtimeconfigRecordSha256": "72aed9046ce83e050f4f0603879366d2ad9bb6a0d7d6ef9517a7065417366fc9"
+    },
+    "mono-x86_64-ynjds4ni": {
+      "arch": "x86_64",
+      "seed": "20261120",
+      "corpusSha256": "11037ae87253a138fb015f571f7e86d3c80238ab8df71b4e51d4910990166252",
+      "probeSourceSha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f",
+      "replay": "replay-r9.txt",
+      "replaySha256": "b2544a671faa56c4b46e67bd35fbac42fcab46d6fc66381a27c68e669d01032a",
+      "result": "TOTAL failures 0",
+      "installAndSavesUnchanged": true,
+      "runtimeconfigRecordSha256": "8d962736dfd0bb21cd040825246736524d77d0f66a5d15285d4cc5a04de3ac83"
+    },
+    "mono-arm64-540wvhk2": {
+      "arch": "arm64",
+      "seed": "4242",
+      "corpusSha256": "1d63aad0e6690abaa52b5f88f45387fed27f982aabe6a86ebf6718730537528a",
+      "probeSourceSha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f",
+      "replay": "replay-r9.txt",
+      "replaySha256": "8b57dccd252cb073b76f613d3c1900ea68e271823833ca4ada13e4e20441bca0",
+      "result": "TOTAL failures 0",
+      "installAndSavesUnchanged": true,
+      "runtimeconfigRecordSha256": "f631e991daa1d06d54f8bdf3fcaf40563a8557722c89f0a847edd975462d6e2c"
+    },
+    "mono-x86_64-ffh_j99b": {
+      "arch": "x86_64",
+      "seed": "4242",
+      "corpusSha256": "1d63aad0e6690abaa52b5f88f45387fed27f982aabe6a86ebf6718730537528a",
+      "probeSourceSha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f",
+      "replay": "replay-r9.txt",
+      "replaySha256": "8b57dccd252cb073b76f613d3c1900ea68e271823833ca4ada13e4e20441bca0",
+      "result": "TOTAL failures 0",
+      "installAndSavesUnchanged": true,
+      "runtimeconfigRecordSha256": "26465da86b4eb02cce23f64dab3f4cee6afb8dffbe207669787e7e8a7941c450"
+    }
+  },
+  "negatives": {
+    "run": "negatives-run1",
+    "ndjsonSha256": "72b6d01f1de39abc176258092379c8c0f2a04c80aea9a41a5446cb0c01138122",
+    "total": 40,
+    "detected": 40,
+    "survived": 0,
+    "buildFailed": 0
+  },
+  "interfaceSha256": "43107318757d83653de385c5efad17f5af384b54f8664f4bbbcb01b8b971cd0c",
+  "reportSha256": "97a123a1bec739fe9f489816a3bd41afbf9047fd0151f8b13e054fbbfb99bee5",
+  "scope": "Classic single player, local player; 22 buffs in effectBuffs; buff potions 288-305, 2322, 2327 or air in the selected slot",
+  "safeioSha256": "7cd3ff0803ec3209514a203313621877399890e1c0349de1e40a8c76b618a207",
+  "storageIncident": "iCloud dataless eviction 2026-11-20; see REPORT 'Builds'"
+}

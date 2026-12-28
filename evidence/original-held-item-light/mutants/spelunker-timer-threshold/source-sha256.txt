@@ -1,0 +1,4 @@
+611b4683ed67fbc2e363120107c64282524644d8af27963c6f75915721c133eb  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/spelunker-timer-threshold/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+f29dca3665a99e1fa4809a01f6cd3608a7f5392397381e80551a88a912f1f0f1  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/spelunker-timer-threshold/OriginalHeldItemLight.olean
+b91af459e2c25a9287a386a5e8b715be217a0c9f8aa280aa01a8786d7caacf9e  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/spelunker-timer-threshold/replay

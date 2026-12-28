@@ -1,0 +1,16 @@
+{
+  "Lean4Terria/OriginalManaHeat.lean": "4a3ecdaaad50591c0e929134c1c24ffb1052f0b072d545d8c27777fce8190dcf",
+  ".lake/original-mana-heat/HeatPatch.cs": "65b20b3e4d97efbc32b9064888f2ee15f9487fae5731d9f9604f357d0122f52f",
+  ".lake/original-mana-heat/HeatProbe.cs": "a911ca2878c2ee6973b1dd853df6d1d1135e10794e75332b8fcbebf9a2580bdf",
+  ".lake/original-mana-heat/capture.py": "d9fb9e32367a4e1986c9013a15396c61350386745740bfddb4e11d31180f44be",
+  ".lake/original-mana-heat/safeio.py": "5f11f6ae320d08967c3cb757c6baf572458ca78adabf4ae557b27708b2f0fa18",
+  ".lake/original-mana-heat/Replay.lean": "850627cfba61383c2d552d8cbae6d627571ac8eb8c243cb3cd2f54ccd44ddd58",
+  ".lake/original-mana-heat/ClientReplay.lean": "7d3802d92c9478300090042faa9620c38b2cd7cd9a3c840f934747a9f2db7bf4",
+  ".lake/original-mana-heat/DrawReplay.lean": "f32403016e1db2a8f63d8d557698fd51e8b00c71f2f0f6c6c320b8e99f6ffe18",
+  ".lake/original-mana-heat/mutations.py": "3069b349ea70b8e72125e27233b81f3d064065f923ce79c8ec33281a796056d8",
+  ".lake/original-mana-heat/heat-a4guwv6f/native.json": "0ada7608a6e16a85d19e369379e18581884d05b1530a907eb886eee39642f097",
+  ".lake/original-mana-heat/heat-2oou_74g/native.json": "0e41dc83541987207dcc710fdb33d8701fd86e28e6d629a23941a556cb82a26e",
+  ".lake/original-mana-heat/mutation-results.json": "dfc931e05087163f54435f1c2ce41b887ae9621a459ba3c71350518b2d3dbddc",
+  ".lake/original-mana-heat/REPORT.md": "0e0b150fe01abc68823836aabd24cb16f0ce6b621a606183f3ed7343a12cabf3",
+  ".lake/original-mana-heat/INTERFACE.md": "b17b54045e0940035d65d31e09fa339f2829d1f33891dd002695c7de6509f3f0"
+}

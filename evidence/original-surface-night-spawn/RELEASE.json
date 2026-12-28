@@ -1,0 +1,88 @@
+{
+  "status": "RELEASE",
+  "scope": "SpawnAnNPC IL_45d5..end for a non-friendly night spawn on a surface tile (ordinary dry inland forest selection) with typed boundaries; GetZombieSettings after its entry draw. Not actors/allocator/caller; not whole game.",
+  "sourceOriginalDesktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "formalSource": {
+    "Lean4Terria/OriginalSurfaceNightSpawn.lean": "e84a84ebd8022632f28752a5c10af2f34b7c3da62ccba9688496de297b4039f3",
+    "earlyInterfaceSha256": "8f76672330293b241b242fdaabb5ae4642a88f40a1d5afb9d0ba2b18ef9ef0c7"
+  },
+  "frozenDependencies": {
+    ".lake/original-surface-night-spawn/frozen-deps/Lean4Terria/OriginalForestSpawn.lean": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+    ".lake/original-surface-night-spawn/frozen-deps/Lean4Terria/OriginalCandleBuffs.lean": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1"
+  },
+  "originalMethodIdentity": {
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Luck.RollBadLuck-100672605.il": "5d0baad86256ae5712254bbd4506e67e49444ebbd1bdde5a562de497660732a4",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Luck.RollBadLuckExtreme-100672607.il": "deabed449c6fc3e81ec9094652954c74edfe5ca047b319d8356245ee45371b4a",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Luck.RollLuck-100672604.il": "0a80e3704047023f5bb8d2f74659a26384cda060880ebd99106629485f921530",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Luck.RollOnlyBadLuck-100672606.il": "bca84ce1004ad4c16f446fa64b4481d0d1611839bf813652b09d5450da2b0b6a",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Luck.RollOnlyBadLuckExtreme-100672608.il": "98ccdb56df0e888d22d39c19cd1ca94936d58edf4a1f11b1fa9b613599237383",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Luck.fields": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.CheckToSpawnUndergroundFairy-100679373.il": "d1bf4aca6665135e147a880ab246460eed694fd87175a41cbf68bac1d0b1b801",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.CheckToSpawnUndergroundGnomes-100679370.il": "4318630d8c90c34aa22c2a6bb355b9c92782934d2f65e1e6ac9cb96531dd7b38",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.GetGnomeChance-100679353.il": "799d978d45854b3950c7edf43c9f878d4d7a2f0bd15ab510642ced7cb261028b",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.GetZombieSettings-100679364.il": "13abd936ac28182649c884b6fef8436d3315c3829089f4420166d7734a04f213",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SetSpawnFlags-100679335.il": "acf3dfe2d1c307df7bed8caa350fcb81d56536003a20e9f6659d51943c696d81",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SetSpawnFlagsForChosenTile-100679343.il": "96622e481130128acd893b2b12b8b85482097a234e431676e71c3ae3f5f4a0d8",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SetSpawnFlagsForChosenTile_ForDualDungeon-100679336.il": "41bcf0feae615108a1e54db060b99f10a995aa1f59c174e149d414bdf9c4eac3",
+    ".lake/original-spawn-luck/dump-9vsft6_v/il/Spawner.SpawnAnNPC-100679344.il": "7efb0e11e756a6e5edd2a9e2a0aa9400943a81eb1cdea3a741c224b733e92cf9",
+    ".lake/original-surface-night-spawn/dump-gncha3g8/il/NPC.AnyHelpfulFairies-100664971.il": "832ed22408e509fd4f9cb805aa4d415eddefdeae850a01ddec09fea17834e143",
+    ".lake/original-surface-night-spawn/dump-gncha3g8/il/NPC.CountNPCS-100664970.il": "8c125eefb8f00e344452d1a361c8cf3fe36f73c19b22be04eb5a771df7590beb",
+    ".lake/original-surface-night-spawn/dump-gncha3g8/il/NPC.NewNPC-100664948.il": "4454e630422c075d359db65c816e97b6a3b7e581b700b88c818be1528e63be62",
+    ".lake/original-surface-night-spawn/dump-gncha3g8/il/NPC.NewNPCInstanceInSlot-100664947.il": "3835f8facbb6e5bf046fe69fbfee1de729bd0c965225ec338de52412035d59a8",
+    ".lake/original-surface-night-spawn/dump-gncha3g8/il/NPC.get_TooWindyForButterflies-100664801.il": "bcfa3ac0816bba599de6c9fd31e2fbb21149698b7180215cd2a5ed5ce275613c"
+  },
+  "privateBuild": {
+    "receipt": ".lake/original-surface-night-spawn/build-release/receipt.json",
+    "receiptSha256": "7b0be25d49e5c9d55a2bc5e3a576f0164d9f7b60e00e771db16b79c6379c4385",
+    "executableSha256": "2b80281a84e61e50b9e2d6e1172efde399337de9140b782c50284ac5fce2619d",
+    "responseFileSha256": "7e4572d6289002afa84da91c3735baed63ff2d9d78d8f19a4069e032e39577f1",
+    "closure": {
+      "Lean4Terria.OriginalSurfaceNightSpawn": {
+        "sourceSha256": "e84a84ebd8022632f28752a5c10af2f34b7c3da62ccba9688496de297b4039f3",
+        "oleanSha256": "0f986ac88d863361c1981bc18e065fe8471b72296c8ba22ff2a521707889d924",
+        "cSha256": "4530a858e24ab0e1388a87ac67b9431a7a62b152519321cd2677ba9ef4c5d3be",
+        "objectSha256": "ccca5303c3556dd8dcaf583e02d1fb6e1b0222cfe59c7b6c78a5ea594de9cc66"
+      },
+      "Lean4Terria.OriginalCandleBuffs": {
+        "sourceSha256": "0bc87d5f7a2f38b4f5c33f4b1f623d838b6861babe9da6b3dbde80e44a7db7b1",
+        "oleanSha256": "f048ccc6a4e3300fb455324cae8465dd4aaaa116ac819af6154978bc2d1666fe",
+        "cSha256": "db199d078d54cb550e815e46878991e2b5cb41aad5b3e51da40980b78a6e2fae",
+        "objectSha256": "0bb7df77ef79750a1ca9104203198e59bcb0b540d84e325e80be693942b1fcd6"
+      },
+      "Lean4Terria.OriginalForestSpawn": {
+        "sourceSha256": "55676f1a14acb3125c7035fc147ffcd09c49c0728db78dcd2845c1cf8bbe2869",
+        "oleanSha256": "1e17289b2f044424f552b9cfd910a286e17923d2274ac48a85b6dbc44a48c812",
+        "cSha256": "07b3881580b2b7f7eeacb34a5bf1d5baa0ccfdb61225f7d367e62bc96fb6e189",
+        "objectSha256": "839529c778d2f78acd24929a3884238f562e34a0710e6f325ee6656f17521c43"
+      },
+      "ReplayNight": {
+        "sourceSha256": "f0b04b9977d94713de0c8b44bd3ac98b2885dc994fcc1240b34ecae96da746a4",
+        "oleanSha256": "4ccc1471e244d56217dd91911c0a6f2a9a7427f7bbbe95f1a9c4b302ec4340a5",
+        "cSha256": "d14ca7f3d7e4d42103a40a52b92769cc8979ee40ecfb3a5d035fe667a365a3d6",
+        "objectSha256": "58e78d740021dc53ff2d1e62877a993b2d6b420cebf5ceb779a6fbe941c1bdd8"
+      }
+    }
+  },
+  "positive": {
+    "corpus": ".lake/original-surface-night-spawn/capture-d_knli12/native.json",
+    "corpusSha256": "aae612e0b8dbc5e8e0f7568e7d1edd8dafb1c137161e27d4c5e41b5b36ed68b5",
+    "result": "TOTAL: 2400 SpawnAnNPC calls, 60 GetZombieSettings rows, 7380 checks, 0 mismatches"
+  },
+  "negatives": {
+    "first": {
+      "SURVIVED": 3,
+      "detected": 32
+    },
+    "final": {
+      "detected": 34,
+      "equivalent": 1
+    },
+    "allAttempts": "negative-attempts.ndjson",
+    "priorSpawnLuckNocturnalSurvived": "unchanged (friendly site IL_34e4 outside this leaf)"
+  },
+  "artifacts": {
+    "INTERFACE.md": "078fd46eea27d76c9c4f4a37fb3f171dd250412f8c0ca8afdaaff9d0893b5660",
+    "REPORT.md": "66399810f881aab1f01aacd8bb18ae54b2f54dc1a546010d3f9a9c9e9b8ab076",
+    "source-sha256.json": "a6838103ac5de897e30418c07b58b607d469c5922753a3a47a224e8fcdc6f1b7"
+  }
+}

@@ -1,0 +1,284 @@
+{
+ "leaf": "Ordinary cavern enemies stages 1-2: Cave Bat (NPC 49) and Granite Elemental (NPC 483) in OriginalCavernEnemies",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalCavernEnemies"
+ ],
+ "sources": {
+  "CavernReplay.Bat": "replay/Bat.lean",
+  "CavernReplay.Granite": "replay/Granite.lean"
+ },
+ "driver": "replay/Replay.lean",
+ "probe": "mono/GraniteProbeMono.cs",
+ "patch": null,
+ "captures": [],
+ "replay": [
+  {
+   "name": "mono-bat-mixed-arm64",
+   "args": [
+    "bat",
+    "{capture:bat-mixed-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-bat-mixed-x86_64",
+   "args": [
+    "bat",
+    "{capture:bat-mixed-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-bat-flight-arm64",
+   "args": [
+    "bat",
+    "{capture:bat-flight-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-bat-flight-x86_64",
+   "args": [
+    "bat",
+    "{capture:bat-flight-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-bat-loot-arm64",
+   "args": [
+    "bat",
+    "{capture:bat-loot-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-bat-loot-x86_64",
+   "args": [
+    "bat",
+    "{capture:bat-loot-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-natural-arm64",
+   "args": [
+    "granite",
+    "{capture:granite-natural-arm64}/native.json",
+    "{capture:granite-natural-arm64}/world.wld",
+    "{capture:granite-natural-arm64}/A-native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-natural-x86_64",
+   "args": [
+    "granite",
+    "{capture:granite-natural-x86_64}/native.json",
+    "{capture:granite-natural-x86_64}/world.wld",
+    "{capture:granite-natural-x86_64}/A-native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-mixed-arm64",
+   "args": [
+    "granite",
+    "{capture:granite-mixed-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-mixed-x86_64",
+   "args": [
+    "granite",
+    "{capture:granite-mixed-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-flight-arm64",
+   "args": [
+    "granite",
+    "{capture:granite-flight-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-flight-x86_64",
+   "args": [
+    "granite",
+    "{capture:granite-flight-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-loot-arm64",
+   "args": [
+    "granite",
+    "{capture:granite-loot-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-loot-x86_64",
+   "args": [
+    "granite",
+    "{capture:granite-loot-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-expert-arm64",
+   "args": [
+    "granite",
+    "{capture:granite-expert-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-expert-x86_64",
+   "args": [
+    "granite",
+    "{capture:granite-expert-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-focus-arm64",
+   "args": [
+    "granite",
+    "{capture:granite-focus-arm64}/native.json"
+   ]
+  },
+  {
+   "name": "mono-granite-focus-x86_64",
+   "args": [
+    "granite",
+    "{capture:granite-focus-x86_64}/native.json"
+   ]
+  },
+  {
+   "name": "legacy-bat-mixed",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/capture-2x5zce8o/native.json"
+   ]
+  },
+  {
+   "name": "legacy-bat-flight",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/capture-g0w7cfdn/native.json"
+   ]
+  },
+  {
+   "name": "legacy-bat-loot",
+   "args": [
+    "bat",
+    ".lake/original-cavern-enemies/capture-iqmethh0/native.json"
+   ]
+  },
+  {
+   "name": "legacy-granite-natural",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-0xwqjwxz/native.json",
+    ".lake/original-cavern-enemies/natural-input/world.wld",
+    ".lake/original-cavern-enemies/natural-input/A-native.json"
+   ]
+  },
+  {
+   "name": "legacy-granite-mixed",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-6s24x0bx/native.json"
+   ]
+  },
+  {
+   "name": "legacy-granite-flight",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-s1mhfl0u/native.json"
+   ]
+  },
+  {
+   "name": "legacy-granite-loot",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-m8idl6dd/native.json"
+   ]
+  },
+  {
+   "name": "legacy-granite-expert",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-z2_bf7sh/native.json"
+   ]
+  },
+  {
+   "name": "legacy-granite-focus",
+   "args": [
+    "granite",
+    ".lake/original-cavern-enemies/capture-gtegmpz8/native.json"
+   ]
+  }
+ ],
+ "pins": {
+  "bat-mixed-arm64": "captures/bat-mixed-arm64-20261120-234225",
+  "bat-mixed-x86_64": "captures/bat-mixed-x86_64-20261120-234917",
+  "bat-flight-arm64": "captures/bat-flight-arm64-20261120-233314",
+  "bat-flight-x86_64": "captures/bat-flight-x86_64-20261120-233626",
+  "bat-loot-arm64": "captures/bat-loot-arm64-20261120-234258",
+  "bat-loot-x86_64": "captures/bat-loot-x86_64-20261120-235014",
+  "granite-natural-arm64": "captures/granite-natural-arm64-20261120-232541",
+  "granite-natural-x86_64": "captures/granite-natural-x86_64-20261120-232541",
+  "granite-mixed-arm64": "captures/granite-mixed-arm64-20261120-232812",
+  "granite-mixed-x86_64": "captures/granite-mixed-x86_64-20261120-232937",
+  "granite-flight-arm64": "captures/granite-flight-arm64-20261120-233814",
+  "granite-flight-x86_64": "captures/granite-flight-x86_64-20261120-234309",
+  "granite-loot-arm64": "captures/granite-loot-arm64-20261121-001134",
+  "granite-loot-x86_64": "captures/granite-loot-x86_64-20261121-003018",
+  "granite-expert-arm64": "captures/granite-expert-arm64-20261120-232914",
+  "granite-expert-x86_64": "captures/granite-expert-x86_64-20261120-233115",
+  "granite-focus-arm64": "captures/granite-focus-arm64-20261120-232558",
+  "granite-focus-x86_64": "captures/granite-focus-x86_64-20261120-232607"
+ },
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "holes": {},
+ "scanAllow": {},
+ "originalMethods": [
+  "Terraria.NPC::AI (aiStyle 14, 91)",
+  "Terraria.NPC::UpdateNPC",
+  "Terraria.NPC::FindFrame",
+  "Terraria.NPC::HitEffect",
+  "Terraria.NPC::NPCLoot",
+  "Terraria.NPC::CheckActive",
+  "Terraria.Dust::NewDust",
+  "Terraria.Gore::NewGore"
+ ],
+ "scope": "Cave Bat and Granite Elemental per-frame update, collision, frames, hit effects and drops against the real desktop 1.4.5.8 methods; granite also from Main A natural update-38 birth (real world loader) and expert shell. See INTERFACE.md / REPORT.md.",
+ "limits": [
+  "Native corpora: Steam's Mono 6.13 on the unmodified Terraria.exe, captured on arm64 and x86_64 (`capture_mono.py`, ports of the .NET 8 probes made by `port_probe.py`). The nine legacy corpora of the older .NET 8 harness (x86_64) are kept as extra replays: on x86_64 the Mono corpora are byte-identical to them (bat-flight, granite mixed/flight/loot/expert/focus; bat-mixed differs only by the added `mode` key, granite-natural only by two diagnostic stack-trace strings); arm64 differs from x86_64 only in the default-NaN sign (canonicalised by the drivers), see runs-arm/compare-all.log.",
+  "Liquids (wet) are unsupported; Remix / Don't Starve rules, expert ScaleStats, combat text, pools, banners, sounds, contact damage and actor scheduling are the caller's."
+ ],
+ "evidence": [
+  "EnemyProbe.cs",
+  "GraniteProbe.cs",
+  "capture.py",
+  "safeio.py",
+  "negatives.py",
+  "release.py",
+  "build.py",
+  "negative-attempts.ndjson",
+  "ReplayCavern.lean",
+  "ReplayGranite.lean",
+  "replay/Bat.lean",
+  "replay/Granite.lean",
+  "natural-input/world.wld",
+  "natural-input/A-native.json",
+  "bat-statics.txt",
+  "granite-statics.txt",
+  "textures-bat.json",
+  "textures-granite.json",
+  "cap-granite-focus.log",
+  "runs-stage2/detour_stats.py",
+  "mono/EnemyProbeMono.cs",
+  "mono/MonoCompat.cs",
+  "port_probe.py",
+  "capture_mono.py",
+  "compare_corpora.py",
+  "compare_all.sh",
+  "run_all_captures.sh",
+  "update_leaf_json.py",
+  "runs-arm/compare-all.log",
+  "runs-arm/capture-arm64.log",
+  "runs-arm/capture-x86_64.log"
+ ]
+}

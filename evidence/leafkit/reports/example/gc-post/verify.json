@@ -1,0 +1,183 @@
+{
+ "leaf": ".lake/leafkit/example",
+ "time": "2026-11-20T12:22:33",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 87,
+  "unbound": 15,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/leafkit/example/builds/b2/receipt.json"
+  ],
+  "summary": {
+   "evidence/archived": 8,
+   "evidence/ok": 73,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "45d8f54e4fb619966af567a289cc21096e35eb407843423885f2fca04bc6dd4a"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "06f13fa42ba3c66ea59642bd8970206753562fba01ce5396b5f83a9ebd9f3e80"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "aa86e35e4379e74013a1c1582d25229f8032a23f36ac3718bb48dbcc91ef5c9d"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "90f7abf3cedbf79bd93717dc81a0f9305744c673db81c31b0a7b0b050cd12d62"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "df32231b2e534b5add008eef3abf2e30964b8a230c3480657134d0b2926bc06c"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "ee98a8036e55021b536528c5209da548d5f90fa4977c822e286998e90f562e0f"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/leafkit/example/captures/utils-arm64-20261120-122056.corpusSha256",
+    "sha256": "42d533ad3513f76fe48df5bd3d402581c6534d6ece8cf2ec31533b7035e6be51"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/leafkit/example/captures/utils-arm64-20261120-122056.probeSourceSha256",
+    "sha256": "fd497735ae9c52573643934698b1b610da02e055c8c39a5e579683c91fa88556"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/leafkit/example/captures/utils-arm64-20261120-122056.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/leafkit/example/captures/utils-x86_64-20261120-122101.corpusSha256",
+    "sha256": "f44c73898399dfddfb19fbe44695641e304884b09b6677436a5b68b299fd5001"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/leafkit/example/captures/utils-x86_64-20261120-122101.probeSourceSha256",
+    "sha256": "fd497735ae9c52573643934698b1b610da02e055c8c39a5e579683c91fa88556"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/leafkit/example/captures/utils-x86_64-20261120-122101.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.negatives.resultsSha256",
+    "sha256": "50d3f341c9ccf044ed89dc3a65c32c7c62969ab173bc116e3af66decf06374fd"
+   },
+   {
+    "json": ".lake/leafkit/example/builds/b2/receipt.json.units[0].cache",
+    "sha256": "a288d635be14b1b0add495d44d3aec5a0ce350311640e92333c6acc7a87cc852"
+   },
+   {
+    "json": ".lake/leafkit/example/builds/b2/receipt.json.executableSha256",
+    "sha256": "df32231b2e534b5add008eef3abf2e30964b8a230c3480657134d0b2926bc06c"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/leafkit/example/gc/GC-20261120-122217.json",
+   "archive": "GC-20261120-122217.tar.gz",
+   "members": 31,
+   "archived": 8
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/leafkit/example/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS clampInt 1500, clampSingle 1500, lerp 3000 (total 6000, NaN results 394)",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/leafkit/example/builds/b2/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS clampInt 1500, clampSingle 1500, lerp 3000 (total 6000, NaN results 394)",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/leafkit/example/negatives/n2/results.json",
+  "total": 9,
+  "counts": {
+   "DETECTED": 8,
+   "SURVIVED": 1
+  },
+  "reruns": [
+   {
+    "name": "lerp-in-double",
+    "recorded": "SURVIVED",
+    "exe": ".lake/leafkit/reports/example/gc-post/rebuild/gc-extract/negatives/n2/lerp-in-double/build/replay",
+    "fromArchive": true,
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "clamp-min-first",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/example/gc-post/rebuild/gc-extract/negatives/n2/clamp-min-first/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 0: clampInt Lean 11 native 4; input {\"hi\":4,\"lo\":11,\"m\":\"clampInt\",\"v\":10}",
+    "status": "SAME"
+   },
+   {
+    "name": "lerp-le-branch",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/example/gc-post/rebuild/gc-extract/negatives/n2/lerp-le-branch/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 3042: lerp Lean 0 native 1065353216; input {\"c\":true,\"from\":1010446919,\"m\":\"lerp\",\"t\":979715987,\"to\":1010446919}",
+    "status": "SAME"
+   },
+   {
+    "name": "lerp-reciprocal",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/example/gc-post/rebuild/gc-extract/negatives/n2/lerp-reciprocal/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 3003: lerp Lean 1065353215 native 1065353216; input {\"c\":true,\"from\":1099691392,\"m\":\"lerp\",\"t\":1092616192,\"to\":1092616192}",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {
+   "lerp-in-double": "the float32 differences divided in double and rounded once to float32 equal the float32 quotient: double rounding is innocuous for / since 53 >= 2*24+2"
+  },
+  "rerunCount": 4
+ },
+ "scan": {
+  "files": [
+   ".lake/leafkit/example/LeafkitExample/Utils.lean"
+  ],
+  "hard": [],
+  "notes": {},
+  "allowed": 0
+ },
+ "verdict": "ACCEPT",
+ "seconds": 1
+}

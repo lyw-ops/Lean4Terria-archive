@@ -1,0 +1,20 @@
+--- reviewed/Lean4Terria/OriginalPlayerLiquidHealth.lean
++++ candidate/Lean4Terria/OriginalPlayerLiquidHealth.lean
+@@ -293,7 +293,7 @@
+ delay suppresses the five refill dust-scale rolls, while mana still recovers.
+ The caller supplies this gate before the item phase decrements its timers. -/
+ def Health.advanceMana (h : Health) (stillOrGrappling regenBuff : Bool) (rng : Rng)
+-    (isUsingItem : Bool := false) : Health × Rng :=
++    (isUsingItem : Bool := false) (consumeRefillScaleRolls : Bool := true) : Health × Rng :=
+   if h.dead || h.statManaMax ≤ 0 then (h, rng) else
+   let rate := h.statManaMax / 3 + 1
+   let standingBonus := if stillOrGrappling || regenBuff then rate else 0
+@@ -306,7 +306,7 @@
+   let mana := min h.statManaMax (h.statMana + restored)
+   let full := h.statMana < h.statManaMax && mana == h.statManaMax
+   ({ h with statMana := mana, manaRegen := regen, manaRegenCount := count % 120 },
+-    if full && !isUsingItem then rng.skip 5 else rng)
++    if consumeRefillScaleRolls && full && !isUsingItem then rng.skip 5 else rng)
+ 
+ /-- `CheckDrowning` and the lava block: after horizontal movement, before `WetCollision`. -/
+ def Health.liquidChecks (h : Health) (drowning lava : Bool) (statDefense : Int) (rng : Rng) :

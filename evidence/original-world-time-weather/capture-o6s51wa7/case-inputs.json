@@ -1,0 +1,257 @@
+{
+  "traces": [
+    {
+      "name": "dry-hp100",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 100,
+        "defense": 9,
+        "slimeTime": -1000000
+      },
+      "steps": 512
+    },
+    {
+      "name": "dry-hp120",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 120,
+        "defense": 9,
+        "slimeTime": -1000000
+      },
+      "steps": 512
+    },
+    {
+      "name": "dry-hp400",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000
+      },
+      "steps": 512
+    },
+    {
+      "name": "dry-hp500",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 500,
+        "defense": 9,
+        "slimeTime": -1000000
+      },
+      "steps": 512
+    },
+    {
+      "name": "natural-rain",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 224892,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": 0
+      },
+      "steps": 512
+    },
+    {
+      "name": "natural-slime",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 66554,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": 0
+      },
+      "steps": 512
+    },
+    {
+      "name": "slime-expiry-warning",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": 1,
+        "slime": true
+      },
+      "steps": 512
+    },
+    {
+      "name": "slime-cooldown-cross-zero",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 141,
+        "defense": 9,
+        "slimeTime": -2
+      },
+      "steps": 512
+    },
+    {
+      "name": "rain-expiry",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "rain": true,
+        "rainTime": 2,
+        "rainStrength": 0.5
+      },
+      "steps": 512
+    },
+    {
+      "name": "forever-rain",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "rain": true,
+        "rainTime": 5184513,
+        "rainStrength": 0.5
+      },
+      "steps": 512
+    },
+    {
+      "name": "rain-freeze",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "rain": true,
+        "rainTime": 2,
+        "rainStrength": 0.5,
+        "freezeRain": true
+      },
+      "steps": 512
+    },
+    {
+      "name": "strong-wind-sand-expiry",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "wind": 0.6,
+        "sand": true,
+        "sandTime": 5,
+        "severity": 0.2,
+        "intended": 0.7
+      },
+      "steps": 512
+    },
+    {
+      "name": "weak-wind-sand-expiry",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "wind": 0.59999996,
+        "sand": true,
+        "sandTime": 33,
+        "severity": 0.7,
+        "intended": 0.1
+      },
+      "steps": 512
+    },
+    {
+      "name": "entry-rate-zero",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "dayRate": 0,
+        "ladybug": 2
+      },
+      "steps": 512
+    },
+    {
+      "name": "entry-rate-two",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": 1,
+        "dayRate": 2,
+        "slime": true
+      },
+      "steps": 512
+    },
+    {
+      "name": "night-rain",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "day": false,
+        "time": 4000,
+        "rain": true,
+        "rainTime": 100000,
+        "rainStrength": 0.5
+      },
+      "steps": 512
+    },
+    {
+      "name": "coin-rain-repeated",
+      "input": {
+        "action": "StartRain",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "forceCoin": true,
+        "luck": 0.5,
+        "anniversary": true
+      },
+      "steps": 64
+    },
+    {
+      "name": "slime-alternate",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": 0,
+        "announce": true
+      },
+      "steps": 64,
+      "actions": [
+        "StartSlimeRain",
+        "StopSlimeRain"
+      ]
+    },
+    {
+      "name": "sandstorm-repeated-start-stop",
+      "input": {
+        "action": "UpdateTime",
+        "seed": 42,
+        "life": 400,
+        "defense": 9,
+        "slimeTime": -1000000,
+        "wind": 0.6
+      },
+      "steps": 64,
+      "actions": [
+        "Sandstorm.StartSandstorm",
+        "Sandstorm.UpdateTime",
+        "Sandstorm.StopSandstorm"
+      ]
+    }
+  ]
+}

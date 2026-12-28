@@ -1,0 +1,17 @@
+{
+  "Lean4Terria/OriginalDesktop.lean": "ca460b0a4030d7c8e2805efc9e4bf0253cb9e85af996fa33547b2bd8ac41722a",
+  "native/desktop.c": "79c273c43517c9b3be77f36edbe94c5f7c0d75d1ade051e4220c12370b16a329",
+  "Lean4Terria/OriginalCombat.lean": "d500835ff290791c597038d52f6c65877c55fa21880a5f491f708d2a01e25f48",
+  "Lean4Terria/OriginalManaRefillEffects.lean": "dc8abfe3473b7d1225832275d4ac75044941dcb05dd41771caacd250f077d803",
+  "Lean4Terria/OriginalCursorItemIcon.lean": "78914a9f82d97253eb2c09716f2c8ad815540422f6cf2bb643e393dba4efb7e0",
+  "Lean4Terria/OriginalCandlePlacement.lean": "afee2ced100bbcb07ce57871cfc9fb4029fa629ff1b9a3f7349c5dc97c29a127",
+  "Lean4Terria/OriginalTileHitRuntime.lean": "d94240c749b84a22a3e5d3092261f4c2b2a27576faf52362e110441365982189",
+  "Lean4Terria/OriginalSession.lean": "cf5ae9ddf17607801e42547e1c5b5142df0189667734433de131c14716b260a7",
+  "Lean4Terria/OriginalCandleInteraction.lean": "ea135b6cf48d773f093fdd955f919e5a95b4daffda991c16f50b77626b0dcfd7",
+  "Lean4Terria/OriginalPlayerLiquidHealth.lean": "ac6367eea4b884152a5cd9782f8116d6687a49f26763a7df31b9b1a9c9b45d7c",
+  "Lean4Terria/OriginalHeldItemLight.lean": "226aac0d4442cd7f66a19f2001d63f5bea7a6c98b3329d3b59336e03019095a0",
+  "Lean4Terria/OriginalBankMining.lean": "405aaad23e4f6701aac8bb386ddd10589a049f5022ae93237b43b12e4baa3158",
+  "Lean4Terria/OriginalChestMining.lean": "b592a396c979f19dc96b028f05850bdb64ea840ace30dfb4bba9b5e742f7a8d0",
+  "Lean4Terria/OriginalHammerForeground.lean": "3a83a254e689a5a19a3603e126df9c86a6a48fce4c79964d79146b8033d4cfa2",
+  ".lake/forest-desktop-integration/candle-client-integration/Replay.lean": "89ed67240db6be955d3a324b3c95d7f5f5569a928e03d785b41730ca8e8df12b"
+}

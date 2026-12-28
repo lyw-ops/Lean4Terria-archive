@@ -1,0 +1,1935 @@
+[
+ {
+  "scenario": "thresholds/forest_empty",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/snow_1499",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/snow_1500",
+  "frames": 2,
+  "water": [
+   5
+  ],
+  "bgStyles": [
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/desert_1499",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/desert_1500",
+  "frames": 2,
+  "water": [
+   6
+  ],
+  "bgStyles": [
+   2
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt_299",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt_300",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/crimson_299",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/crimson_300",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/hallow_124",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/hallow_125",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   6
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/jungle_139",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/jungle_140",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   3
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/mushroom_99",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/mushroom_100",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   9
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/snow_mix_ice_1500",
+  "frames": 2,
+  "water": [
+   5
+  ],
+  "bgStyles": [
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/jungle_lihzahrd_140",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   3
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt_ebonsand_300",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt_310_sunflower1",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt_310_sunflower2",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/infected_330_sunflower1",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/infected_330_sunflower2",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/cancel_hallow200_corrupt100",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/cancel_hallow250_crimson100",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   6
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/cancel_corrupt400_hallow100",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt300_crimson300",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt300_crimson301",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/jungle140_snow1500",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   3
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/hallow125_snow1500",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   6
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/corrupt300_jungle140",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/crimson300_jungle140",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/glowshroom_desert",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   9
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/desert_corrupt",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   5
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/desert_crimson",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   14
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/desert_hallow",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   13
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/desert_corrupt_crimson_tie",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   14
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/forest_treeX_left",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "thresholds/forest_treeX_right",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   10
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style0",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   0
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style0_right_lower",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   0
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style1",
+  "frames": 2,
+  "water": [
+   12
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   12
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style1_right_lower",
+  "frames": 2,
+  "water": [
+   12
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   12
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style2",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   3
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style2_right_lower",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   3
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style3",
+  "frames": 2,
+  "water": [
+   5
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   5
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style3_right_lower",
+  "frames": 2,
+  "water": [
+   5
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   5
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style4",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   2
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style4_right_lower",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   2
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style5",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   10
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style5_right_lower",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   10
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style6",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   4
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style6_right_lower",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   4
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style7",
+  "frames": 2,
+  "water": [
+   9
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   9
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style7_right_lower",
+  "frames": 2,
+  "water": [
+   9
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   9
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style8",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   8
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style8_right_lower",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   8
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style9",
+  "frames": 2,
+  "water": [
+   6
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   6
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_style9_right_lower",
+  "frames": 2,
+  "water": [
+   6
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   6
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_off_frameY54",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_invalid_frameX360",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_two_columns",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   3
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_two_columns_swap",
+  "frames": 2,
+  "water": [
+   12
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   12
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_same_column",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   4
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_valid_then_invalid",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_invalid_then_valid",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   10
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_on_snow",
+  "frames": 2,
+  "water": [
+   9
+  ],
+  "bgStyles": [
+   7
+  ],
+  "fountain": [
+   9
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_bloodmoon",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   8
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_outside_visual_small_screen",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_inside_visual_small_screen",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   3
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_outside_zone_inside_visual",
+  "frames": 2,
+  "water": [
+   6
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   6
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "fountains/fountain_beyond_visual",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "transitions/tr_forest_to_snow",
+  "frames": 100,
+  "water": [
+   0,
+   5
+  ],
+  "bgStyles": [
+   0,
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "stand in snow from bgStyle 0: 30 frames of bgDelay, switch on frame 31, then -60 cool-down"
+ },
+ {
+  "scenario": "transitions/tr_snow_back_to_forest",
+  "frames": 180,
+  "water": [
+   0,
+   5
+  ],
+  "bgStyles": [
+   0,
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "switch to snow, go back to forest during the cool-down, then 61 frames towards forest"
+ },
+ {
+  "scenario": "transitions/tr_oscillate",
+  "frames": 73,
+  "water": [
+   0,
+   5
+  ],
+  "bgStyles": [
+   0,
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "bgDelay rises in snow and falls back in the forest"
+ },
+ {
+  "scenario": "transitions/tr_forest0_to_forest10_diff",
+  "frames": 70,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0,
+   10
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "forest to forest, different tree background: 60 frames"
+ },
+ {
+  "scenario": "transitions/tr_forest0_to_forest10_same",
+  "frames": 5,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   10
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "same tree background: instant (instantBGTransitionCounter)"
+ },
+ {
+  "scenario": "transitions/tr_snow_to_forest10_same",
+  "frames": 70,
+  "water": [
+   0,
+   5
+  ],
+  "bgStyles": [
+   7,
+   10
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "snow to forest is never instant: 61 frames, then bgDelay 0"
+ },
+ {
+  "scenario": "transitions/tr_walk_into_snow",
+  "frames": 260,
+  "water": [
+   0,
+   5
+  ],
+  "bgStyles": [
+   0,
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": "snow count crosses 1500 while walking, then the 30-frame delay"
+ },
+ {
+  "scenario": "transitions/tr_fractional_walk",
+  "frames": 40,
+  "water": [
+   0,
+   5
+  ],
+  "bgStyles": [
+   0,
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/bloodmoon_night_forest",
+  "frames": 2,
+  "water": [
+   9
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/bloodmoon_day_forest",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/night_forest_no_bloodmoon",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/bloodmoon_night_snow",
+  "frames": 2,
+  "water": [
+   9
+  ],
+  "bgStyles": [
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/bloodmoon_night_underground",
+  "frames": 2,
+  "water": [
+   9
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_y323",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_y324",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_y419",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_y420",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_y459",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_y460",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_glowshroom_y459",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   9
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_glowshroom_y460",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   9
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_desert_underground",
+  "frames": 2,
+  "water": [
+   12
+  ],
+  "bgStyles": [
+   2
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_snow_underground",
+  "frames": 2,
+  "water": [
+   5
+  ],
+  "bgStyles": [
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_underworld_jungle",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/depth_underworld_empty",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_surface",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_y330",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_y419",
+  "frames": 2,
+  "water": [
+   8
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_y420",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_y460",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_lihzahrd_140",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_474_300",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_195_300",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/noremix_474_300",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/noremix_195_300",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/remix_desert_underground",
+  "frames": 2,
+  "water": [
+   6
+  ],
+  "bgStyles": [
+   2
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/skyblock_snow_299",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/skyblock_snow_300",
+  "frames": 2,
+  "water": [
+   5
+  ],
+  "bgStyles": [
+   7
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/skyblock_desert_299",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/skyblock_desert_300",
+  "frames": 2,
+  "water": [
+   6
+  ],
+  "bgStyles": [
+   2
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/style10_crimson",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/style10_corrupt_crimson_more_blood",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/style10_desert_crimson",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   14
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/style10_beach_crimson",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   8
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/style10_fountain",
+  "frames": 2,
+  "water": [
+   10
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   10
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_plain",
+  "frames": 2,
+  "water": [
+   13
+  ],
+  "bgStyles": [
+   4
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_hallow",
+  "frames": 2,
+  "water": [
+   4
+  ],
+  "bgStyles": [
+   6
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_corrupt",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   1
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_honey_400",
+  "frames": 2,
+  "water": [
+   13
+  ],
+  "bgStyles": [
+   4
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_honey_401",
+  "frames": 2,
+  "water": [
+   3
+  ],
+  "bgStyles": [
+   3
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_edge_x379",
+  "frames": 2,
+  "water": [
+   13
+  ],
+  "bgStyles": [
+   4
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_edge_x380",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_depth_y411",
+  "frames": 2,
+  "water": [
+   13
+  ],
+  "bgStyles": [
+   4
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_depth_y412",
+  "frames": 2,
+  "water": [
+   7
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/beach_right_edge",
+  "frames": 2,
+  "water": [
+   13
+  ],
+  "bgStyles": [
+   4
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/ocean_sand_split",
+  "frames": 2,
+  "water": [
+   0
+  ],
+  "bgStyles": [
+   0
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ },
+ {
+  "scenario": "extras/ocean_ebonsand_not_desert_sand",
+  "frames": 2,
+  "water": [
+   2
+  ],
+  "bgStyles": [
+   5
+  ],
+  "fountain": [
+   -1
+  ],
+  "ok": true,
+  "doc": ""
+ }
+]

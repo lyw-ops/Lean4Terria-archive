@@ -1,0 +1,32 @@
+namespace OriginalLightingEngine
+structure Rect where x : Int; y : Int; width : Nat; height : Nat
+def Rect.contains (r : Rect) (x y : Int) : Bool := r.x ≤ x && x < r.x + r.width && r.y ≤ y && y < r.y + r.height
+def Rect.empty : Rect := ⟨0,0,0,0⟩
+structure RGB where r : Float; g : Float; b : Float
+instance : Inhabited RGB := ⟨⟨0,0,0⟩⟩
+def RGB.max (a b : RGB) : RGB := ⟨max a.r b.r, max a.g b.g, max a.b b.b⟩
+structure CellMap where width : Nat; height : Nat; cells : Array RGB; nonVisiblePadding : Nat := 0; decayAir : Float := .91; decaySolid : Float := .56
+namespace CellMap
+def fresh : CellMap := ⟨0,0,#[],0,.91,.56⟩
+def resize (m : CellMap) (w h : Nat) : CellMap := {m with width:=w,height:=h,cells:=Array.replicate (w*h) default}
+def clear (m : CellMap) : CellMap := {m with cells:=Array.replicate (m.width*m.height) default}
+def get (m : CellMap) (x y : Nat) : RGB := m.cells.getD (y*m.width+x) default
+def put (m : CellMap) (x y : Nat) (v : RGB) : CellMap := if h : y*m.width+x < m.cells.size then {m with cells:=m.cells.set (y*m.width+x) v h} else m
+end CellMap
+structure PerFrameLight where x : Int; y : Int; color : RGB
+inductive EngineState | minimapUpdate | exportMetrics | scan | blur deriving Repr
+def EngineState.next : EngineState → EngineState | .minimapUpdate=>.exportMetrics | .exportMetrics=>.scan | .scan=>.blur | .blur=>.minimapUpdate
+structure ScanOptions where drawInvisibleWalls : Bool := false
+structure ScannerOps where update : Unit → Unit; exportTo : Rect → CellMap → ScanOptions → CellMap
+structure Environment where waterStyle : Nat := 0; gameUpdateCount : UInt32 := 0
+structure Engine where perFrameLights : List PerFrameLight := []; oldPerFrameLights : List PerFrameLight := []; perFrameLightSwapUpdateCount : UInt32 := 0; active : CellMap := CellMap.fresh; activeArea : Rect := Rect.empty; working : CellMap := CellMap.fresh; workingArea : Rect := Rect.empty; state : EngineState := .minimapUpdate
+structure Ops where scanner : ScannerOps; exportMiniMap : Engine → Engine; updateSceneMetrics : Unit → Unit; blur : CellMap → CellMap
+structure ProcessResult where engine : Engine; renderCount : Nat; called : List String
+def addLight (e : Engine) (x y : Int) (c : RGB) : Engine := {e with perFrameLights:=e.perFrameLights.concat ⟨x,y,c⟩}
+def clear (e : Engine) : Engine := {e with active:=e.active.clear,working:=e.working.clear,perFrameLights:=[],oldPerFrameLights:=[],perFrameLightSwapUpdateCount:=0}
+def rebuild (e : Engine) : Engine := {e with active:=CellMap.fresh,working:=CellMap.fresh,activeArea:=Rect.empty,workingArea:=Rect.empty,state:=.minimapUpdate}
+def present (e : Engine) : Engine := {e with active:=e.working,working:=e.active,activeArea:=e.workingArea,workingArea:=e.activeArea}
+def getColor (e : Engine) (x y : Int) : RGB := if e.activeArea.contains x y then e.active.get (Int.toNat (x-e.activeArea.x)) (Int.toNat (y-e.activeArea.y)) else default
+def processScan (e : Engine) (a : Rect) (o : Ops) : Engine := let m:=e.working.resize a.width a.height; o.scanner.update (); {e with working:=o.scanner.exportTo a {m with nonVisiblePadding:=18} ⟨⟩,workingArea:=a}
+def processArea (e : Engine) (a : Rect) (_ : Environment) (o : Ops) : ProcessResult := let (e,n,c):=match e.state with | .minimapUpdate=>(o.exportMiniMap e,3,["ExportToMiniMap"]) | .exportMetrics=>(o.updateSceneMetrics ();e,0,["UpdateSceneMetrics"]) | .scan=>(processScan e a o,1,["TileLightScanner.Update","TileLightScanner.ExportTo"]) | .blur=>(present {e with working:=o.blur e.working},2,["UpdateLightDecay","ApplyPerFrameLights","LightMap.Blur","Present"]); {engine:={e with state:=e.state.next},renderCount:=n,called:=c}
+end OriginalLightingEngine

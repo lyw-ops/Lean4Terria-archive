@@ -1,0 +1,80 @@
+[
+  {
+    "name": "constant-heat-bonus",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: star-expiry tick 8 after effects heat/bonus/duration: Lean (1067030938, 1045220557, 1123024896), original (1067016957, 1045220557, 1123024896)"
+  },
+  {
+    "name": "skip-only-initial-heat",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: star-expiry tick 9 after visual RNG cursor: Lean 2, original 4"
+  },
+  {
+    "name": "omit-success-scales",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: star-expiry tick 16 after visual RNG cursor: Lean 18, original 21"
+  },
+  {
+    "name": "old-timer-fraction",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: star-expiry tick 8 after effects heat/bonus/duration: Lean (1067030938, 1045220557, 1123024896), original (1067016957, 1045220557, 1123024896)"
+  },
+  {
+    "name": "omit-clone-draws",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: client-moving tick 2 after visual RNG cursor: Lean 13, original 19"
+  },
+  {
+    "name": "clone-does-not-copy-frame",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: client-moving tick 2 after visual slot 1 frame: Lean #[2670, 10, 8, 8], original #[670, 70, 8, 8]"
+  },
+  {
+    "name": "omit-player-displacement",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: client-moving tick 2 after dust slot 0 position/velocity: Lean ((1121976320, 1129355674), 0, 3218818277), original ((1122238464, 1129355674), 0, 3218818277)"
+  },
+  {
+    "name": "omit-dust-damping",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: client-moving tick 2 after dust slot 0 position/velocity: Lean ((1122238464, 1129355674), 0, 3219111543), original ((1122238464, 1129355674), 0, 3218818277)"
+  },
+  {
+    "name": "reset-fade-too-early",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: client-moving tick 2 after dust slot 0 floats: Lean (1064591633, 0, 1065353216), original (1065262722, 1065604649, 1065353216)"
+  },
+  {
+    "name": "opaque-heat-dust",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: color/effects: Lean (4294901760, 0), original (16711680, 0)"
+  },
+  {
+    "name": "add-four-pixel-offset",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: destinationX: Lean 1120960512, original 1120436224"
+  },
+  {
+    "name": "omit-overlay-pass",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: sprite count: Lean 1, original 2"
+  },
+  {
+    "name": "omit-draw-culling",
+    "compiled": true,
+    "detected": true,
+    "firstDifference": "uncaught exception: DrawDust active writeback: Lean true, original false"
+  }
+]

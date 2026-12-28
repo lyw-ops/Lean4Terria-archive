@@ -1,0 +1,219 @@
+{
+ "schema": "leafkit-gc/1",
+ "leaf": ".lake/leafkit/example",
+ "time": "20261120-122217",
+ "archive": "GC-20261120-122217.tar.gz",
+ "archiveSha256": "b9ac07d60867a2c1eaab154bfbff1d60976d33621153a9cde70b9561f22f725d",
+ "archiveBytes": 59298227,
+ "packedBytes": 205289605,
+ "seconds": 5,
+ "verifiedReadback": true,
+ "verifyBefore": {
+  "verdict": "ACCEPT",
+  "report": ".lake/leafkit/reports/example/gc-pre/VERIFY.md"
+ },
+ "kept": {
+  ".lake/leafkit/example/builds/b2/replay": "released replay executable",
+  ".lake/leafkit/example/captures/utils-arm64-20261120-122056/corpus.ndjson.gz": "replay argument (corpus)",
+  ".lake/leafkit/example/captures/utils-x86_64-20261120-122101/corpus.ndjson.gz": "replay argument (corpus)",
+  ".lake/leafkit/example/negatives/n2/results.json": "negatives results"
+ },
+ "members": {
+  "builds/b2/ir/Replay.c": {
+   "sha256": "f8d5f86e3da867a2d990c34cff23dd1086292896d15842b940a368aa9c84cf20",
+   "bytes": 147832,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/ir/Replay.o": {
+   "sha256": "9e5500b5c8d5ffca87a62ff47a4b9a0346dd69d0bce3a3c87602f9a2538175cf",
+   "bytes": 111320,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/ir/LeafkitExample/Utils.o": {
+   "sha256": "aa86e35e4379e74013a1c1582d25229f8032a23f36ac3718bb48dbcc91ef5c9d",
+   "bytes": 10272,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/ir/LeafkitExample/Utils.c": {
+   "sha256": "06f13fa42ba3c66ea59642bd8970206753562fba01ce5396b5f83a9ebd9f3e80",
+   "bytes": 12568,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/lib/Replay.ilean": {
+   "sha256": "67e0fd7afce60cb14a4afecbe57844c1614f06f0ad0f9bbaccb900d8dbe19b8f",
+   "bytes": 9915,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/lib/Replay.olean": {
+   "sha256": "2abb67c5362a94392f79fed716d867407b63f2884bb1dbc7433b9e34260c47a1",
+   "bytes": 522776,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/lib/LeafkitExample/Utils.olean": {
+   "sha256": "45d8f54e4fb619966af567a289cc21096e35eb407843423885f2fca04bc6dd4a",
+   "bytes": 55408,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/lib/LeafkitExample/Utils.ilean": {
+   "sha256": "761cae67cb22a0d0190d9e1b59d8ad639f1175ec32147a4bea515fabecd6d34e",
+   "bytes": 1913,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/src/Replay.lean": {
+   "sha256": "e682c3889953958f58757a7345af9597481ce54b3d37041620b5055f52c90c40",
+   "bytes": 3473,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b2/src/LeafkitExample/Utils.lean": {
+   "sha256": "a97c102975cafa184469c5ce40f07ce7f33a536674b462e4d00d5623e45b4f6e",
+   "bytes": 1549,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/replay": {
+   "sha256": "c162175a532d33e587a7d6372ef305e30dc9c2d63d63af5373bc32f86bd6a4b0",
+   "bytes": 101465232,
+   "mode": "0o755",
+   "category": "other-lean-executable"
+  },
+  "builds/b1/ir/Replay.c": {
+   "sha256": "0c517f5f96b66416bfc1673c95bcb81f8777a5aca7b307b4aa5e71f2a45f4a45",
+   "bytes": 97509,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/ir/Replay.o": {
+   "sha256": "e3cf4488046be0dad99a974869f885ad72408db110695a3baa946cbd99a6d67e",
+   "bytes": 70992,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/ir/LeafkitExample/Utils.o": {
+   "sha256": "aa86e35e4379e74013a1c1582d25229f8032a23f36ac3718bb48dbcc91ef5c9d",
+   "bytes": 10272,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/ir/LeafkitExample/Utils.c": {
+   "sha256": "06f13fa42ba3c66ea59642bd8970206753562fba01ce5396b5f83a9ebd9f3e80",
+   "bytes": 12568,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/lib/Replay.ilean": {
+   "sha256": "20aa82152b2beebe3b6efd34743fb3861785d3e46c1c29e4412cecf83d486f01",
+   "bytes": 7520,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/lib/Replay.olean": {
+   "sha256": "6ced00e930b11618abb65e066444348a72914010b5bfba52d8e2925672bce537",
+   "bytes": 353192,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/lib/LeafkitExample/Utils.olean": {
+   "sha256": "45d8f54e4fb619966af567a289cc21096e35eb407843423885f2fca04bc6dd4a",
+   "bytes": 55408,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/lib/LeafkitExample/Utils.ilean": {
+   "sha256": "761cae67cb22a0d0190d9e1b59d8ad639f1175ec32147a4bea515fabecd6d34e",
+   "bytes": 1913,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/src/Replay.lean": {
+   "sha256": "22de9d6225540aea56246da129089fa851998a80b9b8d61af70142504179d25e",
+   "bytes": 2776,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "builds/b1/src/LeafkitExample/Utils.lean": {
+   "sha256": "a97c102975cafa184469c5ce40f07ce7f33a536674b462e4d00d5623e45b4f6e",
+   "bytes": 1549,
+   "mode": "0o644",
+   "category": "build-intermediate"
+  },
+  "negatives/n1/lerp-in-double/build/replay": {
+   "sha256": "c162175a532d33e587a7d6372ef305e30dc9c2d63d63af5373bc32f86bd6a4b0",
+   "bytes": 101465232,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/lerp-reciprocal/build/replay": {
+   "sha256": "6ac594c032bb6be801f0606b8677410de004726bb97ab419fcf979d9e897d9fd",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/clamp-ge-max/build/replay": {
+   "sha256": "315d020f0e9b5b009dbb7002ec5ed72be1217fdc84ab99f6c1e427f9d2476ee7",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/lerp-desc-swapped/build/replay": {
+   "sha256": "521b680e52bdf4e4b3bbe8b151d32f77bfff2526dd8979279f034f08da5728ef",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/lerp-le-branch/build/replay": {
+   "sha256": "bd6bad5393101a1ebf65518daa29e7c1cb67b9de2b3dea31e584a0b9af2fa0c0",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/single-plain-compare/build/replay": {
+   "sha256": "6d967166a6e36b0aedd778261626de78ae96d638d74fc0f001e9c76a1d8ca031",
+   "bytes": 96064,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/single-nan-equal-wrong/build/replay": {
+   "sha256": "6ed10082eeb4615cd0e4157437d751d59b3ae16485e225b98247f691036c63c5",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/lerp-in-double/build/replay": {
+   "sha256": "df32231b2e534b5add008eef3abf2e30964b8a230c3480657134d0b2926bc06c",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/lerp-ignore-clamped/build/replay": {
+   "sha256": "7f905542f33be33899013dadc51a1a1efb6f2470f8320d89b6a45dff8369ae35",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  },
+  "negatives/n2/clamp-min-first/build/replay": {
+   "sha256": "5bb05e25a4b38de680556a252dbc244a5298974881fb6330c8a0dbb098b43246",
+   "bytes": 96544,
+   "mode": "0o755",
+   "category": "mutant-executable"
+  }
+ },
+ "deleted": true,
+ "skippedChanged": [],
+ "deletedFiles": 31,
+ "freedBytesStatvfs": 205225984,
+ "netBytesApparent": 145991378,
+ "verifyAfter": {
+  "verdict": "ACCEPT",
+  "report": ".lake/leafkit/reports/example/gc-post/VERIFY.md",
+  "note": "first post-gc run said ACCEPT-WITH-NOTES only because verify resolved missing receipt-relative paths against the leaf dir (fixed in kit/verify.py walk); re-run 12:22:33"
+ }
+}

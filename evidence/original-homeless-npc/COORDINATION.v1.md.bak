@@ -1,0 +1,3 @@
+# original-homeless-npc — handoff (RELEASED 2026-11-20)
+Module `Lean4Terria/OriginalHomelessNpc.lean` (depends on OriginalTravelMerchant). Evidence: RELEASE.json, INTERFACE.md, replay-2.log, controls/results.json (41/43 detected; announcement-range equivalent on observables; boundary-town-spawn-timeout is an untested typed boundary).
+Callees of OriginalForestClock `.spawnHomelessNPC` / `.unspawnHomelessNPC`. Boundaries: WorldGen.SpawnTownNPC (pass `.notSpawned` / `.spawned rngAfter`), QuickFindHome (assumed to keep the home), NewNPC internals. Prioritized type 160 (Truffle) is excluded (QuickFindHome needs mushroom scans).

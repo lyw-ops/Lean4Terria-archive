@@ -1,0 +1,171 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-world-gen-wavy-caves-generate-ice-biome",
+ "module": "Lean4Terria.OriginalWorldGenWavyCavesGenerateIceBiome",
+ "time": "2026-11-21T02:39:35",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_14 (0x06004029, pass 014 Wavy Caves)",
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_15 (0x0600402a, pass 015 Generate Ice Biome)",
+  "Terraria.WorldGen.WavyCaverer (0x060013b1)"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalWorldGenWavyCavesGenerateIceBiome",
+   "path": "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean",
+   "sha256": "469cec6823a54b557e8771827dbc66f59d41d1dd6435e553691e61d14f13a623",
+   "oleanSha256": "9a7ee83d4454bf9f6c79dd1d55843f6da14bed6bca8f26fa996a23d6932a5fde",
+   "cSha256": "72cc0e5d00cb46d6345da498e3488b9a3ac4856392d24d337233229e73498333",
+   "objectSha256": "9131d6447be709a1d2efdd9e98e87837abe1b8f492a9035708df0c8524bfa109"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1",
+  "receiptSha256": "a0042da20b6fa72982bd582ab8ba27d8b630014b447219ad7d97eaf8f991fec4",
+  "executableSha256": "90a4ea89d467d924c691ae0fd3cc16b33912dba812ec926d8ce602f547269cbf",
+  "linkRspSha256": "c76cc452a40655764fe5e53a06c129d5834a1b3c39cef9080c8e3642fd380300",
+  "units": 4,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 425632,
+  "linkcheck": {
+   "path": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/linkcheck.json",
+   "sha256": "404f2e363050c14f8ae5ce2b06a72f626370cd1233e4c3e7c10344e648647853"
+  }
+ },
+ "captures": {
+  ".lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "594155dca5d102fa195c9f8106b617670b5e0d85ac42a6721d67ff189538b20b",
+   "records": 31,
+   "probeSourceSha256": "fa0cb3c62fcb103d87fde2e8333ac85fc0ac6397dc66e8c8b3624e1ccbd0b595",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "3c9e57469d57b20dc71882b5324830770222508b635736fdcd551cd07248613b",
+   "integrityUnchanged": true
+  },
+  ".lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "353a914e0e33bdfb0eebc79ef2148b2a5380ef37ddd6af2de738be66dca4d1ea",
+   "records": 31,
+   "probeSourceSha256": "fa0cb3c62fcb103d87fde2e8333ac85fc0ac6397dc66e8c8b3624e1ccbd0b595",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "3c9e57469d57b20dc71882b5324830770222508b635736fdcd551cd07248613b",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": false
+ },
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/replay",
+   "args": [
+    ".lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929/corpus.ndjson.gz"
+   ],
+   "expect": "PASS cases 31",
+   "stdoutLines": [
+    "PASS cases 31"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/replay",
+   "args": [
+    ".lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341/corpus.ndjson.gz"
+   ],
+   "expect": "PASS cases 31",
+   "stdoutLines": [
+    "PASS cases 31"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1",
+  "resultsSha256": "54a02594157e485f2bfa56565d210ee62651a4833e77db4f66b528f3006cee04",
+  "total": 36,
+  "DETECTED": 34,
+  "SURVIVED": 0,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 2,
+  "equivalent": {},
+  "holes": {
+   "wavy-kill-draws": "KillTile consumed no genRand samples in any generated world (killDraws empty in all 31 worlds x 2 architectures): the `advance rng draws` path is only structurally exercised.",
+   "ice-type-set": "Type 23 (corrupt grass) never exists in a world after passes 000..013 (the evil biome is placed later), so dropping it from the 0/2/23/40/53 -> 147 set is not observable."
+  }
+ },
+ "scanNotes": {
+  "comment-marker": {
+   "count": 1,
+   "first": [
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:22: unsupported tiles and draw from `genRand`) is **not** transcribed: it is the callee `Callees.killTile`, which returns the number"
+   ]
+  },
+  "Float64": {
+   "count": 14,
+   "first": [
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:44: def conv (nanToInt : Int32) (v : Float) : Except Fault Int32 :=",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:53: def fmin (a b : Float) : Float := if a < b then a else b",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:54: def fmax (a b : Float) : Float := if a > b then a else b",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:85: (rng : UnifiedRandom) (x0 y0 : Int32) (amp freq : Float) (steps : Int32) : m UnifiedRandom := do",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:87: let mut posX : Float := Float.ofInt x0.toInt",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:88: let mut posY : Float := Float.ofInt y0.toInt",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:99: let n5 : Int32 ← lift (conv e.nanToInt (Float.ceil (Float.ofInt n3.toInt / Float.ofInt n4.toInt)))",
+    "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:100: let mut v6 : Float := 1.0"
+   ]
+  }
+ },
+ "scope": "Classic world generation passes 014 Wavy Caves (+ WorldGen.WavyCaverer) and 015 Generate Ice Biome on small (4200x1200) and medium (6400x1800) worlds; flags plain, dontStarve (pass 014 live, ~260k-600k KillTile calls per world), dontStarve+remix, remix, drunk, dualDungeons, noSurface, skyblock; pass 015 over the whole map (tile/wall/liquid and all nine tile fields), GenVars snowTop/snowBottom/snowMinX/snowMaxX and RNG state; pass 014: exact KillTile call sequence (Cecil-recorded) and RNG state, world effect of KillTile NOT ported (replay checks changed cells lie within 3 of a killed cell and killed active cells become inactive).",
+ "limits": [
+  "KillTile + TileFrame world effect of a live pass 014 is not computed in Lean (callee; native w1 used as the pass-015 input)",
+  "native exceptions swallowed by the pass's try/catch have no Lean counterpart (they would shorten the call sequence; none occurs)",
+  "(int)NaN is CPU dependent (nanToInt), no NaN arises in generated worlds",
+  "WavyCaverer's PlaceTile branch (type >= 0) is not transcribed: the pass always passes -1",
+  "WorldGen.gen does not exist in this build; probe sets only isGeneratingOrLoadingWorld = true and Main.remixWorld = remix flag"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "arm64",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/replay",
+    "args": [
+     ".lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929/corpus.ndjson.gz"
+    ],
+    "expect": "PASS cases 31"
+   },
+   {
+    "name": "x86_64",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/replay",
+    "args": [
+     ".lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341/corpus.ndjson.gz"
+    ],
+    "expect": "PASS cases 31"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/results.json"
+  }
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "schema": "leafkit/1",
+ "leaf": ".lake/original-proj-ai-style14",
+ "module": "Lean4Terria.OriginalProjAiStyle14",
+ "time": "2026-11-21T02:18:08",
+ "version": "Terraria desktop 1.4.5.8 Classic",
+ "originalMethods": [
+  "Terraria.Projectile::AI (aiStyle 14 branch, IL_59b2..IL_7449; Glowstick shared block IL_68d4..IL_69b8 + cap IL_7424..IL_7444)"
+ ],
+ "formalSources": [
+  {
+   "module": "Lean4Terria.OriginalProjAiStyle14",
+   "path": "Lean4Terria/OriginalProjAiStyle14.lean",
+   "sha256": "6031743f11c8eeefdae137ea3aae221c7ae0c27649b5550e04c532728acf82dd",
+   "oleanSha256": "a11335a7d70259a6e01a4800ad37c7a0a6fdba7d7c129dbbb9038c0adc927c11",
+   "cSha256": "a31b2cb743da3b1a2dc8a31de6559456d4bcda9bea18db4b2964133e04afbe36",
+   "objectSha256": "3252c055df3758baec236f32ea8adb068ce3fee903b1740e0baae132602cb751"
+  }
+ ],
+ "build": {
+  "dir": ".lake/original-proj-ai-style14/builds/b2",
+  "receiptSha256": "6ab40a1a9b1424de8a3375cfef8e3857b60da5c5d4d1a9a89b9f6e6492bc2b94",
+  "executableSha256": "6eed84d28c04125b65be0be357611e9f45a04ad5f4d681c4ad34eb9e7804160f",
+  "linkRspSha256": "c9295ad37e838b3b0ea951cf79b18d2aa239979811022bfa1dca216870e59d8f",
+  "units": 4,
+  "toolchain": {
+   "lean": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+   "leanSha256": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+   "leanc": "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/leanc",
+   "leancSha256": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c"
+  },
+  "link": "shared",
+  "runtime": [
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libInit_shared.dylib",
+    "sha256": "b788cf0d038e33afe699fa994c52bcee3bf072d84ac71901739d870369ec318b"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared_1.dylib",
+    "sha256": "2a10216dd8fd3dadae11dbbe4863162db13eaaf3cecfa82a691bb22cbf062f2a"
+   },
+   {
+    "path": "~/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/libleanshared.dylib",
+    "sha256": "cd332259fb604bf910288efdbf6f840dc35e00972a7df13aea2b717dacf8cddb"
+   }
+  ],
+  "executableBytes": 208800,
+  "linkcheck": {
+   "path": ".lake/original-proj-ai-style14/builds/b2/linkcheck.json",
+   "sha256": "3e89bcd3703e354682795be730eb6503c5a0168b1d1aaa681e8473f7e6ddcfe2"
+  }
+ },
+ "captures": {
+  ".lake/original-proj-ai-style14/captures/main-arm64-20261121-021448": {
+   "capture": "main",
+   "arch": "arm64",
+   "corpusSha256": "563792a8f3899d13ecdd655417e37367a7289f478248af4263bb1d77b3844bd3",
+   "records": 745,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448": {
+   "capture": "main",
+   "arch": "x86_64",
+   "corpusSha256": "563792a8f3899d13ecdd655417e37367a7289f478248af4263bb1d77b3844bd3",
+   "records": 745,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448": {
+   "capture": "s2",
+   "arch": "arm64",
+   "corpusSha256": "9508cbae333d3ef8283b7b01d88df6c7788e75c2a09dd08836c3c0fbcbc6ce5a",
+   "records": 700,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/s2-x86_64-20261121-021448": {
+   "capture": "s2",
+   "arch": "x86_64",
+   "corpusSha256": "9508cbae333d3ef8283b7b01d88df6c7788e75c2a09dd08836c3c0fbcbc6ce5a",
+   "records": 700,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/s3-arm64-20261121-021448": {
+   "capture": "s3",
+   "arch": "arm64",
+   "corpusSha256": "a353d633c2aa9e2ef06b9ac063bcbb4943ee4177db91308464db9b2e74322804",
+   "records": 700,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/s3-x86_64-20261121-021448": {
+   "capture": "s3",
+   "arch": "x86_64",
+   "corpusSha256": "a353d633c2aa9e2ef06b9ac063bcbb4943ee4177db91308464db9b2e74322804",
+   "records": 700,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/s4-arm64-20261121-021448": {
+   "capture": "s4",
+   "arch": "arm64",
+   "corpusSha256": "00943d37156ebe77303aeb2079a2ff0266415f561481e7b6fbdd8ba396286154",
+   "records": 700,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  },
+  ".lake/original-proj-ai-style14/captures/s4-x86_64-20261121-021448": {
+   "capture": "s4",
+   "arch": "x86_64",
+   "corpusSha256": "00943d37156ebe77303aeb2079a2ff0266415f561481e7b6fbdd8ba396286154",
+   "records": 700,
+   "probeSourceSha256": "42e265dc3983ced387d38196e517410cb518eb66b4c67d19ad19bdf9199655d9",
+   "vanillaTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "patchedTerrariaExeSha256": "acab81909507ba1fabaaab16d37b9b232d1fcf9b06d2fe81b55032b4db525e4f",
+   "integrityUnchanged": true
+  }
+ },
+ "corporaArchIdentical": {
+  "main": true,
+  "s2": true,
+  "s3": true,
+  "s4": true
+ },
+ "replay": [
+  {
+   "name": "main-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/main-arm64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 745 trajectories 28 refusals 17 frames 19180",
+   "stdoutLines": [
+    "PASS records 745 trajectories 28 refusals 17 frames 19180"
+   ]
+  },
+  {
+   "name": "main-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 745 trajectories 28 refusals 17 frames 19180",
+   "stdoutLines": [
+    "PASS records 745 trajectories 28 refusals 17 frames 19180"
+   ]
+  },
+  {
+   "name": "s2-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "stdoutLines": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ]
+  },
+  {
+   "name": "s2-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/s2-x86_64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "stdoutLines": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ]
+  },
+  {
+   "name": "s3-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/s3-arm64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "stdoutLines": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ]
+  },
+  {
+   "name": "s3-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/s3-x86_64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "stdoutLines": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ]
+  },
+  {
+   "name": "s4-arm64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/s4-arm64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "stdoutLines": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ]
+  },
+  {
+   "name": "s4-x86_64",
+   "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+   "args": [
+    ".lake/original-proj-ai-style14/captures/s4-x86_64-20261121-021448/corpus.ndjson.gz"
+   ],
+   "expect": "PASS records 700 trajectories 0 refusals 0 frames 700",
+   "stdoutLines": [
+    "PASS records 700 trajectories 0 refusals 0 frames 700"
+   ]
+  }
+ ],
+ "negatives": {
+  "run": ".lake/original-proj-ai-style14/negatives/n2",
+  "resultsSha256": "8cf48fa458f4604a46d0b4b2f23e2af30dd6f1fa39b1e9d21eeb9167dec4fae3",
+  "total": 24,
+  "DETECTED": 24,
+  "SURVIVED": 0,
+  "BUILD-FAILED": 0,
+  "NOT-APPLIED": 0,
+  "HOLE": 0,
+  "equivalent": {},
+  "holes": {}
+ },
+ "scanNotes": {
+  "comment-marker": {
+   "count": 2,
+   "first": [
+    "Lean4Terria/OriginalProjAiStyle14.lean:18: the same original method and are not ported here), so a caller can tell \"not ported\" from \"ported and unchanged\". There are no",
+    "Lean4Terria/OriginalProjAiStyle14.lean:20: `Main.rand` counter is unchanged across every call)."
+   ]
+  },
+  "Float64": {
+   "count": 3,
+   "first": [
+    "Lean4Terria/OriginalProjAiStyle14.lean:50: def kStopLo : Float := Float.ofBits 0xBF847AE147AE147B",
+    "Lean4Terria/OriginalProjAiStyle14.lean:51: def kStopHi : Float := Float.ofBits 0x3F847AE147AE147B",
+    "Lean4Terria/OriginalProjAiStyle14.lean:64: if Float.lt kStopLo s.velX.toFloat && Float.lt s.velX.toFloat kStopHi then"
+   ]
+  }
+ },
+ "scope": "Projectile.AI() aiStyle-14 branch for the Glowstick (proj:50): ai[0] counter, rolling friction with the double-literal +-0.01 stop seam, gravity 0.2, spin, fall-speed cap 16. No callees, no random draws. Other types of the branch and other aiStyles: step returns none.",
+ "limits": [
+  "only type 50 with aiStyle 14: every other type of the branch (870, 473, 352, 346, 196, 53, 277, 261, 378, 483, 538, 450, 480, 326-328, 400-402, 1107-1109) runs its own block and 24, 183, 185, 515, 928, 1089 run the same shared block but are not members: step returns none (17 refusal records require it)",
+  "Patch.cs replaces the body of Lighting.AddLight(int,int,float,float,float) by a no-op (lighting engine absent headless; light is visual only, no modeled field reads it); all other hooks are recording hooks (Projectile.AI entry/exit with every ret redirected, UnifiedRandom.InternalSample counter)",
+  "fixture solid tiles (dirt, stone, grass, wood) are set by the probe: the headless host does not run the tile-property initialiser; the scene is rebuilt after every trajectory and reused only across consecutive single/refusal cases on the same fixture (a direct AI() call writes no tile)",
+  "the code around AI() in Projectile.Update (collision, water, wind, light) is not ported here; trajectories use it only as the original driver",
+  "NaN payload/sign is not compared (NaN = NaN), as in the example leaf",
+  "the Glowstick path reads no hit state, direction or spriteDirection: 'hit' and 'turn' branches do not exist in this path; impulses are scripted velocity kicks and bounces come from the real Update collision code"
+ ],
+ "verify": {
+  "replay": [
+   {
+    "name": "main-arm64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/main-arm64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 745 trajectories 28 refusals 17 frames 19180"
+   },
+   {
+    "name": "main-x86_64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/main-x86_64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 745 trajectories 28 refusals 17 frames 19180"
+   },
+   {
+    "name": "s2-arm64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/s2-arm64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 700 trajectories 0 refusals 0 frames 700"
+   },
+   {
+    "name": "s2-x86_64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/s2-x86_64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 700 trajectories 0 refusals 0 frames 700"
+   },
+   {
+    "name": "s3-arm64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/s3-arm64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 700 trajectories 0 refusals 0 frames 700"
+   },
+   {
+    "name": "s3-x86_64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/s3-x86_64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 700 trajectories 0 refusals 0 frames 700"
+   },
+   {
+    "name": "s4-arm64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/s4-arm64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 700 trajectories 0 refusals 0 frames 700"
+   },
+   {
+    "name": "s4-x86_64",
+    "exe": ".lake/original-proj-ai-style14/builds/b2/replay",
+    "args": [
+     ".lake/original-proj-ai-style14/captures/s4-x86_64-20261121-021448/corpus.ndjson.gz"
+    ],
+    "expect": "PASS records 700 trajectories 0 refusals 0 frames 700"
+   }
+  ],
+  "negatives": {
+   "results": ".lake/original-proj-ai-style14/negatives/n2/results.json"
+  }
+ }
+}

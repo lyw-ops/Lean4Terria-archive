@@ -1,0 +1,41 @@
+{
+  "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_hammer_nested-j47r_zkn",
+  "ticks": 216,
+  "flags": {
+    "dedServ": false,
+    "gameMenu": false,
+    "netMode": 0,
+    "audioSupported": false,
+    "maxDustToDraw": 6000,
+    "soundVolume": 1,
+    "ambientVolume": 1,
+    "isSelectedApplication": true,
+    "dustStage": true,
+    "drawDustExecuted": false,
+    "sourceImage": "Terraria.exe",
+    "runtimeIdentity": "TerrariaServer",
+    "captureCameraProjection": true,
+    "sdlDummyNonGpuWindow": true
+  },
+  "events": {
+    "townAssets": 1,
+    "init": 1,
+    "snapshot": 1080,
+    "soundRequest": 9,
+    "soundReturn": 9,
+    "dustRequest": 19,
+    "dustReturn": 19,
+    "light": 629,
+    "lightEngine": 629,
+    "finish": 1
+  },
+  "dustCreated": 19,
+  "dustTypes": {
+    "7": 9,
+    "29": 10
+  },
+  "maxActive": 17,
+  "resolvedSounds": 0,
+  "digInstances": 0,
+  "complete": true
+}

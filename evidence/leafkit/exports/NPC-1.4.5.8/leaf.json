@@ -1,0 +1,31 @@
+{
+ "leaf": "export-defaults NPC",
+ "formal": [
+  "Generated.NPCDefaults"
+ ],
+ "sources": {
+  "Generated.NPCDefaults": "Generated/NPCDefaults.lean"
+ },
+ "driver": "Check.lean",
+ "probe": "DefaultsProbe.cs",
+ "projectPrefixes": [
+  "Generated"
+ ],
+ "captures": [
+  {
+   "name": "npc",
+   "args": [
+    "NPC"
+   ],
+   "timeout": 1800
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:npc-arm64}"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "mutants": [
+  {
+   "name": "net-scale-small-0.95",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "| -54 => some (223, 0.9)",
+   "new": "| -54 => some (223, 0.95)"
+  },
+  {
+   "name": "knockback-resist-unscaled",
+   "kind": "float arith",
+   "why": "textual edit of OriginalRainNpcs: float arith mistake",
+   "old": "b.knockBackResist * (2 - scale)",
+   "new": "b.knockBackResist * scale"
+  },
+  {
+   "name": "time-left-no-1.25",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "(Float.ofInt activeTime * 1.25)",
+   "new": "(Float.ofInt activeTime * 1.0)"
+  },
+  {
+   "name": "birth-anchor-off-by-one",
+   "kind": "boundary",
+   "why": "textual edit of OriginalRainNpcs: boundary mistake",
+   "old": "single (y - height)⟩",
+   "new": "single (y - height + 1)⟩"
+  },
+  {
+   "name": "rain-zombie-speed-1.0",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "def speedBase : Float32 := 1.05",
+   "new": "def speedBase : Float32 := 1.0"
+  },
+  {
+   "name": "zombie-groan-roll-missing",
+   "kind": "branch rng",
+   "why": "textual edit of OriginalRainNpcs: branch rng mistake",
+   "old": "if pursue then rng.next 1000 else (1, rng)",
+   "new": "if pursue then (1, rng) else (1, rng)"
+  },
+  {
+   "name": "fish-reset-inverted",
+   "kind": "branch flag",
+   "why": "textual edit of OriginalRainNpcs: branch flag mistake",
+   "old": "    canHitCenters grid n.center target.center\n",
+   "new": "    !canHitCenters grid n.center target.center\n"
+  },
+  {
+   "name": "fish-acceleration-0.06",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "let mut acc : Float32 := 0.05",
+   "new": "let mut acc : Float32 := 0.06"
+  },
+  {
+   "name": "fish-max-speed-2.5",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "let mut maxX : Float32 := 3",
+   "new": "let mut maxX : Float32 := 2.5"
+  },
+  {
+   "name": "fish-frame-5-ticks",
+   "kind": "boundary state",
+   "why": "textual edit of OriginalRainNpcs: boundary state mistake",
+   "old": "if n.frameCounter ≥ 6 then n := { n with frameY := n.frameY + 32",
+   "new": "if n.frameCounter ≥ 5 then n := { n with frameY := n.frameY + 32"
+  },
+  {
+   "name": "fish-rotation-0.25",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "rotation := n.velocity.y * 0.2 }",
+   "new": "rotation := n.velocity.y * 0.25 }"
+  },
+  {
+   "name": "fish-gravity-applied",
+   "kind": "order state",
+   "why": "textual edit of OriginalRainNpcs: order state mistake",
+   "old": "    let n := move world.grid true gravity n\n",
+   "new": "    let n := move world.grid true gravity { n with velocity.y := n.velocity.y + gravity }\n"
+  },
+  {
+   "name": "umbrella-hop-5.5",
+   "kind": "float constant",
+   "why": "textual edit of OriginalRainNpcs: float constant mistake",
+   "old": "n := { n with velocity.y := -6, velocity.x",
+   "new": "n := { n with velocity.y := -5.5, velocity.x"
+  },
+  {
+   "name": "umbrella-frame-height-48",
+   "kind": "constant",
+   "why": "textual edit of OriginalRainNpcs: constant mistake",
+   "old": "let w := { world with frameHeight := 60, frameCount := 2 }",
+   "new": "let w := { world with frameHeight := 48, frameCount := 2 }"
+  },
+  {
+   "name": "zombie-death-dust-40",
+   "kind": "constant",
+   "why": "textual edit of OriginalRainNpcs: constant mistake",
+   "old": "deadCount := 50, deadSpeed := fun d => ⟨2.5",
+   "new": "deadCount := 40, deadSpeed := fun d => ⟨2.5"
+  },
+  {
+   "name": "zombie-gore-offset-32",
+   "kind": "constant",
+   "why": "textual edit of OriginalRainNpcs: constant mistake",
+   "old": "(311, 34, true), (311, 34, true)",
+   "new": "(311, 32, true), (311, 32, true)"
+  },
+  {
+   "name": "fish-hit-dust-factor-100",
+   "kind": "constant",
+   "why": "textual edit of OriginalRainNpcs: constant mistake",
+   "old": "factor := 20",
+   "new": "factor := 100"
+  },
+  {
+   "name": "umbrella-dust-type-5",
+   "kind": "constant",
+   "why": "textual edit of OriginalRainNpcs: constant mistake",
+   "old": "dust := 4, alpha := 100",
+   "new": "dust := 5, alpha := 100"
+  },
+  {
+   "name": "live-dust-floor",
+   "kind": "float rounding",
+   "why": "textual edit of OriginalRainNpcs: float rounding mistake",
+   "old": ".ceil.toUInt64.toNat",
+   "new": ".floor.toUInt64.toNat"
+  },
+  {
+   "name": "gore-scale-ignored",
+   "kind": "branch float",
+   "why": "textual edit of OriginalRainNpcs: branch float mistake",
+   "old": "(if scaled then n.scale else 1)",
+   "new": "1"
+  },
+  {
+   "name": "gore-up-range-30",
+   "kind": "boundary rng",
+   "why": "textual edit of OriginalRainNpcs: boundary rng mistake",
+   "old": "let (up, random) := random.next 10 31",
+   "new": "let (up, random) := random.next 10 30"
+  },
+  {
+   "name": "rain-armor-1-in-25",
+   "kind": "constant rng",
+   "why": "textual edit of OriginalRainNpcs: constant rng mistake",
+   "old": "out.random.next 0 20",
+   "new": "out.random.next 0 25"
+  },
+  {
+   "name": "glowstick-max-3",
+   "kind": "boundary constant",
+   "why": "textual edit of OriginalRainNpcs: boundary constant mistake",
+   "old": "    out := (common env position 282 1 1 4 out).2\n  | .flyingFish",
+   "new": "    out := (common env position 282 1 1 3 out).2\n  | .flyingFish"
+  },
+  {
+   "name": "fish-4021-missing",
+   "kind": "branch table",
+   "why": "textual edit of OriginalRainNpcs: branch table mistake",
+   "old": "    out := (common env position 4021 50 1 1 out).2\n",
+   "new": ""
+  },
+  {
+   "name": "gel-even-with-umbrella",
+   "kind": "branch flag",
+   "why": "textual edit of OriginalRainNpcs: branch flag mistake",
+   "old": "    if !umbrella then out := (common",
+   "new": "    out := (common"
+  },
+  {
+   "name": "contact-damage-plus-one",
+   "kind": "arith",
+   "why": "textual edit of OriginalRainNpcs: arith mistake",
+   "old": "npc.toCombatNpc npc.body.damage body",
+   "new": "npc.toCombatNpc (npc.body.damage + 1) body"
+  }
+ ]
+}

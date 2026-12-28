@@ -1,0 +1,22 @@
+{
+  "status": "RELEASED_STAGE_1",
+  "formalSources": {
+    "Lean4Terria/OriginalForestClock.lean": "b82bef5cd51b081b7e71728194aa9611e82b2dc00304f2e3d86e9dad00969e98",
+    "Lean4Terria/OriginalSlimeRain.lean": "32057b6f9732e3253730f19ec6ef7ffc07db60c70a7631c7248104defc4f8c50",
+    "Lean4Terria/OriginalWorldWeather.lean": "19377fc67cbffcde3e1fba0aa2fe9a2922a5fb4f8b6919c7133a647d7586f896"
+  },
+  "evidence": {
+    "build-stage-release/receipt.json": "163a750b97b1cdb09ce4d5dc52ebfda95a925f21eb90d50b95b4c9b2ecca91ed",
+    "capture-vr3xidrq/native.json": "ccbb15a6cab4dfd6e3229b60b9591bfd85e14b75536718fa5c04eb31656fc97c",
+    "capture-o6s51wa7/native.json": "7b11b3c12def25085edd7548e73c1becd9d38aeaf401b550fe96bb9e0743c693",
+    "capture-nhtiuaxz/native.json": "fd1f7742873648470ea1b706483c484508e5374f59071c2c9ccf59529d5897dc",
+    "negative-controls/results-after-native-blindspot-closure.json": "656c5bbf5074e3e43e42a19c884895d3388cdcd402c4a43002aae87b7f93945d",
+    "INTERFACE.md": "c01b1f75f8142f90b4ee2070e445a310976780f21d1edba4d900aed8e3413861",
+    "REPORT.md": "94057408e0d7a1d01d9cfad85bd110b37d0953c767083bb07199ec7176e852a6"
+  },
+  "acceptedNativeCalls": 15942,
+  "continuousCalls": 8384,
+  "compiledRuntimeNegatives": 15,
+  "callerIntegrated": false,
+  "completeGame": false
+}

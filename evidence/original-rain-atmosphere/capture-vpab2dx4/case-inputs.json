@@ -1,0 +1,5908 @@
+[
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "air",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "wall",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "solid",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "half",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "slope",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "actuated",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "platform",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 42,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": 1147,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 0.5,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 0,
+    "playerVY": 0,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": 5,
+    "playerVY": -10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": -0.8
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0
+  },
+  {
+    "action": "MakeRain",
+    "terrain": "mixed",
+    "seed": -17,
+    "alpha": 1,
+    "playerVX": -5,
+    "playerVY": 10,
+    "current": 0.8
+  },
+  {
+    "action": "MakeRain",
+    "net": 2
+  },
+  {
+    "action": "MakeRain",
+    "net": 1
+  },
+  {
+    "action": "MakeRain",
+    "menu": true
+  },
+  {
+    "action": "MakeRain",
+    "paused": true
+  },
+  {
+    "action": "MakeRain",
+    "zoneRain": false
+  },
+  {
+    "action": "MakeRain",
+    "shimmer": 0.1
+  },
+  {
+    "action": "MakeRain",
+    "bossCached": true
+  },
+  {
+    "action": "MakeRain",
+    "moonlord": 1
+  },
+  {
+    "action": "MakeRain",
+    "invasion": 1
+  },
+  {
+    "action": "MakeRain",
+    "snowMoon": true
+  },
+  {
+    "action": "MakeRain",
+    "pumpkinMoon": true
+  },
+  {
+    "action": "MakeRain",
+    "dd2": true
+  },
+  {
+    "action": "MakeRain",
+    "selected": false
+  },
+  {
+    "action": "MakeRain",
+    "selected": false,
+    "playUnfocused": true
+  },
+  {
+    "action": "MakeRain",
+    "alpha": 0
+  },
+  {
+    "action": "MakeRain",
+    "activeCount": 750
+  },
+  {
+    "action": "MakeRain",
+    "activeCount": 749
+  },
+  {
+    "action": "MakeRain",
+    "remix": true,
+    "terrain": "wall"
+  }
+]

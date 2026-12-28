@@ -1,0 +1,62 @@
+{
+ "_comment": "leafkit verify adapter for OriginalBowUse v2 revision 2 (RELEASE.json written by original-bow-use/release_v2_rev2.py). Replays use the v2 builds rel-bow (silent corpora) and rel-audio (audible corpora) in original-bow-arrow-audio; the 29 controls come from controls/v2/results.json (index of run r1 use-sound mutants + run g1 v1 mutants on the v2 source). The v1 adapter is kept as original-bow-use/adapter-v1.json.bak.",
+ "formal": [
+  "Lean4Terria/OriginalBowUse.lean"
+ ],
+ "module": "Lean4Terria.OriginalBowUse",
+ "driver": ".lake/original-bow-arrow-audio/ReplayAudio.lean",
+ "tier": "float",
+ "arches": ["arm64", "x86_64"],
+ "manifests": [
+  "RELEASE.json"
+ ],
+ "receipts": [
+  ".lake/original-bow-arrow-audio/builds/rel-bow/receipt.json",
+  ".lake/original-bow-arrow-audio/builds/rel-audio/receipt.json"
+ ],
+ "sums": [],
+ "replay": [
+  {
+   "name": "silent-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-bow/replay",
+   "args": [".lake/original-bow-use/mono-arm64-2yowc7nq/native.json"],
+   "expectRelease": "runs.silent-arm64.stdoutTail"
+  },
+  {
+   "name": "silent-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-bow/replay",
+   "args": [".lake/original-bow-use/mono-x86_64-_4dijmjp/native.json"],
+   "expectRelease": "runs.silent-x86_64.stdoutTail"
+  },
+  {
+   "name": "audio-arm64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "args": [".lake/original-bow-arrow-audio/mono-arm64-scuukt3i/native.json"],
+   "expectRelease": "runs.audio-arm64.stdoutTail"
+  },
+  {
+   "name": "audio-x86_64",
+   "exe": ".lake/original-bow-arrow-audio/builds/rel-audio/replay",
+   "args": [".lake/original-bow-arrow-audio/mono-x86_64-uhaapfv9/native.json"],
+   "expectRelease": "runs.audio-x86_64.stdoutTail"
+  }
+ ],
+ "negatives": {
+  "results": "controls/v2/results.json",
+  "exe": "{exe}",
+  "exeSha": "executableSha256",
+  "mutantSource": "{src}",
+  "argsList": [
+   [".lake/original-bow-use/mono-arm64-2yowc7nq/native.json"],
+   [".lake/original-bow-arrow-audio/mono-arm64-scuukt3i/native.json"]
+  ],
+  "driver": ".lake/original-bow-arrow-audio/ReplayAudio.lean",
+  "module": "Lean4Terria.OriginalBowUse",
+  "timeout": 900,
+  "equivalent": {},
+  "claims": {
+   "total": 29,
+   "DETECTED": 29
+  }
+ }
+}

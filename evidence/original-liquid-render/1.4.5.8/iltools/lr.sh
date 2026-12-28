@@ -1,0 +1,2 @@
+#!/bin/bash
+python3 raw.py $1 $2 ../probe/il/${3:-LR.InternalPrepareDraw}.il | sed 's/Terraria.GameContent.Liquid.LiquidRenderer::/LR./g; s/Terraria.GameContent.Liquid.LiquidRenderer\/LiquidCache::/LC./g; s/LiquidCache::/LC./g; s/LiquidDrawCache::/LDC./g; s/Terraria.Tile::/T./g; s/Microsoft.Xna.Framework.//g; s/ldloca.s /la/g; s/ldloc.s /l/g; s/stloc.s /s/g; s/ldarg.0/a0/g; s/ldfld /f /g; s/stfld /sf /g; s/ldc.i4 /i /g; s/ldc.r4 /r /g'

@@ -1,0 +1,10 @@
+LAYERS = ["Weapons - Melee", "Weapons - Ranged", "Weapons - Magic", "Weapons - Minions", "Weapons - Assorted", "Weapons - Ammo",
+          "Tools - Picksaws", "Tools - Hamaxes", "Tools - Pickaxes", "Tools - Axes", "Tools - Hammers", "Tools - Terraforming",
+          "Tools - Fishing", "Tools - Golf", "Tools - Instruments", "Tools - Keys", "Tools - Kites", "Weapons - Ammo Leftovers",
+          "Tools - Misc", "Armor - Combat", "Armor - Vanity", "Armor - Accessories", "Equip - Grapple", "Equip - Mount",
+          "Equip - Cart", "Equip - Light Pet", "Equip - Vanity Pet", "Potions - Dyes", "Potions - Hair Dyes", "Potions - Life",
+          "Potions - Just The Mushroom", "Potions - Mana", "Potions - Elixirs", "Potions - Buffs", "Potions - Food",
+          "Misc - Importants", "Misc - Painting", "Misc - Wiring", "Misc - Materials", "Misc - Just The Glowing Mushroom",
+          "Misc - Ropes", "Misc - Herbs And Seeds", "Misc - Acorns", "Misc - Gems", "Misc - Boss Bags", "Misc - Critters",
+          "Misc - Extractinator", "Last - Materials", "Last - Tiles (Frame Important)", "Last - Tiles (Common), Walls",
+          "Last - Not Trash", "Last - Trash"]

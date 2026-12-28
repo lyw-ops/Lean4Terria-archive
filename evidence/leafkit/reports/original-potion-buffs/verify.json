@@ -1,0 +1,229 @@
+{
+ "leaf": ".lake/original-potion-buffs",
+ "time": "2026-11-20T02:15:11",
+ "format": "legacy",
+ "defects": [],
+ "notes": [
+  "13 legacy hash key(s) could not be mapped to a file (heuristic binding; add 'bind' to the adapter): .lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libInit.a, .lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLake.a, .lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLean.a, .lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLeanChecker.a",
+  "no leafkit adapter; replay/controls not re-run: .lake/leafkit/legacy/original-potion-buffs.json",
+  "scan comment-marker: 2 (e.g. Lean4Terria/OriginalPotionBuffs.lean:36: Not modelled (explicit `OutOfScope` or documented caller duties): multiplayer, )",
+  "scan constant-provider: 1 (e.g. Lean4Terria/OriginalPotionBuffs.lean:104: buffImmune : Nat → Bool := fun _ => false)",
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalPotionBuffs.lean:306: | _ => none)"
+ ],
+ "reject": [],
+ "hashes": {
+  "checked": 44,
+  "unbound": 205,
+  "summary": {
+   "dependency/ok": 23,
+   "evidence/missing": 13,
+   "evidence/ok": 7,
+   "formal/ok": 1
+  },
+  "problems": [
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libInit.a",
+    "path": ".lake/original-potion-buffs/libInit.a",
+    "expected": "18cc06ad98453e8ddc24cedc295fbc08c34801bb984d2ca04556fadfb6a2ef5a",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLake.a",
+    "path": ".lake/original-potion-buffs/libLake.a",
+    "expected": "69bae76ef13d342516b4cbb2d097bd4b099fa0f37bab951d50754ba650185b1b",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLean.a",
+    "path": ".lake/original-potion-buffs/libLean.a",
+    "expected": "ddca62d405333b3d9282c26032fd2332f474dd98772b158c6e9159c515b926a3",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLeanChecker.a",
+    "path": ".lake/original-potion-buffs/libLeanChecker.a",
+    "expected": "b7698fd33dbbaa52ba9614094589564ded1f855ef7e1892fccd672fa20402d8c",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLeanExport.a",
+    "path": ".lake/original-potion-buffs/libLeanExport.a",
+    "expected": "ee418767f442e58d0759ce2f0c7677e886ebf4ae3f7e25b89239e2c0c9178a28",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLeanIR.a",
+    "path": ".lake/original-potion-buffs/libLeanIR.a",
+    "expected": "7e81c8e7929adbb61d05273c7d01b20c69219001917f66d3b5aa7f98dfc7eb3a",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libLeanc.a",
+    "path": ".lake/original-potion-buffs/libLeanc.a",
+    "expected": "722c7c0888dcf32f0e2f955a1a62389b142915f227e91c5b1e37373de234359c",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libStd.a",
+    "path": ".lake/original-potion-buffs/libStd.a",
+    "expected": "0a76508d3a4c1fe88cf9e8e78a346499def0f5e691304b7d49a33d1d68b9f831",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libinitialize_minimal.a",
+    "path": ".lake/original-potion-buffs/libinitialize_minimal.a",
+    "expected": "92270ea8a5fb4818bc2988d2fdbf77c817e76750ac526cdf71aae0673b5aa120",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libleancpp.a",
+    "path": ".lake/original-potion-buffs/libleancpp.a",
+    "expected": "a9e64edef2ebd80d214645d2a0e2d54d39c2612663d5a81689284e1dfb8b48a7",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libleanmanifest.a",
+    "path": ".lake/original-potion-buffs/libleanmanifest.a",
+    "expected": "a0eb212bca3fd51a5ca2f7af1396c0e55935b1746930b991118dc9567036e9ef",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libleanrt.a",
+    "path": ".lake/original-potion-buffs/libleanrt.a",
+    "expected": "d739f77f95a57a9634778465699af38d11f46c0ad09c4f2310f7c5f639591f01",
+    "category": "evidence",
+    "status": "missing"
+   },
+   {
+    "where": ".lake/original-potion-buffs/build-r8/receipt.json.toolchainLibSha256.libmimalloc_paranoid.a",
+    "path": ".lake/original-potion-buffs/libmimalloc_paranoid.a",
+    "expected": "cbf112a267eb239c0b7749496606b53c7d2d29973ad7fdcbe948daa51376fa3f",
+    "category": "evidence",
+    "status": "missing"
+   }
+  ],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.originalExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.evidenceBuild.receiptSha256",
+    "sha256": "f8f1f8ec9bb8d89624ca54a58130c7ec788177b100210bf0aa0e8aa36ab9e431"
+   },
+   {
+    "json": "RELEASE.json.evidenceBuild.executableSha256",
+    "sha256": "14c146fd9078c9b2a98a4c663118f574e0810c7e334800d1d4b172ec5b0a7a88"
+   },
+   {
+    "json": "RELEASE.json.evidenceBuild.sameExecutableAs.build-r8.receiptSha256",
+    "sha256": "2391613c421826280723f112a71141c1fb1e0c4f8eca581163e29cd14850abcf"
+   },
+   {
+    "json": "RELEASE.json.evidenceBuild.sameExecutableAs.build-r8.executableSha256",
+    "sha256": "14c146fd9078c9b2a98a4c663118f574e0810c7e334800d1d4b172ec5b0a7a88"
+   },
+   {
+    "json": "RELEASE.json.replaySha256",
+    "sha256": "13371f3ae1f81932b8835de7095f60849994b26cee816618744fed95cb9f9aea"
+   },
+   {
+    "json": "RELEASE.json.probeSha256",
+    "sha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f"
+   },
+   {
+    "json": "RELEASE.json.captureSha256",
+    "sha256": "dd3a7d31bee26d07707fba5b8ca7d8fe1fd80919ff2c3e33617294beb1f39497"
+   },
+   {
+    "json": "RELEASE.json.buildScriptSha256",
+    "sha256": "3f4db08bb965ccd418037979f3f3208f4fac2ee968dca5cafb1fe29d7118ec7b"
+   },
+   {
+    "json": "RELEASE.json.negativesScriptSha256",
+    "sha256": "0064689dbfdc5d5b7f2da50b3fa5ae7637a38511291682cff207128bc8001c3e"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-arm64-ysjavfb4.corpusSha256",
+    "sha256": "11037ae87253a138fb015f571f7e86d3c80238ab8df71b4e51d4910990166252"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-arm64-ysjavfb4.probeSourceSha256",
+    "sha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-arm64-ysjavfb4.runtimeconfigRecordSha256",
+    "sha256": "72aed9046ce83e050f4f0603879366d2ad9bb6a0d7d6ef9517a7065417366fc9"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-x86_64-ynjds4ni.corpusSha256",
+    "sha256": "11037ae87253a138fb015f571f7e86d3c80238ab8df71b4e51d4910990166252"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-x86_64-ynjds4ni.probeSourceSha256",
+    "sha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-x86_64-ynjds4ni.runtimeconfigRecordSha256",
+    "sha256": "8d962736dfd0bb21cd040825246736524d77d0f66a5d15285d4cc5a04de3ac83"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-arm64-540wvhk2.corpusSha256",
+    "sha256": "1d63aad0e6690abaa52b5f88f45387fed27f982aabe6a86ebf6718730537528a"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-arm64-540wvhk2.probeSourceSha256",
+    "sha256": "c0e7abebff7698cd10550e7b16d960b2c6b5378abf44da235068b6069ff6797f"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-arm64-540wvhk2.runtimeconfigRecordSha256",
+    "sha256": "f631e991daa1d06d54f8bdf3fcaf40563a8557722c89f0a847edd975462d6e2c"
+   },
+   {
+    "json": "RELEASE.json.corpora.mono-x86_64-ffh_j99b.corpusSha256",
+    "sha256": "1d63aad0e6690abaa52b5f88f45387fed27f982aabe6a86ebf6718730537528a"
+   }
+  ]
+ },
+ "replay": [],
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalPotionBuffs.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalPotionBuffs.lean:36: Not modelled (explicit `OutOfScope` or documented caller duties): multiplayer, expert difficulty scaling, mounts,",
+     "Lean4Terria/OriginalPotionBuffs.lean:44: - Why a request is not modelled by this leaf."
+    ]
+   },
+   "constant-provider": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalPotionBuffs.lean:104: buffImmune : Nat → Bool := fun _ => false"
+    ]
+   },
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalPotionBuffs.lean:306: | _ => none"
+    ]
+   }
+  }
+ },
+ "verdict": "INCOMPLETE",
+ "seconds": 0
+}

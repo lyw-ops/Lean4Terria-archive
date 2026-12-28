@@ -1,0 +1,5 @@
+2f998600e2c317dbe1231bab8882ebc2f76734aaf54480b1b0d72f40533fb712  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalSession.lean
+6f28f7a109d86f4cf983b697f3b629bfa8a3b860827bde3262a77eb3c3d13fc5  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/integration/with-held-item-light/OriginalSession.lean
+d93ca7cf38fedd7341ce0865dd492dad1e2440d12d117d49e59cf05cb61dc01f  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalHeldItemLight.lean
+7a028f55e9928ea5e174d0d57f9e7bdd6f3795b42e2f71d72bb2d523e93e9875  ~/Documents/ChatGPT/Lean4Terria/.lake/client-caller-integration/Replay.lean
+18469ed36d02832fdceac0d56bddb645dc817d4429f316b54639952fea2b516c  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/integration/with-held-item-light/client-replay

@@ -1,0 +1,77 @@
+{
+ "leaf": "worldgen-pass:DunesOceanSand",
+ "family": "worldgen-pass",
+ "familyArg": "DunesOceanSand",
+ "tier": "float",
+ "formal": [
+  "Lean4Terria.OriginalWorldGenDunesOceanSand"
+ ],
+ "sources": {
+  "Lean4Terria.OriginalWorldGenDunesOceanSand": "../../Lean4Terria/OriginalWorldGenDunesOceanSand.lean"
+ },
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [
+  {
+   "name": "main",
+   "cases": "cases.ndjson",
+   "timeout": 7200
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:main-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:main-x86_64}"
+   ]
+  }
+ ],
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {
+  "ocean-scale-const": {
+   "why": "in Ocean Sand pass i == 1 the extended width V2 (the only user of maxTilesX/4200) is overwritten by the second Next(35,90) draw and the pass then continues to the next i, so the value never reaches a tile or GenVars; the draw count is unchanged",
+   "check": "grep -q 'else if i == 1 then' ~/Lean4Terria/Lean4Terria/OriginalWorldGenDunesOceanSand.lean"
+  },
+  "ocean-width-bound": {
+   "why": "the first Next(35,90) of each Ocean Sand iteration only feeds V3 = V1 - V2, which is overwritten in every reachable branch (i == 0: 0, i == 2: rightBeachStart, i == 1: skipped); the upper bound changes the drawn value but not the number of draws",
+   "check": "grep -q 'v3 := e.rightBeachStart' ~/Lean4Terria/Lean4Terria/OriginalWorldGenDunesOceanSand.lean"
+  }
+ },
+ "holes": {
+  "surface-margin": "SurfaceMap width 40 vs 41: the extra column is never indexed by any native run (hills reach at most 14 tiles outside the dune rectangle); an index beyond the map would be an IndexOutOfRange natively and a Fault in Lean, but the original never does it for these seeds. Also the TileID.Sets.Clouds branch of FromArea is never taken: Terrain-stage worlds contain no cloud tiles."
+ },
+ "scanAllow": {},
+ "originalMethods": [
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_1 (0x0600401c, pass 001 Dunes)",
+  "Terraria.WorldGen/<>c.<AddPasses>b__285_2 (0x0600401d, pass 002 Ocean Sand)",
+  "DunesBiome.Place/PlaceSingle/PlaceHill/PlaceCurvedLine, DunesDescription.CreateFromPlacement, SurfaceMap.FromArea, StructureMap.AddStructure, WorldGenRange.GetRandom/ScaleValue, WorldGen.RandomWorldPoint"
+ ],
+ "types": [],
+ "typesFrom": null,
+ "scope": "ordinary Classic world generation passes 001 Dunes and 002 Ocean Sand on small (4200x1200) and medium (6400x1800) worlds; flags drunk, surfaceIsDesert, noSurface, dualDungeons, skyblock; whole-map tile/wall/liquid bits, GenVars Pyr arrays, structure list and RNG state after each pass",
+ "limits": [
+  "SetupDungeonGenVarVariables is a callee: only its genRand draw count (measured natively, 4 per call) is replayed; no tile effect",
+  "(int)NaN of PlaceCurvedLine edge columns is CPU dependent (arm64 0, x86_64 int.MinValue): the probe measures it as Env.nanToInt; the two corpora differ in those edge tiles",
+  "input of pass 001 is the native Terrain snapshot, input of pass 002 the native Dunes snapshot (the closure criterion), not a Lean-generated world",
+  "large worlds (8400x2400) and remix/getGood/notTheBees seeds are not covered; TileID.Sets.Clouds is all-false in Terrain-stage worlds"
+ ],
+ "evidence": [
+  "gen_cases.py",
+  "cases.ndjson",
+  "ProbeLeaf.cs",
+  "make_probe.py",
+  "../leafkit/templates/WorldGenPass.cs"
+ ],
+ "generated": {
+  "by": "leafkit new",
+  "time": "2026-11-20T22:17:34"
+ }
+}

@@ -1,0 +1,494 @@
+{
+ "leaf": ".lake/original-zombie-variants",
+ "time": "2026-11-21T00:18:48",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalZombieVariants.lean:17: restated here unchanged. The differences come from the original IL:)",
+  "scan Float64: 5 (e.g. Lean4Terria/OriginalZombieVariants.lean:236: let damage := (Float.ofInt n.defDamage * 1.5).toInt64.toInt)",
+  "scan catch-all-constant: 1 (e.g. Lean4Terria/OriginalZombieVariants.lean:460: | _ => none)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 516,
+  "unbound": 69,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-zombie-variants/builds/b4/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 43,
+   "evidence/archived": 184,
+   "evidence/ok": 282,
+   "formal/ok": 2,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "97f68ecd717905b2a9d0a9b8b69ff99c0ead4f041d8be9b13bc9d461fd5be103"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "70244b4bf08c65058025e2df9372c641743aa06c877e9671d104f9db8a6d651c"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "0e091c20fdc2454877ff6be07b5363647bd43e7137846648974bfe2b8db14845"
+   },
+   {
+    "json": "RELEASE.json.formalSources[1].oleanSha256",
+    "sha256": "1ef4ac13a65517b0fb339d2de22d9b232be0aaefbdf968c7f55ae9c35c80d09d"
+   },
+   {
+    "json": "RELEASE.json.formalSources[1].cSha256",
+    "sha256": "66c203806c3e4574efdb5436738cc12fa125497f64b7523ceed52f07f00ec616"
+   },
+   {
+    "json": "RELEASE.json.formalSources[1].objectSha256",
+    "sha256": "26d8de87ae02010a3e7ada5b331145146129de6e3c5f8ae05d97b9907b4bddcc"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "db72d9b57b2475ef4e5118bee8eb025ef257c0fa55b1c5a137b76998df3994e7"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "0544b324c03c966fa858ed1bc3ba95aa6a53811e1bbd1b57f2618be9e84b9b4c"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "33540c4a826e2d2910113602497292cb13bf74eb8b24ad289abed2756b268640"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/main-arm64-20261120-234949.corpusSha256",
+    "sha256": "f3ce54283cb1ef4e8c8a9390daeb0b8ba9741d09910f1df5091e3c7aaf7697fb"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/main-arm64-20261120-234949.probeSourceSha256",
+    "sha256": "3fdfcdada7aa4efd4fb2eb5af61380cb803ebd87230b94f7b900e642a4a9b4da"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/main-arm64-20261120-234949.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/extra-arm64-20261121-000947.corpusSha256",
+    "sha256": "cc4cfded2565b65bac4d83509e020ae3e9773b87405c6983ae4966ef6313f65e"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/extra-arm64-20261121-000947.probeSourceSha256",
+    "sha256": "3fdfcdada7aa4efd4fb2eb5af61380cb803ebd87230b94f7b900e642a4a9b4da"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/extra-arm64-20261121-000947.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/main-x86_64-20261120-235732.corpusSha256",
+    "sha256": "f3ce54283cb1ef4e8c8a9390daeb0b8ba9741d09910f1df5091e3c7aaf7697fb"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/main-x86_64-20261120-235732.probeSourceSha256",
+    "sha256": "3fdfcdada7aa4efd4fb2eb5af61380cb803ebd87230b94f7b900e642a4a9b4da"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/main-x86_64-20261120-235732.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/extra-x86_64-20261121-001015.corpusSha256",
+    "sha256": "cc4cfded2565b65bac4d83509e020ae3e9773b87405c6983ae4966ef6313f65e"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-zombie-variants/captures/extra-x86_64-20261121-001015.probeSourceSha256",
+    "sha256": "3fdfcdada7aa4efd4fb2eb5af61380cb803ebd87230b94f7b900e642a4a9b4da"
+   }
+  ]
+ },
+ "gc": [
+  {
+   "manifest": ".lake/original-zombie-variants/gc/GC-20261121-001829.json",
+   "archive": "2 chunk(s)",
+   "members": 786,
+   "archived": 184
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-zombie-variants/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS NewNPC births 1, frames 80, loot records 1152, scenarios 1, textures 1",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-zombie-variants/builds/b4/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS NewNPC births 1, frames 80, loot records 1152, scenarios 1, textures 1",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-zombie-variants/negatives/n2/results.json",
+  "total": 47,
+  "counts": {
+   "DETECTED": 47
+  },
+  "reruns": [
+   {
+    "name": "speed-186-unscaled",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-zombie-variants/gc-post/rebuild/gc-extract/negatives/n2/speed-186-unscaled/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 47: 186-flat frame 14: position Lean (1165292953, 1158905856) native (1165293158, 1158905856); input {\"events\":{\"120\":\"playerAway\"},\"frame",
+    "status": "SAME"
+   },
+   {
+    "name": "armed-frame-rows-shift",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-zombie-variants/gc-post/rebuild/gc-extract/negatives/n2/armed-frame-rows-shift/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 127: 430-flat frame 67: frame Lean (0, 136, 88, 68) native (0, 204, 88, 68); input {\"events\":{\"120\":\"playerAway\"},\"frames\":300,\"kind\":\"run",
+    "status": "SAME"
+   },
+   {
+    "name": "strike-loot-alive",
+    "recorded": "DETECTED",
+    "exe": ".lake/leafkit/reports/original-zombie-variants/gc-post/rebuild/gc-extract/negatives/n2/strike-loot-alive/build/replay",
+    "fromArchive": true,
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 239:  drop count Lean 1 native 0; input {\"crit\":false,\"dir\":-1,\"dmg\":0,\"kind\":\"strike\",\"net\":3,\"seed\":0}",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 3,
+  "mutantKinds": [
+   [
+    "speed-186-unscaled",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "speed-187-unscaled",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "speed-188-as-186",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "speed-189-unscaled",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "armed-groans",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "armed-knocks-doors",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "armed-jump-resets-ai",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "armed-air-resets-ai",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "armed-walk-factor",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "lunge-range-42",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "lunge-ignores-canhit",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "lunge-ignores-dead",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "lunge-start-anytime",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "lunge-start-airborne",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "lunge-start-damping",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "lunge-damage-rounded",
+    "rounding",
+    "DETECTED"
+   ],
+   [
+    "lunge-no-ai3",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "lunge-damping-095",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "lunge-stop-threshold",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "lunge-length-15",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "lunge-no-air-reset",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "lunge-no-day-reset",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "armed-frame-row-boundary",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "armed-frame-rows-shift",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "walk-frame-boundary",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "walk-acceleration",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "spawn-integer-half",
+    "rounding",
+    "DETECTED"
+   ],
+   [
+    "door-knock-50",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "armed-frame-walker-height",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "table-189-defense",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "gore-186-second-always",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "gore-alive-432-also",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "slime-alive-433",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "slime-dust-height",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "slime-dust-alpha",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "dead-dust-speed",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "dust-count-floor",
+    "float rounding",
+    "DETECTED"
+   ],
+   [
+    "gore-scale-always-npc",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "gore-head-last",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "loot-arrow-amount",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "loot-rare-500",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "loot-staff-before-gel",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "loot-hat-pick-two",
+    "callee rng",
+    "DETECTED"
+   ],
+   [
+    "loot-lens-always",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "strike-no-write-back",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "strike-death-stays-active",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "strike-loot-alive",
+    "branch",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalZombieVariants.lean",
+   "Lean4Terria/OriginalZombieVariants/Tables.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalZombieVariants.lean:17: restated here unchanged. The differences come from the original IL:"
+    ]
+   },
+   "Float64": {
+    "count": 5,
+    "first": [
+     "Lean4Terria/OriginalZombieVariants.lean:236: let damage := (Float.ofInt n.defDamage * 1.5).toInt64.toInt",
+     "Lean4Terria/OriginalZombieVariants.lean:487: (direction : Int) (dealt : Float) (random : UnifiedRandom)",
+     "Lean4Terria/OriginalZombieVariants.lean:494: let count := if dead then 50 else ((dealt / Float.ofInt n.lifeMax * 100).ceil).toUInt64.toNat",
+     "Lean4Terria/OriginalZombieVariants.lean:516: out := slimeDust out ((dealt / Float.ofInt n.lifeMax * 200).ceil.toUInt64.toNat)",
+     "Lean4Terria/OriginalZombieVariants.lean:619: let effects := hitEffects grid pool goreOccupied enemy hitDirection (Float.ofInt dealt) random"
+    ]
+   },
+   "catch-all-constant": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalZombieVariants.lean:460: | _ => none"
+    ]
+   }
+  },
+  "allowed": 0
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 47,
+  "categories": {
+   "boundary": 4,
+   "branch": 4,
+   "callee": 1,
+   "constant": 18,
+   "flag": 13,
+   "float": 3,
+   "order": 2,
+   "state": 2
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 43
+}

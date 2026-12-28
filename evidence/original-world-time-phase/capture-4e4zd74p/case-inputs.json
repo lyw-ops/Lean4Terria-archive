@@ -1,0 +1,118 @@
+{
+  "fullGrid": true,
+  "traces": [
+    {
+      "name": "eye_actor",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": false,
+        "time": 4859,
+        "spawnEye": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "twins_actor",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": false,
+        "time": 4859,
+        "spawnHardBoss": 2,
+        "hard": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "deer_actor",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": false,
+        "time": 16199,
+        "rain": true,
+        "snow": true,
+        "deerDown": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "meteor_ambience",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": false,
+        "time": 14998,
+        "spawnMeteor": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "meteor_drop_empty",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": false,
+        "time": 16200,
+        "spawnMeteor": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "meteor_shower_lowtiles",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": false,
+        "time": 16200,
+        "spawnMeteor": true,
+        "low": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "oldman_census",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": true,
+        "time": 1000,
+        "check": 7199
+      },
+      "steps": 5
+    },
+    {
+      "name": "home_census",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "defense": 12,
+        "day": true,
+        "time": 1000,
+        "check": 7199,
+        "townTypes": [
+          22,
+          37
+        ],
+        "homeless": false
+      },
+      "steps": 5
+    }
+  ]
+}

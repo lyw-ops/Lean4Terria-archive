@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/coin-spin-frame-full/src.lean	2026-11-18 03:00:51
+@@ -156,7 +156,7 @@
+         if e.jumpAnimFrame == 0 then e := { e with jumpAnimFrame := jumpAnimKeys.size - 1 }
+     let mut st : CoinDrawState := {
+       stackTextScale := textAnimKeys[e.textAnimFrame]!, coinYOffset := jumpAnimKeys[e.jumpAnimFrame]! * jumpScale,
+-      coinAnimFrame := e.spinAnimFrame / 2, fadeItem := e.fadeItemType, fadeScale := 1 }
++      coinAnimFrame := e.spinAnimFrame % 8, fadeItem := e.fadeItemType, fadeScale := 1 }
+     let fading := !(e.textAnimFrame > 0 || e.jumpAnimFrame ≥ jumpApex || e.jumpAnimFrame ≥ fadeAnimKeys.size)
+     if e.fadeItemType != 0 then
+       let o := if fading then fadeAnimKeys[e.jumpAnimFrame]! else 1

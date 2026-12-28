@@ -1,0 +1,668 @@
+{
+ "mutants": [
+  {
+   "name": "bounce-x-factor",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float state",
+   "why": "wall bounce keeps half speed positive",
+   "old": "    let mut vx := n.oldVelocity.x * -0.5\n",
+   "new": "    let mut vx := n.oldVelocity.x * 0.5\n"
+  },
+  {
+   "name": "bounce-x-min",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary float",
+   "why": "wall bounce minimum 1",
+   "old": "    if n.direction == -1 && vx > 0 && vx < 2 then vx := 2\n",
+   "new": "    if n.direction == -1 && vx > 0 && vx < 1 then vx := 1\n"
+  },
+  {
+   "name": "bounce-y-min",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary float",
+   "why": "floor bounce minimum 0.5",
+   "old": "    if vy > 0 && vy < 1 then vy := 1\n",
+   "new": "    if vy > 0 && vy < 0.5 then vy := 0.5\n"
+  },
+  {
+   "name": "steer-once",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch float",
+   "why": "steering applied once",
+   "old": "  n := steer n\n  n := steer n\n",
+   "new": "  n := steer n\n"
+  },
+  {
+   "name": "steer-x-accel",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "horizontal accel 0.12",
+   "old": "    vx := vx - 0.1\n    if vx > 4 then vx := vx - 0.1",
+   "new": "    vx := vx - 0.12\n    if vx > 4 then vx := vx - 0.1"
+  },
+  {
+   "name": "steer-x-cap",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary float",
+   "why": "horizontal cap 3.5",
+   "old": "    if vx < -4 then vx := -4\n",
+   "new": "    if vx < -3.5 then vx := -3.5\n"
+  },
+  {
+   "name": "steer-x-sign",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "arith float",
+   "why": "opposite drift subtracts",
+   "old": "    else if vx > 0 then vx := vx + 0.05\n",
+   "new": "    else if vx > 0 then vx := vx - 0.05\n"
+  },
+  {
+   "name": "steer-y-cap",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary float",
+   "why": "vertical cap 2",
+   "old": "    if vy > 1.5 then vy := 1.5\n",
+   "new": "    if vy > 2 then vy := 2\n"
+  },
+  {
+   "name": "steer-y-accel",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "vertical accel 0.05",
+   "old": "    vy := vy + 0.04\n",
+   "new": "    vy := vy + 0.05\n"
+  },
+  {
+   "name": "erratic-200",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "erratic after 100",
+   "old": "  if n.ai1 > 200 then\n",
+   "new": "  if n.ai1 > 100 then\n"
+  },
+  {
+   "name": "erratic-los-ignored",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary branch",
+   "why": "line of sight never resets",
+   "old": "    if !targetWet && canHit grid n.position n.width n.height p.position p.width p.height then\n      n := { n with ai1 := 0 }\n",
+   "new": ""
+  },
+  {
+   "name": "erratic-1000",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "reset after 500",
+   "old": "    if n.ai1 > 1000 then n := { n with ai1 := 0 }",
+   "new": "    if n.ai1 > 500 then n := { n with ai1 := 0 }"
+  },
+  {
+   "name": "erratic-y-step",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "erratic vertical 0.2",
+   "old": "      if n.velocity.y < 1.5 then n := { n with velocity.y := n.velocity.y + 0.1 }",
+   "new": "      if n.velocity.y < 1.5 then n := { n with velocity.y := n.velocity.y + 0.2 }"
+  },
+  {
+   "name": "erratic-x-window",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "erratic window 100",
+   "old": "    if n.ai2 < -150 || n.ai2 > 150 then",
+   "new": "    if n.ai2 < -100 || n.ai2 > 100 then"
+  },
+  {
+   "name": "erratic-wrap",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "ai2 wraps at 200",
+   "old": "    if n.ai2 > 300 then n := { n with ai2 := -300 }",
+   "new": "    if n.ai2 > 200 then n := { n with ai2 := -200 }"
+  },
+  {
+   "name": "frame-period-5",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "frame every 5 updates",
+   "old": "  if n.frameCounter ≥ 6 then n := { n with frameY := n.frameY + frameHeight, frameCounter := 0 }",
+   "new": "  if n.frameCounter ≥ 5 then n := { n with frameY := n.frameY + frameHeight, frameCounter := 0 }"
+  },
+  {
+   "name": "frame-all-five",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "all five frames cycle",
+   "old": "  if n.frameY ≥ frameHeight * (frameCount - 1) then n := { n with frameY := 0 }",
+   "new": "  if n.frameY ≥ frameHeight * frameCount then n := { n with frameY := 0 }"
+  },
+  {
+   "name": "rotation-0.08",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "rotation 0.08 vx",
+   "old": "  n := { n with rotation := n.velocity.x * 0.1, frameCounter := n.frameCounter + 1 }",
+   "new": "  n := { n with rotation := n.velocity.x * 0.08, frameCounter := n.frameCounter + 1 }"
+  },
+  {
+   "name": "platforms-solid",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "flag",
+   "why": "platforms block the bat",
+   "old": "  n := updateCollision world.grid gravity true n\n",
+   "new": "  n := updateCollision world.grid gravity false n\n"
+  },
+  {
+   "name": "no-small-x-clear",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch float",
+   "why": "small horizontal speed kept",
+   "old": "  if n.velocity.x.toFloat < 0.005 && n.velocity.x.toFloat > -0.005 then n := { n with velocity.x := 0 }\n  n := updateCollision world.grid gravity true n\n",
+   "new": "  n := updateCollision world.grid gravity true n\n"
+  },
+  {
+   "name": "stats-defense",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "defense 3",
+   "old": "life := 16, lifeMax := 16, damage := 13, defDamage := 13, defense := 2, defDefense := 2",
+   "new": "life := 16, lifeMax := 16, damage := 13, defDamage := 13, defense := 3, defDefense := 2"
+  },
+  {
+   "name": "stats-width",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "width 24",
+   "old": "  let w : Nat := 22\n",
+   "new": "  let w : Nat := 24\n"
+  },
+  {
+   "name": "hit-dust-30",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "alive dust factor 25",
+   "old": "    while Float.ofNat i < dealt / Float.ofInt n.lifeMax * 30 do",
+   "new": "    while Float.ofNat i < dealt / Float.ofInt n.lifeMax * 25 do"
+  },
+  {
+   "name": "hit-dust-speed",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "alive dust speed -2",
+   "old": "      let (pool, particle, random) := out.pool.create (request ⟨single direction, -1⟩) out.random",
+   "new": "      let (pool, particle, random) := out.pool.create (request ⟨single direction, -2⟩) out.random"
+  },
+  {
+   "name": "death-dust-14",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "death dust 14",
+   "old": "  for _ in [:15] do\n",
+   "new": "  for _ in [:14] do\n"
+  },
+  {
+   "name": "death-gore-type",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "death gore 83",
+   "old": "newGore grid out.goreOccupied 82 n.position",
+   "new": "newGore grid out.goreOccupied 83 n.position"
+  },
+  {
+   "name": "gore-yx-order",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "callee order",
+   "why": "gore draws x before y",
+   "old": "  let (up, random) := random.next 10 31\n  let (side, random) := random.next (-20) 21\n",
+   "new": "  let (side, random) := random.next (-20) 21\n  let (up, random) := random.next 10 31\n"
+  },
+  {
+   "name": "loot-depth-meter-90",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "depth meter 1/90",
+   "old": "commonDrop env position 18 100",
+   "new": "commonDrop env position 18 90"
+  },
+  {
+   "name": "loot-order",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "order",
+   "why": "depth meter before chain knife",
+   "old": "  out := commonDrop env position 1325 250 #[36, 37, 38, 53, 54, 55, 39, 40, 56, 41, 57, 59, 60, 61] #[] out\n  out := commonDrop env position 18 100 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80] #[] out\n",
+   "new": "  out := commonDrop env position 18 100 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80] #[] out\n  out := commonDrop env position 1325 250 #[36, 37, 38, 53, 54, 55, 39, 40, 56, 41, 57, 59, 60, 61] #[] out\n"
+  },
+  {
+   "name": "loot-plain-roll",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "callee",
+   "why": "drop roll ignores luck",
+   "old": "  let (roll, loot) := OriginalCombat.Loot.rollLuck env.luck denominator loot\n",
+   "new": "  let (roll, loot) := OriginalCombat.Loot.rollLuck 0 denominator loot\n"
+  },
+  {
+   "name": "loot-no-amount-draw",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "arith branch callee",
+   "why": "no amount draw",
+   "old": "  let (amount, random) := loot.random.next low (high + 1)\n  let (prefixId, random) := naturalPrefix pool rejected random\n",
+   "new": "  let amount : Int := low\n  let (prefixId, random) := naturalPrefix pool rejected loot.random\n"
+  },
+  {
+   "name": "prefix-plain-1in3",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "callee",
+   "why": "plain prefix 1 in 3",
+   "old": "    let (plain, next) := random.next 0 4\n",
+   "new": "    let (plain, next) := random.next 0 3\n"
+  },
+  {
+   "name": "prefix-pool-short",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch callee",
+   "why": "depth meter pool without 80",
+   "old": "commonDrop env position 18 100 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80]",
+   "new": "commonDrop env position 18 100 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79]"
+  },
+  {
+   "name": "loot-5097-missing",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch",
+   "why": "no 5097 rule",
+   "old": "  out := commonDrop env position 5097 300\n    #[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 36, 37, 38, 53, 54, 55, 39, 40, 56, 41, 57,\n      42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 59, 60, 61, 81] #[] out\n",
+   "new": ""
+  },
+  {
+   "name": "canhit-centers",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "line of sight from positions",
+   "old": "    (⟨single (v.x.toInt32.toInt + (dx / 2 : Nat)), single (v.y.toInt32.toInt + (dy / 2 : Nat))⟩ : Vector)",
+   "new": "    (⟨single v.x.toInt32.toInt, single v.y.toInt32.toInt⟩ : Vector)"
+  },
+  {
+   "name": "g-stats-life",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "life 45",
+   "old": "life := 40, lifeMax := 40, damage := 24",
+   "new": "life := 45, lifeMax := 45, damage := 24"
+  },
+  {
+   "name": "g-stats-height",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "height 32",
+   "old": "  let h : Nat := 30\n",
+   "new": "  let h : Nat := 32\n"
+  },
+  {
+   "name": "g-kb-resist",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "knock-back resist 0.5",
+   "old": "Float32.ofBits 1058642330",
+   "new": "Float32.ofBits 1056964608"
+  },
+  {
+   "name": "g-nograv-kept",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch",
+   "why": "AI does not reset noGravity",
+   "old": "  let mut g := { g with noGravity := true, noTileCollide := false, dontTakeDamage := false }",
+   "new": "  let mut g := { g with noTileCollide := false, dontTakeDamage := false }"
+  },
+  {
+   "name": "g-expert-roll-5",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "callee flag",
+   "why": "expert curl 1 in 5",
+   "old": "    let (roll, next) := rng.next 6\n",
+   "new": "    let (roll, next) := rng.next 5\n"
+  },
+  {
+   "name": "g-expert-no-draw",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch callee flag",
+   "why": "expert hit draws nothing",
+   "old": "  if n.justHit && expert then\n",
+   "new": "  if n.justHit && expert && false then\n"
+  },
+  {
+   "name": "g-shell-friction",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "flag float",
+   "why": "shell friction 0.97",
+   "old": "velocity.x := n.velocity.x * 0.98, ai1 := n.ai1 + 1",
+   "new": "velocity.x := n.velocity.x * 0.97, ai1 := n.ai1 + 1"
+  },
+  {
+   "name": "g-shell-120",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary flag",
+   "why": "shell 100 updates",
+   "old": "    if !(n.ai1 < 120) then",
+   "new": "    if !(n.ai1 < 100) then"
+  },
+  {
+   "name": "g-shell-gravity",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "flag state",
+   "why": "shell keeps noGravity",
+   "old": "    g := { g with dontTakeDamage := true, noGravity := false }",
+   "new": "    g := { g with dontTakeDamage := true }"
+  },
+  {
+   "name": "g-look-no-target",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch state",
+   "why": "state 0 skips TargetClosest",
+   "old": "    n := OriginalGreenSlime.targetClosest players n\n    let p := OriginalGreenSlime.playerAt players n.target\n    if canHit grid n.center 1 1 p.center 1 1 then\n      return",
+   "new": "    let p := OriginalGreenSlime.playerAt players n.target\n    if canHit grid n.center 1 1 p.center 1 1 then\n      return"
+  },
+  {
+   "name": "g-push-no-quarter",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch float",
+   "why": "push aims at the centre",
+   "old": "    let push : Vector := ⟨push.x, push.y - single (p.height / 4 : Nat)⟩\n",
+   "new": ""
+  },
+  {
+   "name": "g-detour-8",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "state",
+   "why": "detour threshold 16",
+   "old": "    if vlength gap > 8 && canHit grid c 1 1 across 1 1 then",
+   "new": "    if vlength gap > 16 && canHit grid c 1 1 across 1 1 then"
+  },
+  {
+   "name": "g-detour-recompute",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "state",
+   "why": "second detour recomputes the gap",
+   "old": "      if vlength gap > 8 && canHit grid c 1 1 down 1 1 && canHit grid down 1 1 p.position 1 1 then",
+   "new": "      if vlength (vsub down c) > 8 && canHit grid c 1 1 down 1 1 && canHit grid down 1 1 p.position 1 1 then"
+  },
+  {
+   "name": "g-detour-target-center",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "state",
+   "why": "second detour checks the target centre",
+   "old": "canHit grid down 1 1 p.position 1 1 then",
+   "new": "canHit grid down 1 1 p.center 1 1 then"
+  },
+  {
+   "name": "g-push-0.4",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "push 0.4",
+   "old": "velocity := n.velocity + vscale (vnormalize push) 0.5, ai0 := 4",
+   "new": "velocity := n.velocity + vscale (vnormalize push) 0.4, ai0 := 4"
+  },
+  {
+   "name": "g-chase-speed",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "chase speed distance / 250",
+   "old": "    let speed : Float32 := 2 + vlength v / 200\n",
+   "new": "    let speed : Float32 := 2 + vlength v / 250\n"
+  },
+  {
+   "name": "g-chase-inertia",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "chase inertia 40",
+   "old": "    n := { n with velocity := vdiv (vscale n.velocity 49 + v) 50 }",
+   "new": "    n := { n with velocity := vdiv (vscale n.velocity 39 + v) 40 }"
+  },
+  {
+   "name": "g-chase-reciprocal",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "division as reciprocal multiply",
+   "old": "    n := { n with velocity := vdiv (vscale n.velocity 49 + v) 50 }",
+   "new": "    n := { n with velocity := vscale (vscale n.velocity 49 + v) (1 / 50) }"
+  },
+  {
+   "name": "g-chase-keeps",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch float state",
+   "why": "chase never loses sight",
+   "old": "    if !canHit grid n.center 1 1 p.center 1 1 then n := { n with ai0 := 0, ai1 := 0 }\n",
+   "new": ""
+  },
+  {
+   "name": "g-detour-inertia",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float state",
+   "why": "detour inertia 4",
+   "old": "    n := { n with velocity := vdiv (vscale n.velocity 2 + vscale (vnormalize v) 1) 3 }",
+   "new": "    n := { n with velocity := vdiv (vscale n.velocity 3 + vscale (vnormalize v) 1) 4 }"
+  },
+  {
+   "name": "g-detour-collide",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "state",
+   "why": "detour ignores collisions",
+   "old": "    if n.collideX || n.collideY then n := { n with ai0 := 4, ai1 := 0 }\n",
+   "new": ""
+  },
+  {
+   "name": "g-detour-800",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary state",
+   "why": "detour gives up at 600",
+   "old": "    if distance < 1 || distance > 800 ||",
+   "new": "    if distance < 1 || distance > 600 ||"
+  },
+  {
+   "name": "g-bounce-0.8",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float state",
+   "why": "bounce keeps 0.7",
+   "old": "    if n.collideX then n := { n with velocity.x := n.velocity.x * -0.8 }",
+   "new": "    if n.collideX then n := { n with velocity.x := n.velocity.x * -0.7 }"
+  },
+  {
+   "name": "g-bounce-y",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "no floor bounce",
+   "old": "    if n.collideY then n := { n with velocity.y := n.velocity.y * -0.8 }\n",
+   "new": ""
+  },
+  {
+   "name": "g-bounce-speed",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "bounce speed 2",
+   "old": "vscale (vnormalize n.velocity) 1.5) 20 }",
+   "new": "vscale (vnormalize n.velocity) 2) 20 }"
+  },
+  {
+   "name": "g-bounce-180",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary float",
+   "why": "bounce gives up after 120",
+   "old": "    if n.ai1 > 180 then n := { n with ai0 := 0, ai1 := 0 }",
+   "new": "    if n.ai1 > 120 then n := { n with ai0 := 0, ai1 := 0 }"
+  },
+  {
+   "name": "g-probe-5",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "path probe every 4",
+   "old": "    if !(g.localAI0 < 5) &&",
+   "new": "    if !(g.localAI0 < 4) &&"
+  },
+  {
+   "name": "g-probe-margin",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "path probe margin 8",
+   "old": "(vsub n.position ⟨10, 10⟩) (n.width + 20) (n.height + 20)",
+   "new": "(vsub n.position ⟨8, 8⟩) (n.width + 16) (n.height + 16)"
+  },
+  {
+   "name": "g-probe-order",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "order state",
+   "why": "vertical detour first",
+   "old": "      let across : Vector := ⟨p.center.x, c.y⟩\n      if canHit grid c 1 1 across 1 1 && canHit grid c 1 1 across 1 1 && canHit grid p.center 1 1 across 1 1 then\n        return ({ g with body := detour n across }, rng)\n",
+   "new": "      let across : Vector := ⟨c.x, p.center.y⟩\n      if canHit grid c 1 1 across 1 1 && canHit grid c 1 1 across 1 1 && canHit grid p.center 1 1 across 1 1 then\n        return ({ g with body := detour n across }, rng)\n"
+  },
+  {
+   "name": "g-frame-period",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "frame every 4 updates",
+   "old": "  if n.frameCounter > 4 then n := { n with frameY := n.frameY + frameHeight, frameCounter := 0 }\n  if n.ai0 == -1 then",
+   "new": "  if n.frameCounter > 3 then n := { n with frameY := n.frameY + frameHeight, frameCounter := 0 }\n  if n.ai0 == -1 then"
+  },
+  {
+   "name": "g-frame-wrap",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "flight frames 0..12",
+   "old": "  if n.frameY > frameHeight * 11 then n := { n with frameY := 0 }",
+   "new": "  if n.frameY > frameHeight * 12 then n := { n with frameY := 0 }"
+  },
+  {
+   "name": "g-frame-shell-low",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "flag",
+   "why": "shell frames from 12",
+   "old": "    else if n.frameY < frameHeight * 13 then n := { n with frameY := frameHeight * 13 }",
+   "new": "    else if n.frameY < frameHeight * 12 then n := { n with frameY := frameHeight * 12 }"
+  },
+  {
+   "name": "g-rotation-shell",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "flag float",
+   "why": "shell rotation set, not added",
+   "old": "    return { n with rotation := n.rotation + n.velocity.x * 0.2 }",
+   "new": "    return { n with rotation := n.velocity.x * 0.2 }"
+  },
+  {
+   "name": "g-fall-platforms",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "flag",
+   "why": "falls through platforms",
+   "old": "    n := updateCollision world.grid gravity false n\n  else",
+   "new": "    n := updateCollision world.grid gravity true n\n  else"
+  },
+  {
+   "name": "g-gravity-always",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "gravity step ignores noGravity",
+   "old": "  if !g.noGravity then\n    if !g.noTileCollide then",
+   "new": "  if true then\n    if !g.noTileCollide then"
+  },
+  {
+   "name": "g-normalize-div",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "normalize divides by the length",
+   "old": "  let inv : Float32 := 1 / (a.x * a.x + a.y * a.y).sqrt\n  ⟨a.x * inv, a.y * inv⟩",
+   "new": "  let len : Float32 := (a.x * a.x + a.y * a.y).sqrt\n  ⟨a.x / len, a.y / len⟩"
+  },
+  {
+   "name": "g-length-double",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "length in double",
+   "old": "private def vlength (a : Vector) : Float32 := (a.x * a.x + a.y * a.y).sqrt",
+   "new": "private def vlength (a : Vector) : Float32 := (a.x.toFloat * a.x.toFloat + a.y.toFloat * a.y.toFloat).sqrt.toFloat32"
+  },
+  {
+   "name": "g-dust-type",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "dust 241",
+   "old": "typeId := 240, speed } :",
+   "new": "typeId := 241, speed } :"
+  },
+  {
+   "name": "g-dust-frame-wrap",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary",
+   "why": "no frame wrap for type ≥ 100",
+   "old": "dust := particle.elim out.dust (out.dust.push ∘ wrapDustFrame)",
+   "new": "dust := particle.elim out.dust out.dust.push"
+  },
+  {
+   "name": "g-dust-alive-many",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "alive dust dmg / lifeMax * 30",
+   "old": "    while Float.ofNat i < dealt / Float.ofInt (n.lifeMax * 50) do",
+   "new": "    while Float.ofNat i < dealt / Float.ofInt n.lifeMax * 30 do"
+  },
+  {
+   "name": "g-dust-death-25",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "death dust 25",
+   "old": "  for _ in [:30] do\n    out := emit",
+   "new": "  for _ in [:25] do\n    out := emit"
+  },
+  {
+   "name": "g-dust-death-speed",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "float",
+   "why": "death dust speed 2",
+   "old": "    out := emit out ⟨2.5 * single direction, -2.5⟩",
+   "new": "    out := emit out ⟨2 * single direction, -2⟩"
+  },
+  {
+   "name": "g-loot-statue",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch flag",
+   "why": "statue rule skipped",
+   "old": "  if !fromStatue then out := commonDrop env position 4036 50 #[] #[] out\n",
+   "new": ""
+  },
+  {
+   "name": "g-loot-block-range",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "boundary flag",
+   "why": "granite block 5..9",
+   "old": "  out := commonDropRange env position 3086 1 5 10 #[] #[] out",
+   "new": "  out := commonDropRange env position 3086 1 5 9 #[] #[] out"
+  },
+  {
+   "name": "g-loot-block-no-roll",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch callee flag",
+   "why": "granite block without RollLuck(1)",
+   "old": "  out := commonDropRange env position 3086 1 5 10 #[] #[] out\n",
+   "new": "  out := { out with drops := out.drops }\n  out := (fun o => let (a, r) := o.random.next 5 11; let (d, r) := OriginalItems.rollDropAt position (OriginalItems.Stack.ofItem 3086 a.toNat) r env.grid; { o with drops := o.drops.push d, random := r }) out\n"
+  },
+  {
+   "name": "g-loot-order",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "order",
+   "why": "helmet before 6167",
+   "old": "  out := commonDrop env position 6167 80 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80] #[] out\n  out := commonDrop env position 3109 30 #[] #[] out\n",
+   "new": "  out := commonDrop env position 3109 30 #[] #[] out\n  out := commonDrop env position 6167 80 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80] #[] out\n"
+  },
+  {
+   "name": "g-loot-4400",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "constant",
+   "why": "4400 1/25",
+   "old": "  out := commonDrop env position 4400 20 #[] #[] out",
+   "new": "  out := commonDrop env position 4400 25 #[] #[] out"
+  },
+  {
+   "name": "g-loot-6167-no-prefix",
+   "module": "Lean4Terria.OriginalCavernEnemies",
+   "kind": "branch callee",
+   "why": "6167 without prefixes",
+   "old": "  out := commonDrop env position 6167 80 #[62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80] #[] out",
+   "new": "  out := commonDrop env position 6167 80 #[] #[] out"
+  }
+ ]
+}

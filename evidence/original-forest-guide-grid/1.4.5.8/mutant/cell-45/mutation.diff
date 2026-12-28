@@ -1,0 +1,4 @@
+1085c1085
+<       let hx := sx + (k % per) * 44
+---
+>       let hx := sx + (k % per) * 45

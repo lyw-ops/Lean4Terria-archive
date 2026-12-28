@@ -1,0 +1,4 @@
+9fdd2e259f09f54715961a770a33251c539a3503147a47787754ad8dbc803fbc  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/torch-light-without-velocity-y/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+419ad2db70eadcb26211119b0c3c32a05f1d33faa6d755c0459b5a645577e0dc  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/torch-light-without-velocity-y/OriginalHeldItemLight.olean
+c7d00329c70bf8c49210b85548371e346b941d12fd3eede296be1bde96cd7bab  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/torch-light-without-velocity-y/replay

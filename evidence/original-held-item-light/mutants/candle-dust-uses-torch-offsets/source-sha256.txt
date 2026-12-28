@@ -1,0 +1,4 @@
+59c013b4d1b2b137fb154c9b2173385721989d4dec1022052eb26b208fa94801  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/candle-dust-uses-torch-offsets/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+a70a55e1981403d83f58a85bdabff968d6e44cb8957af124113929cd87b0134b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/candle-dust-uses-torch-offsets/OriginalHeldItemLight.olean
+d2ee3730a348599c223c641cd70af568050d632bb80699184c8c928dadd91add  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/candle-dust-uses-torch-offsets/replay

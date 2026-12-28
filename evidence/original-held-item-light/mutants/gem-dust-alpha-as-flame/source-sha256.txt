@@ -1,0 +1,4 @@
+e0887e87f3849a39c2656e696bfbdd657a08eb81890d07aae278db3d967d6858  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/gem-dust-alpha-as-flame/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+16202da0321aefe26fb5aeab4a7c67976258fa7df2f2e6c145800015944a2fd3  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/gem-dust-alpha-as-flame/OriginalHeldItemLight.olean
+c4162e65efdd138d21b4a4f9c30428dd4740f510b410a2e6c235cf1cca70078a  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/gem-dust-alpha-as-flame/replay

@@ -1,0 +1,80 @@
+"""Read a GUI-saved world and character back in the original 1.4.5.8 loaders (selected/clock acceptance).
+
+usage: readback.py SESSION_DIR BASENAME OUTPUT_JSON   (expects BASENAME.wld and BASENAME.plr)
+
+The plaintext character is encrypted with the original fixed AES-128-CBC key/IV ("h3y_gUyZ" as
+UTF-16LE, PKCS7) by /usr/bin/openssl and checked by decrypting it again. Both files are copied into
+a private run; the private dedicated-server host loads the world (`serverLoadWorldCallBack`) and the
+character (`Player.GetFileData`), and reports banner 107 and the character's inventory.
+"""
+import json
+import struct
+from pathlib import Path
+import subprocess
+import sys
+
+sys.dont_write_bytecode = True
+HERE = Path.cwd() / ".lake/original-dungeon-slime/production"
+sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE))
+from base_probe import load_world, make_host
+from capture_opening import WHO
+from forestlib import regidx, regstr, regval, sf2reg, regf
+from capture_opening import player_reg
+from safeio import exclusive, native_process, regular
+from session_capture import private_run
+
+KEY = "h3y_gUyZ".encode("utf-16-le").hex()
+BANNER = 107
+
+
+def openssl(*args, data):
+    return subprocess.run(["/usr/bin/openssl", "enc", "-aes-128-cbc", "-K", KEY, "-iv", KEY, *args],
+                          input=data, capture_output=True, check=True).stdout
+
+
+def main():
+    session = Path(sys.argv[1]).resolve(strict=True)
+    output = Path(sys.argv[3]).resolve()
+    with private_run("readback") as run:
+        world = run / "After.wld"
+        exclusive(world, regular(session / (sys.argv[2] + ".wld")).read_bytes())
+        original_player = regular(session / (sys.argv[2] + ".plr")).read_bytes()
+        plain = openssl("-d", data=original_player)
+        encrypted = openssl(data=plain)
+        assert openssl("-d", data=encrypted) == plain
+        assert encrypted == original_player
+        player = run / "After.plr"
+        exclusive(player, encrypted)
+        host = make_host(run)
+        s = load_world(world)
+        s.gets("time", "Terraria.Main", "time", "f64")
+        s.gets("worldLoadFailed", "Terraria.WorldGen", "loadFailed", "bool")
+        s.callm2("load", "static", "GetFileData", [("str", str(player)), ("bool", False)],
+                 ret="reg", static_type="Terraria.Player")
+        s.callm2("player", "reg", "get_Player", [], ret="player")
+        s.register(WHO)
+        for name in ("loadStatus", "statLife", "statLifeMax"):
+            s.getf(name, "player", name, "i32")
+        s.dumpinv("inventory")
+        for slot in range(44):
+            player_reg(s); regf(s,"buffType"); regidx(s,slot); regval(s,f"buffType{slot}","i32")
+            player_reg(s); regf(s,"buffTime"); regidx(s,slot); regval(s,f"buffTime{slot}","i32")
+        binary, _ = native_process(host, run, s.end())
+        values = {k: v["ret"] if isinstance(v, dict) and "ret" in v else v for k, v in s.decode(binary)}
+        buffs = [(values[f"buffType{i}"],values[f"buffTime{i}"]) for i in range(44)]
+        values = {k: v for k, v in values.items() if k in
+                  ("time", "worldLoadFailed", "loadStatus", "statLife", "statLifeMax", "inventory")}
+        values["inventory"] = [[index] + list(item) for index, item in enumerate(values["inventory"]) if item[0] > 0]
+        assert not values["worldLoadFailed"] and values["loadStatus"] == 0, values
+        if isinstance(values["time"], int):
+            values["time"] = struct.unpack("<d", struct.pack("<Q", values["time"]))[0]
+        values["buffs"] = [b for b in buffs if b[0] != 0]
+        out = json.dumps(values, indent=2) + "\n"
+        exclusive(run / "readback.json", out.encode())
+        output.write_text(out)
+        print(out)
+
+
+if __name__ == "__main__":
+    main()

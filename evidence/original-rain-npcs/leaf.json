@@ -1,0 +1,29 @@
+{
+ "leaf": "OriginalRainNpcs: rain zombie 223/-54/-55, flying fish 224, umbrella slime 225 (birth, UpdateNPC, StrikeNPC/HitEffect, loot, contact, natural SpawnNPC births)",
+ "tier": "float",
+ "formal": ["Lean4Terria.OriginalRainNpcs"],
+ "sources": {},
+ "driver": "Replay.lean",
+ "probe": "Probe.cs",
+ "patch": null,
+ "captures": [{"name": "main", "cases": null, "args": [], "timeout": 3600}],
+ "replay": [
+  {"name": "arm64", "args": ["{corpus:main-arm64}"]},
+  {"name": "x86_64", "args": ["{corpus:main-x86_64}"]}
+ ],
+ "replayTimeout": 3600,
+ "pins": {},
+ "negatives": "negatives.json",
+ "equivalent": {},
+ "holes": {},
+ "scanAllow": {"Float64": ["Float"]},
+ "originalMethods": ["Terraria.NPC::NewNPC", "Terraria.NPC::UpdateNPC", "Terraria.NPC::AI", "Terraria.NPC::StrikeNPC", "Terraria.NPC::HitEffect", "Terraria.NPC::NPCLoot", "Terraria.NPC::SpawnNPC"],
+ "scope": "14 per-frame runs (2705 frames incl. 13 strikes), 213 strikes / 203 deaths with dust, gore and loot, 6 contact cases, natural births 9019 spawn frames with 12 followed rain NPCs (2880 updates)",
+ "limits": [
+  "birth slot is allocated by the caller",
+  "loot only with luck 0 (otherwise the port throws)",
+  "wet NPC and a door ahead of the zombie throw a boundary",
+  "forest/night selection lives in OriginalForestSpawn/OriginalSurfaceNightSpawn; the rainy-night offFlags integration gap is recorded in COORDINATION.md"
+ ],
+ "evidence": ["Replay.lean", "Probe.cs", "REPORT.md", "INTERFACE.md", "COORDINATION.md", "FAILURES.md"]
+}

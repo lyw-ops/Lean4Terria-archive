@@ -1,0 +1,4 @@
+950c950
+<   { st with visible := false, selected := none, writing := false, lastHover := none,
+---
+>   { st with visible := false, writing := false, lastHover := none,

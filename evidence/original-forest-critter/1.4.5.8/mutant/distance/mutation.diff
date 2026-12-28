@@ -1,0 +1,8 @@
+669c669
+<     if !(dist < 200) then continue
+---
+>     if false then continue
+671c671
+<     if dist ≥ 200 then continue
+---
+>     if false then continue

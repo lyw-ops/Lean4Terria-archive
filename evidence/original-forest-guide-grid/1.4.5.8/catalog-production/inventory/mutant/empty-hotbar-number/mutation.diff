@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalInventoryItemDrawing.lean	2026-11-18 02:59:16
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/inventory/mutant/empty-hotbar-number/src.lean	2026-11-18 03:01:43
+@@ -319,7 +319,7 @@
+       if (← defs.item type).healMana > 0 then
+         out := out.push (drawScaled "Images/CoolDown" cdw cdh cdx cdy none
+           (scaleColor alphaOf (manaCooldownFade d.player.manaPotionDelay)) 0 0 finalScale finalScale)
+-  if d.context == 0 && d.slot < 10 then
++  if (d.context == 0 || (d.context == 13 && d.item.isNone)) && d.slot < 10 then
+     let label := if d.slot + 1 == 10 then "0" else toString (d.slot + 1)
+     let selected := d.player.selectedItem == d.slot
+     let col : Color := if selected then { white with a := 200 } else OriginalForestGuideCraftGridLayout.inventoryBackDefault

@@ -1,0 +1,24 @@
+{
+ "module": {
+  "Lean4Terria/OriginalMiningTools.lean": "9d63d03b6226395a32616829f9f5caaedb9554b905268c8669b36ae34628a45c",
+  "Lean4Terria/OriginalMiningTools/Tables.lean": "c9fdd8c233d6bb1025ac667edbce5ed06ac13410841c41d5cf3bf9eaf8c85eaf"
+ },
+ "harness": {
+  ".lake/original-mining-tools/build_replay.py": "138a0ccbfbb21146840359be5f35071942b350400ce09955ef128d546df0680e",
+  ".lake/original-mining-tools/controls.py": "9913a4cee4d2e746e58405f1804d95fec939c5f6143557737c76350cfdbac7be",
+  ".lake/original-mining-tools/native/MiningPatch.cs": "d33a727f876a3d1bdaae92c90ead5121a14c38a4ff7d7097cfe5688b0b38360d",
+  ".lake/original-mining-tools/native/MiningProbe.cs": "9ced90c77ff9903e91fd246dd58efe7d639b9e86f76de339e28bf53c19cd9d06",
+  ".lake/original-mining-tools/native/capture.py": "1d8f7856f2108e8fdb4f368c5cb74ad69e44366ecf541207f7b1a2a05de68cee",
+  ".lake/original-mining-tools/native/gen_tables.py": "4a24e545d2347552e52433d020806d90ea9a1415fd30653f8f5725a1078da7bd",
+  ".lake/original-mining-tools/native/scenarios.py": "e6c50eb6ec14f2b838dfa7a65cfd682f6e69b27ec14ae014d25faaedad6200fd",
+  ".lake/original-mining-tools/native/show.py": "d713a56d46c787b374575ba3e01d6ac70049916c1d080e8d516dfc0cc55d4fb5",
+  ".lake/original-mining-tools/release.py": "c14bfc6f145622e22a2445f4b74c6071f6048288c66a12d4fee6e756860e2fef",
+  ".lake/original-mining-tools/replay/MiningReplay.lean": "448626e6637b20f303215c6cd8d0553be34d4b9cc219cefb1356f293e81447d6",
+  ".lake/original-mining-tools/replay/compact.py": "97f96ebdbff0bf5b62434ac8a6a4795a79f64e600c4c385a597fc6450fd1312e",
+  ".lake/original-mining-tools/rerun_controls.py": "1173627da60dfdaac004fb4cdaa9259492e6b57fdf70c5a29f743be1b795781e",
+  ".lake/original-mining-tools/tools/Consts.cs": "7995758664d3c389ea9130cbc81b651839cfe60cc241b8c989862b7a6735358c",
+  ".lake/original-mining-tools/tools/FnaTypes.cs": "1bee06d77444bfceaa5ac8d3fbaf5275669dc969a4acdd2a156649b99a009b7a",
+  ".lake/original-mining-tools/tools/ILDump.cs": "84fe825a0974119b19e12d1b30bc8f27b4f157c493a515e0cee6f87b46983400",
+  ".lake/original-mining-tools/tools/ildump.py": "050022023e73e428a0aea8d59aa6519ad390d43a0483b6bec5637bfc09e22a3b"
+ }
+}

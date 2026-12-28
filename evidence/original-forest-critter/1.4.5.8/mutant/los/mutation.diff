@@ -1,0 +1,4 @@
+670c670
+<     if !o.noTileCollide && !canHit g me oc then continue
+---
+>     if false then continue

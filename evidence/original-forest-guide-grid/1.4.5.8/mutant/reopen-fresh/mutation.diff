@@ -1,0 +1,4 @@
+933c933
+<     | some p => p
+---
+>     | some _ => { titleH := 16, textBoxMinH := 16 * 0.8 + textBoxPad + textBoxPad }

@@ -1,0 +1,128 @@
+{
+  "status": "RELEASE",
+  "sourceOwner": "/root/scene_metrics_clock",
+  "sources": {
+    "Lean4Terria/OriginalNpcCombatText.lean": "d8d833461f6386b0abe758c21af56765ff214cc7ae52581a62c05d9058da5ffa",
+    "Lean4Terria/OriginalStarterMelee.lean": "9b96f41ad932f440c46e86884cc42c93560c0b9ce29ff2356179a3bdaae05fd8",
+    "Lean4Terria/OriginalTownCombat.lean": "bd5334b25f83e0497b110920543911ef079b890b5a57adc1fa5b1f0fb004d09b",
+    "Lean4Terria/OriginalForestGuideArrow.lean": "0a85cef736750296d242fa788661fd276d06d7e75919a19a6cfe77b563dd2f3f",
+    "Lean4Terria/OriginalForestBird.lean": "57c3d9a05e9b3da099f98e58015b9d930086677cade8522bf0ba0037f8a53989"
+  },
+  "frozenUnmodifiedImports": {
+    "Lean4Terria/OriginalCombatText.lean": "4394727de94e100779357ed22cc93ef20d040be94bf4df6932397ccc35ef157d",
+    "Lean4Terria/OriginalCombatTextChannel.lean": "311120a84ca637146498b7dc6a60461d3732feb4e6dd7f5f3e5f16e6c120bf4f",
+    "Lean4Terria/OriginalPlayerLiquidHealth.lean": "62e3e2474ff80f2547cdcf27e1ddd31612ec6037ae9d0faa69d1637b07cdbb31"
+  },
+  "formalCompiledModules": 33,
+  "formalOwnedArtifacts": [
+    {
+      "source": "Lean4Terria/OriginalNpcCombatText.lean",
+      "sourceSha256": "d8d833461f6386b0abe758c21af56765ff214cc7ae52581a62c05d9058da5ffa",
+      "cSha256": "2873333f6ecdddcd565b464ca85f3ced0018757572e0e7024f6747b7b8dc2a31",
+      "objectSha256": "8d93ed5bbfb27d72a6f639a1c0db849bd282d2a6b083c93dd2ac20feb24e7668",
+      "oleanSha256": "eece9ee570c4c86f5170a67c15fae4403429bf40df82456035814d04d15d9a67"
+    },
+    {
+      "source": "Lean4Terria/OriginalStarterMelee.lean",
+      "sourceSha256": "9b96f41ad932f440c46e86884cc42c93560c0b9ce29ff2356179a3bdaae05fd8",
+      "cSha256": "3d64863eb3d5279beb28c7947cd7c9ae8ea93605d0d1c37425e2b2b0037100c9",
+      "objectSha256": "db774313b2d79bda701e41e34910b99d4dbe3c4a90b6efb4ff2e640bf6f2d0e1",
+      "oleanSha256": "acfe6e1dc49f9f7fb46a15fa0bc957dc53cca93a7eff7c3f2879c94987dac650"
+    },
+    {
+      "source": "Lean4Terria/OriginalTownCombat.lean",
+      "sourceSha256": "bd5334b25f83e0497b110920543911ef079b890b5a57adc1fa5b1f0fb004d09b",
+      "cSha256": "ccc41e8896a21b09495a7a558ab809f3eb64ae9653a28f5274145c9e4ef68de6",
+      "objectSha256": "371844f9acbbf4b5b4c9d933ad7204049c28fa1bc9fa80782b3d8092454a3cbf",
+      "oleanSha256": "338d1e6b3a662cc64b22d7f0ecad61a987b15dd99e271ddcb7a1e8865b43c671"
+    },
+    {
+      "source": "Lean4Terria/OriginalForestGuideArrow.lean",
+      "sourceSha256": "0a85cef736750296d242fa788661fd276d06d7e75919a19a6cfe77b563dd2f3f",
+      "cSha256": "3e6c824d60c7dfea2baf33491cdf50b3ee74163ccc21fedc91933787bc5e7fac",
+      "objectSha256": "9e68887cd0b0f28abeffe375b4c5829620cf5f21cf7f7e5daf1b16c75397f2dc",
+      "oleanSha256": "53df8751663c706bfb25b60e588465e7941a0bb300d31b41ba439bea8d07d622"
+    },
+    {
+      "source": "Lean4Terria/OriginalForestBird.lean",
+      "sourceSha256": "57c3d9a05e9b3da099f98e58015b9d930086677cade8522bf0ba0037f8a53989",
+      "cSha256": "413c6aaec829f54985c5421cb32d893758c61f47ad3971194b2b3b53baa911f3",
+      "objectSha256": "1c2563dffa9f0a947c135c831de9b74556b8364cf460876d978bfc77fa4ef977",
+      "oleanSha256": "e3928205959b599c0aee5e0f6a99d4b8c7c8551fbef389910c348435eb7ba781"
+    }
+  ],
+  "positiveReplaySourceSha256": "5bd59634a913e341ea21881f4053c1f986052c5afffb071edf7598b16237b851",
+  "positiveBinarySha256": "08006b83ff34829bfe1c2c0c9167db81aeeda2e157315ad57851fbbdde2b27a8",
+  "completeOriginalInvocationAttempts": 1728,
+  "completedCalls": 1584,
+  "expectedFontExceptions": 144,
+  "continuousTicks": 1050,
+  "otherOwnerAttempts": 98,
+  "legacyComparisons": 64,
+  "finalCompiledLinkedRuntimeNegatives": 23,
+  "finalControlLabels": [
+    "town-inherits-player-owner-flags",
+    "bird-inherits-player-owner-flags",
+    "Guide-inherits-player-owner-flags",
+    "friendly-uses-hostile-color",
+    "ignoring-fromNet-color",
+    "critical-dramatic-disabled",
+    "incorrect-DOT-text",
+    "pre-defense-amount",
+    "wrong-current-body-x",
+    "missing-9999-owner255-gate",
+    "missing-lifeMax1-gate",
+    "incorrect-9999-local-owner-gate",
+    "static-skip-instead-of-real-pool",
+    "discarding-new-shared-pool",
+    "ignoring-server-gate",
+    "swallowing-font-error",
+    "damage-continues-after-font-boundary",
+    "town-panic-before-text",
+    "ItemCheck-loses-result-pool",
+    "stab-does-not-thread-each-hit-pool",
+    "Guide-arrow-ignores-input-channel",
+    "bird-contact-ignores-input-channel",
+    "font-error-calls-hit-effects"
+  ],
+  "guards": [
+    {
+      "path": "npc-text-4o7gy1kw/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "npc-text-cpz4of3h/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "npc-text-iarpm4lq/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "npc-text-l1t5ksfe/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    },
+    {
+      "path": "npc-text-xkq23owz/input-integrity.json",
+      "sha256": "68b567f4e00043b1a47efa2341c1cd25e3980f4862fbed99904e813a98c0a455",
+      "unchanged": true
+    }
+  ],
+  "notIntegratedByThisWorker": [
+    "OriginalCombat",
+    "Session",
+    "Desktop",
+    "OriginalForestGuide bridge"
+  ],
+  "knownBoundaries": [
+    "ordinary nonfatal Classic NPC native scope; no realLife/RedHat/special bosses",
+    "native offviewport HitEffect gate, not visible dust allocation",
+    "whole NPC.Update and native loot/death not validated here",
+    "bird immune255 is a distinct existing Root follow-up, never reuse local-player Actor immunity",
+    "font errors stop at explicit boundary; existing unported Guide death remains error"
+  ]
+}

@@ -1,0 +1,298 @@
+{
+ "mutants": [
+  {
+   "name": "living-tree-day-wall-rule-dropped",
+   "kind": "branch guard missing",
+   "why": "by day the living-tree gnome needs a wall behind the tile (IL_750d)",
+   "old": "if c.remixWorld || c.waterTile then return none\n  if c.dayTime && c.wallAtTile == 0 then return none",
+   "new": "if c.remixWorld || c.waterTile then return none"
+  },
+  {
+   "name": "living-tree-luck-range-x2",
+   "kind": "constant",
+   "why": "RollLuck range gnomeChance*3 misread",
+   "old": "(c.gnomeChance * 3)",
+   "new": "(c.gnomeChance * 2)"
+  },
+  {
+   "name": "living-tree-count-compare-ge",
+   "kind": "compare boundary",
+   "why": "count > Next(3) misread as >=",
+   "old": "if count > roll then return none",
+   "new": "if count ≥ roll then return none"
+  },
+  {
+   "name": "living-tree-needs-no-tree",
+   "kind": "flag",
+   "why": "the living-tree flag ignored",
+   "old": "if !c.livingTree || c.eclipse || c.bloodMoon then return none",
+   "new": "if c.eclipse || c.bloodMoon then return none"
+  },
+  {
+   "name": "check-upper-height-dropped",
+   "kind": "branch guard missing",
+   "why": "upper depth bound worldSurface*1.1 dropped",
+   "old": "if Float.ofInt c.y < low || Float.ofInt c.y > high then return false",
+   "new": "if Float.ofInt c.y < low then return false"
+  },
+  {
+   "name": "check-lower-height-factor",
+   "kind": "float constant",
+   "why": "lower depth factor 0.8f misread as 0.75",
+   "old": "c.worldSurface * 0.800000011920929",
+   "new": "c.worldSurface * 0.75"
+  },
+  {
+   "name": "check-wall-196-199-short",
+   "kind": "boundary off by one",
+   "why": "accepted wall range 196..199 cut short",
+   "old": "(196 ≤ w && w ≤ 199)",
+   "new": "(196 ≤ w && w ≤ 198)"
+  },
+  {
+   "name": "check-count-compare-ge",
+   "kind": "compare",
+   "why": "underground count > Next(3) misread as >=",
+   "old": "if count > roll then return false",
+   "new": "if count ≥ roll then return false"
+  },
+  {
+   "name": "check-luck-range-x3",
+   "kind": "callee rng",
+   "why": "RollLuck called with the living-tree range",
+   "old": "rollLuck \"Spawner::CheckToSpawnUndergroundGnomes IL_0018\" c.gnomeChance",
+   "new": "rollLuck \"Spawner::CheckToSpawnUndergroundGnomes IL_0018\" (c.gnomeChance * 3)"
+  },
+  {
+   "name": "check-allowed-ignores-zones",
+   "kind": "flag",
+   "why": "corrupt/crimson zone flags ignored in `allowed`",
+   "old": "(!c.zoneCorrupt && !c.zoneCrimson && !c.waterTile)",
+   "new": "(!c.waterTile)"
+  },
+  {
+   "name": "selection-order-swapped",
+   "kind": "order swap",
+   "why": "underground decision taken before the living-tree one",
+   "old": "if let some b ← livingTreeGnome ops c then return some b\n  undergroundGnome ops c",
+   "new": "if let some b ← undergroundGnome ops c then return some b\n  livingTreeGnome ops c"
+  },
+  {
+   "name": "birth-x-offset-7",
+   "kind": "arith",
+   "why": "birth Bottom x*16+8 misread as +7",
+   "old": "x := c.x * 16 + 8",
+   "new": "x := c.x * 16 + 7"
+  },
+  {
+   "name": "check-moon-gate-dropped",
+   "kind": "branch skip",
+   "why": "eclipse / blood moon gate of the underground check dropped",
+   "old": "if c.eclipse || c.bloodMoon then return false\n  if (← ops.rollLuck",
+   "new": "if (← ops.rollLuck"
+  },
+  {
+   "name": "expert-damage-21",
+   "kind": "constant",
+   "why": "Expert damage 20 misread",
+   "old": "damage := 20, knockBackResist := 0.9",
+   "new": "damage := 21, knockBackResist := 0.9"
+  },
+  {
+   "name": "expert-knockback-single-ulp",
+   "kind": "float single precision rounding",
+   "why": "Expert knockBackResist one Single ulp off (0.9f written with a different literal)",
+   "old": "knockBackResist := 0.9 }",
+   "new": "knockBackResist := 0.9000001 }"
+  },
+  {
+   "name": "classic-life-26",
+   "kind": "constant",
+   "why": "Classic life misread",
+   "old": "{ life := 25, lifeMax := 25,",
+   "new": "{ life := 26, lifeMax := 25,"
+  },
+  {
+   "name": "time-left-936",
+   "kind": "constant timer",
+   "why": "NewNPC timeLeft 937 off by one",
+   "old": "timeLeft : Int := 937",
+   "new": "timeLeft : Int := 936"
+  },
+  {
+   "name": "sprite-direction-sign",
+   "kind": "constant sign",
+   "why": "spriteDirection -1 misread as 1",
+   "old": "spriteDirection : Int := -1",
+   "new": "spriteDirection : Int := 1"
+  },
+  {
+   "name": "ai-cap-2.4",
+   "kind": "float constant",
+   "why": "IL_7abd top speed 2.5",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "let cap : Float32 := 2.5",
+   "new": "let cap : Float32 := 2.4"
+  },
+  {
+   "name": "ai-accel-step",
+   "kind": "float arith",
+   "why": "IL_7d08 +0.07 per tick",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "min cap (vx + 0.07)",
+   "new": "min cap (vx + 0.08)"
+  },
+  {
+   "name": "ai-far-500",
+   "kind": "compare boundary",
+   "why": "IL_495f give-up distance 500 px",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "(length ⟨own.x - theirs.x, own.y - theirs.y⟩ > 500)",
+   "new": "(length ⟨own.x - theirs.x, own.y - theirs.y⟩ > 600)"
+  },
+  {
+   "name": "ai-far-damping",
+   "kind": "float constant",
+   "why": "IL_4976 velocity.X *= 0.95",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "n.velocity.x * 0.95",
+   "new": "n.velocity.x * 0.9"
+  },
+  {
+   "name": "ai-far-zero-band",
+   "kind": "float compare boundary",
+   "why": "IL_4989/IL_49a0 double ±0.1",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "vx.toFloat > -0.1 && vx.toFloat < 0.1",
+   "new": "vx.toFloat > -0.05 && vx.toFloat < 0.05"
+  },
+  {
+   "name": "ai-los-ai3",
+   "kind": "constant",
+   "why": "IL_4915 ai[3] = V_3 (60)",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "{ n with ai3 := 60, directionY := -1 }",
+   "new": "{ n with ai3 := 59, directionY := -1 }"
+  },
+  {
+   "name": "ai-los-128",
+   "kind": "compare boundary",
+   "why": "IL_49dd 128 px above",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "theirs.y > own.y - 128",
+   "new": "theirs.y > own.y - 100"
+  },
+  {
+   "name": "ai-los-remix-flag",
+   "kind": "flag",
+   "why": "IL_48b5 remix skips Collision.CanHit",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "if !env.remixWorld && !canHit",
+   "new": "if !canHit"
+  },
+  {
+   "name": "ai-jump-8",
+   "kind": "constant",
+   "why": "IL_daa9 624 wall jump -8 (others -6)",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "let n := { n with velocity.y := -8 }",
+   "new": "let n := { n with velocity.y := -6 }"
+  },
+  {
+   "name": "ai-turn-row",
+   "kind": "arith",
+   "why": "IL_dae5 SolidTile(.., y - 8)",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "solidTileAt grid column (feet - 8)",
+   "new": "solidTileAt grid column (feet - 7)"
+  },
+  {
+   "name": "ai-turn-sprite",
+   "kind": "state",
+   "why": "IL_db04 spriteDirection = direction on the turn",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "{ n with direction, spriteDirection := direction, velocity.x",
+   "new": "{ n with direction, velocity.x"
+  },
+  {
+   "name": "ai-turn-speed",
+   "kind": "constant",
+   "why": "IL_db0f velocity.X = 3 * direction",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "single (3 * direction)",
+   "new": "single (2 * direction)"
+  },
+  {
+   "name": "ai-stone-dust-count",
+   "kind": "callee rng order",
+   "why": "IL_01a6 five more dusts on ground",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "for _ in [0:5] do",
+   "new": "for _ in [0:4] do"
+  },
+  {
+   "name": "ai-stone-style",
+   "kind": "callee rng",
+   "why": "IL_01f0 statue style Main.rand.Next(5)",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "rng.next 5",
+   "new": "rng.next 4"
+  },
+  {
+   "name": "ai-stone-anchor",
+   "kind": "arith",
+   "why": "IL_01bb CanPlace at y - 1",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "!callees.canPlaceStatue x (y - 1)",
+   "new": "!callees.canPlaceStatue x y"
+  },
+  {
+   "name": "ai-stone-dust-vel",
+   "kind": "float constant",
+   "why": "IL_00e3 dust velocity *= 0.2",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "⟨p.velocity.x * 0.2, p.velocity.y * 0.2⟩",
+   "new": "⟨p.velocity.x * 0.25, p.velocity.y * 0.2⟩"
+  },
+  {
+   "name": "ai-wind-wall",
+   "kind": "branch guard missing",
+   "why": "InAPlaceWithWind IL_003f wall without AllowsWind blocks wind",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "        if t.wall > 0 && !env.allowsWind t.wall then return false\n",
+   "new": ""
+  },
+  {
+   "name": "ai-remix-depth",
+   "kind": "constant",
+   "why": "ShouldTurnToStone IL_001d maxTilesY - 350",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "(env.world.grid.height : Int) - 350",
+   "new": "(env.world.grid.height : Int) - 300"
+  },
+  {
+   "name": "ai-frame-wrap",
+   "kind": "boundary off by one",
+   "why": "FindFrame IL_15841 row > 8 wraps to 1",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "if row > 8 then (1, \"frame:wrap\")",
+   "new": "if row > 7 then (1, \"frame:wrap\")"
+  },
+  {
+   "name": "ai-frame-rise",
+   "kind": "constant",
+   "why": "FindFrame IL_1579d rising row 9",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "frameY := 9 * h",
+   "new": "frameY := 8 * h"
+  },
+  {
+   "name": "ai-order-stuck-first",
+   "kind": "order",
+   "why": "stone block (IL_0057) runs before the stuck counter",
+   "module": "Lean4Terria.OriginalGnome.Ai",
+   "old": "  if shouldTurnToStone env n then\n    if env.remixWorld",
+   "new": "  n := stuck players n\n  if shouldTurnToStone env n then\n    if env.remixWorld"
+  }
+ ]
+}

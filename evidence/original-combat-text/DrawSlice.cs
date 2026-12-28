@@ -1,0 +1,9 @@
+using System;using System.IO;using System.Linq;using System.Collections.Generic;using System.Text.Json;using Mono.Cecil;using Mono.Cecil.Cil;
+static class DrawSlice {
+ static void Main(string[] a){using var module=ModuleDefinition.ReadModule(a[0],new ReaderParameters{InMemory=true});var type=module.GetType("Terraria.Main");var source=type.Methods.Single(m=>m.Name=="DoDraw"&&m.HasBody);var kept=source.Body.Instructions.Where(i=>i.Offset>=0x160b&&i.Offset<0x19ef).ToArray();var method=new MethodDefinition("ProbeCombatTextDraw",MethodAttributes.Public|MethodAttributes.Static,module.TypeSystem.Void);type.Methods.Add(method);method.Body.InitLocals=true;method.Body.MaxStackSize=source.Body.MaxStackSize;
+ foreach(var v in source.Body.Variables)method.Body.Variables.Add(new VariableDefinition(v.VariableType));var map=kept.ToDictionary(i=>i,i=>Instruction.Create(OpCodes.Nop));
+ foreach(var old in kept){var copy=map[old];copy.OpCode=old.OpCode;var op=old.Operand;if(op is Instruction branch){if(!map.ContainsKey(branch))throw new Exception("slice branch escapes "+old);op=map[branch];}else if(op is Instruction[] branches)op=branches.Select(b=>map[b]).ToArray();else if(op is VariableDefinition v)op=method.Body.Variables[v.Index];else if(op is ParameterDefinition)throw new Exception("unexpected argument");copy.Operand=op;method.Body.Instructions.Add(copy);}method.Body.Instructions.Add(Instruction.Create(OpCodes.Ret));
+ File.WriteAllText(Path.Combine(Path.GetDirectoryName(a[1]),"draw-slice-provenance.json"),JsonSerializer.Serialize(new{source=source.FullName,start="0x160b",endExclusive="0x19ef",instructions=kept.Length,addedMethod=method.FullName,scope="verbatim complete inline CombatText loop; not full Main.DoDraw; original methods unchanged"},new JsonSerializerOptions{WriteIndented=true}));
+ using var f=new FileStream(a[1],FileMode.CreateNew);module.Write(f);
+ }
+}

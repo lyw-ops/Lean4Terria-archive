@@ -1,0 +1,4 @@
+690c690
+<   return { st with searchString := text }.resetRecipes inp
+---
+>   return { st with searchString := text }

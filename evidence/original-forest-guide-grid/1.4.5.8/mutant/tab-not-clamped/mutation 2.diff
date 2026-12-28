@@ -1,0 +1,4 @@
+459c459
+<   | .filters => return { height := ⟨40, 0⟩, width := ⟨natF (40 * filterCount), 0⟩, top := ⟨4, 0⟩, hAlign := 0.5 }
+---
+>   | .filters => return { height := ⟨46, 0⟩, width := ⟨natF (40 * filterCount), 0⟩, top := ⟨4, 0⟩, hAlign := 0.5 }

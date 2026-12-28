@@ -1,0 +1,224 @@
+{
+ "module": "Lean4Terria.OriginalTownNpcSpawn",
+ "source": "Lean4Terria/OriginalTownNpcSpawn.lean",
+ "sourceSha256": "2f9f999c6274b9d245928fa18ae42d4b7a089893ddc44c55118261e002912729",
+ "imports": {
+  "Lean4Terria.UnifiedRandom": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+  "Lean4Terria.OriginalHousing": "2aff15d937eecbe6297cd69a5a41bc8c1cea4491fad4db06573c41c1ee0ef909",
+  "Lean4Terria.OriginalHousingTables": "42adec1afa644cd167e4c91b6e7a0ddfadc60dd20aaa1d761756fd28a2520b5d",
+  "Lean4Terria.OriginalWorldTimePhase.Town": "236b5b6c26b4c3a3eb552e03f1e2961d4cb27363193c84e940f77d8cd3395238",
+  "Lean4Terria.OriginalWorldTimePhase": "6f4168acd7de6078aadd614212412f5c6a566482909d6f11efb04662de416f61",
+  "Lean4Terria.OriginalBestiaryProgress": "656faa6aa2e9fb99bb749d7eda104a582a36cc1c1cad173cb78c10a23f815769"
+ },
+ "original": {
+  "file": "Terraria.app/Contents/Resources/Terraria.exe (desktop 1.4.5.8, read only)",
+  "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+ },
+ "il": {
+  "Entity.get_Center.il": "ade2c9593875f0d70e2011035023e7c45bb9624fabc72f4f07128a2c515423e1",
+  "GameContent.Achievements.AchievementsHelper.NotifyProgressionEvent.il": "95a099e4be663b62bc10aab93843a4aad3470cc7719fdd49fbb999bb2b3343ec",
+  "GameContent.TownRoomManager.AddOccupantsToList.il": "31fc4bfc4a7baf4f479711cc705568735866a4f4f340e74e6c3139e5b26f51be",
+  "GameContent.TownRoomManager.HasRoom.il": "dc8d7f2c25972bc697f4ced76894af2ec70c0456548b0694584d156f91c067f6",
+  "GameContent.TownRoomManager.HasRoomQuick.il": "d8a1efdddfe71fe4f9996f9724cd26314819de06ef3199bfc633be4d96c5a40f",
+  "Main.CheckForMoonEventsStartingTemporarySeasons.il": "57611199c0a6c1ffeb9645405e2f3e1bfb84fd70bccb3b8d6d453a3ed08784fc",
+  "Main.GetBestiaryProgressReport.il": "dfc1fda7be856eb80b210640e57a4c2d12b122678073d1cb4a28ee8d98d1e3ea",
+  "Main.UpdateTime.il": "7b6570c15c0a51045a36598ff1af3085dd95316ea8b9afb2024c0bd60771061f",
+  "Main.UpdateTime_SpawnTownNPCs.il": "bd7d8e66efcfccdfe8ceb2db06bdefd221bd15dfffb38f75a6a3f972d1db9361",
+  "Main.get_GameUpdateCount.il": "cc171eb59d8005dfbfe852dbd68655ca53d9531f61c5d2138d3306ae38baad8a",
+  "NPC.AnyNPCs.il": "5f2838f47d945c561e7a92e175efa9c46f12f3807f27798f3e939b7b4f550995",
+  "NPC.GetAvailableNPCSlot.il": "c570c34d497c051225ecf5919666511d147b7a7345ba70eb8821435247bc137e",
+  "NPC.GiveTownUniqueDataToNPCsThatNeedIt.il": "c6e7716df4d13a094bbd366ec7c8c0dd2e60584d7e55073e62b8f5acd17b0ad7",
+  "NPC.IsSpawnSlotInUse.il": "a79c1e459082658c84f9d59d67c4d4513c23a67b0871bdf221991d2d38e6e99b",
+  "NPC.NewNPC.il": "3c7967aa2bc45519db7863019933b7b0a9f72a369390919e26578db23daf5bf7",
+  "NPC.SpawnAllowed_ArmsDealer.il": "5b54c684f49e5b83ba45b0aced212458b7735738a9c00eeabfd6ae489cafbf57",
+  "NPC.SpawnAllowed_Demolitionist.il": "88145fc89fc444cec14c23059a6aa08ded1a6563f918dcac67253396b75330ac",
+  "NPC.SpawnAllowed_DyeTrader.il": "e9f29bf996428474ee9760f9984b3085c485240014e4ae9fa45264eac26e3906",
+  "NPC.SpawnAllowed_Merchant.il": "8db6298ca15f02b36890586e04c4082b1910ec989e2b9419d3aebf79a48f36b6",
+  "NPC.SpawnAllowed_Nurse.il": "3ae1cf0d4338b98b3c5ec7ce1d4ce183c9cbeb56b441231a7c8dc6d29ea7713d",
+  "NPC.get_sHeight.il": "808a5165c0f5ba45c641fe84d6a45d3bf98b0038fc881cd2e97781a3d13f2595",
+  "NPC.get_sWidth.il": "a2717d35832ffcbb46909952c00b22aeb8a9cebec7ecb8e503dba2fa1b79f006",
+  "Utils.CenteredRectangle.il": "2849fc16b664d3437b0c91f223878d7bf406b5bea9a07114497ebe0a2dbb2bd8",
+  "Utils.NextFromRectangle.il": "814b777c36a8020fc7a63e7aeea1beda4074c934f875edbe8347eb3c539d2c71",
+  "Utils.ToTileCoordinates.il": "01e0c92e7f334023af71f42b178542eae342e082265843e900aa8c316543f07a",
+  "WorldBuilding.WorldUtils.ClampToWorld.il": "130407a4cd73f8d3d2c83bca40c79d249fa3afc9bf9e3c1f228a88662ac3baf3",
+  "WorldGen.CheckAchievement_RealEstateAndTownSlimes.il": "be59a7b054bd6421f19f4453c1bbd6c508aa13a5ce88bb9f2b7cce6ed89b2277",
+  "WorldGen.CheckForHousesNearAPlayer.il": "12023c237f81d23161e11e33927da01253c7fe604a89830478218ebd1e9801b1",
+  "WorldGen.CheckSpecialTownNPCSpawningConditions.il": "e4819a70224126e108389f23c3dc9fbd51c54bb3b4ba58e4a42e149f129593b7",
+  "WorldGen.FindNPCLookingForHomeThatCanMoveIn.il": "01f98698416b774f1b87f4c80cc9b89e57724c0d15c4d6b6fde506bb28428928",
+  "WorldGen.GetWorldUpdateRate.il": "95fb2f091806e3cb6b37bcd2df5c8ed07a125f2ad3714fe71fc26072e50a66fe",
+  "WorldGen.Housing_GetTestedRoomBounds.il": "5bdd1682b6313fc222cd13abf1757b74a62fc8d74f2912d68bca6384571263e3",
+  "WorldGen.IsRoomConsideredAlreadyOccupied.il": "60420d213f46361bdcd02b751104763bfa8123868d1a8ae877be25cf34288604",
+  "WorldGen.IsThereASpawnablePrioritizedTownNPC.il": "edf5d58cda3fc501cb2a828bf14b00fdf5c3ed09be681b70559080fe30a0508d",
+  "WorldGen.QuickFindHome.il": "578af1627300b0c3a0592225062e701fbe63ec0a018e0c4dd6992206cb4f7a2f",
+  "WorldGen.RoomNeeds.il": "4adb39478641d97b18b89fc485c77c25a98560dc41c8f1da5191f6c78789a584",
+  "WorldGen.ScoreRoom.il": "854488ea8a631107227e645292c21c085c0dbda3445d5d255e602a70d8298f4e",
+  "WorldGen.SpawnTownNPC.il": "10667bd2b7c8e4deb39b1cd42ed3ee8d3422284f79a556a33e5b5cbbd3e8be35",
+  "WorldGen.StartRoomCheck.il": "6d1a1a49458aeb211843d224124f4ded4940137b2a50635afe2ffccb6eb1a097",
+  "WorldGen.TrySpawningTownNPC.il": "b6ed89acf705c58a0f8beae0810e73c21d131278cb3c42820c02027c6ba09d1c",
+  "WorldGen.UpdatePrioritizedTownNPC.il": "95dac2bd7eb9835aaf9e97b76cb7efe6e3d4fac12687a4cd9ef1fa000a01b387",
+  "WorldGen.UpdateWorld.il": "b83e82d832d54d9e2603329fc9eee01b75c6c7a8d84c5fd5a99eac29862a199e",
+  "WorldGen.UpdateWorld_OvergroundTile.il": "6c614a14bf70a9f91911871fe915cf031a415e1ce6840571f097314ebb9a0c64",
+  "WorldGen.UpdateWorld_UndergroundTile.il": "c238e2bd53d84ecc6fe60f14613eec2be54923fb3eba3408df5d7380b8997848"
+ },
+ "captures": {
+  "survey": {
+   "dir": "survey-x5t84m3l",
+   "nativeSha256": "2048d97ae41b5c2d444ee45eead684c4ac860fd233313ecac51d22b8ebb69d28",
+   "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "installUnchanged": true,
+   "probeSha256": "42aab0cc18d482f8a3689a00d9b525072712a3f27d3198861edbd6e29e3393a0"
+  },
+  "hand": {
+   "dir": "cases-g0s_bhz9",
+   "nativeSha256": "757e4e9a249b02db463c6b57f69132e0544ba4a12ece475f79d0da4a227f2dbf",
+   "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "installUnchanged": true,
+   "probeSha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1",
+   "scenarios": "hand-scenarios.json",
+   "scenariosSha256": "532ab094032818a1da8faa881c7b66d4aca8a50308eb4b7b8c4315dfc3b6ac5b",
+   "cases": 44,
+   "steps": 190,
+   "nativeFailures": 0
+  },
+  "extra": {
+   "dir": "cases-2qmhd2bd",
+   "nativeSha256": "cf17546ceaa13ffa8d52c5a294850d5be14cc84d41d5b52d60754e3b3bb690af",
+   "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "installUnchanged": true,
+   "probeSha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1",
+   "scenarios": "extra-scenarios.json",
+   "scenariosSha256": "524bfdae9f05516d0f40eb57a2629ad282643946ebcc3f1d52ddcb04bcc0cfe1",
+   "cases": 52,
+   "steps": 183,
+   "nativeFailures": 0
+  },
+  "random": {
+   "dir": "cases-4ycajcpg",
+   "nativeSha256": "f10760a4fc943d5f685f804560930dbaa093fffffc32e4e32b0742372fb26394",
+   "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "installUnchanged": true,
+   "probeSha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1",
+   "scenarios": "scenarios.json",
+   "scenariosSha256": "f8984a8fafbd5147311636cb965cf64095d116eaa10f72cc1ffbc9232daa6145",
+   "cases": 1547,
+   "steps": 8528,
+   "nativeFailures": 0
+  },
+  "targeted": {
+   "dir": "cases-wwfg0ikm",
+   "nativeSha256": "d63844ab52965a473295476f81146d62c6132eda90853bc43cf40c036991c1a3",
+   "desktopSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+   "installUnchanged": true,
+   "probeSha256": "d60060d96478060af22534e8bbe1dc02e4d9a1777976792754dd92f881f643e1",
+   "scenarios": "extra2-scenarios.json",
+   "scenariosSha256": "e3e78553e43b3d23f58e28f9ffda7355f3410ee724330d22b1af148f0a631e5d",
+   "cases": 41,
+   "steps": 133,
+   "nativeFailures": 0
+  }
+ },
+ "replay": {
+  "binarySha256": "7592387bf56a92fb7c54abe4b2a72e224b6b7286c71da275f4cfbaa6f146dc6d",
+  "replaySourceSha256": "ef9bdac7fa1325aebe1ff6f23686e3780f9404edc33ed35771ecb1ade95d4c95",
+  "comparisons": 390295,
+  "births": 419,
+  "resultsSeen": "0:432 1:29 2:23 5:197",
+  "allEqual": true
+ },
+ "controls": {
+  "total": 65,
+  "detected": 64,
+  "undetected": [
+   "spawn-occupied-check-dropped"
+  ],
+  "buildFailures": []
+ },
+ "coverage": {
+  "birthsByType": {
+   "17": 160,
+   "18": 32,
+   "19": 19,
+   "20": 24,
+   "22": 56,
+   "37": 88,
+   "38": 2,
+   "207": 6,
+   "637": 5,
+   "638": 3,
+   "656": 2,
+   "670": 2,
+   "678": 20
+  },
+  "homelessHoused": 50
+ },
+ "closingCriteria": {
+  "conditionsNotMet": [
+   "merchant-49s99c",
+   "coins-4999-copper",
+   "coins-slot58-ignored",
+   "coins-zero-stack",
+   "nurse-life-119",
+   "nurse-life-119-b",
+   "nurse-no-merchant",
+   "demolitionist-no-merchant",
+   "room-missing-chair",
+   "no-house-wall",
+   "invasion",
+   "eclipse",
+   "census-cadence",
+   "cadence",
+   "wall34"
+  ],
+  "firstArrival": [
+   "merchant-arrives",
+   "merchant-gold",
+   "merchant-two-players-sum",
+   "coins-5000-copper",
+   "coins-mixed",
+   "coins-overflow",
+   "nurse-arrives",
+   "nurse-life-120-b",
+   "nurse-second-player",
+   "arms-dealer",
+   "arms-dealer-gun",
+   "demolitionist",
+   "dye-trader",
+   "dye-trader-dye",
+   "dye-trader-misc",
+   "dryad",
+   "old-man",
+   "guide-missing"
+  ],
+  "severalRooms": [
+   "merchant-then-nurse",
+   "alternate-room",
+   "alternate-room-bad",
+   "alternate-room-occupied",
+   "alternate-room-visible",
+   "prioritized-hasroom-lower-id",
+   "prioritized-occupant-of-room",
+   "houses-round-robin",
+   "random-* (1-4 houses each)"
+  ],
+  "noDuplicate": [
+   "merchant-exists",
+   "prioritized-anynpcs-clears",
+   "veto-truffle-alive-pet",
+   "veto-truffle-alive-merchant",
+   "merchant-gold (second census)",
+   "pet-cat (second census)"
+  ],
+  "fullMerchantNurseProcess": [
+   "merchant-arrives",
+   "nurse-arrives",
+   "nurse-arrives-400",
+   "merchant-then-nurse",
+   "homeless-merchant-moves-in",
+   "homeless-via-houses"
+  ],
+  "compared": "after every operation: Main.rand (all 56 table entries + cursor, FNV hash), checkForSpawns, npcSpawnDelay, prioritizedTownNPCType, every townNPCCanSpawn flag, 20 WorldGen room statics, nine unlocked flags, LastFoundHouse, the alternate-room flag, tileSolid[379], the bestiary completion bits, and every active or protected Main.npc slot (type, active, homeless, home tile, direction, netUpdate, homelessDespawn, Bottom-centre bits, spawnSlotProtected, townNPC); SpawnTownNPC's result where the caller sees it"
+ },
+ "equivalentMutants": {
+  "spawn-occupied-check-dropped": "SpawnTownNPC IL_01ab IsRoomConsideredAlreadyOccupied(bestX, bestY, prioritized) can only be true for an incompatible active homed NPC whose home is exactly (bestX, bestY); ScoreRoom (IL_0080, same type) already sets hiScore = -1 for any such NPC because the chosen spot and the tile above it are inside the room (ScoreRoom IL_030c..03a4), and between the two calls only the alternate-room recursion can re-home an NPC, onto a different room's spot. No capture returns 3; the transcription keeps the check."
+ }
+}

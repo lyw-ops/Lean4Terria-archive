@@ -1,0 +1,42 @@
+{
+  "run": "~/Documents/ChatGPT/Lean4Terria/.lake/original-candle-client-timelines/run-client_pick_peace-ez_jwakt",
+  "ticks": 152,
+  "flags": {
+    "dedServ": false,
+    "gameMenu": false,
+    "netMode": 0,
+    "audioSupported": true,
+    "maxDustToDraw": 6000,
+    "soundVolume": 1,
+    "ambientVolume": 1,
+    "isSelectedApplication": true,
+    "dustStage": true,
+    "drawDustExecuted": false,
+    "sourceImage": "Terraria.exe",
+    "runtimeIdentity": "TerrariaServer",
+    "captureCameraProjection": true,
+    "sdlDummyNonGpuWindow": true
+  },
+  "events": {
+    "townAssets": 1,
+    "init": 1,
+    "snapshot": 760,
+    "soundRequest": 8,
+    "soundReturn": 8,
+    "soundRandomBefore": 13,
+    "soundRandomAfter": 13,
+    "dustRequest": 16,
+    "dustReturn": 16,
+    "light": 968,
+    "lightEngine": 968,
+    "finish": 1
+  },
+  "dustCreated": 16,
+  "dustTypes": {
+    "242": 16
+  },
+  "maxActive": 16,
+  "resolvedSounds": 8,
+  "digInstances": 3,
+  "complete": true
+}

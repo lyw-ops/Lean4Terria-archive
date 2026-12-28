@@ -1,0 +1,753 @@
+{
+  "traces": [
+    {
+      "name": "census-hp100",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 100,
+        "time": 13500,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          37
+        ],
+        "check": 7199
+      },
+      "steps": 5
+    },
+    {
+      "name": "census-hp120",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 120,
+        "time": 13500,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          37
+        ],
+        "check": 7199
+      },
+      "steps": 5
+    },
+    {
+      "name": "census-hp400",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "time": 13500,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          37
+        ],
+        "check": 7199
+      },
+      "steps": 5
+    },
+    {
+      "name": "census-hp500",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 500,
+        "time": 13500,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          37
+        ],
+        "check": 7199
+      },
+      "steps": 5
+    },
+    {
+      "name": "census-rate24",
+      "input": {
+        "action": "Phase",
+        "seed": 42,
+        "life": 400,
+        "time": 1000,
+        "day": true,
+        "townTypes": [
+          22,
+          17,
+          37
+        ],
+        "check": 298,
+        "worldRate": 24
+      },
+      "steps": 5
+    },
+    {
+      "name": "party-seed0",
+      "input": {
+        "action": "Phase",
+        "seed": 0,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed1",
+      "input": {
+        "action": "Phase",
+        "seed": 1,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed2",
+      "input": {
+        "action": "Phase",
+        "seed": 2,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed3",
+      "input": {
+        "action": "Phase",
+        "seed": 3,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed4",
+      "input": {
+        "action": "Phase",
+        "seed": 4,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed5",
+      "input": {
+        "action": "Phase",
+        "seed": 5,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed6",
+      "input": {
+        "action": "Phase",
+        "seed": 6,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed7",
+      "input": {
+        "action": "Phase",
+        "seed": 7,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed8",
+      "input": {
+        "action": "Phase",
+        "seed": 8,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed9",
+      "input": {
+        "action": "Phase",
+        "seed": 9,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed10",
+      "input": {
+        "action": "Phase",
+        "seed": 10,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed11",
+      "input": {
+        "action": "Phase",
+        "seed": 11,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed12",
+      "input": {
+        "action": "Phase",
+        "seed": 12,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed13",
+      "input": {
+        "action": "Phase",
+        "seed": 13,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed14",
+      "input": {
+        "action": "Phase",
+        "seed": 14,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed15",
+      "input": {
+        "action": "Phase",
+        "seed": 15,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed16",
+      "input": {
+        "action": "Phase",
+        "seed": 16,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed17",
+      "input": {
+        "action": "Phase",
+        "seed": 17,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed18",
+      "input": {
+        "action": "Phase",
+        "seed": 18,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "party-seed19",
+      "input": {
+        "action": "Phase",
+        "seed": 19,
+        "life": 400,
+        "time": 32399,
+        "day": false,
+        "townTypes": [
+          22,
+          17,
+          19,
+          20,
+          37,
+          208,
+          54,
+          38,
+          107,
+          108,
+          124,
+          160,
+          178,
+          207,
+          209,
+          227
+        ],
+        "partyCooldown": 0
+      },
+      "steps": 3
+    },
+    {
+      "name": "blood-boundary120",
+      "input": {
+        "action": "Phase",
+        "seed": 2,
+        "life": 120,
+        "time": 53999,
+        "day": true,
+        "defense": 0
+      },
+      "steps": 5
+    },
+    {
+      "name": "blood-boundary121",
+      "input": {
+        "action": "Phase",
+        "seed": 2,
+        "life": 121,
+        "time": 53999,
+        "day": true,
+        "defense": 0
+      },
+      "steps": 5
+    },
+    {
+      "name": "blood-moon4",
+      "input": {
+        "action": "Phase",
+        "seed": 2,
+        "life": 400,
+        "time": 53999,
+        "day": true,
+        "defense": 0,
+        "moon": 4
+      },
+      "steps": 5
+    },
+    {
+      "name": "lantern-manual",
+      "input": {
+        "action": "Phase",
+        "seed": 2,
+        "life": 400,
+        "time": 53999,
+        "day": true,
+        "defense": 0,
+        "lantern": true
+      },
+      "steps": 5
+    },
+    {
+      "name": "lantern-queued",
+      "input": {
+        "action": "Phase",
+        "seed": 2,
+        "life": 400,
+        "time": 53999,
+        "day": true,
+        "defense": 0,
+        "nextLantern": true
+      },
+      "steps": 5
+    }
+  ]
+}

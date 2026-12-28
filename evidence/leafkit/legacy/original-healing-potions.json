@@ -1,0 +1,56 @@
+{
+ "_comment": "leafkit verify adapter for a pre-leafkit leaf",
+ "formal": [
+  "Lean4Terria/OriginalHealingPotions.lean"
+ ],
+ "manifests": [
+  "RELEASE.json"
+ ],
+ "receipts": [
+  "build-receipt.json"
+ ],
+ "replay": [
+  {
+   "name": "native",
+   "exe": "build/bin/healing-potions-replay",
+   "args": [
+    "potion-4drevte5/native.json"
+   ],
+   "expectRelease": "replay"
+  }
+ ],
+ "negatives": {
+  "results": "controls/results.json",
+  "exe": "controls/{name}/replay",
+  "exeSha": "binarySha256",
+  "args": [
+   "potion-4drevte5/native.json"
+  ],
+  "equivalent": {
+   "Mutant19": "addbuff-search-from-zero: every slot below `first` is non-empty, so searching for type 0 from 0 or from first finds the same slot (RELEASE controls.survivedEquivalent)"
+  },
+  "claims": {
+   "total": 26,
+   "DETECTED": 25,
+   "SURVIVED": 1
+  }
+ },
+ "bind": {
+  "replay-driver": {
+   "path": "Replay.lean",
+   "from": "replaySha256"
+  },
+  "probe": {
+   "path": "PotionProbe.cs",
+   "from": "probeSha256"
+  },
+  "patch": {
+   "path": "PotionPatch.cs",
+   "from": "patchSha256"
+  },
+  "scenarios": {
+   "path": "scenarios.json",
+   "from": "scenariosSha256"
+  }
+ }
+}

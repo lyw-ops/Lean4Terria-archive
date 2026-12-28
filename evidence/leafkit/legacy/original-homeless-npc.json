@@ -1,0 +1,61 @@
+{
+ "_comment": "leafkit verify adapter (hand-checked; replay/args from the leaf's controls.py and REVIEW.md)",
+ "formal": [
+  "Lean4Terria/OriginalHomelessNpc.lean"
+ ],
+ "module": "Lean4Terria.OriginalHomelessNpc",
+ "driver": "HomelessReplay.lean",
+ "receipts": [
+  "build-replay/build-receipt.json"
+ ],
+ "replay": [
+  {
+   "name": "all",
+   "exe": "build-replay/homelessreplay",
+   "args": [
+    "hspawn-2i2ct3nj/hspawn-scenarios.json",
+    "hspawn-2i2ct3nj/native.json",
+    "hspawn-nhbo3z0k/hspawn2-scenarios.json",
+    "hspawn-nhbo3z0k/native.json",
+    "hunspawn-dajrqhya/hunspawn-scenarios.json",
+    "hunspawn-dajrqhya/native.json",
+    "hspawn-4gj5e2rj/hspawn3-scenarios.json",
+    "hspawn-4gj5e2rj/native.json"
+   ],
+   "expectFrom": "replay-2.log"
+  }
+ ],
+ "negatives": {
+  "results": "controls/results.json",
+  "exe": "controls/{name}/replay/homelessreplay",
+  "exeSha": "binarySha256",
+  "mutantSource": "controls/{name}/src/Lean4Terria/OriginalHomelessNpc.lean",
+  "argsList": [
+   [
+    "hspawn-2i2ct3nj/hspawn-scenarios.json",
+    "hspawn-2i2ct3nj/native.json",
+    "hspawn-nhbo3z0k/hspawn2-scenarios.json",
+    "hspawn-nhbo3z0k/native.json",
+    "hunspawn-dajrqhya/hunspawn-scenarios.json",
+    "hunspawn-dajrqhya/native.json",
+    "hspawn-4gj5e2rj/hspawn3-scenarios.json",
+    "hspawn-4gj5e2rj/native.json"
+   ],
+   [
+    "hspawn-2i2ct3nj/hspawn-scenarios.json",
+    "hspawn-2i2ct3nj/native.json",
+    "hspawn-nhbo3z0k/hspawn2-scenarios.json",
+    "hspawn-nhbo3z0k/native.json",
+    "hunspawn-dajrqhya/hunspawn-scenarios.json",
+    "hunspawn-dajrqhya/native.json"
+   ]
+  ],
+  "driver": "HomelessReplay.lean",
+  "module": "Lean4Terria.OriginalHomelessNpc",
+  "claims": {
+   "total": 43,
+   "DETECTED": 41
+  },
+  "_argsNote": "40 early controls were built with the 6-argument driver (first three families); later ones take all 8"
+ }
+}

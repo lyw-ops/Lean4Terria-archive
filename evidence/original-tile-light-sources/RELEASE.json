@@ -1,0 +1,202 @@
+{
+  "package": "OriginalTileLightSources",
+  "status": "RELEASED (independent leaf, not integrated)",
+  "nativeExecutable": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+  "runtime": "shipped macOS Mono 6.13.0 (main/bac5187f), arm64 and x86_64 (Rosetta), physical private copies",
+  "formalSources": {
+    "Lean4Terria/OriginalTileLightSources.lean": "70456dc8efe7aa57f5a1aa5b24f1304f5248cbac507ccde9308fd18b14cfdfaa",
+    "Lean4Terria/OriginalTileLightSources/Basic.lean": "0b578fc303737eb79bd1d2b8892a7afcaceb2fdfeea2442de10448ba2532b702",
+    "Lean4Terria/OriginalTileLightSources/Arms.lean": "584c6dd99935aeae716f8eae40d44edfdca48b71f93b86c1374975fd8a9e3235"
+  },
+  "pinnedDependencies": {
+    "Lean4Terria/OriginalLightMap.lean": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+    "Lean4Terria/OriginalTileLightMask.lean": "862a2a8482c3585961784783e3c6926ae5c00e635f76cd2296d65ea8a3a484a1"
+  },
+  "build": {
+    "dir": "~/Documents/ChatGPT/Lean4Terria/.lake/original-tile-light-sources/claude/build-r4",
+    "receiptSha256": "07dc037d0eb59ad1db16b206d6849d09c91415131c32a8c3ab6f91b170bd1171",
+    "executableSha256": "295600470057c979ee1424a36462b0d5fb501a932fa91db40fd7dd68d7db62b3",
+    "responseFileSha256": "475c7ad40ef3ec11f7aadc9069f572a8ddda21ec5b0c3a24d175572a89338e73",
+    "rootCompileOnlyReceipt": "~/Documents/ChatGPT/Lean4Terria/.lake/original-tile-light-sources/claude-b3/receipt.json",
+    "rootCompileOnlyReceiptSha256": "a121597e54474fbf9a0933d37084c005801d44f7d5eab9c52df75ac77d50cdeb"
+  },
+  "nativeReplays": {
+    "mono-arm64-uzixoocd": {
+      "arch": "arm64",
+      "seed": "20261119",
+      "parts": "tiles",
+      "corpusSha256": "7ef3a4563c9627c3ab2171f209b060130ef587e1769f0075958f8f97fe2d8ef9",
+      "probeSourceSha256": "9d21df88f0a22cfda40df78f9e4cff05e7df95a2ef6ab97ed24ecc5b0a0de47f",
+      "probeExeSha256": "5be74c9d03645e0ae9ce174990da00f6faa792128f942b98c0f18cbd89a49c22",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "9ed0225adae24fcabe175ee28b3daf401b9b65e314fa887828721a1d538e3428",
+      "calls": 25694,
+      "failures": 0,
+      "nanPayloadOnly": 33,
+      "perFamily": {
+        "T tile-lit": "pass 24462 fail 0 boundary 18",
+        "T tile-unlit": "pass 1214 fail 0 boundary 0"
+      }
+    },
+    "mono-arm64-qfscu513": {
+      "arch": "arm64",
+      "seed": "4242",
+      "parts": "tiles,walls,sky,liquids,full",
+      "corpusSha256": "e53d3df27f7a7bcff4c80932a67c33487af122491b34f46f7d909c8e9b035a0f",
+      "probeSourceSha256": "9d21df88f0a22cfda40df78f9e4cff05e7df95a2ef6ab97ed24ecc5b0a0de47f",
+      "probeExeSha256": "b9de9baef9ed8d5174f230c93169b154ebcc894b8b8d5e371d4640a31535c5c6",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "2a5ef9855a13eb0d1389b6e6cb66e44d0c43129b6c36e18ccdfe9c393d86bac5",
+      "calls": 59112,
+      "failures": 0,
+      "nanPayloadOnly": 88,
+      "perFamily": {
+        "G get-tile-light": "pass 11997 fail 0 boundary 3",
+        "H hell": "pass 6000 fail 0 boundary 0",
+        "L liquid": "pass 4000 fail 0 boundary 0",
+        "S surface": "pass 8982 fail 0 boundary 18",
+        "T tile-lit": "pass 24468 fail 0 boundary 12",
+        "T tile-unlit": "pass 1214 fail 0 boundary 0",
+        "U update": "pass 40 fail 0 boundary 0",
+        "W wall": "pass 2378 fail 0 boundary 0"
+      }
+    },
+    "mono-arm64-l7a9h3vw": {
+      "arch": "arm64",
+      "seed": "777",
+      "parts": "tiles,frames,walls,sky,liquids,full",
+      "corpusSha256": "5a6766f979c27215363741219a65d19e5b7bef2461832ebae5eed6494cf0245f",
+      "probeSourceSha256": "448109861f78f42eae0a1a70c961ffa3070f8ad4f3201641e90a36f7aaeacf12",
+      "probeExeSha256": "75c359d5feae2ac07cd5bb05a4130b648f9624bd675a2605d50211f55907782a",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "86e10de97229f9091ffabc1e499ee42daec4954c6f9f6bc6683e841e3ea30931",
+      "calls": 63432,
+      "failures": 0,
+      "nanPayloadOnly": 80,
+      "perFamily": {
+        "G get-tile-light": "pass 11991 fail 0 boundary 9",
+        "H hell": "pass 6000 fail 0 boundary 0",
+        "L liquid": "pass 4000 fail 0 boundary 0",
+        "S surface": "pass 8983 fail 0 boundary 17",
+        "T frames": "pass 4320 fail 0 boundary 0",
+        "T tile-lit": "pass 24473 fail 0 boundary 7",
+        "T tile-unlit": "pass 1214 fail 0 boundary 0",
+        "U update": "pass 40 fail 0 boundary 0",
+        "W wall": "pass 2378 fail 0 boundary 0"
+      }
+    },
+    "mono-x86_64-6nxq3gru": {
+      "arch": "x86_64",
+      "seed": "4242",
+      "parts": "tiles,walls,sky,liquids,full",
+      "corpusSha256": "ec019c89b2c3602ec6bb8abb02d1b553e5fe7ace8bfb74956ba605440d96bff2",
+      "probeSourceSha256": "9d21df88f0a22cfda40df78f9e4cff05e7df95a2ef6ab97ed24ecc5b0a0de47f",
+      "probeExeSha256": "579d0c9b18be6691b439496a2eaf6998dfca95ae958fdab6e13158f7c3df738e",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "2a5ef9855a13eb0d1389b6e6cb66e44d0c43129b6c36e18ccdfe9c393d86bac5",
+      "calls": 59112,
+      "failures": 0,
+      "nanPayloadOnly": 88,
+      "perFamily": {
+        "G get-tile-light": "pass 11997 fail 0 boundary 3",
+        "H hell": "pass 6000 fail 0 boundary 0",
+        "L liquid": "pass 4000 fail 0 boundary 0",
+        "S surface": "pass 8982 fail 0 boundary 18",
+        "T tile-lit": "pass 24468 fail 0 boundary 12",
+        "T tile-unlit": "pass 1214 fail 0 boundary 0",
+        "U update": "pass 40 fail 0 boundary 0",
+        "W wall": "pass 2378 fail 0 boundary 0"
+      }
+    },
+    "mono-x86_64-gdj21j6b": {
+      "arch": "x86_64",
+      "seed": "777",
+      "parts": "tiles,frames,walls,sky,liquids,full",
+      "corpusSha256": "449f513eb8a1d3796d0463bdd0ba59059dd4e5b077284959e1e83f63f3390e4f",
+      "probeSourceSha256": "448109861f78f42eae0a1a70c961ffa3070f8ad4f3201641e90a36f7aaeacf12",
+      "probeExeSha256": "eb3f89dfb370f490923007c3b18568127109264ff57509906ddf2e6f4f3da14e",
+      "launcherSha256": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+      "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "installedAndSavesUnchanged": true,
+      "replaySha256": "86e10de97229f9091ffabc1e499ee42daec4954c6f9f6bc6683e841e3ea30931",
+      "calls": 63432,
+      "failures": 0,
+      "nanPayloadOnly": 80,
+      "perFamily": {
+        "G get-tile-light": "pass 11991 fail 0 boundary 9",
+        "H hell": "pass 6000 fail 0 boundary 0",
+        "L liquid": "pass 4000 fail 0 boundary 0",
+        "S surface": "pass 8983 fail 0 boundary 17",
+        "T frames": "pass 4320 fail 0 boundary 0",
+        "T tile-lit": "pass 24473 fail 0 boundary 7",
+        "T tile-unlit": "pass 1214 fail 0 boundary 0",
+        "U update": "pass 40 fail 0 boundary 0",
+        "W wall": "pass 2378 fail 0 boundary 0"
+      }
+    }
+  },
+  "negativeControls": {
+    "detected": [
+      "altitude-hell-boundary",
+      "altitude-surface-boundary",
+      "arms-table-one-ulp",
+      "cage-no-zero-check",
+      "chandelier-drop-column",
+      "crimson-range",
+      "demon-blend-assoc",
+      "demon-blend-double",
+      "gem-wrong-draw",
+      "getTileLight-drop-rand-on-fault",
+      "hell-neighbour-order",
+      "lamp-index-offset",
+      "lantern-index-shift",
+      "liquid-dry-threshold",
+      "liquid-shimmer-mult",
+      "mushroom-349-gate",
+      "no-tileLighted-gate",
+      "raise-le",
+      "shimmer-wave-divisor",
+      "solidtile3-direction",
+      "surface-liquid-threshold",
+      "surface-no-darken",
+      "surface-rand-not-advanced",
+      "surface-wall73",
+      "tile-paint-divisor",
+      "torch-frame-divisor",
+      "torch-literal-1.35",
+      "wall-paint-divisor",
+      "wall137-range",
+      "wall33-no-block"
+    ],
+    "survived": [
+      "hsl-round-away-from-zero"
+    ]
+  },
+  "boundaries": [
+    "conv.i4/conv.u1 of NaN/out-of-range float -> Fault.runtimeDependentConversion (arm64 and x86_64 differ natively)",
+    "Main.rand == null -> Fault.mainRandNullTimeSeeded (native TickCount seed)",
+    "NaN payload bits not observable via Lean Float32.ofBits/toBits (counted as nanPayloadOnly)"
+  ],
+  "pending": [
+    "ExportTo/scan loop/IsTileNullOrTouchingNull",
+    "Update call site",
+    "LightingEngine phases",
+    "AddLight",
+    "minimap",
+    "renderer/GPU",
+    "TorchID.Initialize call site",
+    "shared integration (Main)"
+  ],
+  "interfaceSha256": "d2812ada34b18ab8ea66080ce4af058bacfdacd95a26f9e8ae604e6894bf3fc7",
+  "survivedAnalysis": {
+    "hsl-round-away-from-zero": "Math.Round half-even replaced by round-half-away: 0 failures on 122,544 replayed calls. A double x in [0,1] has x*255 exactly k+0.5 only for x=0.5 (127.5), where both rules give 128; they can differ only if the double product rounds onto a half. Not proven equivalent; Math.Round(double) itself has no managed body (Mono icall), half-even assumed."
+  }
+}

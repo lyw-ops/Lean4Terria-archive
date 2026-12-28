@@ -1,0 +1,1195 @@
+[
+ {
+  "name": "control-unmodified",
+  "mistake": "no edit: the private rebuild of the production source must still pass",
+  "modules": [],
+  "compiled": true,
+  "detected": false,
+  "rejectedBy": [],
+  "firstDifference": null,
+  "all": []
+ },
+ {
+  "name": "cursor-priority-held-item",
+  "mistake": "HeldItem reads the cursor item first instead of inventory[selectedItem]",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "b_shadow",
+   "d_mouse",
+   "e_drop",
+   "b_peace_water"
+  ],
+  "firstDifference": {
+   "scenario": "b_shadow",
+   "first": "uncaught exception: MISMATCH tick 75 inventory[0] (type, stack): Lean (5322, 1), original (3507, 1)"
+  },
+  "all": [
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 75 inventory[0] (type, stack): Lean (5322, 1), original (3507, 1)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 10 inventory[0] (type, stack): Lean (5322, 1), original (3507, 1)"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 14 inventory[0] (type, stack): Lean (5322, 1), original (3507, 1)"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 83 inventory[0] (type, stack): Lean (3117, 1), original (3507, 1)"
+   }
+  ]
+ },
+ {
+  "name": "scan-at-every-update-end",
+  "mistake": "the client keeps the headless host's scene scan at the end of every update",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e2_drop_held",
+   "e3_right_click_drop",
+   "y_entry_order",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 7 Player candle zones after UpdateBiomes (water, peace, shadow): Lean (true, false, true), original (true, false, false)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "y_entry_order",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 1, original 65536"
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 Player candle zones after UpdateBiomes (water, peace, shadow): Lean (true, false, true), original (true, false, false)"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 Player candle zones after UpdateBiomes (water, peace, shadow): Lean (false, false, true), original (false, false, false)"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 2 draw 0 SceneMetrics.LastScanTime: Lean 2, original 65537"
+   }
+  ]
+ },
+ {
+  "name": "scan-cache-key-dropped",
+  "mistake": "SceneMetrics.Scan rescans (and re-adds the held item) even when GameUpdateCount and centre repeat",
+  "modules": [
+   "OriginalForest"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "c_draws"
+  ],
+  "firstDifference": {
+   "scenario": "c_draws",
+   "first": "uncaught exception: MISMATCH tick 22 draw 5 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, true), original (true, false, false)"
+  },
+  "all": [
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 22 draw 5 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, true), original (true, false, false)"
+   }
+  ]
+ },
+ {
+  "name": "scan-cache-ignores-update-count",
+  "mistake": "the AddPlayerEffects cache test only compares the centre",
+  "modules": [
+   "OriginalForest"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e3_right_click_drop",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 132 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 132 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 13 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 20 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 192 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (false, false, false), original (false, false, true)"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, true, false)"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (false, false, false), original (false, false, true)"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   }
+  ]
+ },
+ {
+  "name": "buffered-change-does-not-gate-start",
+  "mistake": "ItemCheck's start gate ignores SelectedItemState.HasBufferedChange",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "d_mouse"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 56 itemAnimation/itemAnimationMax: Lean (22, 23), original (0, 23)"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 56 itemAnimation/itemAnimationMax: Lean (22, 23), original (0, 23)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 222 itemAnimation/itemAnimationMax: Lean (22, 23), original (0, 23)"
+   }
+  ]
+ },
+ {
+  "name": "block-mouse-not-persisted",
+  "mistake": "CopyInto's MouseLeft branch does not see the previous Main.blockMouse",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "d_mouse"
+  ],
+  "firstDifference": {
+   "scenario": "d_mouse",
+   "first": "uncaught exception: MISMATCH tick 19 itemAnimation/itemAnimationMax: Lean (14, 15), original (0, 0)"
+  },
+  "all": [
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 19 itemAnimation/itemAnimationMax: Lean (14, 15), original (0, 0)"
+   }
+  ]
+ },
+ {
+  "name": "clock-by-update-count-mod-4",
+  "mistake": "the scene scan follows GameUpdateCount % 4 instead of the LightingEngine state",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e2_drop_held",
+   "e3_right_click_drop",
+   "y_entry_order",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 6 draw 0 SceneMetrics.LastScanTime: Lean 0, original 65542"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "y_entry_order",
+    "first": "uncaught exception: MISMATCH tick 1 draw-before 0 SceneMetrics.LastScanTime: Lean 0, original 65536"
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH tick 4 draw 0 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics.LastScanTime: Lean 65537, original 65540"
+   }
+  ]
+ },
+ {
+  "name": "selection-update-before-drop-item-check",
+  "mistake": "SelectedItemState.Update runs before dropItemCheck",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "d_mouse",
+   "e_drop",
+   "e3_right_click_drop"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 147 delayUseItem: Lean false, original true"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 147 delayUseItem: Lean false, original true"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 50 delayUseItem: Lean false, original true"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 4 SelectedItemState (selected, hotbar, buffered, overridden): Lean (58, 0, -1, 0), original (0, 0, -1, -1)"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 10 releaseUseItem: Lean false, original true"
+   }
+  ]
+ },
+ {
+  "name": "render-now-single-pass",
+  "mistake": "a renderNow draw runs one LightTiles instead of three",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e2_drop_held",
+   "e3_right_click_drop",
+   "y_entry_order",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 6 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "y_entry_order",
+    "first": "uncaught exception: MISMATCH tick 1 draw-before 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 LightingEngine _state: Lean \"ExportMetrics\", original \"Blur\""
+   }
+  ]
+ },
+ {
+  "name": "select-keeps-afk-counter",
+  "mistake": "a Select call does not zero the AFK counter",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e2_drop_held",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 4 afkCounter: Lean 4, original 1 [class afk]"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 4 afkCounter: Lean 4, original 1 [class afk]"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 167 afkCounter: Lean 30, original 1 [class afk]"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 7 afkCounter: Lean 7, original 1 [class afk]"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 173 afkCounter: Lean 41, original 1 [class afk]"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 45 afkCounter: Lean 23, original 1 [class afk]"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 4 afkCounter: Lean 4, original 1 [class afk]"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 11 afkCounter: Lean 5, original 1 [class afk]"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 11 afkCounter: Lean 5, original 1 [class afk]"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 136 afkCounter: Lean 45, original 1 [class afk]"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 7 afkCounter: Lean 7, original 1 [class afk]"
+   }
+  ]
+ },
+ {
+  "name": "interface-does-not-arm-delay-use",
+  "mistake": "Player.Update IL_1c0c does not set delayUseItem while the cursor is over an interface",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "d_mouse"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 147 delayUseItem: Lean false, original true"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 147 delayUseItem: Lean false, original true"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 50 delayUseItem: Lean false, original true"
+   }
+  ]
+ },
+ {
+  "name": "update-count-incremented-after-scan-base",
+  "mistake": "GameUpdateCount is one behind (incremented at the end of the update instead of first)",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e2_drop_held",
+   "e3_right_click_drop",
+   "y_entry_order",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 6 draw 0 SceneMetrics.LastScanTime: Lean 65541, original 65542"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "y_entry_order",
+    "first": "uncaught exception: MISMATCH tick 1 draw-before 0 SceneMetrics.LastScanTime: Lean 65535, original 65536"
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics.LastScanTime: Lean 65536, original 65537"
+   }
+  ]
+ },
+ {
+  "name": "selection-change-keeps-item-time",
+  "mistake": "OnSelectionChanged does not reset itemTime / itemTimeMax",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "d_mouse",
+   "e_drop",
+   "e3_right_click_drop",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 34 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 34 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 85 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 18 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 45 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 61 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 46 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 46 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 93 itemTime/itemTimeMax: Lean (0, 13), original (0, 0)"
+   }
+  ]
+ },
+ {
+  "name": "release-use-item-not-written-back",
+  "mistake": "OnSelectionChanged's releaseUseItem = true is not written back to the item-use state",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "d_mouse",
+   "e2_drop_held"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 57 itemAnimation/itemAnimationMax: Lean (0, 0), original (12, 13)"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 57 itemAnimation/itemAnimationMax: Lean (0, 0), original (12, 13)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 223 itemAnimation/itemAnimationMax: Lean (0, 0), original (12, 13)"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 18 itemAnimation/itemAnimationMax: Lean (0, 0), original (12, 13)"
+   }
+  ]
+ },
+ {
+  "name": "buff-refresh-reads-live-held-item",
+  "mistake": "the candle buff refresh ORs the currently held item instead of using the scanned flags",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 132 Buff types: Lean #[86, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 132 Buff types: Lean #[86, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 9 Buff types: Lean #[86, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 8 Buff types: Lean #[86, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 19 Buff types: Lean #[86, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 192 Buff types: Lean #[86, 350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 47 Buff types: Lean #[350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 9 Buff types: Lean #[86, 157, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 8 Buff types: Lean #[350, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+   }
+  ]
+ },
+ {
+  "name": "scan-without-perspective-player",
+  "mistake": "Main.UpdateSceneMetrics scans without the PerspectivePlayer's held item",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e3_right_click_drop",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 132 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 132 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 13 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 20 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 192 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH start Player candle zones after UpdateBiomes (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (false, false, false), original (false, false, true)"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, true, false)"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (false, false, false), original (false, false, true)"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   }
+  ]
+ },
+ {
+  "name": "scan-reads-remembered-hotbar",
+  "mistake": "AddPlayerEffects reads inventory[Hotbar] instead of inventory[selectedItem]",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e3_right_click_drop",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "b_shadow",
+   "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+  },
+  "all": [
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 23 draw 3 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 20 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 192 draw 0 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 11 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, true, false)"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 52 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (false, false, false), original (true, false, false)"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 4 draw 1 SceneMetrics candle zones (water, peace, shadow): Lean (true, false, false), original (true, false, true)"
+   }
+  ]
+ },
+ {
+  "name": "dropped-item-does-not-delay-use",
+  "mistake": "DropSelectedItem does not set delayUseItem",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "e3_right_click_drop"
+  ],
+  "firstDifference": {
+   "scenario": "e3_right_click_drop",
+   "first": "uncaught exception: MISMATCH tick 10 delayUseItem: Lean false, original true"
+  },
+  "all": [
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 10 delayUseItem: Lean false, original true"
+   }
+  ]
+ },
+ {
+  "name": "entry-map-delay-zero",
+  "mistake": "enterClient does not carry WorldGen.clearWorld's Main.mapDelay = 2",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "a_hotbar",
+   "b_shadow",
+   "c_draws",
+   "d_mouse",
+   "e_drop",
+   "e2_drop_held",
+   "e3_right_click_drop",
+   "y_entry_order",
+   "y_entry_blackfade",
+   "g_respawn_far",
+   "g_respawn_near",
+   "b_peace_water",
+   "f_surface",
+   "x_candle_use"
+  ],
+  "firstDifference": {
+   "scenario": "a_hotbar",
+   "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+  },
+  "all": [
+   {
+    "scenario": "a_hotbar",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "b_shadow",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "c_draws",
+    "first": "uncaught exception: MISMATCH tick 6 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "d_mouse",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "y_entry_order",
+    "first": "uncaught exception: MISMATCH tick 1 draw-before 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "y_entry_blackfade",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "b_peace_water",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "f_surface",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   },
+   {
+    "scenario": "x_candle_use",
+    "first": "uncaught exception: MISMATCH tick 1 draw 0 Main.mapDelay: Lean 0, original 1"
+   }
+  ]
+ },
+ {
+  "name": "respawn-always-black-fade",
+  "mistake": "Player.Spawn cuts through the black fade at any distance",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "g_respawn_near"
+  ],
+  "firstDifference": {
+   "scenario": "g_respawn_near",
+   "first": "uncaught exception: MISMATCH tick 6 draw 0 LightingEngine _state: Lean \"Scan\", original \"MinimapUpdate\""
+  },
+  "all": [
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 6 draw 0 LightingEngine _state: Lean \"Scan\", original \"MinimapUpdate\""
+   }
+  ]
+ },
+ {
+  "name": "respawn-never-black-fade",
+  "mistake": "Player.Spawn never reaches BlackFadeCameraTeleport",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "g_respawn_far"
+  ],
+  "firstDifference": {
+   "scenario": "g_respawn_far",
+   "first": "uncaught exception: MISMATCH tick 6 Player candle zones after UpdateBiomes (water, peace, shadow): Lean (true, false, true), original (false, false, true)"
+  },
+  "all": [
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 6 Player candle zones after UpdateBiomes (water, peace, shadow): Lean (true, false, true), original (false, false, true)"
+   }
+  ]
+ },
+ {
+  "name": "respawn-resets-release-use-item",
+  "mistake": "the respawn resets releaseUseItem to true",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "g_respawn_far",
+   "g_respawn_near"
+  ],
+  "firstDifference": {
+   "scenario": "g_respawn_far",
+   "first": "uncaught exception: MISMATCH tick 6 releaseUseItem: Lean true, original false"
+  },
+  "all": [
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 6 releaseUseItem: Lean true, original false"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 6 releaseUseItem: Lean true, original false"
+   }
+  ]
+ },
+ {
+  "name": "entry-release-use-item-true",
+  "mistake": "a new client player starts with releaseUseItem = true",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "g_respawn_far",
+   "g_respawn_near"
+  ],
+  "firstDifference": {
+   "scenario": "g_respawn_far",
+   "first": "uncaught exception: MISMATCH tick 1 releaseUseItem: Lean true, original false"
+  },
+  "all": [
+   {
+    "scenario": "g_respawn_far",
+    "first": "uncaught exception: MISMATCH tick 1 releaseUseItem: Lean true, original false"
+   },
+   {
+    "scenario": "g_respawn_near",
+    "first": "uncaught exception: MISMATCH tick 1 releaseUseItem: Lean true, original false"
+   }
+  ]
+ },
+ {
+  "name": "afk-counted-before-drop-item-check",
+  "mistake": "the AFK test ignores the SetItemAnimation(10) a drop made earlier in the same update",
+  "modules": [
+   "OriginalSession"
+  ],
+  "compiled": true,
+  "detected": true,
+  "rejectedBy": [
+   "e_drop",
+   "e2_drop_held",
+   "e3_right_click_drop"
+  ],
+  "firstDifference": {
+   "scenario": "e_drop",
+   "first": "uncaught exception: MISMATCH tick 49 afkCounter: Lean 5, original 0 [class afk]"
+  },
+  "all": [
+   {
+    "scenario": "e_drop",
+    "first": "uncaught exception: MISMATCH tick 49 afkCounter: Lean 5, original 0 [class afk]"
+   },
+   {
+    "scenario": "e2_drop_held",
+    "first": "uncaught exception: MISMATCH tick 8 afkCounter: Lean 5, original 0 [class afk]"
+   },
+   {
+    "scenario": "e3_right_click_drop",
+    "first": "uncaught exception: MISMATCH tick 10 afkCounter: Lean 10, original 0 [class afk]"
+   }
+  ]
+ }
+]

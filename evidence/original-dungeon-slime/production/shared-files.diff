@@ -1,0 +1,204 @@
+--- /tmp/scratchpad/OriginalCombat.lean.orig	2026-11-18 00:29:30
++++ Lean4Terria/OriginalCombat.lean	2026-11-18 00:36:06
+@@ -2,6 +2,7 @@
+ import Lean4Terria.OriginalCombat.Loot
+ import Lean4Terria.OriginalDarkCaster
+ import Lean4Terria.OriginalDungeonMechanic
++import Lean4Terria.OriginalDungeonSlime
+ import Lean4Terria.OriginalForestBird
+ import Lean4Terria.OriginalForestCritter
+ import Lean4Terria.OriginalForestGuide
+@@ -37,6 +38,7 @@
+   | boundMechanic (mechanic : OriginalDungeonMechanic.Bound)
+   | angryBones (enemy : OriginalAngryBones.Enemy)
+   | darkCaster (enemy : OriginalDarkCaster.Enemy)
++  | dungeonSlime (slime : Slime)
+   | forestBunny (critter : Critter)
+   | forestBird (bird : Bird) (immune : Nat := 0)
+   | forestSnail (snail : Snail)
+@@ -52,6 +54,7 @@
+   | .boundMechanic mechanic => mechanic.body.active
+   | .angryBones enemy => enemy.body.active
+   | .darkCaster enemy => enemy.body.active
++  | .dungeonSlime slime => slime.active
+   | .forestBunny critter => critter.active
+   | .forestBird bird _ => bird.active
+   | .forestSnail snail => snail.active
+@@ -66,6 +69,7 @@
+   | .boundMechanic _ => OriginalDungeonMechanic.boundType
+   | .angryBones enemy => enemy.npcType
+   | .darkCaster enemy => enemy.npcType
++  | .dungeonSlime _ => OriginalDungeonSlime.typeId
+   | .forestBunny critter => critter.type
+   | .forestBird bird _ => bird.kind.typeId
+   | .forestSnail snail => snail.type
+@@ -117,6 +121,9 @@
+   angryBonesSounds : Array AngryBonesSound := #[]
+   darkCasterBanner : OriginalAngryBones.BannerProgress := {}
+   darkCasterSounds : Array OriginalCollision.Vector := #[]
++  dungeonSlimeBanner : OriginalAngryBones.BannerProgress := {}
++  /-- NPC 71 strikes this tick, in order: `NPCHit1` for `.hit`, `NPCDeath1` for `.killed`. -/
++  dungeonSlimeSounds : Array AngryBonesSound := #[]
+   waterSphereHit : Bool := false
+   waterSphereKilled : Bool := false
+   /-- Indices are native NPC slots, including gaps and inactive occupants. -/
+@@ -173,6 +180,10 @@
+   | .darkCaster enemy => some enemy
+   | _ => none
+ 
++def Actor.dungeonSlime? : Actor → Option Slime
++  | .dungeonSlime slime => some slime
++  | _ => none
++
+ def Actor.bow? : Actor → Option OriginalForestGuideBow.State
+   | .townResident _ bow => some bow
+   | _ => none
+@@ -207,6 +218,7 @@
+       defense := n.defense, friendly := true }
+   | .angryBones enemy => enemy.toCombatNpc
+   | .darkCaster enemy => enemy.toCombatNpc
++  | .dungeonSlime slime => OriginalDungeonSlime.toCombatNpc slime
+   | .forestBunny critter =>
+     { active := critter.active, position := critter.position, velocity := critter.velocity
+       width := critter.width, height := critter.height, life := critter.life, lifeMax := critter.lifeMax
+@@ -245,6 +257,7 @@
+     | .empty | .savedNpc _ | .townResident _ _ | .boundMechanic _ => actor
+     | .angryBones enemy => .angryBones (enemy.applyHit npc (credited := playerInteraction))
+     | .darkCaster enemy => .darkCaster (enemy.applyStrike npc #[target] (credited := playerInteraction))
++    | .dungeonSlime slime => .dungeonSlime (OriginalDungeonSlime.applyHit slime npc (credited := playerInteraction))
+     | .forestBunny critter => .forestBunny { critter with
+         active, life := npc.life, velocity := npc.velocity
+         immune := critter.immune.set! 0 npc.immune, justHit := npc.justHit }
+@@ -304,6 +317,7 @@
+ def State.updateProtectedSpawnSlots (state : State) : State :=
+   { state with
+     angryBonesSounds := #[]
++    dungeonSlimeSounds := #[]
+     waterSphereHit := false
+     waterSphereKilled := false
+     protectedSlots := state.protectedSlots.mapIdx fun i protection =>
+@@ -361,6 +375,7 @@
+   | .greenSlime slime => some (slime.damage, "Green Slime")
+   | .angryBones enemy => enemy.contactSource
+   | .darkCaster enemy => enemy.contactSource
++  | .dungeonSlime slime => OriginalDungeonSlime.contactSource slime
+   | .tombstoneGhost ghost => some (ghost.damage, "Ghost")
+   | .skeletronPart part =>
+     some (part.damage, if part.typeId == OriginalSkeletron.guardianType then "Dungeon Guardian" else "Skeletron")
+@@ -398,6 +413,7 @@
+   let dungeonHit := match actor with
+     | .angryBones enemy => OriginalAngryBones.contact enemy body health defense pool random
+     | .darkCaster enemy => OriginalDarkCaster.contact enemy body health defense pool random
++    | .dungeonSlime slime => OriginalDungeonSlime.contact slime body health defense pool random
+     | _ => none
+   if let some hit := dungeonHit then
+     return contactResult hit.body hit.health hit.effects.random hit.damage source hit.effects.dust
+@@ -428,6 +444,9 @@
+       (loot.drops, loot.random)
+     | .darkCaster enemy =>
+       let loot := OriginalDarkCaster.dropLoot env { enemy with body.position := npc.position } random
++      (loot.drops, loot.random)
++    | .dungeonSlime slime =>
++      let loot := OriginalDungeonSlime.dropLoot env { slime with position := npc.position } random
+       (loot.drops, loot.random)
+     | .tombstoneGhost ghost =>
+       let position := Loot.dropPosition npc.position npc.width npc.height
+@@ -488,6 +507,10 @@
+       let effects := OriginalDarkCaster.hitEffects enemy ((state.dustPool view).occupy priorDust) 5
+         direction strike.damage strike.npc strike.random
+       (effects.dust, effects.random)
++    | .dungeonSlime slime =>
++      let effects := OriginalDungeonSlime.hitEffects slime ((state.dustPool view).occupy priorDust)
++        direction strike.damage strike.npc strike.random
++      (effects.dust, effects.random)
+     | _ => (#[], strike.random)
+ 
+ private def dropsFromHits (hits : Array OriginalStarterMelee.MeleeHit) : Array Drop :=
+@@ -509,6 +532,13 @@
+       { state with angryBonesSounds := state.angryBonesSounds.push (if killed then .killed else .hit) }
+     else
+       { state with waterSphereHit := true, waterSphereKilled := state.waterSphereKilled || killed }
++  | .dungeonSlime slime =>
++    if !slime.active then state else
++    -- NPCLoot counts the kill only after GetWereThereAnyInteractions().
++    let tally := killed && (credited || slime.playerInteraction)
++    { state with
++      dungeonSlimeBanner := OriginalDungeonSlime.recordBannerKill tally state.dungeonSlimeBanner
++      dungeonSlimeSounds := state.dungeonSlimeSounds.push (if killed then .killed else .hit) }
+   | _ => state
+ 
+ private def State.withHits (state : State) (npcs : Array Npc)
+@@ -642,9 +672,14 @@
+           if slot == index then none else actor.resident?
+         let threats := (critterNeighbors actors).filter (·.index != index)
+         let env := { env with otherResidents, threats }
++        -- AI_007 IL_0eb6: after Skeletron the Old Man's ordinary update ends with ai[3] = 1,
++        -- the same mark the Curse sets; his next update retires him through the branch above.
++        let skeletronMark := env.downedSkeletron && resident.kind == .oldMan
++        let env := if skeletronMark then { env with downedSkeletron := false } else env
+         match OriginalForestGuide.step env ⟨random.table, random.inext⟩ resident bow with
+         | .ok next =>
+-          actors := actors.set! index (.townResident next.resident next.bow)
++          let marked := if skeletronMark then { next.resident with curseMarked := true } else next.resident
++          actors := actors.set! index (.townResident marked next.bow)
+           if let some arrow := next.shot.bind OriginalForestGuideArrow.spawn then
+             combat := combat.insertProjectile (.guideArrow arrow)
+           let (table, cursor) := next.random.state
+@@ -697,6 +732,16 @@
+             actors := combat.actors
+       | .error why =>
+         npcBoundary := npcBoundary.or (some (index, why))
++    | .dungeonSlime slime => if slime.active then
++      -- `FindFrame` reads the 34-pixel frames of the desktop `NPC_71` texture.
++      let slimeWorld := { world with frameHeight := OriginalDungeonSlime.desktopFrameHeight,
++                                     frameCount := OriginalDungeonSlime.frameCount }
++      let result := OriginalDungeonSlime.update slimeWorld #[localPlayer] random slime
++      actors := actors.set! index (.dungeonSlime result.slime)
++      random := result.rng
++      nearbyActiveNPCs := nearbyActiveNPCs + nearbyAmount result.nearby
++      noSpawnCycle := noSpawnCycle || !result.slime.active
++      npcBoundary := npcBoundary.or (result.unsupported.map (index, ·))
+     | .forestBunny critter =>
+       if let some env := critterWorld then
+         let next := OriginalForestCritter.update env #[critterPlayer] (critterNeighbors actors) random critter
+@@ -761,7 +806,7 @@
+ 
+ private def Actor.arrowTarget (actor : Actor) : Option OriginalForestGuideArrow.Target := do
+   guard actor.active
+-  if let some slime := actor.slime? then
++  if let some slime := actor.slime? <|> actor.dungeonSlime? then
+     return { npc := actor.toNpc, slime := true, dustAlpha := slime.alpha, dustColor := slime.color.rgba }
+   return { npc := actor.toNpc }
+ 
+--- /tmp/scratchpad/OriginalForest.lean.orig	2026-11-18 00:29:30
++++ Lean4Terria/OriginalForest.lean	2026-11-18 00:29:30
+@@ -194,6 +194,7 @@
+     | 32 =>
+       if let some enemy := OriginalDarkCaster.spawn id x y then
+         combat := combat.setActor slot (.darkCaster enemy)
++    | 71 => combat := combat.setActor slot (.dungeonSlime (OriginalDungeonSlime.spawn x y))
+     | 46 => combat := combat.setActor slot (.forestBunny (OriginalForestCritter.spawn (critterWorld world header) slot x y))
+     | 359 => combat := combat.setActor slot (.forestSnail (OriginalForestSnail.spawn (critterWorld world header) slot x y))
+     | 68 => combat := combat.setActor slot (.skeletronPart (OriginalSkeletron.spawnGuardian slot x y world.activeTime.toNat))
+--- /tmp/scratchpad/OriginalSession.lean.orig	2026-11-18 00:29:30
++++ Lean4Terria/OriginalSession.lean	2026-11-18 00:29:30
+@@ -416,7 +416,8 @@
+     { kills := header.bannerKills.getD id 0, claimable := header.claimableBanners.getD id 0 }
+   let combat := { combat with
+     angryBonesBanner := banner OriginalAngryBones.bannerId
+-    darkCasterBanner := banner OriginalDarkCaster.bannerId }
++    darkCasterBanner := banner OriginalDarkCaster.bannerId
++    dungeonSlimeBanner := banner OriginalDungeonSlime.bannerId }
+   let (weather, craftRandom) := OriginalForestClock.finishOrdinaryLoad state.craftRandom header.tenthAnniversary
+   let forest := OriginalForest.start state.terrain combat state.player.body weather.critters
+   let weatherState : Option OriginalForest.WeatherState := windGuidHash.map fun hash =>
+@@ -456,7 +457,8 @@
+     else none
+   let header := state.terrain.header
+   let banners := #[(OriginalAngryBones.bannerId, state.combat.angryBonesBanner),
+-      (OriginalDarkCaster.bannerId, state.combat.darkCasterBanner)].filterMap fun (id, banner) =>
++      (OriginalDarkCaster.bannerId, state.combat.darkCasterBanner),
++      (OriginalDungeonSlime.bannerId, state.combat.dungeonSlimeBanner)].filterMap fun (id, banner) =>
+     if banner.kills != header.bannerKills.getD id 0 || banner.claimable != header.claimableBanners.getD id 0 then
+       some (id, banner.kills, banner.claimable)
+     else none

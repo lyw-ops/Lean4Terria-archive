@@ -1,0 +1,15 @@
+p='~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalTileLightSources.lean'
+s=open(p).read()
+s=s.replace('abbrev RNG := FastRandom\n','abbrev RNG := FastRandom\n\ninstance : Pure (Result) where pure x := .done x\ninstance : Bind Result where bind x f := match x with | .done v => f v | .pending p => .pending p\ninstance : Monad Result where\n  map f x := match x with | .done v => .done (f v) | .pending p => .pending p\n  pure x := .done x\n  bind x f := match x with | .done v => f v | .pending p => .pending p\n\ndef done (x : α) : Result α := .done x\n')
+s=s.replace('((← c.wallBlocked t).getD false)', '!(← c.wallBlocked t)')
+s=s.replace('private def boolResult (r : Result Bool) (fallback : Pending) : Result Bool :=\n  match r with | .done b => .done b | .pending p => .pending p\n\n','')
+s=s.replace('RGB.zero','Vector3.zero')
+s=s.replace(' .toFloat)', ' .toFloat32)')
+s=s.replace('let q : F := 0.55 + (270 - c.mouseTextColor.toFloat) / 900','let q : F := 0.55 + (270 - c.mouseTextColor.toFloat32) / 900')
+s=s.replace('(270 - c.mouseTextColor.toFloat) / 900','(270 - c.mouseTextColor.toFloat32) / 900')
+s=s.replace('(270 - c.mouseTextColor.toFloat) / 125','(270 - c.mouseTextColor.toFloat32) / 125')
+s=s.replace('let light ← if t.active then\n    let tile ← staticTile c t x y\n    return put light tile\n  else return light','let light ← if t.active then\n    let tile ← staticTile c t x y\n    return put light tile\n  else return light')
+# remove illegal unused local assignment if any
+s=s.replace('  let local := { random := s.random.withModifierXY x y }\n','  let localRandom := s.random.withModifierXY x y\n')
+s=s.replace('applyWall c t local.random light','applyWall c t localRandom light')
+open(p,'w').write(s)

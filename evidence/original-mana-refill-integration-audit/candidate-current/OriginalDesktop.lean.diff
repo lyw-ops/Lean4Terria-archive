@@ -1,0 +1,128 @@
+--- reviewed/Lean4Terria/OriginalDesktop.lean
++++ candidate/Lean4Terria/OriginalDesktop.lean
+@@ -1,5 +1,6 @@
+ import Lean4Terria.Desktop
+ import Lean4Terria.OriginalCrafting
++import Lean4Terria.OriginalCursorItemIcon
+ import Lean4Terria.OriginalDesktopDialogue
+ import Lean4Terria.OriginalDesktopGuideGrid
+ import Lean4Terria.OriginalDesktopLiquid
+@@ -33,6 +34,8 @@
+ open OriginalWorld (Archive Chest Terrain)
+ 
+ @[extern "terria_original_input"] private opaque originalInput : IO UInt64
++@[extern "terria_original_cursor_layer"] private opaque drawCursorLayer (scale : Float32) : IO Unit
++@[extern "terria_original_mana_refill_sound"] private opaque playManaRefillSound : IO Unit
+ /-- Bit `i` is set while the number key of hotbar slot `i` is down (`Triggers.Current.HotbarN`). -/
+ @[extern "terria_hotbar_held"] private opaque hotbarHeld : IO UInt32
+ @[extern "terria_dungeon_music"] private opaque dungeonMusic
+@@ -147,6 +150,9 @@
+ 
+ private structure Scene where
+   state : OriginalSession.State
++  /-- UI clock/cache: neither belongs to the world or player save. -/
++  cursorClock : OriginalCursorItemIcon.Clock := {}
++  cursorIconCache : OriginalCursorItemIcon.Cache := {}
+   liquidRenderer : OriginalDesktopLiquid.Renderer := {}
+   waterfallRenderer : OriginalDesktopWaterfall.Renderer := {}
+   sky : OriginalForestSky.Sky := {}
+@@ -1439,7 +1445,16 @@
+     if drawn.particle.active then
+       manaDust := manaDust.push drawn.particle
+       manaDraws := manaDraws.push (p.slot,drawn.sprites)
+-  return { scene with manaDraws, state := { scene.state with combat := { scene.state.combat with manaDust } } }
++  let mut manaRefillDust := #[]
++  for p in scene.state.combat.manaRefillDust do
++    let at := p.dust.position
++    let light := lightAt scene.state.terrain
++      ((at.x.toFloat + 4).toUInt64.toNat / 16) ((at.y.toFloat + 4).toUInt64.toNat / 16) false
++    let drawn := p.draw view light
++    if drawn.particle.active then
++      manaRefillDust := manaRefillDust.push drawn.particle
++      manaDraws := manaDraws.push (p.dust.slot,drawn.sprites)
++  return { scene with manaDraws, state := { scene.state with combat := { scene.state.combat with manaDust, manaRefillDust } } }
+ 
+ private def Scene.prepareSpikeBalls (scene : Scene) (camera : Camera) : Scene := Id.run do
+   let mut actors := scene.state.combat.actors
+@@ -1793,7 +1808,7 @@
+     (waterfalls : OriginalWaterfallDraw.Output) (time : Float)
+     (sky : OriginalForestNightSky.Frame) (residentPanel : Option ResidentPanel)
+     (localize : ResidentText) (itemStackFont : Option OriginalForestChatLayout.Font)
+-    (guideCatalog : Option OriginalForestGuideCraftGridLayout.Catalog) : IO Unit := do
++    (guideCatalog : Option OriginalForestGuideCraftGridLayout.Catalog) : IO Scene := do
+   beginDrawing (if scene.state.dayTime then 0x77a9d8ff else skyTint sky.lighting.color)
+   drawBackdrop camera scene.sky sky scene.state.dayTime
+   scene.liquidRenderer.composite camera.viewport false
+@@ -1880,14 +1895,44 @@
+   if let some (notice, untilTick) := scene.bossNotice then
+     if scene.tick < untilTick then
+       text notice 18 (screenHeight - 68 : Nat) 18 0xaf4bffff
++  if let some keyboard := scene.rename.keyboard then
++    let panel ← OriginalDesktopRename.panel screenWidth screenHeight keyboard (renamePoint mouseX mouseY)
++    panel.draw keyboard.drawnFrames
++  -- Main's cursor UI layer precedes Mouse Item and Interact Item Icon. Do not redraw
++  -- the pointer from EndDrawing after these later layers.
++  drawCursorLayer scene.cursorClock.scale
+   if let some item := scene.state.mouseItem then
+     if let some sprites := scene.slotSprites[(3, 0)]? then
+       OriginalDesktopDialogue.drawSprites sprites
+     else drawStack item mouseX mouseY 48
+-  if let some keyboard := scene.rename.keyboard then
+-    let panel ← OriginalDesktopRename.panel screenWidth screenHeight keyboard (renamePoint mouseX mouseY)
+-    panel.draw keyboard.drawnFrames
++  let mut scene := scene
++  if let some catalog := guideCatalog then
++    let state := scene.state
++    let icon := state.candleInteraction
++    let selected := state.inventorySlot scene.selected
++    let mouseInterface := scene.rename.keyboard.isSome || scene.signEdit.isSome ||
++      scene.inventoryUnderMouse mouseX mouseY || residentPanel.any (·.layout.mouseInterface) ||
++      scene.buffOutput.any (·.mouseInterface) ||
++      (← scene.signPanel).any (fun panel => panel.contains mouseX mouseY)
++    -- HoverOverNPCs is a draw phase; evaluate the same pure hover selection for this
++    -- layer without applying its chat, inventory or random-state effects twice.
++    let pointer := OriginalDesktopDialogue.Talk.player state mouseInterface false
++    let hover := OriginalDesktopDialogue.Talk.hover state
++      { mouse := ⟨camera.x + mouseX, camera.y + mouseY, 1, 1⟩, mouseRight := false }
++      pointer scene.talk
++    let output ← IO.ofExcept ((OriginalCursorItemIcon.draw catalog scene.cursorIconCache {
++      mouseX := mouseX, mouseY := mouseY, cursorScale := scene.cursorClock.scale
++      iconEnabled := icon.cursorItemIconEnabled, iconID := icon.cursorItemIconID
++      iconText := icon.cursorItemIconText, iconPush := icon.cursorItemIconPush
++      hoveringOverNPC := hover.effects.hovering.isSome, mouseInterface
++      mouseDisplayItemIsAir := state.mouseItem.all (fun s => s.item == 0 || s.count == 0)
++      mouseItemType := (state.mouseItem.map (fun s => (s.item.toNat : Int))).getD 0
++      selectedItemType := (selected.map (fun s => (s.item.toNat : Int))).getD 0
++    }).mapError IO.userError)
++    OriginalDesktopDialogue.drawSprites output.sprites
++    scene := { scene with cursorIconCache := output.cache }
+   endDrawing
++  return scene
+ 
+ private def saveCopy (path : System.FilePath) (write : IO Unit) : IO String := do
+   let name := path.fileName.getD path.toString
+@@ -2044,6 +2089,7 @@
+       -- FocusHelper.UpdateFocus returns from Main.DoUpdate before animations
+       -- and the world update in a single-player session.
+       if !focused then continue
++      scene := { scene with cursorClock := scene.cursorClock.update }
+       let camera := cameraFor scene.state
+       let mouseInterface := renameActive || editingSign || pointerInSign || pointerInTalk || pointerInBuff ||
+         scene.inventoryUnderMouse mouseX mouseY
+@@ -2076,6 +2122,7 @@
+         mouseRightRelease := pendingCursorThrow
+         mouseInterface } windGuidHash client
+       if scene.state.selectionMenuTick then sound menuTickSound
++      if scene.state.manaRefillSound then playManaRefillSound
+       scene ← scene.checkTalkRange
+       if scene.state.combat.oldManRetired || scene.state.combat.skeletronRoared then sound skeletronRoarSound
+       for effect in scene.state.combat.angryBonesSounds do
+@@ -2207,7 +2254,7 @@
+       (mix.skeletron.fade > 0) mix.skeletron.gain
+     scene := scene.prepareManaDust camera
+     scene := scene.prepareSpikeBalls camera
+-    draw scene patch camera exportStatus mouseX mouseY recipes waterfalls time sky residentPanel localize
++    scene ← draw scene patch camera exportStatus mouseX mouseY recipes waterfalls time sky residentPanel localize
+       (residentResources.map (·.fonts.itemStack))
+       (residentResources.bind fun r => r.guideGrid.map (·.catalog))
+     let combat := scene.state.combat

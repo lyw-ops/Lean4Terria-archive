@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridCatalog.lean	2026-11-18 01:27:13
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant/no-setdefaults-redirect/Catalog.lean	2026-11-18 01:37:14
+@@ -242,7 +242,7 @@
+ 
+ /-- The item `Item.SetDefaults(t)` leaves (following `redirect`; air for a removed id). -/
+ def Defs.item (d : Defs) (t : Nat) : Except String ItemDef :=
+-  let t := d.redirect.getD t t
++  let t := t
+   if t == 0 then .ok { type := 0, nameKey := "", tipKey := none } else
+   match d.items[t]? with
+   | some i => .ok i

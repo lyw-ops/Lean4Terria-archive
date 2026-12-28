@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridLayout.lean	2026-11-18 01:26:38
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/glow-excluded-46-missing/src.lean	2026-11-18 01:34:18
+@@ -928,7 +928,7 @@
+     out := out.push (drawScaled tex it.texW it.texH cx cy (some frame) overlay ox oy s s)
+   -- the glow mask (not for 3779, 46, 5462), drawn over the icon's frame unless the type picks its own
+   if let some (gtex, gw, gh) := it.glow then
+-    if !([3779, 46, 5462].contains it.type) then
++    if !([3779, 5462].contains it.type) then
+       let mut gframe := frame
+       let mut gcolor := white
+       match it.type with

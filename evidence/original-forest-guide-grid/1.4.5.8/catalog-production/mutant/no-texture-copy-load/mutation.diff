@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridCatalog.lean	2026-11-18 01:27:13
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant/no-texture-copy-load/Catalog.lean	2026-11-18 01:36:41
+@@ -252,7 +252,7 @@
+ `Item[t] = TextureCopyLoad[t] != -1 ? Item[TextureCopyLoad[t]] : Request("Images/Item_" + t)`, so an alias takes
+ whatever its source slot already holds (3705 → 3665 → `Images/Item_48`); a source not loaded yet would be null. -/
+ partial def Defs.itemTexture (d : Defs) (t : Nat) : Except String String :=
+-  match d.textureCopy[t]? with
++  match (none : Option Nat) with
+   | none => .ok s!"Images/Item_{t}"
+   | some src =>
+     if src < t then d.itemTexture src

@@ -1,0 +1,165 @@
+{
+  "module": "Lean4Terria.OriginalLightMap",
+  "status": "RELEASED leaf (not integrated; formal lightAt unchanged)",
+  "time": "2026-11-19T17:35:23",
+  "formalSource": {
+    "path": "Lean4Terria/OriginalLightMap.lean",
+    "sha256": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+    "boundCopy": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/src/Lean4Terria/OriginalLightMap.lean",
+    "boundCopySha256": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+    "olean": "b72e0e710775f840be6b57b489195f56b896ccb32b37787da4393659128802e6",
+    "ilean": "0f8d4c2a89f21569c90d8791b33aadcb9e60c67876bb848631bfd907e5e80b8a",
+    "c": "2a2961b05715c9a93787968cddfe982f549ad75e9728fd71bfa67bbcca1dccf7",
+    "object": "a3fb99716ff2727028b369410a77688a27ce9b7fcc40c6ff020e793a02754e48"
+  },
+  "driver": {
+    "module": "ReplayLightMap",
+    "boundSource": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/src/ReplayLightMap.lean",
+    "sourceSha256": "b7907378b17f2564deec5d8c9d71a493affd61789d28387d340bd49116180663",
+    "oleanSha256": "3cee8c22fd05a3b64c1d594516d1aecb81f1172bb810305190c45d7322ea5004",
+    "ileanSha256": "66359e7c549874cca361136db916841741ab984ccd5828e75fdf0b46cc4dd1f3",
+    "cSha256": "25b0ae62182ce708f4719f87dc109d62601aaceb13d95dad157a1073f9913bdd",
+    "objectSha256": "3e78c85d3c1c2371dd5df7b01ad3eb00e967fa58cd46ca90443e31e0dd39f511"
+  },
+  "responseFile": {
+    "path": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/link.rsp",
+    "sha256": "9c3222c5b3d0d805edcd5eb67bcaae9e1482dd85864d726c20a03faed40e62cb",
+    "text": "-o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/ReplayLightMap\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/ir/Lean4Terria/OriginalLightMap.o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/ir/ReplayLightMap.o\n-L\n~/.elan/toolchains/leanprover--lean4---v4.35.0/lib\n-mmacosx-version-min=15.0\n"
+  },
+  "executable": {
+    "path": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/ReplayLightMap",
+    "sha256": "4c7f7ce3711d8e0d4592b9a6151e4df96b83c127f10d086573a6e016ec76bf42"
+  },
+  "toolchain": {
+    "leanVersion": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lean": "d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf",
+    "leanc": "cc3cf38b070985715ec539963f74975a44ee346dc68a5f5743c3c043be58607c",
+    "libs": {
+      "libInit.a": "18cc06ad98453e8ddc24cedc295fbc08c34801bb984d2ca04556fadfb6a2ef5a",
+      "libLake.a": "69bae76ef13d342516b4cbb2d097bd4b099fa0f37bab951d50754ba650185b1b",
+      "libLean.a": "ddca62d405333b3d9282c26032fd2332f474dd98772b158c6e9159c515b926a3",
+      "libLeanChecker.a": "b7698fd33dbbaa52ba9614094589564ded1f855ef7e1892fccd672fa20402d8c",
+      "libLeanExport.a": "ee418767f442e58d0759ce2f0c7677e886ebf4ae3f7e25b89239e2c0c9178a28",
+      "libLeanIR.a": "7e81c8e7929adbb61d05273c7d01b20c69219001917f66d3b5aa7f98dfc7eb3a",
+      "libLeanc.a": "722c7c0888dcf32f0e2f955a1a62389b142915f227e91c5b1e37373de234359c",
+      "libStd.a": "0a76508d3a4c1fe88cf9e8e78a346499def0f5e691304b7d49a33d1d68b9f831",
+      "libinitialize_minimal.a": "92270ea8a5fb4818bc2988d2fdbf77c817e76750ac526cdf71aae0673b5aa120",
+      "libleancpp.a": "a9e64edef2ebd80d214645d2a0e2d54d39c2612663d5a81689284e1dfb8b48a7",
+      "libleanmanifest.a": "a0eb212bca3fd51a5ca2f7af1396c0e55935b1746930b991118dc9567036e9ef",
+      "libleanrt.a": "d739f77f95a57a9634778465699af38d11f46c0ad09c4f2310f7c5f639591f01",
+      "libmimalloc_paranoid.a": "cbf112a267eb239c0b7749496606b53c7d2d29973ad7fdcbe948daa51376fa3f"
+    }
+  },
+  "buildReceipt": {
+    "path": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/build-release/receipt.json",
+    "sha256": "3f5ce769df2c2377c2bc5461ec80875a69b371fe17cd468482d17e41868e18eb"
+  },
+  "replays": [
+    {
+      "capture": "capture-y61gsy_3",
+      "corpusSha256": "ffcc9f56bfa314ba2c4c482146ef2f638e22c69b4cef7ae678d0fd5af643fecf",
+      "capture.json": {
+        "seed": "20261119",
+        "parts": "rng,maps,engine",
+        "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+        "fnaSha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+        "installedTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+        "probeSourceSha256": "5a3fe1066e1a48c5f2843fb189c3f78e7427c2cbbec3ed1dfb34fd0e960b0e41",
+        "probeDllSha256": "3cbea14baa12bc3352858cc1e15b8b1ea45a6ce08a514d0b09fe0cb72020cbd6",
+        "corpusSha256": "ffcc9f56bfa314ba2c4c482146ef2f638e22c69b4cef7ae678d0fd5af643fecf",
+        "corpusBytes": 48681854
+      },
+      "inputIntegrity": {
+        "before": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        },
+        "after": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        }
+      },
+      "exitCode": 0,
+      "total": [
+        "TOTAL checks 326661846 mismatches 0 ops 1229 faults 24 rng 2974"
+      ]
+    },
+    {
+      "capture": "capture-76dp2qhi",
+      "corpusSha256": "d399ff0b24c398dbe2bc7b824a705d8e2994ab07b452816525463b775f3a5043",
+      "capture.json": {
+        "seed": "7",
+        "parts": "rng,maps,engine",
+        "terrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+        "fnaSha256": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+        "installedTerrariaExeSha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+        "probeSourceSha256": "5a3fe1066e1a48c5f2843fb189c3f78e7427c2cbbec3ed1dfb34fd0e960b0e41",
+        "probeDllSha256": "afb13f0e690ba3949271639c66bb7e3beda959e71957c5aa6ffb63896e7c3caa",
+        "corpusSha256": "d399ff0b24c398dbe2bc7b824a705d8e2994ab07b452816525463b775f3a5043",
+        "corpusBytes": 49554096
+      },
+      "inputIntegrity": {
+        "before": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        },
+        "after": {
+          "installed": {
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+            "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+          },
+          "saves": {
+            "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+            "~/Documents/My Games/Terraria": "absent"
+          }
+        }
+      },
+      "exitCode": 0,
+      "total": [
+        "TOTAL checks 326661846 mismatches 0 ops 1229 faults 24 rng 2974"
+      ]
+    }
+  ],
+  "negatives": {
+    "results": "~/Documents/ChatGPT/Lean4Terria/.lake/original-lightmap/controls/run3-final/results.json",
+    "sha256": "373d8df3c2bc74e91f50b49048c633acbebdd50806eb376c6fd49e33836fec25",
+    "summary": {
+      "detected": 59
+    },
+    "corpusSha256": "ffcc9f56bfa314ba2c4c482146ef2f638e22c69b4cef7ae678d0fd5af643fecf"
+  },
+  "integrityAtRelease": {
+    "installed": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    },
+    "saves": {
+      "~/Library/Application Support/Terraria": "07fc96ff13fd6be2b650ce2b828c11001c807fcc6a4cdc0ce4f89d774433a864",
+      "~/Documents/My Games/Terraria": "absent"
+    }
+  },
+  "sourceSha256File": "65141d9c439f0a509a8fa7dd04117fed2941c86595a364dfd4e4316b440d1293"
+}

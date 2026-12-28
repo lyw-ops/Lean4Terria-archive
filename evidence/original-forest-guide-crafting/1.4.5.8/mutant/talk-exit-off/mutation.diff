@@ -1,0 +1,4 @@
+412c412
+<   if !(st.chest != -1 || st.npcShop || st.dialogue.talkNPC == -1) then (st, {}) else
+---
+>   if !(st.chest != -1 || st.npcShop) then (st, {}) else

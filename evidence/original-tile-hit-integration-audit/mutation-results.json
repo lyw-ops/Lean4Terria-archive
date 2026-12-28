@@ -1,0 +1,26 @@
+[
+  {
+    "name": "missing_failed_prefix",
+    "compiled": true,
+    "exit": 1,
+    "reason": "uncaught exception: direct failed candle RNG"
+  },
+  {
+    "name": "lost_chest_bank_bridge",
+    "compiled": true,
+    "exit": 1,
+    "reason": "uncaught exception: missing FX"
+  },
+  {
+    "name": "missing_hammer_dig",
+    "compiled": true,
+    "exit": 1,
+    "reason": "uncaught exception: hammer dust sound candle RNG"
+  },
+  {
+    "name": "ignored_effect_only",
+    "compiled": true,
+    "exit": 1,
+    "reason": "uncaught exception: hammer dust sound candle RNG"
+  }
+]

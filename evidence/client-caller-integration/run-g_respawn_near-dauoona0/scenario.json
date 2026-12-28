@@ -1,0 +1,1510 @@
+{
+ "name": "g_respawn_near",
+ "description": "Respawn within Main.BlackFadeDist of the world spawn: the camera pans, no black fade, no direct scan",
+ "world": "forest-desktop-integration/mechanic-hurt/post-skeletron.wld",
+ "playerTile": [
+  2142,
+  297
+ ],
+ "immuneTime": 1000000,
+ "screen": [
+  1920,
+  1080
+ ],
+ "ticks": [
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    33320,
+    4191
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    33320,
+    4191
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    33320,
+    4191
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    33320,
+    4191
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    33320,
+    4191
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    33320,
+    4191
+   ],
+   "draws": 3,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 5,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar3",
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 3,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 5,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 3,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 5,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "MouseLeft"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar1"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [
+    "Hotbar1"
+   ],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 2,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 3,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 0,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 5,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  },
+  {
+   "keys": [],
+   "wheel": 0,
+   "scrollWheelDelta": 0,
+   "mouseInterface": false,
+   "inventoryOpen": false,
+   "changeItem": null,
+   "cursor": null,
+   "slots": [],
+   "mouse": [
+    1100,
+    400
+   ],
+   "camera": [
+    32680,
+    4351
+   ],
+   "draws": 1,
+   "drawsBefore": 0,
+   "between": null,
+   "mouseRight": false,
+   "mouseRightRelease": false
+  }
+ ],
+ "inventory": [
+  [
+   0,
+   5322,
+   1
+  ],
+  [
+   1,
+   3509,
+   1
+  ],
+  [
+   2,
+   3507,
+   1
+  ]
+ ],
+ "death": {
+  "respawnTimer": 6
+ }
+}

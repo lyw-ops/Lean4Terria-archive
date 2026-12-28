@@ -1,0 +1,65 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.Loader;
+using System.Text.Json;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Newtonsoft.Json.Linq;
+public static class WeatherProbe {
+ const BindingFlags F=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
+ static Assembly game;static Type main;static object instance;
+ static Type T(string n)=>game.GetType(n,true);
+ static FieldInfo Field(Type t,string n){for(var c=t;c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f;}throw new MissingFieldException(t.FullName,n);}
+ static object G(Type t,string n)=>Field(t,n).GetValue(null);
+ static object G(object o,string n)=>Field(o.GetType(),n).GetValue(o);
+ static void S(Type t,string n,object v){var f=Field(t,n);if(v!=null&&f.FieldType!=v.GetType()&&f.FieldType.IsPrimitive)v=Convert.ChangeType(v,f.FieldType);f.SetValue(null,v);}
+ static void S(object o,string n,object v){var f=Field(o.GetType(),n);if(v!=null&&f.FieldType!=v.GetType()&&f.FieldType.IsPrimitive)v=Convert.ChangeType(v,f.FieldType);f.SetValue(o,v);}
+ static object N(Type t,params object[] a)=>Activator.CreateInstance(t,BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance,null,a,null);
+ static object C(Type t,string n,params object[] a){var m=t.GetMethods(F).Single(m=>m.Name==n&&m.GetParameters().Length==a.Length);try{return m.Invoke(m.IsStatic?null:instance,a);}catch(TargetInvocationException e){foreach(var f in new System.Diagnostics.StackTrace(e.InnerException,true).GetFrames())Console.Error.WriteLine("FRAME "+f.GetMethod()+" IL="+f.GetILOffset().ToString("x")+" native="+f.GetNativeOffset().ToString("x"));throw;}}
+ static object Rng(){var r=G(main,"rand");return new{table=(int[])((int[])G(r,"SeedArray")).Clone(),index=Convert.ToInt32(G(r,"inext"))};}
+ static object Enc(object v)=>v is float f?new{bits=BitConverter.SingleToUInt32Bits(f)}:v is double d?new{bits=BitConverter.DoubleToUInt64Bits(d)}:v;
+ static string[] fields={"time","dayTime","moonPhase","dayRate","slimeRainTime","slimeRain","slimeRainKillCount","slimeWarningTime","slimeWarningDelay","raining","rainTime","maxRaining","oldMaxRaining","cloudBGActive","cloudAlpha","numClouds","ladyBugRainBoost","coinRain","travelNPC","spawnHardBoss","spawnEye","spawnMeteor"};
+ static object Snapshot(){var d=new Dictionary<string,object>();foreach(var name in fields){var f=main.GetField(name,F);if(f!=null)d.Add(name,Enc(f.GetValue(null)));}var sand=T("Terraria.GameContent.Events.Sandstorm");d.Add("sandstorm",new[]{"Happening","TimeLeft","Severity","IntendedSeverity"}.ToDictionary(n=>n,n=>Enc(G(sand,n))));d.Add("random",Rng());return d;}
+ record Input(string action,int seed,int life=100,int defense=0,bool rain=false,int rainTime=0,float rainStrength=0f,double slimeTime=0,bool slime=false,int net=0,bool menu=false,bool hard=false,float wind=0f,int dayRate=1,double time=13500,bool day=true,bool announce=false,bool maxOut=false,bool forceCoin=false,float? strength=null,bool dedicated=false,float cloudBG=-1000f,int clouds=70,float alpha=0f,int ladybug=0,float luck=0f,bool expert=false,bool king=false,bool remix=false,bool surface=true,int warning=0,bool busy=false,bool freezeRain=false,bool lantern=false,bool nextLantern=false,bool sand=false,int sandTime=0,float severity=0f,float intended=0f);
+ static void Init(Input x){
+  S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),x.seed));
+  foreach(var pair in new Dictionary<string,object>{{"netMode",x.net},{"gameMenu",x.menu},{"dedServ",x.dedicated},{"maxTilesX",4200},{"maxTilesY",1200},{"worldSurface",x.surface?350d:50d},{"rockLayer",600d},{"time",x.time},{"dayTime",x.day},{"dayRate",x.dayRate},{"moonPhase",0},{"raining",x.rain},{"rainTime",x.rainTime},{"maxRaining",x.rainStrength},{"oldMaxRaining",x.rainStrength},{"cloudAlpha",x.alpha},{"cloudBGActive",x.cloudBG},{"numClouds",x.clouds},{"slimeRain",x.slime},{"slimeRainTime",x.slimeTime},{"slimeRainKillCount",17},{"slimeWarningTime",x.warning},{"ladyBugRainBoost",x.ladybug},{"coinRain",0},{"hardMode",x.hard},{"windSpeedCurrent",x.wind},{"windSpeedTarget",x.wind},{"remixWorld",x.remix},{"tenthAnniversaryWorld",false},{"getGoodWorld",false}})S(main,pair.Key,pair.Value);
+  var players=(Array)G(main,"player");for(int i=0;i<players.Length;i++){var p=players.GetValue(i);if(p==null){p=N(T("Terraria.Player"));players.SetValue(p,i);}S(p,"active",i==1);if(i==1){S(p,"statLifeMax",x.life);S(p,"statLifeMax2",x.life);S(p,"statDefense",x.defense);S(p,"luck",x.luck);S(p,"gravDir",1f);}}
+  var npcs=(Array)G(main,"npc");for(int i=0;i<npcs.Length;i++){var n=npcs.GetValue(i);if(n==null){n=N(T("Terraria.NPC"));npcs.SetValue(n,i);}S(n,"active",false);}
+  var sand=T("Terraria.GameContent.Events.Sandstorm");S(sand,"Happening",x.sand);S(sand,"TimeLeft",x.sandTime);S(sand,"Severity",x.severity);S(sand,"IntendedSeverity",x.intended);
+  S(T("Terraria.NPC"),"downedSlimeKing",x.king);S(main,"invasionType",x.busy?1:0);C(main,"set_GameMode",x.expert?1:0);
+  var lantern=T("Terraria.GameContent.Events.LanternNight");S(lantern,"ManualLanterns",x.lantern);S(lantern,"GenuineLanterns",false);S(lantern,"_wasLanternNight",x.lantern);S(lantern,"NextNightIsLanternNight",x.nextLantern);
+  S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),x.seed));
+ }
+ static object ObjCall(object o,string name,params object[] args)=>o.GetType().InvokeMember(name,F|BindingFlags.InvokeMethod|BindingFlags.OptionalParamBinding,null,o,args);
+ static void Resources(string root){
+  var re=typeof(Microsoft.Xna.Framework.Vector2).Assembly;var repoType=T("Terraria.Main").GetField("Assets",F).FieldType.Assembly.GetType("ReLogic.Content.AssetRepository",true);var repo=N(repoType,null,null,false);var mode=repoType.Assembly.GetType("ReLogic.Content.AssetRequestMode",true);var request=repoType.GetMethods(F).Single(m=>m.Name=="Request"&&m.IsGenericMethodDefinition).MakeGenericMethod(typeof(Texture2D));
+  var data=JsonDocument.Parse(File.ReadAllText(Path.Combine(root,"assets.json")));foreach(var e in data.RootElement.EnumerateObject()){var asset=request.Invoke(repo,new object[]{e.Name,Enum.ToObject(mode,0)});var texture=(Texture2D)RuntimeHelpers.GetUninitializedObject(typeof(Texture2D));GC.SuppressFinalize(texture);S(texture,"<Width>k__BackingField",e.Value.GetProperty("width").GetInt32());S(texture,"<Height>k__BackingField",e.Value.GetProperty("height").GetInt32());asset.GetType().GetProperty("Value",F).SetValue(asset,texture);asset.GetType().GetProperty("State",F).SetValue(asset,Enum.Parse(asset.GetType().GetProperty("State",F).PropertyType,"Loaded"));}S(main,"Assets",repo);
+  var filters=T("Terraria.Graphics.Effects.Filters");var scene=G(filters,"Scene");var screen=T("Terraria.Graphics.Shaders.ScreenShaderData");var filter=T("Terraria.Graphics.Effects.Filter");var priority=T("Terraria.Graphics.Effects.EffectPriority");
+  foreach(var key in new[]{"CrystalDestructionColor","CrystalDestructionVortex","CrystalWin"}){var shader=N(screen,"Filter"+key);if(key=="CrystalDestructionColor"){ObjCall(shader,"UseColor",1f,0f,.75f);ObjCall(shader,"UseIntensity",1f);ObjCall(shader,"UseOpacity",.8f);}if(key=="CrystalDestructionVortex")ObjCall(shader,"UseImage","Images/Misc/noise",0,null);ObjCall(scene,"set_Item",key,N(filter,shader,Enum.ToObject(priority,4)));}
+  var moon=N(T("Terraria.GameContent.Shaders.MoonLordScreenShaderData"),"FilterMoonLordShake",false);ObjCall(scene,"set_Item","MoonLordShake",N(filter,moon,Enum.ToObject(priority,4)));
+  var sky=G(T("Terraria.Graphics.Effects.SkyManager"),"Instance");var slime=N(T("Terraria.GameContent.Skies.SlimeSky"));ObjCall(sky,"set_Item","Slime",slime);ObjCall(slime,"OnLoad");
+  var fontData=JObject.Parse(File.ReadAllText(Path.Combine(root,"font.json")));var reLogic=repoType.Assembly;var fontType=reLogic.GetType("ReLogic.Graphics.DynamicSpriteFont",true);var pageType=reLogic.GetType("ReLogic.Graphics.FontPage",true);var pages=Array.CreateInstance(pageType,fontData["pages"].Count());int pageIndex=0;
+  Rectangle Rect(JToken j)=>new Rectangle((int)j[0],(int)j[1],(int)j[2],(int)j[3]);float Bits(JToken j)=>BitConverter.UInt32BitsToSingle((uint)j);
+  foreach(var page in fontData["pages"]){var texture=(Texture2D)RuntimeHelpers.GetUninitializedObject(typeof(Texture2D));GC.SuppressFinalize(texture);S(texture,"<Width>k__BackingField",(int)page["texture"]["width"]);S(texture,"<Height>k__BackingField",(int)page["texture"]["height"]);pages.SetValue(N(pageType,texture,page["glyphs"].Select(Rect).ToList(),page["padding"].Select(Rect).ToList(),page["chars"].Select(c=>((string)c)[0]).ToList(),page["kerning"].Select(v=>new Vector3(Bits(v[0]),Bits(v[1]),Bits(v[2]))).ToList()),pageIndex++);}
+  var font=N(fontType,Bits(fontData["spacing_bits"]),(int)fontData["line_spacing"],((string)fontData["default"])[0]);fontType.GetMethod("SetPages",F).Invoke(font,new object[]{pages});var mouse=Field(T("Terraria.GameContent.FontAssets"),"MouseText");var fontAsset=N(mouse.FieldType,"Fonts/Mouse_Text");fontAsset.GetType().GetProperty("Value",F).SetValue(fontAsset,font);fontAsset.GetType().GetProperty("State",F).SetValue(fontAsset,Enum.Parse(fontAsset.GetType().GetProperty("State",F).PropertyType,"Loaded"));mouse.SetValue(null,fontAsset);
+ }
+ static object Run(Input x){Init(x);var before=Snapshot();switch(x.action){case "StartRain":C(main,x.action,x.maxOut,x.strength,x.forceCoin);break;case "ChangeRain":C(main,x.action,x.maxOut,x.strength);break;case "StartSlimeRain":case "StopSlimeRain":C(main,x.action,x.announce);break;case "StopRain":C(main,x.action,x.maxOut);break;case "Sandstorm.UpdateTime":C(T("Terraria.GameContent.Events.Sandstorm"),"UpdateTime");break;case "Sandstorm.StartSandstorm":C(T("Terraria.GameContent.Events.Sandstorm"),"StartSandstorm");break;case "Sandstorm.StopSandstorm":C(T("Terraria.GameContent.Events.Sandstorm"),"StopSandstorm");break;case "Sandstorm.ChangeSeverityIntentions":C(T("Terraria.GameContent.Events.Sandstorm"),"ChangeSeverityIntentions");break;case "Sandstorm.UpdateSeverity":C(T("Terraria.GameContent.Events.Sandstorm"),"UpdateSeverity");break;default:C(main,x.action);break;}return new{input=x,before,after=Snapshot()};}
+ public static void Main(string[] args){var root=AppContext.BaseDirectory;AssemblyLoadContext.Default.Resolving+=(c,a)=>{var p=Path.Combine(root,a.Name+".dll");return File.Exists(p)?c.LoadFromAssemblyPath(p):null;};game=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(root,"Terraria.exe"));main=T("Terraria.Main");S(T("Terraria.Program"),"SavePath",Path.Combine(root,"save"));instance=RuntimeHelpers.GetUninitializedObject(main);GC.SuppressFinalize(instance);S(main,"instance",instance);
+  var powersType=T("Terraria.GameContent.Creative.CreativePowerManager");var powers=G(powersType,"Instance");if(powers==null){powers=N(powersType);S(powersType,"Instance",powers);}powersType.GetMethod("Initialize",F).Invoke(powers,null);powersType.GetMethod("Reset",F).Invoke(powers,null);
+  C(main,"set_GameMode",0);
+  C(T("Terraria.Lang"),"InitializeLegacyLocalization");
+  S(main,"PylonSystem",N(T("Terraria.GameContent.TeleportPylonsSystem")));
+  S(main,"maxTilesX",4200);S(main,"maxTilesY",1200);S(main,"worldSurface",350d);S(main,"screenWidth",1920);S(main,"screenHeight",1080);Resources(root);
+  var rows=new List<object>();using var partial=new StreamWriter(new FileStream(Path.Combine(root,"rows.ndjson"),FileMode.CreateNew));partial.AutoFlush=true;
+  var inputs=new List<Input>();if(args.Length>2)inputs=JsonSerializer.Deserialize<List<Input>>(File.ReadAllText(args[2]));else foreach(string action in new[]{"ChangeRain","StartRain","StopRain","UpdateTime"})foreach(int life in new[]{100,120,400,500})foreach(bool rain in new[]{false,true})foreach(int seed in new[]{42,1147,-17})inputs.Add(new Input(action,seed,life,rain:rain,rainTime:10000,rainStrength:.5f));
+  int index=0;foreach(var x in inputs){Console.WriteLine(index+++" "+x.action+" "+x.life+" "+x.rain+" "+x.seed);var row=Run(x);rows.Add(row);partial.WriteLine(JsonSerializer.Serialize(row));}
+
+  using var file=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(file,new{sourceSha256=args[1],scope="complete native methods; initial reflection fixture; no GPU window",rows});Console.WriteLine("CAPTURED "+rows.Count);
+ }
+}

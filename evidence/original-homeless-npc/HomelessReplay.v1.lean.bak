@@ -1,0 +1,140 @@
+import Lean.Data.Json
+import Std.Data.HashSet
+import Lean4Terria.OriginalHomelessNpc
+open Lean Lean4Terria Lean4Terria.OriginalTravelMerchant Lean4Terria.OriginalHomelessNpc
+
+/-! Replay of the native captures against `OriginalHomelessNpc`. usage: homelessreplay SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N -/
+
+private def arr (j : Json) : Array Json := j.getArr?.toOption.getD #[]
+private def int (j : Json) : Int := j.getInt?.toOption.getD 0
+private def isT (j : Json) : Bool := j.getBool?.toOption.getD false
+private def fld := Json.getObjValD
+private def toFloat (j : Json) : Float :=
+  match j with
+  | .num n => let f := Float.ofScientific n.mantissa.natAbs true n.exponent; if n.mantissa < 0 then -f else f
+  | _ => 0
+private def f32 (j : Json) : Float32 := Float32.ofBits (int j).toNat.toUInt32
+
+private def rngHash (rng : UnifiedRandom) : UInt64 := Id.run do
+  let (table, index) := rng.state
+  let mut h : UInt64 := 14695981039346656037
+  let mix (h : UInt64) (v : UInt32) : UInt64 := Id.run do
+    let mut h := h
+    for k in [:4] do
+      h := (h ^^^ ((v >>> (8 * k.toUInt32)) &&& 255).toUInt64) * 1099511628211
+    return h
+  for v in table do h := mix h v.toUInt32
+  h := mix h index.toUInt32
+  return h
+
+private structure Count where
+  checks : Nat := 0
+private abbrev M := StateT Count (ExceptT String IO)
+private def check (what : String) (ok : Bool) (detail : Unit → String := fun _ => "") : M Unit := do
+  modify fun c => { c with checks := c.checks + 1 }
+  unless ok do throw s!"{what}: {detail ()}"
+private def load (path : String) : M Json := do
+  match Json.parse (← IO.FS.readFile path) with | .ok d => pure d | .error e => throw s!"{path}: {e}"
+
+private def decode (c : Json) : HWorld × Array HNpc × Array PlayerBox × TileMap := Id.run do
+  let w := fld c "world"
+  let world : HWorld := {
+    eclipse := isT (fld w "eclipse"), dayTime := isT (fld w "dayTime"), invasionType := int (fld w "invasionType"),
+    invasionDelay := int (fld w "invasionDelay"), invasionSize := int (fld w "invasionSize"),
+    worldSurface := toFloat (fld w "worldSurface"), maxTilesX := int (fld w "maxTilesX"), maxTilesY := int (fld w "maxTilesY"),
+    getGoodWorld := isT (fld w "getGoodWorld"), prioritizedTownNPCType := (int (fld w "prioritized")).toNat,
+    homelessSpawnTimeout := int (fld w "timeout") }
+  let npcs := (arr (fld c "npcs")).map fun e =>
+    let cells := arr e
+    { type := (int cells[0]!).toNat, active := isT cells[1]!, townNPC := isT cells[9]!, homeless := isT cells[2]!,
+      homelessDespawn := cells.size > 10 && isT cells[10]!, homeX := int cells[3]!, homeY := int cells[4]!,
+      cx := f32 cells[5]!, cy := f32 cells[6]! : HNpc }
+  let players := (arr (fld c "players")).map fun e =>
+    let cells := arr e
+    { active := true, x := f32 cells[1]!, y := f32 cells[2]!, width := int cells[3]!, height := int cells[4]!,
+      luck := f32 cells[5]! : PlayerBox }
+  let win := arr (fld c "window")
+  let mut overrides : Std.HashMap (Int × Int) Tile := {}
+  let ground := arr (fld c "ground")
+  for xi in [:ground.size] do
+    let g := int ground[xi]!
+    if g ≥ 0 then
+      for y in [:12] do
+        overrides := overrides.insert (xi, g + y) { type := 0, active := true }
+  let mut nulls : Std.HashSet (Int × Int) := {}
+  for t in arr (fld c "tiles") do
+    let cells := arr t
+    if int cells[2]! < 0 then nulls := nulls.insert (int cells[0]!, int cells[1]!)
+    else
+      overrides := overrides.insert (int cells[0]!, int cells[1]!) {
+        type := (int cells[2]!).toNat, active := isT cells[3]!, inactive := isT cells[4]!, liquid := (int cells[5]!).toNat,
+        halfBrick := isT cells[6]!, slope := (int cells[7]!).toNat }
+  let tiles : TileMap := { window := (int win[0]!, int win[1]!, int win[2]!, int win[3]!), overrides, nulls }
+  return (world, npcs, players, tiles)
+
+private def spawnReplay (label scen native : String) : M Unit := do
+  let sc ← load scen
+  let nat ← load native
+  let rows := arr (fld nat "rows")
+  let mut i := 0
+  let mut births := 0
+  for c in arr (fld sc "cases") do
+    let (world, npcs, players, tiles) := decode c
+    let r := spawnHomelessNPC world npcs players tiles .notSpawned (UnifiedRandom.seed (int (fld c "seed")))
+    let n := rows[i]!
+    let who := s!"{label} case {i}"
+    check s!"{who} native" (fld n "failure" == Json.null) fun _ => s!"native failed: {(fld n "failure").compress}"
+    let natBirth := fld n "birth"
+    check s!"{who} timeout" (r.timeout == int (fld n "timeout")) fun _ => s!"{r.timeout} vs {(fld n "timeout").compress}; case {c.compress.take 300}"
+    match r.birth with
+    | none => check s!"{who} no birth" (natBirth == Json.null) fun _ => s!"native birth {natBirth.compress}; case {c.compress.take 400}"
+    | some b =>
+      births := births + 1
+      check s!"{who} birth" (natBirth != Json.null) fun _ => "no native birth"
+      check s!"{who} birth fields" ((Float32.ofInt b.x).toBits.toNat == (int (fld natBirth "x")).toNat &&
+          (Float32.ofInt b.y).toBits.toNat == (int (fld natBirth "y")).toNat && b.type == (int (fld natBirth "type")).toNat &&
+          b.homeTileX == int (fld natBirth "homeX") && b.homeTileY == int (fld natBirth "homeY") && isT (fld natBirth "homeless") &&
+          isT (fld natBirth "homelessDespawn") && b.direction == int (fld natBirth "direction") && isT (fld natBirth "netUpdate"))
+        fun _ => s!"{repr b} vs {natBirth.compress}; case {c.compress.take 300}"
+    check s!"{who} stream" (toString (rngHash r.rng) == (fld n "rng").getStr?.toOption.getD "")
+      fun _ => s!"rng {rngHash r.rng} vs {(fld n "rng").compress}; case {c.compress.take 300}"
+    i := i + 1
+  check s!"{label} births {births}" (births > 0) fun _ => "no case reached the birth"
+
+private def unspawnReplay (scen native : String) : M Unit := do
+  let sc ← load scen
+  let nat ← load native
+  let rows := arr (fld nat "rows")
+  let mut i := 0
+  let mut removed := 0
+  let mut cleared := 0
+  for c in arr (fld sc "cases") do
+    let (_, npcs, players, _) := decode c
+    let r := unspawnHomelessNPC npcs players
+    let n := rows[i]!
+    check s!"unspawn case {i} native" (fld n "failure" == Json.null) fun _ => s!"native failed: {(fld n "failure").compress}"
+    let post := arr (fld n "postFull")
+    for k in [:npcs.size] do
+      let wasRemoved := r.removed == some k
+      let mineActive := npcs[k]!.active && !wasRemoved
+      let mineDespawn := npcs[k]!.homelessDespawn && r.cleared != some k
+      match post.find? fun p => (int (arr p)[0]!).toNat == k with
+      | none => check s!"unspawn case {i} npc {k} inactive" (!mineActive) fun _ => s!"mine active; case {c.compress.take 300}"
+      | some p =>
+        check s!"unspawn case {i} npc {k}" (mineActive && isT (arr p)[5]! == mineDespawn)
+          fun _ => s!"mine active {mineActive} despawn {mineDespawn} vs {p.compress}; case {c.compress.take 300}"
+    if r.removed.isSome then removed := removed + 1
+    if r.cleared.isSome then cleared := cleared + 1
+    i := i + 1
+  check s!"removals {removed}, clears {cleared}" (removed > 0 && cleared > 0) fun _ => "no case removed or cleared"
+
+def main (args : List String) : IO UInt32 := do
+  match args with
+  | [a, an, b, bn, u, un, c3, c3n] =>
+    for (name, action) in [("spawn", spawnReplay "spawn" a an), ("spawn2", spawnReplay "spawn2" b bn), ("spawn3", spawnReplay "spawn3" c3 c3n),
+        ("unspawn", unspawnReplay u un)] do
+      match ← (action.run {}).run with
+      | .ok ((), count) => IO.println s!"{name}: {count.checks} comparisons, all equal"
+      | .error e => IO.println s!"FIRST DIFFERENCE in {name}: {e}"; return 1
+    return 0
+  | _ => IO.eprintln "usage: homelessreplay SPAWN SPAWN_N SPAWN2 SPAWN2_N UNSPAWN UNSPAWN_N SPAWN3 SPAWN3_N"; return 2

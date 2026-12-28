@@ -1,0 +1,612 @@
+{
+ "leaf": ".lake/original-homeless-npc",
+ "time": "2026-11-21T00:08:43",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan Float64: 2 (e.g. Lean4Terria/OriginalHomelessNpc.lean:230: let mut bottom : Float := Float.ofInt (bestY + (ring : Int)))",
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalHomelessNpc.lean:279: - `SpawnHomelessNPC` with `QuickFindHome` assumed to leave the new NPC's home )"
+ ],
+ "reject": [],
+ "holes": {
+  "housed-new-npc-category-zero": "UNCOVERED: the newcomer's own housing category is read only by IsRoomConsideredOccupiedForNPCIndex when another housed NPC's home equals bestX/bestY; ScoreRoom gives every spot within 3 columns of a shared occupant score 1, so that spot wins only in a room whose every valid spot lies within 3 column",
+  "housed-new-npc-not-homeless": "UNCOVERED path: SpawnHomelessNPC always hands QuickFindHome a homeless newcomer, and QuickFindHome overwrites `homeless` on every path past its entry guard (IL_01f1 / IL_0219 / IL_0228); the input value is read back only when the guard fails (home tile <= 10 from the left/top edge, >= maxTilesX-10 o"
+ },
+ "timeoutDetections": [
+  "boundary-town-spawn-timeout",
+  "boundary-spawned-ignores-timeout",
+  "boundary-spawned-continues"
+ ],
+ "hashes": {
+  "checked": 493,
+  "unbound": 35,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-homeless-npc/builds/b1/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 17,
+   "evidence/ok": 470,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "285154c2681e96d3c43c37e7397f29ea5c84bc9d2a75218c7c988e8c1afa85f0"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "f2a94fe2ad6a393fd6545f5c128b0ffedd0e301efb0c9b29e0fffd72655fe23f"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "c944f1534b9603aba1cb4b0c91f0997f2b69ed5bcb366452daed9d1113000d88"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "b0029d9b6a0250d69254f5d01c169ad6bdaf67a3b06a3964bbb21edc95a0ffee"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "7d3ecca95230d117aeb458ffb23c18bd0b10a3577709262a9b613d5f52d93fcf"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "61eb0aa7afa41b6eff06b6eb7139969f5b0e43310823a7469fb187ba6e778ef9"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-arm64-20261120-232103.corpusSha256",
+    "sha256": "6cb4c1f1a82f3d6a63df1b406aa5bd2865192411b22f70c2e7a3c775e9c0dfc6"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-arm64-20261120-232103.probeSourceSha256",
+    "sha256": "cf0ef4b52d19e47f3d059cc3ec7ab7f29974f23bab5fa5131f43b712a02fa43b"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-arm64-20261120-232103.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-arm64-20261120-232103.patchedTerrariaExeSha256",
+    "sha256": "8d169811ba969a2a43e3446821c24250fe7d48562628b0b42695b5bbdcb83ead"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-x86_64-20261120-232106.corpusSha256",
+    "sha256": "6cb4c1f1a82f3d6a63df1b406aa5bd2865192411b22f70c2e7a3c775e9c0dfc6"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-x86_64-20261120-232106.probeSourceSha256",
+    "sha256": "cf0ef4b52d19e47f3d059cc3ec7ab7f29974f23bab5fa5131f43b712a02fa43b"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-x86_64-20261120-232106.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-homeless-npc/captures/main-x86_64-20261120-232106.patchedTerrariaExeSha256",
+    "sha256": "8d169811ba969a2a43e3446821c24250fe7d48562628b0b42695b5bbdcb83ead"
+   },
+   {
+    "json": "RELEASE.json.negatives.resultsSha256",
+    "sha256": "a71294af57c0349d9bca7fce9d53e3a53b9ff66fe3ff0c160d112ae539c4b7b1"
+   },
+   {
+    "json": ".lake/original-homeless-npc/builds/b1/receipt.json.units[0].cache",
+    "sha256": "509cf0de7947663d134180af2f4e5c11addaf77932e4385e15baed1d6b93fa9e"
+   },
+   {
+    "json": ".lake/original-homeless-npc/builds/b1/receipt.json.units[1].cache",
+    "sha256": "93ebc6b79bd87dc4517c37bcc2cef09666f00cc9caa65076cde2eb1a3c684405"
+   },
+   {
+    "json": ".lake/original-homeless-npc/builds/b1/receipt.json.units[2].cache",
+    "sha256": "abf80909d2f38d9c23211781ef568559d1481caa8a66614d9a04d241041eb4fb"
+   },
+   {
+    "json": ".lake/original-homeless-npc/builds/b1/receipt.json.units[3].cache",
+    "sha256": "b540ccb9d5af1cc08a664289f2c9113ac86c8d4d1823299fe06f1ed5be15c7f7"
+   },
+   {
+    "json": ".lake/original-homeless-npc/builds/b1/receipt.json.units[4].cache",
+    "sha256": "6274cb0e7d24b60aa997df788f9c6dadddeecf196720859e6d67879c1b653e90"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-homeless-npc/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-homeless-npc/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS spawn cases 1500 comparisons 40706 births 568 homed 0 arrivals 0 bothRefuse 0, spawn2 cases 615 comparisons 16862 births 576 homed 0 arrivals 0 bothRefuse 39, spawn3 cases 138 comparisons 3689 births 33 homed 0 arrivals 0 bothRefuse 0, spawn4 cases 644 comparisons 18266 births 480 homed 115 arrivals 80 bothRefuse 0, spawn5 cases 46 comparisons 1336 births 46 homed 18 arrivals 0 bothRefuse 0, unspawn cases 900 comparisons 3773 removed 235 cleared 277",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-homeless-npc/negatives/n1/results.json",
+  "total": 70,
+  "counts": {
+   "DETECTED": 68,
+   "HOLE": 2
+  },
+  "reruns": [
+   {
+    "name": "housed-new-npc-category-zero",
+    "recorded": "HOLE",
+    "exe": ".lake/original-homeless-npc/negatives/n1/housed-new-npc-category-zero/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "housed-new-npc-not-homeless",
+    "recorded": "HOLE",
+    "exe": ".lake/original-homeless-npc/negatives/n1/housed-new-npc-not-homeless/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "unspawn-ignores-sight",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-homeless-npc/negatives/n1/unspawn-ignores-sight/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record family unspawn: unspawn case 14 npc 0: mine active false despawn true vs [0,353,214,144,true,true,0,250,0]; case {\"family\":\"unspawn\",\"grou",
+    "status": "SAME"
+   },
+   {
+    "name": "search-ignores-players",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-homeless-npc/negatives/n1/search-ignores-players/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record family spawn: spawn case 2 birth fields: { slot := some 5,",
+    "status": "SAME"
+   },
+   {
+    "name": "unspawn-key-misc34",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-homeless-npc/negatives/n1/unspawn-key-misc34/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record family unspawn: unspawn case 3 announce: lean #[LegacyMisc.34] native [\"LegacyMisc.35\"] events []",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 5,
+  "mutantKinds": [
+   [
+    "unspawn-ignores-sight",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "unspawn-clear-needs-all-three",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "unspawn-never-clears",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "unspawn-ignores-townnpc",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "unspawn-center-off",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "screen-safe-range-y",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "screen-width",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "spawn-night-allowed",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "spawn-invasion-ignored",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "spawn-no-priority-check",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "spawn-timeout-ignored",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "spawn-needs-no-homed",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "homed-includes-old-man",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "homed-includes-merchant368",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "any-homeless-skip-guide",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "any-homeless-counts-truffle",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "any-homeless-ignored",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "prioritized-present-ignored",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "prioritized-inactive-counts",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "candidate-old-man",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "no-pick-draw",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "scan-no-platform-ground",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "scan-two-rows-above",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "scan-left-nine",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "scan-right-nine",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "attempt-threshold-19",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "attempt-margin-zero",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "attempts-29",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "search-ring-from-21",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "search-sides-swapped",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "search-top-clamp",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "search-bottom-clamp-missing",
+    "float boundary",
+    "DETECTED"
+   ],
+   [
+    "search-liquid-two-rows",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "search-solid-rect-two-rows",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "search-ignores-players",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "search-bounds-eleven",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "newnpc-worthy-draw-missing",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "newnpc-one-draw",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "newnpc-pet-draws-two",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "announcement-draw-missing",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "announcement-range",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "birth-direction-swapped",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "birth-type-merchant",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "boundary-town-spawn-timeout",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "boundary-spawned-keeps-before-stream",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "boundary-spawned-ignores-timeout",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "boundary-spawned-continues",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "gates-open-night",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "gates-open-timeout",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "gates-open-priority",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "gates-open-any-homeless",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "gates-open-present",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "housed-quickfind-homeless-kept",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-quickfind-despawn-kept",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-quickfind-home-x-kept",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-quickfind-home-y-kept",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-room-state-dropped",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-bestxy-not-staged",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-slot-from-zero",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "housed-new-npc-category-zero",
+    "state",
+    "HOLE"
+   ],
+   [
+    "housed-donor-category-zero",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "housed-donors-townnpc-false",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "housed-donors-homeless-false",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "housed-new-npc-not-homeless",
+    "flag",
+    "HOLE"
+   ],
+   [
+    "housed-event-ignored",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "birth-slot-zero",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "float-surface-strict",
+    "float compare",
+    "DETECTED"
+   ],
+   [
+    "float-bottom-le",
+    "float boundary",
+    "DETECTED"
+   ],
+   [
+    "announce-key-homeless-ignored",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "unspawn-key-misc34",
+    "constant",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalHomelessNpc.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "Float64": {
+    "count": 2,
+    "first": [
+     "Lean4Terria/OriginalHomelessNpc.lean:230: let mut bottom : Float := Float.ofInt (bestY + (ring : Int))",
+     "Lean4Terria/OriginalHomelessNpc.lean:234: while Float.ofInt y < bottom do"
+    ]
+   },
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalHomelessNpc.lean:279: - `SpawnHomelessNPC` with `QuickFindHome` assumed to leave the new NPC's home as it is (valid only where no room check can"
+    ]
+   }
+  },
+  "allowed": 2
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 70,
+  "categories": {
+   "arith": 4,
+   "boundary": 12,
+   "branch": 18,
+   "compare": 2,
+   "constant": 8,
+   "flag": 11,
+   "float": 3,
+   "order": 2,
+   "state": 13
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 97
+}

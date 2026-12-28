@@ -1,0 +1,113 @@
+{
+  "traces": [
+    {
+      "name": "ordinary-fill-pressure",
+      "input": {
+        "action": "NewRain",
+        "alpha": 0.5,
+        "stale": true
+      },
+      "steps": 500
+    },
+    {
+      "name": "forced-750-full-sentinel",
+      "input": {
+        "action": "NewRainForced",
+        "alpha": 0,
+        "stale": true
+      },
+      "steps": 800
+    },
+    {
+      "name": "repeated-create-clear",
+      "input": {
+        "action": "NewRain",
+        "alpha": 0.5,
+        "stale": true
+      },
+      "steps": 128,
+      "actions": [
+        "NewRain",
+        "ClearRain"
+      ]
+    },
+    {
+      "name": "make-full-quality-edge",
+      "input": {
+        "action": "MakeRain",
+        "alpha": 1,
+        "gfx": 0.8,
+        "width": 1920
+      },
+      "steps": 180
+    },
+    {
+      "name": "draw-real-update60",
+      "input": {
+        "action": "DrawRain",
+        "activeCount": 5,
+        "px": 1600,
+        "py": 1500,
+        "vy": 14
+      },
+      "steps": 60
+    },
+    {
+      "name": "draw-unfocused60",
+      "input": {
+        "action": "DrawRain",
+        "activeCount": 5,
+        "selected": false,
+        "playUnfocused": true
+      },
+      "steps": 60
+    },
+    {
+      "name": "draw-paused60",
+      "input": {
+        "action": "DrawRain",
+        "activeCount": 5,
+        "paused": true
+      },
+      "steps": 60
+    },
+    {
+      "name": "make-then-draw40frames",
+      "input": {
+        "action": "MakeRain",
+        "draw": true,
+        "includeDust": true,
+        "alpha": 0.5,
+        "width": 640,
+        "height": 1080
+      },
+      "steps": 80,
+      "actions": [
+        "MakeRain",
+        "DrawRain"
+      ]
+    },
+    {
+      "name": "windy-retains-middle-band",
+      "input": {
+        "action": "UpdateWindyDayState",
+        "alpha": 0.45,
+        "wind": 0.37,
+        "storm": true,
+        "windy": true
+      },
+      "steps": 64
+    },
+    {
+      "name": "forced-snow-atmo-bypass",
+      "input": {
+        "action": "NewRainForced",
+        "alpha": 0,
+        "snow": 1500,
+        "atmo": 0.1,
+        "gfx": 1
+      },
+      "steps": 96
+    }
+  ]
+}

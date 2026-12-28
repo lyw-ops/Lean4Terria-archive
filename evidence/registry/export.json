@@ -1,0 +1,10 @@
+{
+ "corpus": ".lake/registry/captures/tables-arm64-20261120-155452/corpus.ndjson",
+ "corpusSha256": "e4fd688729d458d84c7d1439dc4ee7fbe5f6afd10f82a76cfea6729e6a689ea4",
+ "captures": {
+  "arm64": ".lake/registry/captures/tables-arm64-20261120-155452",
+  "x86_64": ".lake/registry/captures/tables-x86_64-20261120-155459"
+ },
+ "archIdentical": true,
+ "probeSha256": "124b49bd656e997bef8c6b6a0f1e86fa8a3ab299e94c0911ab08cc7f415ee071"
+}

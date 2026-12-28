@@ -1,0 +1,1 @@
+Root assigned new outer-weather task after time/weather stage1 RELEASE. Own only new Lean4Terria/OriginalOuterWeather.lean and this directory. Three stage1 formal files frozen; no shared build, GUI, original install/saves, Git/index writes. Full original methods, independent continuous carry and bit/full56 RNG checks required. Static CIL is not dynamic passing.

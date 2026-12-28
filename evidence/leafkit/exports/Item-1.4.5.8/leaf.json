@@ -1,0 +1,37 @@
+{
+ "leaf": "export-defaults Item",
+ "formal": [
+  "Generated.ItemDefaults"
+ ],
+ "sources": {
+  "Generated.ItemDefaults": "Generated/ItemDefaults.lean"
+ },
+ "driver": "Check.lean",
+ "probe": "DefaultsProbe.cs",
+ "projectPrefixes": [
+  "Generated"
+ ],
+ "captures": [
+  {
+   "name": "item",
+   "args": [
+    "Item"
+   ],
+   "timeout": 1800
+  }
+ ],
+ "replay": [
+  {
+   "name": "arm64",
+   "args": [
+    "{corpus:item-arm64}"
+   ]
+  },
+  {
+   "name": "x86_64",
+   "args": [
+    "{corpus:item-x86_64}"
+   ]
+  }
+ ]
+}

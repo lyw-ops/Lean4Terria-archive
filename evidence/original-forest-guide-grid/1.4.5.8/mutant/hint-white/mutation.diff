@@ -1,0 +1,4 @@
+1044c1044
+<   let textColor : Color := if st.shownWhite then white else ⟨128, 128, 128, 255⟩
+---
+>   let textColor : Color := if st.shownWhite then white else white

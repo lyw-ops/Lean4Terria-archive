@@ -1,0 +1,4 @@
+887c887
+<   let guideScale := curScale * 1
+---
+>   let guideScale := inventoryScale * 1

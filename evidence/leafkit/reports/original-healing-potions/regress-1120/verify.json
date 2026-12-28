@@ -1,0 +1,321 @@
+{
+ "leaf": ".lake/original-healing-potions",
+ "time": "2026-11-20T15:53:33",
+ "format": "legacy+adapter",
+ "defects": [
+  "mutant Mutant19 not re-run: adapter needs negatives.driver and module to rebuild"
+ ],
+ "notes": [
+  "mutant Mutant00 not re-run: adapter needs negatives.driver and module to rebuild",
+  "mutant Mutant12 not re-run: adapter needs negatives.driver and module to rebuild",
+  "mutant Mutant25 not re-run: adapter needs negatives.driver and module to rebuild",
+  "scan comment-marker: 4 (e.g. Lean4Terria/OriginalHealingPotions.lean:33: Not modelled (outside this leaf, recorded in INTERFACE.md): mounts that dism)"
+ ],
+ "reject": [],
+ "holes": {},
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 32,
+  "unbound": 63,
+  "manifests": [
+   "RELEASE.json",
+   ".lake/original-healing-potions/build-receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 18,
+   "evidence/ok": 13,
+   "formal/ok": 1
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.replaySha256",
+    "sha256": "74f774a85320d63df6cf9e5e8b3a448d26701b41c97e960d1f946748fef95b88"
+   },
+   {
+    "json": "RELEASE.json.probeSha256",
+    "sha256": "5e561bab8053c5d83410f290b635d314ba5518c8c8543d833228b18745d0feb1"
+   },
+   {
+    "json": "RELEASE.json.patchSha256",
+    "sha256": "fabbb8ef4c41634d8be71e6cb832287d3679b39d17637c9b2efab19a440cfc7b"
+   },
+   {
+    "json": "RELEASE.json.scenariosSha256",
+    "sha256": "1f9b45ec9b4622ba983c3adaaefa21e002e8990316bd5c07e04f67133b662f5b"
+   },
+   {
+    "json": "RELEASE.json.closure[0].oleanSha256",
+    "sha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286"
+   },
+   {
+    "json": "RELEASE.json.closure[0].objectSha256",
+    "sha256": "0ff44a1431baba943dba8439324990e2f0fb02dd521cb8de9e2b527557870b38"
+   },
+   {
+    "json": "RELEASE.json.closure[0].cSha256",
+    "sha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c"
+   },
+   {
+    "json": "RELEASE.json.closure[1].oleanSha256",
+    "sha256": "298acd39603d13ef3aec3a3d22ccc0c4de9b70e82820174694f6b72c216f9b7a"
+   },
+   {
+    "json": "RELEASE.json.closure[1].objectSha256",
+    "sha256": "c314e926f3bfbe2b297e8209b611e74afb5bad0d2658dbcd053a283b628815ce"
+   },
+   {
+    "json": "RELEASE.json.closure[1].cSha256",
+    "sha256": "ee68a6e58cb7b39ba7c6f025c37a1d5eb746ccf91ca45c5e22f79d745f6a5460"
+   },
+   {
+    "json": "RELEASE.json.closure[2].oleanSha256",
+    "sha256": "17cfe5cf9947213edf72af460976e0db56269363cb20d11b90107d0ca7c4669e"
+   },
+   {
+    "json": "RELEASE.json.closure[2].objectSha256",
+    "sha256": "5a6c5b75afbea9432aca6445f7ebd516b62a682ae85c10e98995edf5960a06d4"
+   },
+   {
+    "json": "RELEASE.json.closure[2].cSha256",
+    "sha256": "c686dca5c7119548ecdd19a22267d3cb305ae2ff2d386b3b6016c8e6778231ab"
+   },
+   {
+    "json": "RELEASE.json.closure[3].oleanSha256",
+    "sha256": "d4e03e758f8068c914d66ffde1e82cf57bbacfddfdd4367a1ea7181893af6a87"
+   },
+   {
+    "json": "RELEASE.json.closure[3].objectSha256",
+    "sha256": "fc8f8a70296d534dc7d573e9f97b1f20ae40c4311edbb09d58b28a97d3c039e9"
+   },
+   {
+    "json": "RELEASE.json.closure[3].cSha256",
+    "sha256": "30d9d48b42d39dd7afa79321a299fca383882fa9327a3e9943909c09427a5468"
+   },
+   {
+    "json": "RELEASE.json.closure[4].oleanSha256",
+    "sha256": "9bde6f309dead7399a8133d68a9007a41309366eedd0d0032d11048b70bfcb0c"
+   },
+   {
+    "json": "RELEASE.json.closure[4].objectSha256",
+    "sha256": "afa0629391db20c7263dfb696176f9463a14d893f112e87f7a75798685b0f722"
+   },
+   {
+    "json": "RELEASE.json.closure[4].cSha256",
+    "sha256": "5c420bea6b5bf14333215ce58414b04f26f40306d0f2f6e5dda221c707bba65a"
+   },
+   {
+    "json": "RELEASE.json.closure[5].oleanSha256",
+    "sha256": "b6ea7e26409eee014fad2bc522f1a04e667a776dee8328b9729ca756213bfbef"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "native",
+   "exe": ".lake/original-healing-potions/build/bin/healing-potions-replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS 467 scenarios: 2308 full state comparisons, 1879 ordered effect requests, 484 checked tick snapshots",
+   "expected": 2,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-healing-potions/controls/results.json",
+  "total": 26,
+  "counts": {
+   "DETECTED": 25,
+   "SURVIVED": 1
+  },
+  "reruns": [
+   {
+    "name": "Mutant19",
+    "recorded": "SURVIVED",
+    "exe": "controls/Mutant19/replay",
+    "status": "UNREBUILDABLE",
+    "why": "adapter needs negatives.driver and module to rebuild"
+   },
+   {
+    "name": "Mutant00",
+    "recorded": "DETECTED",
+    "exe": "controls/Mutant00/replay",
+    "status": "UNREBUILDABLE",
+    "why": "adapter needs negatives.driver and module to rebuild"
+   },
+   {
+    "name": "Mutant12",
+    "recorded": "DETECTED",
+    "exe": "controls/Mutant12/replay",
+    "status": "UNREBUILDABLE",
+    "why": "adapter needs negatives.driver and module to rebuild"
+   },
+   {
+    "name": "Mutant25",
+    "recorded": "DETECTED",
+    "exe": "controls/Mutant25/replay",
+    "status": "UNREBUILDABLE",
+    "why": "adapter needs negatives.driver and module to rebuild"
+   }
+  ],
+  "equivalent": {
+   "Mutant19": "addbuff-search-from-zero: every slot below `first` is non-empty, so searching for type 0 from 0 or from first finds the same slot (RELEASE controls.survivedEquivalent)"
+  },
+  "rerunCount": 4,
+  "mutantKinds": [
+   [
+    "Mutant00",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant01",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant02",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant03",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant04",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant05",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant06",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant07",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant08",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant09",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant10",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant11",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant12",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant13",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant14",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant15",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant16",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant17",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant18",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant19",
+    null,
+    "SURVIVED"
+   ],
+   [
+    "Mutant20",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant21",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant22",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant23",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant24",
+    null,
+    "DETECTED"
+   ],
+   [
+    "Mutant25",
+    null,
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalHealingPotions.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 4,
+    "first": [
+     "Lean4Terria/OriginalHealingPotions.lean:33: Not modelled (outside this leaf, recorded in INTERFACE.md): mounts that dismount on item use,",
+     "Lean4Terria/OriginalHealingPotions.lean:36: `LegacySoundPlayer` pitch draws (the host runs with audio unsupported, so only the request is checked).",
+     "Lean4Terria/OriginalHealingPotions.lean:183: `AddBuff_DetermineBuffTimeToAdd` unchanged; an existing slot of that type keeps the longer time, except",
+     "Lean4Terria/OriginalHealingPotions.lean:210: channel rectangle is the current body rectangle; a font failure is recorded as `rng.boundary`."
+    ]
+   }
+  },
+  "allowed": 0
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 1
+}

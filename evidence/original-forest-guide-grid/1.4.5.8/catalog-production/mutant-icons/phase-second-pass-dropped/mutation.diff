@@ -1,0 +1,10 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridLayout.lean	2026-11-18 01:26:38
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-icons/phase-second-pass-dropped/src.lean	2026-11-18 01:33:47
+@@ -945,7 +945,6 @@
+       let gox := single gframe.w / 2
+       let goy := single gframe.h / 2
+       if it.type == 5670 || it.type == 5671 then
+-        out := out.push (drawScaled gtex gw gh cx cy (some gframe) (scaleColor gcolor 1) gox goy s s)
+         gcolor := OriginalItemIcon.phaseColor rt it.shoot true
+       out := out.push (drawScaled gtex gw gh cx cy (some gframe) (scaleColor gcolor 1) gox goy s s)
+   -- ItemID.Sets.TrapSigned: Wires (4, 58, 8 x 8) at the top-right corner of the icon

@@ -1,0 +1,4 @@
+f6c4b5bf644cd4ea0fd5a2a485bffeb4e8c37bd58c79b904131547d8de6dbc5a  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-candle-stops-when-wet/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+472f348a8477cdf3e729712eeac3ec114a77413584a59f731e069ef8152bbf09  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-candle-stops-when-wet/OriginalHeldItemLight.olean
+e08c3b902134f3fcb225208ed8049f3cc244835114d9143e0eb0eb81fc0db370  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/water-candle-stops-when-wet/replay

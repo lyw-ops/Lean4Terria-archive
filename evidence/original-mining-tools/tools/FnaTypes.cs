@@ -1,0 +1,2 @@
+using System;using System.Linq;using System.Reflection;
+static class FnaTypes{static void Main(string[] a){var asm=Assembly.LoadFrom(a[0]);foreach(var t in asm.GetTypes().Where(t=>t.FullName.Contains("Lzx")||t.FullName.Contains("Decompress"))){Console.WriteLine(t.FullName);foreach(var m in t.GetMembers(BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static|BindingFlags.DeclaredOnly))Console.WriteLine("   "+m);}}}

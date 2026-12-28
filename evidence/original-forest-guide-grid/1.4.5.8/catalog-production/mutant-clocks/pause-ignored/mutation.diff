@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalItemIcon.lean	2026-11-18 02:03:47
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant-clocks/pause-ignored/src.lean	2026-11-18 02:05:58
+@@ -102,7 +102,7 @@
+ 
+ /-- `Main.DoDraw` IL_139d … IL_13f3: unless `gamePaused`, `essScale += essDir * 0.01`, turning at 1 and 0.7. -/
+ def IconRuntime.drawTick (r : IconRuntime) (gamePaused : Bool) : IconRuntime := Id.run do
+-  if gamePaused then return r
++  if false then return r
+   let mut r := { r with essScale := r.essScale + single r.essDir * 0.01 }
+   if r.essScale > 1 then r := { r with essDir := -1, essScale := 1 }
+   if r.essScale.toFloat < 0.7 then r := { r with essDir := 1, essScale := 0.699999988079071 }

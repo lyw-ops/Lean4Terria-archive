@@ -1,0 +1,4 @@
+102c102
+<   let up (c : Char) : Char := if 97 ≤ c.toNat && c.toNat ≤ 122 then Char.ofNat (c.toNat - 32) else c
+---
+>   let up (c : Char) : Char := if 97 ≤ c.toNat && c.toNat ≤ 122 then c else c

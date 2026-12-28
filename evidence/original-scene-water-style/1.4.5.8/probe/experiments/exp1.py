@@ -1,0 +1,11 @@
+from swlib import *
+s = CStream(); setup_native(s, [], world=SWORLD)
+s.getf("ws", "Main", "worldSurface", "f64"); s.getf("rl", "Main", "rockLayer", "f64")
+s.getf("mx", "Main", "maxTilesX", "i32"); s.getf("my", "Main", "maxTilesY", "i32")
+s.getf("pos", "player", "position", "vec2")
+scall(s, "upd", "Terraria.Main", "UpdateSceneMetrics")
+for f in ("ZoneBeach", "BelowSurface", "ZoneSnow", "ZoneJungle"): smf(s, f, f, "bool")
+for p in ("EvilTileCount", "SnowTileCount", "SandTileCount", "ActiveFountainColor"): smget(s, p, p)
+scall(s, "pref", "Terraria.Main", "GetPreferredBGStyleForPlayer", ret="i32")
+scall(s, "ws0", "Terraria.Main", "CalculateWaterStyle", [("bool", False)], ret="i32")
+r, log = run_work("exp1", s); print(r)

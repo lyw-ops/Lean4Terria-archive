@@ -1,0 +1,68 @@
+[
+  {
+    "name": "failed-hit-two-dust",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-True-menu original failed/break dust calls: Lean 2, native 3"
+  },
+  {
+    "name": "break-nine-dust",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-menu original failed/break dust calls: Lean 9, native 10"
+  },
+  {
+    "name": "peace-uses-29",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 372-False-client/0 slot/type/alpha/gravity: Lean (0, 29, 0, false), native (0, 242, 0, false)"
+  },
+  {
+    "name": "alpha-75",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-client/0 slot/type/alpha/gravity: Lean (0, 29, 75, false), native (0, 29, 0, false)"
+  },
+  {
+    "name": "do-not-reserve-created-slot",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-client/1 return slot: Lean 0, native 1"
+  },
+  {
+    "name": "sentinel-consumes-dummy-sample",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-menu/0 after NewDust cursor: Lean 1, native 0"
+  },
+  {
+    "name": "ignore-headless-mode",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-menu/0 after NewDust cursor: Lean 7, native 0"
+  },
+  {
+    "name": "omit-flame-tail",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-client/0 after NewDust cursor: Lean 6, native 7"
+  },
+  {
+    "name": "wrong-atlas-bank",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 372-False-client/0 atlas frame: Lean #[2420, 10, 8, 8], native #[420, 70, 8, 8]"
+  },
+  {
+    "name": "ordinary-gravity-instead-of-flame",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-client one-step motion only velocity: Lean #[3178450283, 3192704206], native #[3178450283, 3196059648]"
+  },
+  {
+    "name": "alpha29-like-242",
+    "compiled": true,
+    "rejected": true,
+    "firstFailure": "uncaught exception: 49-False-client native GetAlpha(white): Lean 4294967295, native 436207615"
+  }
+]

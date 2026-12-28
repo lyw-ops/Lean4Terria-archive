@@ -1,0 +1,82 @@
+using System;using System.IO;using System.Linq;using System.Collections;using System.Collections.Generic;using System.Reflection;using System.Runtime.CompilerServices;using System.Runtime.Loader;using System.Text.Json;using Microsoft.Xna.Framework;using Microsoft.Xna.Framework.Graphics;
+static class TravelProbe {
+ const BindingFlags F=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
+ const BindingFlags I=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance;
+ static Assembly game;static Type main;
+ static Type T(string n)=>game.GetType(n,true);static FieldInfo Field(Type t,string n){for(var c=t;c!=null;c=c.BaseType){var f=c.GetField(n,F|BindingFlags.DeclaredOnly);if(f!=null)return f;}throw new MissingFieldException(t.FullName,n);}
+ static object G(Type t,string n)=>Field(t,n).GetValue(null);static object G(object o,string n)=>Field(o.GetType(),n).GetValue(o);static void S(Type t,string n,object v)=>Field(t,n).SetValue(null,v);static void S(object o,string n,object v)=>Field(o.GetType(),n).SetValue(o,v);
+ static object N(Type t,params object[] a)=>a.Length==0?Activator.CreateInstance(t,true):Activator.CreateInstance(t,F,null,a,null);static object C(Type t,object o,string n,params object[] a)=>t.InvokeMember(n,F|BindingFlags.InvokeMethod|BindingFlags.OptionalParamBinding,null,o,a);static object Call(object o,string n,params object[] a)=>C(o.GetType(),o,n,a);
+ static uint U(float v)=>BitConverter.SingleToUInt32Bits(v);static string Cut(string s,int n)=>s.Length<=n?s:s.Substring(0,n);
+ static object Rng(){var r=G(main,"rand");return new{table=((int[])G(r,"SeedArray")).Clone(),index=Convert.ToInt32(G(r,"inext"))};}
+ // every primitive instance field of an object, floats as IEEE bits
+ static object Prim(object v){switch(v){case bool b:return b;case int i:return i;case byte i:return (int)i;case sbyte i:return (int)i;case short i:return (int)i;case ushort i:return (int)i;case uint i:return (long)i;case long i:return i;case float x:return "f32:"+U(x);case double x:return "f64:"+BitConverter.DoubleToInt64Bits(x);default:return null;}}
+ static SortedDictionary<string,object> Dump(object o){var d=new SortedDictionary<string,object>(StringComparer.Ordinal);for(var c=o.GetType();c!=null&&c!=typeof(object);c=c.BaseType)foreach(var f in c.GetFields(I|BindingFlags.DeclaredOnly)){var v=f.GetValue(o);var p=Prim(v);if(p!=null){d[f.Name]=p;continue;}
+   if(v is Array a&&a.Rank==1&&a.Length<=80&&a.Length>0&&Prim(a.GetValue(0))!=null)d[f.Name]=a.Cast<object>().Select(Prim).ToArray();
+   else if(v!=null&&v.GetType().IsEnum)d[f.Name]=v.ToString();
+   else if(v is Vector2 q)d[f.Name]=new object[]{"f32:"+U(q.X),"f32:"+U(q.Y)};}
+  return d;}
+ static object NewItem(int type){var it=N(T("Terraria.Item"));Call(it,"SetDefaults",type);return it;}
+ static float F32(JsonElement e)=>BitConverter.UInt32BitsToSingle(e.GetUInt32());
+ static void SetStatic(Type t,string n,object v){var f=Field(t,n);f.SetValue(null,Convert.ChangeType(v,f.FieldType));}
+ static JsonElement Input(string[] args)=>JsonSerializer.Deserialize<JsonElement>(File.ReadAllText(Path.Combine(AppContext.BaseDirectory,args[3])));
+ static string RngHash(){var r=G(main,"rand");ulong h=14695981039346656037UL;void Mix(int v){for(int k=0;k<4;k++){h^=(byte)(v>>(8*k));h*=1099511628211UL;}}foreach(var v in (int[])G(r,"SeedArray"))Mix(v);Mix(Convert.ToInt32(G(r,"inext")));return h.ToString();}
+ static void Main(string[] args){
+  var root=AppContext.BaseDirectory;AssemblyLoadContext.Default.Resolving+=(c,a)=>{var p=Path.Combine(root,a.Name+".dll");return File.Exists(p)?c.LoadFromAssemblyPath(p):null;};game=AssemblyLoadContext.Default.LoadFromAssemblyPath(Path.Combine(root,"Terraria.exe"));main=T("Terraria.Main");S(T("Terraria.Program"),"SavePath",Path.Combine(root,"save"));
+  var instance=RuntimeHelpers.GetUninitializedObject(main);GC.SuppressFinalize(instance);S(main,"instance",instance);S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),42));C(main,null,"Initialize_TileAndNPCData1");C(main,null,"Initialize_TileAndNPCData2");S(main,"myPlayer",0);S(main,"netMode",0);S(main,"dedServ",false);S(main,"gameMenu",false);
+  string mode=args[2];var chestT=T("Terraria.Chest");var npcT=T("Terraria.NPC");
+  if(mode=="survey"){
+   // AddToShop bundles for every item id, and the initial rarity blob of SetupTravelShop
+   int count=Convert.ToInt32(G(T("Terraria.ID.ItemID"),"Count"));var rows=new List<object>();
+   var add=chestT.GetMethod("SetupTravelShop_AddToShop",F);
+   for(int id=1;id<count;id++){var ts=(int[])G(main,"travelShop");Array.Clear(ts,0,ts.Length);var a=new object[]{id,0,0};add.Invoke(null,a);int n=Array.FindLastIndex(ts,x=>x!=0)+1;if(n!=1||ts[0]!=id||(int)a[1]!=1||(int)a[2]!=1)rows.Add(new object[]{id,(int)a[1],(int)a[2],ts.Take(n).ToArray()});}
+   int[] blob=null;try{var pid=game.GetTypes().First(t=>t.Name=="<PrivateImplementationDetails>");var fld=pid.GetField("BAFC2C9E86079E0B3D03BFC669D3617EAB78FABB",F);blob=new int[6];RuntimeHelpers.InitializeArray(blob,fld.FieldHandle);}catch(Exception e){Console.WriteLine("blob: "+e.Message);}
+   using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,new{desktopSha256=args[1],shopLength=((int[])G(main,"travelShop")).Length,bundles=rows,blob});Console.WriteLine("survey: "+rows.Count+" non-trivial adds, blob "+(blob==null?"null":string.Join(",",blob)));return;
+  }
+  if(mode=="shop"){
+   var input=Input(args);var rows=new List<object>();var gm=main.GetProperty("GameMode",F);
+   string[] mainFlags={"hardMode","dontStarveWorld","tenthAnniversaryWorld","getGoodWorld"};
+   string[] npcFlags={"peddlersSatchelWasUsed","downedBoss1","downedBoss2","downedBoss3","downedSlimeKing","downedQueenBee","downedMechBoss1","downedMechBoss2","downedMechBoss3","downedMechBossAny","downedDeerclops","downedFrost","downedMartians","downedMoonlord"};
+   var players=(Array)G(main,"player");for(int k=0;k<players.Length;k++)if(players.GetValue(k)==null)players.SetValue(N(T("Terraria.Player")),k);
+   foreach(var c in input.GetProperty("cases").EnumerateArray()){
+    var f=c.GetProperty("flags");foreach(var n in mainFlags)S(main,n,f.GetProperty(n).GetBoolean());foreach(var n in npcFlags)S(npcT,n,f.GetProperty(n).GetBoolean());S(T("Terraria.WorldGen"),"shadowOrbSmashed",f.GetProperty("shadowOrbSmashed").GetBoolean());
+    gm.SetValue(null,c.GetProperty("expert").GetBoolean()?1:0);
+    for(int k=0;k<players.Length;k++){var p=players.GetValue(k);if(p!=null){S(p,"active",false);S(p,"luck",0f);}}
+    int pk=0;foreach(var e in c.GetProperty("players").EnumerateArray()){var p=players.GetValue(e[0].GetInt32());S(p,"active",true);S(p,"luck",F32(e[1]));pk++;}
+    S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),c.GetProperty("seed").GetInt32()));
+    var ts=(int[])G(main,"travelShop");for(int k=0;k<ts.Length;k++)ts[k]=-7;   // sentinel: the method must clear it
+    string failure=null;try{C(chestT,null,"SetupTravelShop");}catch(Exception e){failure=Cut((e.InnerException??e).ToString(),400);}
+    rows.Add(new{failure,shop=((int[])G(main,"travelShop")).ToArray(),rng=RngHash()});}
+   gm.SetValue(null,0);
+   using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,new{desktopSha256=args[1],rows});Console.WriteLine("shop: "+rows.Count+" cases");return;
+  }
+  if(mode=="add3637"){
+   var rows=new List<object>();var add=chestT.GetMethod("SetupTravelShop_AddToShop",F);
+   for(int seed=1;seed<=300;seed++){var rt=T("Terraria.Utilities.UnifiedRandom");S(main,"rand",N(rt,seed));var probe=N(rt,seed);int r=(int)C(rt,probe,"Next",6);
+    var ts=(int[])G(main,"travelShop");Array.Clear(ts,0,ts.Length);var a=new object[]{3637,0,0};add.Invoke(null,a);int n=Array.FindLastIndex(ts,x=>x!=0)+1;
+    rows.Add(new object[]{seed,r,(int)a[1],(int)a[2],ts.Take(n).ToArray(),RngHash()});}
+   using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,new{desktopSha256=args[1],rows});Console.WriteLine("add3637: "+rows.Count);return;
+  }
+  if(mode=="tileinfo"){
+   var log=new List<string>();var tm=Field(main,"tile").FieldType;log.Add("Tilemap ctors: "+string.Join(" | ",tm.GetConstructors(F).Select(c=>string.Join(",",c.GetParameters().Select(p=>p.ParameterType.Name+" "+p.Name)))));
+   log.Add("Main.tile type "+Field(main,"tile").FieldType.Name);
+   foreach(var m in tm.GetMethods(F).Where(m=>m.DeclaringType==tm).Take(30))log.Add("  "+m.Name+"("+string.Join(",",m.GetParameters().Select(p=>p.ParameterType.Name))+") -> "+m.ReturnType.Name);
+   var tl=T("Terraria.Tile");log.Add("Tile is "+(tl.IsValueType?"struct":"class")+" fields: "+string.Join(",",tl.GetFields(I).Select(f=>f.Name+":"+f.FieldType.Name)));
+   var npc=T("Terraria.NPC");foreach(var n in new[]{"sWidth","sHeight","safeRangeX","safeRangeY"}){try{var pr=npc.GetProperty(n,F);var fi=npc.GetField(n,F);log.Add(n+" = "+(pr!=null?pr.GetValue(null):fi.GetValue(null)));}catch(Exception e){log.Add(n+": "+e.GetType().Name);}}
+   Console.WriteLine(string.Join("\n",log));using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,log);return;
+  }
+  if(mode=="tiletables"){
+   var solid=(bool[])G(main,"tileSolid");var top=(bool[])G(main,"tileSolidTop");var trm=T("Terraria.GameContent.TownRoomManager");
+   var log=new List<string>();foreach(var f in trm.GetFields(I))log.Add("TownRoomManager."+f.Name+":"+f.FieldType.Name);foreach(var m in trm.GetMethods(F).Where(m=>m.DeclaringType==trm))log.Add("  "+m.Name+"("+string.Join(",",m.GetParameters().Select(p=>p.ParameterType.Name+(p.ParameterType.IsByRef?"&":"")))+")");
+   // NPC.NewNPC(368): slot, fields and Main.rand use
+   S(main,"rand",N(T("Terraria.Utilities.UnifiedRandom"),11));var before=RngHash();
+   var npcs=(Array)G(main,"npc");for(int k=0;k<npcs.Length;k++){var n=N(T("Terraria.NPC"));S(n,"active",false);npcs.SetValue(n,k);}
+   {var pj=(Array)G(main,"projectile");for(int k=0;k<pj.Length;k++)if(pj.GetValue(k)==null)pj.SetValue(N(T("Terraria.Projectile")),k);}
+   var nn=T("Terraria.NPC").GetMethods(F).Where(m=>m.Name=="NewNPC").Select(m=>string.Join(",",m.GetParameters().Select(p=>p.ParameterType.Name))).ToArray();log.AddRange(nn);
+   int slot=-2;string fail=null;try{var src=C(T("Terraria.NPC"),null,"GetSpawnSourceForTownSpawn");slot=(int)C(T("Terraria.NPC"),null,"NewNPC",src,1600,3200,368,1,0f,0f,0f,0f,255);}catch(Exception e){fail=Cut((e.InnerException??e).ToString(),900);}
+   var got=slot>=0?npcs.GetValue(slot):null;
+   Console.WriteLine(string.Join("\n",log));Console.WriteLine("newnpc slot "+slot+" fail "+fail+" rngMoved "+(before!=RngHash()));
+   using var output=new FileStream(args[0],FileMode.CreateNew);JsonSerializer.Serialize(output,new{solid=Enumerable.Range(0,solid.Length).Where(k=>solid[k]).ToArray(),solidTop=Enumerable.Range(0,top.Length).Where(k=>top[k]).ToArray(),tileCount=solid.Length,log,newNpc=new{slot,fail,rngMoved=before!=RngHash(),given=got==null?null:(string)Field(got.GetType(),"_givenName").GetValue(got)}});return;
+  }
+  throw new Exception("unknown mode "+mode);
+ }
+}

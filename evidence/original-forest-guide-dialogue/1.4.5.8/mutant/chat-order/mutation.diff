@@ -1,0 +1,4 @@
+210c210
+<   return (.legacy (174 + r), g')
+---
+>   return (.legacy (176 - r), g')

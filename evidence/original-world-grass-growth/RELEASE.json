@@ -1,0 +1,71 @@
+{
+  "module": "Lean4Terria/OriginalWorldGrassGrowth.lean",
+  "moduleSha256": "8564fec6127deacc00394083d5dc1cd7a4dfa1a9d9b3269a6217dc61f650d985",
+  "replaySha256": "909264b5f70f3989c577e0fce09fd5ff3cda7d31a6d806582a1cec9f05eadd92",
+  "probeSha256": "336ae6288375f6fd742765000754ecf0aca33435edde3ba15559f4390c634a98",
+  "patchSha256": "72a5cda15667c9a44264d79e55cac7868edadc3c34a68fdb2b4541560387c656",
+  "scenariosSha256": "04f9afaf610cb06cf43d23e542e948bbd086b6f32538d027c0a0e35b20ad164b",
+  "generatorSha256": "ab0163943a69c7e07744309087faa4aa4f12a9376653e62e9dd5777abbf3d459",
+  "nativeCapture": "~/Documents/ChatGPT/Lean4Terria/.lake/original-world-grass-growth/grass-ijmqch6p/native.json",
+  "nativeSha256": "f3c4bb4976e6ee6f9f61361052199c1234de337cdc8e5225c13aa993df8ce5db",
+  "integrity": {
+    "before": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    },
+    "after": {
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/TerrariaServer.exe": "513d8295dcfd79b509ce4775ca2c725ab676ce2ccb135154a08070539a1d1eaa",
+      "~/Library/Application Support/Steam/steamapps/common/Terraria/Terraria.app/Contents/Resources/FNA.dll": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171"
+    }
+  },
+  "runsWithUnchangedInstalledHashes": 13,
+  "runsChanged": 0,
+  "replay": [
+    "PASS 386 scenarios: 4258 ordered requests and 1363 tile-cell changes, grid and full RNG compared after every call"
+  ],
+  "closure": [
+    {
+      "module": "Lean4Terria.UnifiedRandom",
+      "source": "Lean4Terria/UnifiedRandom.lean",
+      "sourceSha256": "f9802501b3f9e95567c35ba3c7cf71e2f9048ea333db8d4fcee2edca886ea5e9",
+      "oleanSha256": "6b794b44d470ee5b60407c51d9d91f527412fcd619679a66f52994a120c51286",
+      "objectSha256": "0ff44a1431baba943dba8439324990e2f0fb02dd521cb8de9e2b527557870b38",
+      "cSha256": "8ec6e822b6d9ba51f1260f1b9664d58f514408b85074f20ad5a4acd5d5ded16c"
+    },
+    {
+      "module": "Lean4Terria.OriginalWorldGrassGrowth",
+      "source": "Lean4Terria/OriginalWorldGrassGrowth.lean",
+      "sourceSha256": "8564fec6127deacc00394083d5dc1cd7a4dfa1a9d9b3269a6217dc61f650d985",
+      "oleanSha256": "4760074a623308a7dc280ef43f126cfd8a8f718dee73066e9f2608063a6c9a75",
+      "objectSha256": "ad46051b5be4b6a7994b68fce684d142034ab83af2f23571379c9f06ec0ca71a",
+      "cSha256": "f146718200cd037952a2d5581722a7526dede9be1e25e7e3f4824f233224a0b4"
+    }
+  ],
+  "replayBinary": {
+    "path": "build/bin/grass-growth-replay",
+    "sha256": "71b298d5be353321144412ef20b9e6dd9b111c498c89574357003e5af9869eaf",
+    "replayC": "00a01ece5e420720530b77445e4d85b41788d2c1adae6aa358de7e88c96d06c1",
+    "replayOlean": "ad811a8711b60113c8c8a2d438e2e74c9e6479db9232295eb1120ac09ec44d5d"
+  },
+  "hostExecutables": {
+    "Terraria.exe": "157a017b9bd3dc8b70f147398a84dfda61107a0dabf1318152de528cce69e7ec",
+    "vanilla-Terraria.exe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+    "GrassProbe.dll": "8192a10bccddfe000c8972f6378573311442300633d187a73ef31232bb5a120f",
+    "GrassPatch.dll": "451afff60c450d675afd69ea2a3c4836f581891e967a1876a2d4a2a54317393e"
+  },
+  "controls": {
+    "total": 27,
+    "detected": 26,
+    "survivors": [
+      {
+        "label": "scan-includes-centre",
+        "classification": "unreachable (the centre tile is a grass block, type 2, never dirt, so the added iteration can never act)"
+      }
+    ],
+    "results": "controls/results.json",
+    "earlier_rounds": "controls-round1/2/3 (+ .log): 21/27 and 24/27 before fixtures for non-clearable dirt, Convert-boundary stops, search-box edge were added"
+  },
+  "scope": "netMode 0 single player; surface/underground growth for a grass block (type 2) and tile types with no branch; SpreadGrass for non-Convert dirt/grass pairs (e.g. 0->2, 59->60); SpreadGrassWalls to the Convert boundary; SquareTileFrame/PlaceTile are request-emitting adapters (stubbed identically natively)"
+}

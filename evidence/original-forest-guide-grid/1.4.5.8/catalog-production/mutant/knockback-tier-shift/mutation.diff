@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridCatalog.lean	2026-11-18 01:27:13
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant/knockback-tier-shift/Catalog.lean	2026-11-18 01:37:58
+@@ -458,7 +458,7 @@
+     if env.magicQuiver && (it.useAmmo == defs.ammoArrow || it.useAmmo == defs.ammoStake) then
+       kb := single (truncI (kb * 1.1))
+     if env.selectedItemType == 3106 && t == 3106 then kb := kb + kb * (1 - env.stealth)
+-    let n := if kb == 0 then 14 else if kb.toFloat ≤ 1.5 then 15 else if kb ≤ 3 then 16 else if kb ≤ 4 then 17
++    let n := if kb == 0 then 14 else if kb.toFloat ≤ 1.5 then 15 else if kb < 3 then 16 else if kb ≤ 4 then 17
+       else if kb ≤ 6 then 18 else if kb ≤ 7 then 19 else if kb ≤ 9 then 20 else if kb ≤ 11 then 21 else 22
+     L := L.push (← tipT n)
+   if it.fishingPole > 0 then

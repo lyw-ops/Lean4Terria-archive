@@ -1,0 +1,11 @@
+--- ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalForestGuideCraftGridCatalog.lean	2026-11-18 01:27:13
++++ ~/Documents/ChatGPT/Lean4Terria/.lake/original-forest-guide-grid/1.4.5.8/catalog-production/mutant/altar-ignores-crimson/Catalog.lean	2026-11-18 01:36:51
+@@ -374,7 +374,7 @@
+     Except String String := do
+   let mut parts : Array String := #[]
+   if let some t := r.requiredTile then
+-    let style := if t == 26 then (if env.crimson then 1 else 0) else 0
++    let style := 0
+     match defs.legend[(t, style)]? with
+     | some key => parts := parts.push (← text dict te key)
+     | none => throw s!"recipe {r.index}: no map-legend key for tile {t} style {style}"

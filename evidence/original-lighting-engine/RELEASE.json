@@ -1,0 +1,119 @@
+{
+  "module": "Lean4Terria.OriginalLightingEngine",
+  "status": "RELEASED leaf (not integrated; no caller/renderer uses it)",
+  "time": "2026-11-19T20:17:55",
+  "formalSource": {
+    "path": "Lean4Terria/OriginalLightingEngine.lean",
+    "sha256": "123e73416a78da6362aa728a9388fb22e8f3184cef827b0a331b2fe37734a118",
+    "olean": "9e094902989f993674a5d9d724942e8e93809a1557e4a7aa47b068bc447ba20a",
+    "ilean": "8f98d3c1e708fff62bb4ac6744054aedd6f0f5ea5a1b8c540974598842d40046",
+    "c": "66c8459361011b25e436fb2ee847690bff68edfd7abe4c88fe564bae9f57e7c4",
+    "object": "c34ed71c363b115427a322bff9b92039294bcd1d205012ab2d854f91a56d8327"
+  },
+  "pinnedDependency": {
+    "module": "Lean4Terria.OriginalLightMap",
+    "sourceSha256": "17aeaf5a68892616e5e197ecdb34de5294ed4a3634bf31d1551c81c949a123a0",
+    "olean": "b72e0e710775f840be6b57b489195f56b896ccb32b37787da4393659128802e6",
+    "object": "a3fb99716ff2727028b369410a77688a27ce9b7fcc40c6ff020e793a02754e48",
+    "release": ".lake/original-lightmap/RELEASE.json"
+  },
+  "driver": {
+    "module": "ReplayEngine",
+    "sourceSha256": "83f26fb7de92da4f348a439e7c340c015e88916bfb8cd6179e73ea631dfc3cdc",
+    "oleanSha256": "bf83e7b33cad46e8e2b2caa52392c0a4c811eee7086769e9dd73ba4ef517dc80",
+    "cSha256": "1334c02f3f1d83f33475d215416ef66a62d1bcbe1e4e207250e85b87bb66f7ee",
+    "objectSha256": "10fae337cab38ab21e96170337c08134672a7df95e7f550fc36963c489cdb84c"
+  },
+  "build": {
+    "receipt": ".lake/original-lighting-engine/build-r5/receipt.json",
+    "receiptSha256": "ec7430a66fbb0d8de82a47a9758a9c20e70a6070838c1f7c62a6117e6eedc07c",
+    "responseFileSha256": "332c1a72740ccbf91d35a938e30ae16c6a65c5da7b957f320d94a1c7f7aa66bf",
+    "responseFileText": "-o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lighting-engine/build-r5/replay\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lighting-engine/build-r5/ir/Lean4Terria/OriginalLightMap.o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lighting-engine/build-r5/ir/Lean4Terria/OriginalLightingEngine.o\n~/Documents/ChatGPT/Lean4Terria/.lake/original-lighting-engine/build-r5/ir/ReplayEngine.o\n-L\n~/.elan/toolchains/leanprover--lean4---v4.35.0/lib\n-mmacosx-version-min=15.0\n",
+    "executableSha256": "938fc780d6fd937a9dad64ff86f475ffd428444ee650248d5da4e7e935969c44",
+    "toolchain": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  },
+  "native": {
+    "runtime": "shipped macOS Mono 6.13.0 (main/bac5187f), physical copy of Terraria.bin.osx",
+    "terrariaExe": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0",
+    "fna": "46d201f59ce6c3827414b2c2c5141c218acabda605b02e564d73ca2efb2a3171",
+    "mscorlib": "d5c8e4e627fc060c788d7865b3852ee663cb42670028dc98c5e7e75792515baf",
+    "launcher": "3160dcd66552243573c233d0cfc9118a13a548ff7c1c3ee37e7878f7d6644450",
+    "captures": [
+      {
+        "arch": "arm64",
+        "dir": ".lake/original-lighting-engine/harness/mono-arm64-2jpl1sj2",
+        "corpusSha256": "f80ad4cdda06f1ea0ffb6ada031804c917fca3cc6dbb4d305fc709d1487b4a97",
+        "probeExeSha256": "cc0a739f4e05a84365206d1ae6c2f06341fa5b23c81db016f877bb416c6c766b",
+        "integrityUnchanged": true
+      },
+      {
+        "arch": "x86_64",
+        "dir": ".lake/original-lighting-engine/harness/mono-x86_64-tn8cn_1c",
+        "corpusSha256": "f80ad4cdda06f1ea0ffb6ada031804c917fca3cc6dbb4d305fc709d1487b4a97",
+        "probeExeSha256": "00ef349bdb0bef3c0ebd099a3b1f200b8dced02ad7ae4dfed5ea7a83fd188858",
+        "integrityUnchanged": true
+      }
+    ],
+    "arm64EqualsX86_64Corpus": true
+  },
+  "replay": {
+    "ops": 201,
+    "compared": 198,
+    "mismatches": 0,
+    "nativeFaultsMatched": 9,
+    "getTileLightLookups": 242868,
+    "logs": [
+      ".lake/original-lighting-engine/harness/mono-arm64-2jpl1sj2.replay-r5.log",
+      ".lake/original-lighting-engine/harness/mono-x86_64-tn8cn_1c.replay-r5.log"
+    ]
+  },
+  "negatives": {
+    "run": ".lake/original-lighting-engine/negatives-run1",
+    "total": 31,
+    "byStatus": {
+      "SURVIVED": [
+        "invalid-state-runs-blur-then-faults",
+        "minimap-mathhelper-max"
+      ],
+      "detected": [
+        "addlight-gate-ignores-netmode",
+        "blur-capturing-ignored",
+        "blur-without-present",
+        "clear-resets-state",
+        "create-scanner-seed-last",
+        "invalid-state-increments-no-fault",
+        "invalid-state-runs-blur-no-fault",
+        "mapdelay-decremented-gates-export",
+        "mapdelay-zero-also-delays",
+        "minimap-ignores-mapenabled",
+        "minimap-no-border-offset",
+        "minimap-no-min-255",
+        "minimap-no-scene-clip",
+        "minimap-no-updatemap",
+        "minimap-reads-working-map",
+        "minimap-sum-not-max",
+        "minimap-world-not-inflated",
+        "parallel-negative-is-empty",
+        "phase0-rendercount-0",
+        "phase1-skips-scene-metrics",
+        "phase2-rendercount-2",
+        "rebuild-swaps-map-seeds",
+        "scan-drawinvisible-not-stored",
+        "scan-ignores-echo",
+        "scan-inworld-fluff-0",
+        "scan-negative-width-empty",
+        "scan-no-scanner-update",
+        "scan-null-check-center-only",
+        "scan-update-twice"
+      ]
+    }
+  },
+  "sourceSha256Json": "392e044eba3ff213567abfcef9cbd4081ef92e8a8b7b564bd22ae233df05107f",
+  "preservedFailures": [
+    "build-c1 (compile error)",
+    "build-r1/build-r2 (driver compile errors)",
+    "build-r3 (Root helper link: gmp not found)",
+    "build-r4 + harness/mono-arm64-bz8r5r_o (probe TargetException) + harness/mono-arm64-_zqlsxez (3 minimap mismatches, sky rows)",
+    "build-run5..7 and versions/* (API worker WIP, rejected)"
+  ]
+}

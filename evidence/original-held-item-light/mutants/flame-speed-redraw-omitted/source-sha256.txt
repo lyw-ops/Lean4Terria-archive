@@ -1,0 +1,4 @@
+edf14c940faaeaef3c46979101792148a6af90625359eed5b213183bb8b68c64  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-speed-redraw-omitted/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+899f6f71ec4764b04f07902afd58642b14f749bb24f384fda8f9b8838e938428  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-speed-redraw-omitted/OriginalHeldItemLight.olean
+c041161bc1535aae2f1def3a9ac99ba7fbf4dbabc5ba86b817db1657cb93e59f  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/mutants/flame-speed-redraw-omitted/replay

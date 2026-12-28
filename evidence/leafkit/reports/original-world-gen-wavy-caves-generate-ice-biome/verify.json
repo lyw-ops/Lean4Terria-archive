@@ -1,0 +1,441 @@
+{
+ "leaf": ".lake/original-world-gen-wavy-caves-generate-ice-biome",
+ "time": "2026-11-21T02:39:38",
+ "format": "leafkit/1",
+ "defects": [],
+ "notes": [
+  "scan comment-marker: 1 (e.g. Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:22: unsupported tiles and draw from `genRand`) is **not** tra)",
+  "scan Float64: 14 (e.g. Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:44: def conv (nanToInt : Int32) (v : Float) : Except Fault In)"
+ ],
+ "reject": [],
+ "holes": {
+  "wavy-kill-draws": "KillTile consumed no genRand samples in any generated world (killDraws empty in all 31 worlds x 2 architectures): the `advance rng draws` path is only structurally exercised.",
+  "ice-type-set": "Type 23 (corrupt grass) never exists in a world after passes 000..013 (the evil biome is placed later), so dropping it from the 0/2/23/40/53 -> 147 set is not observable."
+ },
+ "timeoutDetections": [],
+ "hashes": {
+  "checked": 238,
+  "unbound": 19,
+  "manifests": [
+   "RELEASE.json",
+   "source-sha256.json",
+   ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/receipt.json"
+  ],
+  "summary": {
+   "dependency/ok": 2,
+   "evidence/ok": 230,
+   "formal/ok": 1,
+   "toolchain/ok": 5
+  },
+  "problems": [],
+  "unboundFirst": [
+   {
+    "json": "RELEASE.json.formalSources[0].oleanSha256",
+    "sha256": "9a7ee83d4454bf9f6c79dd1d55843f6da14bed6bca8f26fa996a23d6932a5fde"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].cSha256",
+    "sha256": "72cc0e5d00cb46d6345da498e3488b9a3ac4856392d24d337233229e73498333"
+   },
+   {
+    "json": "RELEASE.json.formalSources[0].objectSha256",
+    "sha256": "9131d6447be709a1d2efdd9e98e87837abe1b8f492a9035708df0c8524bfa109"
+   },
+   {
+    "json": "RELEASE.json.build.receiptSha256",
+    "sha256": "a0042da20b6fa72982bd582ab8ba27d8b630014b447219ad7d97eaf8f991fec4"
+   },
+   {
+    "json": "RELEASE.json.build.executableSha256",
+    "sha256": "90a4ea89d467d924c691ae0fd3cc16b33912dba812ec926d8ce602f547269cbf"
+   },
+   {
+    "json": "RELEASE.json.build.linkRspSha256",
+    "sha256": "c76cc452a40655764fe5e53a06c129d5834a1b3c39cef9080c8e3642fd380300"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929.corpusSha256",
+    "sha256": "594155dca5d102fa195c9f8106b617670b5e0d85ac42a6721d67ff189538b20b"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929.probeSourceSha256",
+    "sha256": "fa0cb3c62fcb103d87fde2e8333ac85fc0ac6397dc66e8c8b3624e1ccbd0b595"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-arm64-20261121-021929.patchedTerrariaExeSha256",
+    "sha256": "3c9e57469d57b20dc71882b5324830770222508b635736fdcd551cd07248613b"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341.corpusSha256",
+    "sha256": "353a914e0e33bdfb0eebc79ef2148b2a5380ef37ddd6af2de738be66dca4d1ea"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341.probeSourceSha256",
+    "sha256": "fa0cb3c62fcb103d87fde2e8333ac85fc0ac6397dc66e8c8b3624e1ccbd0b595"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341.vanillaTerrariaExeSha256",
+    "sha256": "d52c7ea7e4e312d8937fd20d1f2609f0d6bd26daddf5bfab2d106ca9077103e0"
+   },
+   {
+    "json": "RELEASE.json.captures..lake/original-world-gen-wavy-caves-generate-ice-biome/captures/main-x86_64-20261121-022341.patchedTerrariaExeSha256",
+    "sha256": "3c9e57469d57b20dc71882b5324830770222508b635736fdcd551cd07248613b"
+   },
+   {
+    "json": "RELEASE.json.negatives.resultsSha256",
+    "sha256": "54a02594157e485f2bfa56565d210ee62651a4833e77db4f66b528f3006cee04"
+   },
+   {
+    "json": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/receipt.json.units[0].cache",
+    "sha256": "fd189a2a2797b6261dc7498d0482b806765cb0dec388897dea56dd9198bbb1da"
+   },
+   {
+    "json": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/receipt.json.units[1].cache",
+    "sha256": "e90a741cd1808e2e37cf6310300e3fbcec229e4a4a29558d08ee7288dddeaab4"
+   },
+   {
+    "json": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/receipt.json.units[2].cache",
+    "sha256": "f726525d023b31a6fc246611e2299a8abe04794a3b99184c23fb27c0deae1e8a"
+   },
+   {
+    "json": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/receipt.json.executableSha256",
+    "sha256": "90a4ea89d467d924c691ae0fd3cc16b33912dba812ec926d8ce602f547269cbf"
+   }
+  ]
+ },
+ "gc": [],
+ "replay": [
+  {
+   "name": "arm64",
+   "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS cases 31",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  },
+  {
+   "name": "x86_64",
+   "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/builds/b1/replay",
+   "bound": true,
+   "rc": 0,
+   "summary": "PASS cases 31",
+   "expected": 1,
+   "missingExpected": [],
+   "refusals": [],
+   "status": "PASS"
+  }
+ ],
+ "negatives": {
+  "results": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/results.json",
+  "total": 36,
+  "counts": {
+   "DETECTED": 34,
+   "HOLE": 2
+  },
+  "reruns": [
+   {
+    "name": "wavy-kill-draws",
+    "recorded": "HOLE",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/wavy-kill-draws/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "ice-type-set",
+    "recorded": "HOLE",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/ice-type-set/build/replay",
+    "now": "SURVIVED",
+    "first": "",
+    "status": "SAME"
+   },
+   {
+    "name": "wavy-dontstarve-gate",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/wavy-dontstarve-gate/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 0: Wavy Caves: Lean faulted Lean4Terria.OriginalWorldGenTerrain.Fault.callee \"KillTile\" \"call #0 (81,745) is beyond the 0 recorded calls\";",
+    "status": "SAME"
+   },
+   {
+    "name": "wavy-inworld-fluff",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/wavy-inworld-fluff/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 5: Wavy Caves: Lean faulted Lean4Terria.OriginalWorldGenTerrain.Fault.callee \"KillTile\" \"call #154523: Lean (1981,1159) native (1982,1179)",
+    "status": "SAME"
+   },
+   {
+    "name": "ice-snowtop-float",
+    "recorded": "DETECTED",
+    "exe": ".lake/original-world-gen-wavy-caves-generate-ice-biome/negatives/n1/ice-snowtop-float/build/replay",
+    "byTimeout": false,
+    "now": "DETECTED",
+    "first": "FIRST MISMATCH record 0: Generate Ice Biome: [snowTop Lean 338 native 337]; input seed 42",
+    "status": "SAME"
+   }
+  ],
+  "equivalent": {},
+  "rerunCount": 5,
+  "mutantKinds": [
+   [
+    "wavy-dontstarve-gate",
+    "flag",
+    "DETECTED"
+   ],
+   [
+    "wavy-remix-divisor",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-scale-const",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-count-const",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-y-bound",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "wavy-spacing",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-x-margin",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-amp",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "wavy-freq",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-steps-bound",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "wavy-sin-rate",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-v6-floor",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-v7-step",
+    "float constant",
+    "DETECTED"
+   ],
+   [
+    "wavy-direction",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "wavy-grow-compare",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "wavy-shrink-compare",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "wavy-y-shift",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "wavy-inworld-fluff",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "wavy-kill-draws",
+    "callee",
+    "HOLE"
+   ],
+   [
+    "ice-lim",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "ice-first-bound",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "ice-remix-const",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ice-left-drift",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "ice-order",
+    "order",
+    "DETECTED"
+   ],
+   [
+    "ice-smooth-first",
+    "branch",
+    "DETECTED"
+   ],
+   [
+    "ice-smooth-div",
+    "arith",
+    "DETECTED"
+   ],
+   [
+    "ice-dungeon-compare",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "ice-shift-size",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ice-wall",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ice-stone",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ice-type-set",
+    "branch",
+    "HOLE"
+   ],
+   [
+    "ice-row-branch",
+    "compare",
+    "DETECTED"
+   ],
+   [
+    "ice-num4-start",
+    "constant",
+    "DETECTED"
+   ],
+   [
+    "ice-num4-cap",
+    "boundary",
+    "DETECTED"
+   ],
+   [
+    "ice-snowbottom",
+    "state",
+    "DETECTED"
+   ],
+   [
+    "ice-snowtop-float",
+    "float",
+    "DETECTED"
+   ]
+  ]
+ },
+ "scan": {
+  "files": [
+   "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean"
+  ],
+  "hard": [],
+  "notes": {
+   "comment-marker": {
+    "count": 1,
+    "first": [
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:22: unsupported tiles and draw from `genRand`) is **not** transcribed: it is the callee `Callees.killTile`, which returns the number"
+    ]
+   },
+   "Float64": {
+    "count": 14,
+    "first": [
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:44: def conv (nanToInt : Int32) (v : Float) : Except Fault Int32 :=",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:53: def fmin (a b : Float) : Float := if a < b then a else b",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:54: def fmax (a b : Float) : Float := if a > b then a else b",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:85: (rng : UnifiedRandom) (x0 y0 : Int32) (amp freq : Float) (steps : Int32) : m UnifiedRandom := do",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:87: let mut posX : Float := Float.ofInt x0.toInt",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:88: let mut posY : Float := Float.ofInt y0.toInt",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:99: let n5 : Int32 ← lift (conv e.nanToInt (Float.ceil (Float.ofInt n3.toInt / Float.ofInt n4.toInt)))",
+     "Lean4Terria/OriginalWorldGenWavyCavesGenerateIceBiome.lean:100: let mut v6 : Float := 1.0"
+    ]
+   }
+  },
+  "allowed": 5
+ },
+ "setups": {
+  "scanned": 0,
+  "bad": 0,
+  "examples": []
+ },
+ "tier": {
+  "tier": "float",
+  "ok": true,
+  "missing": [],
+  "mutants": 36,
+  "categories": {
+   "arith": 3,
+   "boundary": 7,
+   "branch": 2,
+   "callee": 1,
+   "compare": 5,
+   "constant": 14,
+   "flag": 1,
+   "float": 7,
+   "order": 1,
+   "state": 1
+  },
+  "uncategorised": [],
+  "arches": [
+   "arm64",
+   "x86_64"
+  ],
+  "required": {
+   "arches": [
+    "arm64",
+    "x86_64"
+   ],
+   "minMutants": 15,
+   "minCategories": 5,
+   "requiredCategories": {
+    "float": 2
+   }
+  }
+ },
+ "verdict": "ACCEPT-WITH-NOTES",
+ "seconds": 251
+}

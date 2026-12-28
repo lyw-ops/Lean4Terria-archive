@@ -1,0 +1,150 @@
+[
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "rainStrength": 0,
+    "alpha": 0
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "rainStrength": 0.5,
+    "alpha": 0.5
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "rainStrength": 1,
+    "alpha": 1
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 1147,
+    "rainStrength": 0,
+    "alpha": 0
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 1147,
+    "rainStrength": 0.5,
+    "alpha": 0.5
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 1147,
+    "rainStrength": 1,
+    "alpha": 1
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": -17,
+    "rainStrength": 0,
+    "alpha": 0
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": -17,
+    "rainStrength": 0.5,
+    "alpha": 0.5
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": -17,
+    "rainStrength": 1,
+    "alpha": 1
+  },
+  {
+    "action": "NewLightning",
+    "seed": 42,
+    "force": false,
+    "skipSound": false
+  },
+  {
+    "action": "NewLightning",
+    "seed": 42,
+    "force": false,
+    "skipSound": true
+  },
+  {
+    "action": "NewLightning",
+    "seed": 42,
+    "force": true,
+    "skipSound": false
+  },
+  {
+    "action": "NewLightning",
+    "seed": 42,
+    "force": true,
+    "skipSound": true
+  },
+  {
+    "action": "NewLightning",
+    "seed": 1147,
+    "force": false,
+    "skipSound": false
+  },
+  {
+    "action": "NewLightning",
+    "seed": 1147,
+    "force": false,
+    "skipSound": true
+  },
+  {
+    "action": "NewLightning",
+    "seed": 1147,
+    "force": true,
+    "skipSound": false
+  },
+  {
+    "action": "NewLightning",
+    "seed": 1147,
+    "force": true,
+    "skipSound": true
+  },
+  {
+    "action": "NewLightning",
+    "seed": -17,
+    "force": false,
+    "skipSound": false
+  },
+  {
+    "action": "NewLightning",
+    "seed": -17,
+    "force": false,
+    "skipSound": true
+  },
+  {
+    "action": "NewLightning",
+    "seed": -17,
+    "force": true,
+    "skipSound": false
+  },
+  {
+    "action": "NewLightning",
+    "seed": -17,
+    "force": true,
+    "skipSound": true
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "thunderDelay": 1,
+    "thunderDistance": 50
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "lightningSpeed": 0.1
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "lightning": 0.5
+  },
+  {
+    "action": "UpdateWeather",
+    "seed": 42,
+    "storm": true,
+    "rainStrength": 1
+  }
+]

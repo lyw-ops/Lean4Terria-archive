@@ -1,0 +1,41 @@
+--- .lake/original-candle-interaction/OriginalCandleInteraction.reference.lean
++++ .lake/original-candle-interaction/OriginalCandleInteraction.proposed.lean
+@@ -33,6 +33,8 @@
+   noThrow : Int := 0
+   cursorItemIconEnabled : Bool := false
+   cursorItemIconID : Int := 0
++  cursorItemIconText : String := ""
++  cursorItemIconPush : Int := 0
+   quickGrappleCooldown : Int := 0
+   lockTileInteractionsTimer : Int := 0
+   deriving BEq, Repr, Inhabited
+@@ -72,6 +74,20 @@
+   state : State
+   edit : Option Edit := none
+   deriving BEq, Repr, Inhabited
++
++/-- Player.Update IL_0267..0295, before the dead guard. Only the local player
++updates this cooldown; a fullscreen map renews3 instead of decrementing it. -/
++def beginUpdate (state : State) (localPlayer : Bool := true) (mapFullscreen : Bool := false) : State :=
++  if !localPlayer then state else
++  { state with quickGrappleCooldown := if mapFullscreen then 3 else
++      if state.quickGrappleCooldown > 0 then state.quickGrappleCooldown - 1 else state.quickGrappleCooldown }
++
++/-- Player fields cleared by Main.MouseOversClear (normal DoUpdate IL_05ab,
++before UpdateUIStates), rather than by a generic draw-entry reset.
++NoThrow, release and interaction flags are deliberately preserved. -/
++def clearMouseOver (state : State) : State :=
++  { state with cursorItemIconEnabled := false, cursorItemIconID := 0
++               cursorItemIconText := "", cursorItemIconPush := 0 }
+ 
+ /-- TileReachCheckSettings.Simple (multiplier1, limit20, TB0).
+ Range is based on the full player box; upper boundaries use Ceiling after
+@@ -118,6 +134,8 @@
+   let some tile := input.tileAt point | return { state }
+   if !tile.active then return { state }
+   state := hover state tile (point == input.tileTarget)
++  if point == input.tileTarget && input.usingGamepad && state.cursorItemIconText.isEmpty then
++    state := { state with cursorItemIconEnabled := false, cursorItemIconID := 0 }
+   if input.wiresUIOpen || input.ownedProjectile651 > 0 || !state.tileInteractAttempted || !state.releaseUseTile then
+     return { state }
+   if (itemForTile tile.type).isNone then return { state }

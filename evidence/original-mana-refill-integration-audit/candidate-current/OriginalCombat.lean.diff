@@ -1,0 +1,30 @@
+--- reviewed/Lean4Terria/OriginalCombat.lean
++++ candidate/Lean4Terria/OriginalCombat.lean
+@@ -7,6 +7,7 @@
+ import Lean4Terria.OriginalDungeonSpikeBall
+ import Lean4Terria.OriginalOldSlime
+ import Lean4Terria.OriginalManaHeat
++import Lean4Terria.OriginalManaRefillEffects
+ import Lean4Terria.OriginalForestBird
+ import Lean4Terria.OriginalForestCritter
+ import Lean4Terria.OriginalForestGuide
+@@ -125,6 +126,7 @@
+   projectiles : Array Projectile := #[]
+   guideDust : Array OriginalForestGuideArrow.DustParticle := #[]
+   manaDust : Array OriginalManaHeat.Particle := #[]
++  manaRefillDust : Array OriginalManaRefillEffects.Particle := #[]
+   skeletronRoared : Bool := false
+   oldManRetired : Bool := false
+   oldManChanged : Bool := false
+@@ -453,8 +455,9 @@
+ /-- Shared active dust slots, including the separately updated mana-heat particles. -/
+ def State.dustPool (state : State) (view : Option OriginalForestGuideArrow.Viewport) :
+     OriginalForestGuideArrow.DustPool :=
+-  (({ viewport := view } : OriginalForestGuideArrow.DustPool).occupy state.guideDust).occupy
+-    (state.manaDust.map (·.allocation))
++  ((({ viewport := view } : OriginalForestGuideArrow.DustPool).occupy state.guideDust).occupy
++    (state.manaDust.map (·.allocation))).occupy
++    (state.manaRefillDust.filterMap fun p => if p.active then some p.allocation else none)
+ 
+ /-- The ordinary local-player General immunity branch of `Update_NPCCollision` and `Hurt`.
+ The actor's tile collision later in the player update resolves the new knockback velocity. -/

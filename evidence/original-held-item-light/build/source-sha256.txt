@@ -1,0 +1,4 @@
+d93ca7cf38fedd7341ce0865dd492dad1e2440d12d117d49e59cf05cb61dc01f  ~/Documents/ChatGPT/Lean4Terria/Lean4Terria/OriginalHeldItemLight.lean
+8e4d1012d645d7f0e3813e20413ecbd19f89be0dc0695a0d8aac0fe70349b661  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/Replay.lean
+ef7ae8beea9deebfce64416940f2b2ec380c7e28bdca8734921569e3c544cc40  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/build/OriginalHeldItemLight.olean
+4a451248fc47409f3ca9a23dda88d9a12a14da4168dbc72e44724cc51d26e29b  ~/Documents/ChatGPT/Lean4Terria/.lake/original-held-item-light/build/replay
